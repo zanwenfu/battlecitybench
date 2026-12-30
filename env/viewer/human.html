@@ -4,8 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Play it yourself · BattleCityBench</title>
-    <meta name="description" content="Play the same tank game the language models play, with the same maps and enemies." />
-    <link rel="icon" href="./tank.png" />
+    <meta name="description" content="Play the same tank game the AI models play, on the same maps." />
+    <link rel="icon" href="/tank.png" />
     <style>
       .human-panel { display: grid; gap: 14px; }
       .human-panel label { display: grid; gap: 4px; font-size: 14px; }
@@ -22,22 +22,23 @@
   </head>
   <body data-view="setup">
     <header class="topbar">
-      <a class="brand" href="/#/" aria-label="BattleCityBench home">
-        <img class="tank-icon" src="./tank.png" width="30" height="30" alt="" />
+      <a class="brand" href="/" aria-label="BattleCityBench home">
+        <img class="tank-icon" src="/tank.png" width="30" height="30" alt="" />
         <span class="brand-text">
           <span class="brand-name">BattleCityBench</span>
           <span class="brand-sub">AI models in a tank game</span>
         </span>
       </a>
       <nav class="nav" aria-label="Main">
-        <a href="/#/">Home</a>
-        <a href="/#/watch">Watch games</a>
-        <a href="/#/new" data-local-only>New AI game</a>
-        <a href="human.html" aria-current="page">Play yourself</a>
+        <a href="/">Home</a>
+        <a href="/watch">Watch games</a>
+        <a href="/new" data-local-only>New AI game</a>
+        <a href="/human.html" aria-current="page">Play it yourself</a>
       </nav>
     </header>
 
     <main>
+      <p class="human-warn touch-only touch-top">Playing needs a keyboard. Please open this page on a computer.</p>
       <div class="workspace">
       <section class="stage-column">
         <div class="screen">
@@ -47,47 +48,30 @@
           <div class="score-card"><span class="label">Time left</span><span id="hud-time">-</span></div>
           <div class="score-card"><span class="label">Spare lives</span><span id="hud-lives">-</span></div>
           <div class="score-card"><span class="label">Enemies destroyed</span><span id="hud-kills">-</span></div>
-          <div class="score-card"><span class="label">Orders / key changes</span><span id="hud-orders">-</span></div>
+          <div class="score-card" data-local-only><span class="label">Moves</span><span id="hud-orders">-</span></div>
         </div>
       </section>
 
       <section class="panel-column">
         <div id="setup-panel" class="human-panel">
           <h1 class="human-title">Play it yourself</h1>
-          <p class="human-note">You drive the yellow tank. Destroy all 20 enemy tanks before one of them hits your base, the eagle at the bottom of the map. A game lasts at most 3 minutes. <span data-local-only>Your keys are saved, so you can replay your game afterwards.</span> Nothing here calls an AI model or costs anything.</p>
-          <p class="human-warn touch-only">Playing needs a keyboard, so this page works on a computer but not on a phone or tablet.</p>
+          <p class="human-note">You drive the yellow tank. Destroy all 20 enemy tanks and protect the eagle at the bottom of the map: one hit on it ends the game. You have 3 lives and 3 minutes. <span data-local-only>Your keys are saved, so you can replay your game afterwards. Nothing here calls an AI model or costs anything.</span></p>
           <p id="graphics-note" class="human-warn" hidden></p>
           <label data-local-only>Name for your saved game (lowercase letters, digits, "-")
             <input id="player" value="guest" maxlength="30" autocomplete="off" />
           </label>
           <p id="player-note" class="human-warn" hidden>Use only lowercase letters, digits and "-".</p>
-          <label>How to play
+          <label>Pace
             <select id="mode">
-              <option value="realtime">Real time: the game never waits</option>
-              <option value="turn">Paused: the game waits for you every half second, as it does for the models</option>
+              <option value="realtime">Normal: the game keeps moving</option>
+              <option value="turn">Step by step: the game pauses every half second for your next move, as it does for the models</option>
             </select>
           </label>
           <label>Map <select id="map"></select></label>
-          <label>Variation (the order the enemies come in) <select id="variation"></select></label>
-          <p id="practice-note" class="human-note"></p>
+          <label data-local-only>Variation (same map and enemies, but they move and shoot differently) <select id="variation"></select></label>
+          <p id="practice-note" class="human-note" data-local-only></p>
           <p id="again-note" class="human-warn" hidden>You have already played this test game in this mode. A second try isn't a first try: play it again only for practice.</p>
-          <div id="controls-realtime">
-            <p class="human-note">Keys, real time:</p>
-            <ul class="human-keys">
-              <li><kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> drive (hold)</li>
-              <li><kbd>Space</kbd> fire (hold to keep firing)</li>
-            </ul>
-          </div>
-          <div id="controls-turn" hidden>
-            <p class="human-note">Keys, paused (each order plays for half a second, then the game stops again):</p>
-            <ul class="human-keys">
-              <li><kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> drive that way</li>
-              <li>hold <kbd>Space</kbd> while pressing an arrow: drive and fire</li>
-              <li><kbd>Shift</kbd> + arrow: turn to face that way without driving (add <kbd>Space</kbd> to fire)</li>
-              <li><kbd>F</kbd> stay and fire &nbsp; <kbd>S</kbd> stay still &nbsp; <kbd>Enter</kbd> repeat your last order</li>
-            </ul>
-          </div>
-          <button id="start" class="primary" type="button" disabled>Start</button>
+          <button id="start" class="primary keyboard-only" type="button" disabled>Start</button>
         </div>
 
         <div id="play-view" class="human-panel">
@@ -108,9 +92,27 @@
             </div>
           </div>
         </div>
+        <div id="keys" class="human-panel">
+          <div id="controls-realtime">
+            <p class="human-note">Keys:</p>
+            <ul class="human-keys">
+              <li><kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> hold to drive</li>
+              <li><kbd>Space</kbd> press to fire, or hold to keep firing</li>
+            </ul>
+          </div>
+          <div id="controls-turn" hidden>
+            <p class="human-note">Keys (each move plays for half a second, then the game pauses again):</p>
+            <ul class="human-keys">
+              <li><kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> drive that way</li>
+              <li>hold <kbd>Space</kbd> while pressing an arrow: drive and fire</li>
+              <li><kbd>Shift</kbd> + arrow: turn to face that way without driving (add <kbd>Space</kbd> to fire)</li>
+              <li><kbd>F</kbd> stay and fire &nbsp; <kbd>S</kbd> stay still &nbsp; <kbd>Enter</kbd> repeat your last move</li>
+            </ul>
+          </div>
+        </div>
       </section>
       </div>
     </main>
-    <script type="module" src="./human.ts"></script>
+    <script type="module" src="/human.ts"></script>
   </body>
 </html>

@@ -19,6 +19,12 @@ export interface LibraryPlayer {
 }
 
 export interface LibraryEntry {
+  /** The public site only: the short name in the game's address (slug.ts). */
+  slug?: string
+  /** The public site only, for games of three or more (site-entries.ts): each player's side, who won, and how. */
+  teams?: number[]
+  winners?: string[]
+  outcome?: string
   name: string
   /** When the game started (from the log's name), or the file's modification time. ISO string. */
   date: string
@@ -94,9 +100,9 @@ function rulesOf(config: Json): string {
 
 function describe(name: string, config: Json, summary: Json | null): Omit<LibraryEntry, 'name' | 'date' | 'bytes' | 'collection'> {
   const result: string = summary?.result ?? 'unfinished'
-  const kills = summary?.kills != null && typeof summary.kills === 'object'
-    ? Object.values(summary.kills as Record<string, number>).reduce((a, b) => a + b, 0)
-    : null
+  const total = (kills: unknown) => Object.values((kills ?? {}) as Record<string, number>).reduce((a, b) => a + b, 0)
+  // A team's kills are both tanks' kills: the summary keeps the second tank's apart.
+  const kills = summary?.kills != null && typeof summary.kills === 'object' ? total(summary.kills) + total(summary.p2?.kills) : null
   const turns: number | null = typeof summary?.turns === 'number' ? summary.turns : null
   const broken = result === 'error' || (summary != null && turns === 0 && summary.arena_game == null)
   let format: GameFormat = 'solo'

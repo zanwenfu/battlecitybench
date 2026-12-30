@@ -12,6 +12,7 @@ import Renderer from '../../battle-city/src/render/Renderer'
 import { sharedAtlas } from '../../battle-city/src/render/SpriteAtlas'
 import { BattleCityEnv, type PlayerAction } from '../src/env'
 import { STATIC_SITE } from './backend'
+import { gamePath } from './routes'
 import { DECISION_TICKS, HumanGame, humanRunName, MAX_SECONDS, realtimeAction, TEST_MAPS, TEST_VARIATIONS, type HeldKeys, type HumanMode } from './human-game'
 
 TextureSource.defaultOptions.scaleMode = 'nearest'
@@ -21,11 +22,11 @@ const ARROWS: Record<string, 'up' | 'down' | 'left' | 'right'> = { ArrowUp: 'up'
 const PLAYER = /^[a-z0-9-]{1,30}$/
 const FLUSH_MS = 500
 const RESULT_WORDS: Record<string, string> = {
-  won: 'You won: every enemy tank destroyed.',
-  eagle: 'The eagle was destroyed.',
-  dead: 'Out of lives.',
-  timeout: `Time ran out (${MAX_SECONDS / 60} minutes).`,
-  stopped: 'You stopped the game.',
+  won: 'You won',
+  eagle: 'You lost: the eagle was hit',
+  dead: 'You lost: no lives left',
+  timeout: 'Time ran out',
+  stopped: 'You stopped the game',
 }
 
 /** Sends the log to the server as it grows, in order; the first request creates the file and fails if it exists. */
@@ -120,14 +121,17 @@ class Page {
   private fillMaps(): void {
     const select = $<HTMLSelectElement>('map')
     const test = document.createElement('optgroup')
-    test.label = 'Maps the models played'
+    test.label = 'Maps for first tries'
     const practice = document.createElement('optgroup')
     practice.label = 'Other maps'
     for (let map = 1; map <= 35; map += 1) {
       const option = new Option(`Map ${map}`, String(map))
       ;(TEST_MAPS.includes(map) ? test : practice).append(option)
     }
-    select.append(test, practice)
+    // The public page has one plain list; the split into test and practice maps is for our own human games.
+    if (STATIC_SITE) select.append(...[...test.children, ...practice.children].sort((a, b) => Number((a as HTMLOptionElement).value) - Number((b as HTMLOptionElement).value)))
+    else select.append(test, practice)
+    select.value = '1'
     const variation = $<HTMLSelectElement>('variation')
     for (const seed of TEST_VARIATIONS) variation.append(new Option(`Variation ${seed}`, String(seed)))
   }
@@ -319,15 +323,15 @@ class Page {
     $('saved').textContent = 'Saving…'
     await writer.flush()
     const kills = Object.values(game.observation.players[0].kills).reduce((a, b) => a + b, 0)
-    $('result-detail').textContent = `Enemies destroyed: ${kills}. Lives lost: ${game.deaths}. Game time: ${(game.observation.tick / 60).toFixed(1)} s.`
+    $('result-detail').textContent = `You destroyed ${kills} of 20 enemy tanks and lost ${game.deaths} ${game.deaths === 1 ? 'life' : 'lives'} in ${Math.max(1, Math.round(game.observation.tick / 60))} s.`
     if (STATIC_SITE) {
-      $('saved').textContent = 'Games played on this site are not saved.'
+      $('saved').textContent = ''
     } else if (writer.failed != null) {
       $('saved').textContent = `Not saved: ${writer.failed}. Keep this tab open: the game is only here.`
     } else {
       $('saved').textContent = `Saved as ${writer.name}.`
       const link = $<HTMLAnchorElement>('watch')
-      link.href = `/#/game/${encodeURIComponent(writer.name)}`
+      link.href = gamePath({ name: writer.name })
       link.hidden = false
     }
   }
@@ -344,9 +348,9 @@ class Page {
     $('hud-orders').textContent = String(game.turns)
     let words = ''
     if (game.done) words = 'Game over.'
-    else if (game.options.mode === 'realtime') words = this.began ? 'Playing in real time: the game does not wait.' : 'Press an arrow key or Space to start. The game will not wait once it starts.'
-    else if (game.waiting) words = `Your order for the next ${DECISION_TICKS / 60} s (the game is paused).`
-    else words = 'Playing your order…'
+    else if (game.options.mode === 'realtime') words = this.began ? 'Playing' : 'Press an arrow key or Space to start.'
+    else if (game.waiting) words = 'Paused: choose your next move.'
+    else words = 'Playing your move…'
     $('status').textContent = words
     document.body.dataset.waiting = game.waiting ? 'yes' : 'no'
   }

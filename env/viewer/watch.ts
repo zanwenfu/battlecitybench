@@ -2,6 +2,8 @@
  * The "Watch games" library and the home page's highlights: lists of saved games from /api/library, with filters.
  */
 import { FEATURED } from './featured'
+import { STATIC_SITE } from './backend'
+import { gamePath } from './routes'
 import type { GameFormat, LibraryEntry } from './library.ts'
 
 /** A player's name as a newcomer reads it: "Claude Opus 5.5", not "Opus 5.5". */
@@ -10,12 +12,12 @@ export function longLabel(label: string): string {
 }
 
 export const FORMAT_LABEL: Record<GameFormat, string> = {
-  solo: 'Solo',
-  team: 'Team',
-  talk: 'Team + talk',
-  duel: 'One-on-one',
+  solo: 'One model alone',
+  team: 'Two tanks, one team',
+  talk: 'Team with messages',
+  duel: 'One against one',
   'free-for-all': 'Free-for-all',
-  'one-vs-two': 'One vs two',
+  'one-vs-two': 'One against two',
   human: 'Human',
 }
 
@@ -34,6 +36,31 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, className?: string, t
   return node
 }
 
+/** How a game ended, in words a newcomer follows: "Won", "Lost after 12 kills", "Claude Opus 5.5 won". */
+export function resultWords(entry: LibraryEntry): string {
+  const kills = entry.kills == null ? '' : ` after ${entry.kills} kill${entry.kills === 1 ? '' : 's'}`
+  if (entry.format === 'solo' || entry.format === 'team' || entry.format === 'talk' || entry.format === 'human') {
+    if (entry.won === true) return 'Won'
+    if (entry.result === 'eagle') return `Eagle hit${kills}`
+    if (entry.result === 'dead') return `Out of lives${kills}`
+    if (entry.result === 'ammo') return `Out of bullets${kills}`
+    return entry.headline
+  }
+  if (entry.outcome != null) return entry.outcome
+  if (entry.result === 'timeout') return 'No winner in 3 minutes'
+  return entry.headline.replace(/^(Opus|Sonnet|Haiku) /, 'Claude $1 ')
+}
+
+/** Did this model win, lose, or neither? Without a model, only the games against the game's own enemies have an answer. */
+function outcomeFor(entry: LibraryEntry, player: string): 'won' | 'lost' | 'none' | null {
+  if (entry.format === 'solo' || entry.format === 'team' || entry.format === 'talk' || entry.format === 'human') return entry.won === true ? 'won' : entry.won === false ? 'lost' : null
+  const winners = entry.winners ?? (entry.result === 'p1' ? [entry.players[0].label] : entry.result === 'p2' ? [entry.players[1].label] : [])
+  if (winners.length === 0) return 'none'
+  return player === '' ? null : winners.includes(player) ? 'won' : 'lost'
+}
+
+const RULE_WORDS: Record<string, string> = { Standard: 'Normal rules' }
+
 function when(iso: string): string {
   return new Date(iso).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })
 }
@@ -45,10 +72,14 @@ function money(usd: number | null): string | null {
 
 function players(entry: LibraryEntry): HTMLElement {
   const box = el('span', 'players')
-  const joiner = entry.format === 'duel' || entry.format === 'free-for-all' || entry.format === 'one-vs-two' ? ' vs ' : ' + '
-  const shown = entry.players.slice(0, 7)
-  shown.forEach((p, i) => {
-    if (i > 0) box.append(el('span', 'joiner', joiner.trim()))
+  const rivals = entry.format === 'duel' || entry.format === 'free-for-all' || entry.format === 'one-vs-two'
+  // Each side together, the lone tank first: "GPT-6.1 Sol vs Jev 1.14 + GLM 5".
+  const side = (i: number) => entry.teams?.[i] ?? (rivals ? i : 0)
+  const size = (i: number) => entry.players.filter((_, k) => side(k) === side(i)).length
+  const order = entry.players.map((_, i) => i).sort((a, b) => size(a) - size(b) || side(a) - side(b) || a - b)
+  order.forEach((slot, i) => {
+    const p = entry.players[slot]
+    if (i > 0) box.append(el('span', 'joiner', side(slot) === side(order[i - 1]) ? '+' : 'vs'))
     const tag = el('span', `player fam-${p.family}`)
     tag.append(el('span', 'fam-dot'), document.createTextNode(longLabel(p.label)))
     box.append(tag)
@@ -66,7 +97,7 @@ function tone(entry: LibraryEntry): string {
 /** One game as a card (home highlights) or a row (the library): both link to the game's replay. */
 export function gameCard(entry: LibraryEntry, deps: WatchDeps, variant: 'card' | 'row'): HTMLAnchorElement {
   const link = el('a', `game-${variant} ${tone(entry)}`)
-  link.href = `#/game/${encodeURIComponent(entry.name)}`
+  link.href = gamePath(entry)
   const thumb = el('span', 'thumb')
   if (entry.stage != null && entry.stage >= 1 && entry.stage <= 35) {
     const img = el('img')
@@ -80,14 +111,13 @@ export function gameCard(entry: LibraryEntry, deps: WatchDeps, variant: 'card' |
   top.append(el('span', `badge fmt-${entry.format}`, FORMAT_LABEL[entry.format]))
   if (entry.mode === 'realtime') top.append(el('span', 'badge badge-soft', 'Real time'))
   if (entry.rules !== 'Standard') top.append(el('span', 'badge badge-rule', entry.rules))
-  top.append(el('span', 'headline', entry.headline))
+  top.append(el('span', 'headline', resultWords(entry)))
   body.append(top, players(entry))
   const meta = el('span', 'game-meta')
   const bits = [
-    entry.seed != null ? `variation ${entry.seed}` : null,
-    entry.gameSeconds != null ? `${Math.round(entry.gameSeconds)} s of play` : null,
-    money(entry.costUsd),
-    when(entry.date),
+    entry.gameSeconds != null ? `${Math.round(entry.gameSeconds)} s of game time` : null,
+    money(entry.costUsd) == null ? null : `AI cost ${money(entry.costUsd)}`,
+    ...(STATIC_SITE ? [] : [entry.seed != null ? `variation ${entry.seed}` : null, when(entry.date)]),
   ].filter((b): b is string => b != null)
   meta.textContent = bits.join(' · ')
   body.append(meta)
@@ -127,7 +157,7 @@ export function renderFeatured(container: HTMLElement, byName: Map<string, Libra
 
 function featuredCard(title: string, blurb: string, entry: LibraryEntry, deps: WatchDeps, kicker: string | null): HTMLAnchorElement {
   const link = el('a', `feature-card ${tone(entry)}`)
-  link.href = `#/game/${encodeURIComponent(entry.name)}`
+  link.href = gamePath(entry)
   const thumb = el('span', 'feature-thumb')
   if (entry.stage != null && entry.stage >= 1 && entry.stage <= 35) {
     const img = el('img')
@@ -142,7 +172,7 @@ function featuredCard(title: string, blurb: string, entry: LibraryEntry, deps: W
   // On the home page (with a kicker) the card stays short: no player list.
   const foot = el('span', 'feature-foot')
   if (kicker == null) foot.append(players(entry))
-  foot.append(el('span', 'feature-result', entry.headline))
+  foot.append(el('span', 'feature-result', resultWords(entry)))
   body.append(foot)
   link.append(thumb, body)
   return link
@@ -204,12 +234,14 @@ export class LibraryView {
   }
 
   setEntries(entries: LibraryEntry[]): void {
-    this.entries = entries
+    // The public list is a fixed set: by kind of game, normal rules first, then by map. Locally the newest come first.
+    const order = (e: LibraryEntry) => [FORMAT_ORDER.indexOf(e.format), e.rules === 'Standard' && e.mode === 'turn' ? 0 : 1, e.stage ?? 99]
+    this.entries = STATIC_SITE ? [...entries].sort((a, b) => order(a).map((x, i) => x - order(b)[i]).find((d) => d !== 0) ?? 0) : entries
     this.fillMenus()
     this.render()
   }
 
-  /** Open the library with a format already chosen (from a link such as #/watch?format=duel). */
+  /** Open the library with a format already chosen (from a link such as /watch?format=duel). */
   setFormat(format: string | null): void {
     this.format = format != null && format in FORMAT_LABEL ? (format as GameFormat) : ''
     this.reset()
@@ -237,7 +269,7 @@ export class LibraryView {
       return og
     }
     player.replaceChildren(
-      Object.assign(el('option', undefined, 'Anyone'), { value: '' }),
+      Object.assign(el('option', undefined, 'Any model'), { value: '' }),
       ...[
         group('Language models', (f) => ['claude', 'gpt', 'glm', 'grok', 'other'].includes(f)),
         group('Not language models', (f) => f === 'jev' || f === 'script'),
@@ -252,7 +284,7 @@ export class LibraryView {
     const names = [...counts.keys()].sort((a, b) => (a === 'Standard' ? -1 : b === 'Standard' ? 1 : (counts.get(b)! - counts.get(a)!)))
     rules.replaceChildren(
       Object.assign(el('option', undefined, 'Any rules'), { value: '' }),
-      ...names.map((n) => Object.assign(el('option', undefined, `${n} (${counts.get(n)})`), { value: n })),
+      ...names.map((n) => Object.assign(el('option', undefined, `${RULE_WORDS[n] ?? n} (${counts.get(n)})`), { value: n })),
     )
     rules.value = names.includes(keepRules) ? keepRules : ''
     const map = document.getElementById('filter-map') as HTMLSelectElement
@@ -277,9 +309,7 @@ export class LibraryView {
       if (map !== '' && String(e.stage) !== map) return false
       if (rules !== '' && e.rules !== rules) return false
       if (mode !== '' && e.mode !== mode) return false
-      if (result === 'won' && e.won !== true && !(e.format === 'duel' && player !== '' && e.headline === `${player} won`)) return false
-      if (result === 'lost' && e.won !== false && !(e.format === 'duel' && player !== '' && /won$/.test(e.headline) && e.headline !== `${player} won`)) return false
-      if (result === 'draw' && e.result !== 'draw') return false
+      if (result !== '' && outcomeFor(e, player) !== (result === 'draw' ? 'none' : result)) return false
       if (text !== '') {
         const hay = `${e.name} ${e.players.map((p) => p.label).join(' ')} ${FORMAT_LABEL[e.format]} map ${e.stage} ${e.headline}`.toLowerCase()
         if (!hay.includes(text)) return false
@@ -307,7 +337,7 @@ export class LibraryView {
     const rows = this.filtered()
     document.getElementById('library-count')!.textContent = this.entries.length === 0
       ? 'Loading the saved games…'
-      : `${rows.length} game${rows.length === 1 ? '' : 's'}${rows.length > this.shown ? `, showing the newest ${this.shown}` : ''}`
+      : `${rows.length} game${rows.length === 1 ? '' : 's'}${rows.length > this.shown ? `, showing ${this.shown}` : ''}`
     list.replaceChildren(...rows.slice(0, this.shown).map((e) => gameCard(e, this.deps, 'row')))
     if (rows.length === 0 && this.entries.length > 0) list.append(el('p', 'empty', 'No game matches these filters.'))
     document.getElementById('library-more')!.hidden = rows.length <= this.shown

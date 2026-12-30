@@ -3,34 +3,34 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>BattleCityBench · watch AI models play</title>
-    <meta name="description" content="Watch language models play a tank game, move by move: every answer they gave, replayed exactly. From the BattleCityBench paper." />
+    <title>BattleCityBench · Watch AI models play a tank game</title>
+    <meta name="description" content="Watch AI models such as Claude and GPT play the tank game Battle City, move by move, and read the plan behind each move." />
     <meta property="og:title" content="BattleCityBench" />
-    <meta property="og:description" content="Watch language models play a tank game, move by move, or play it yourself." />
-    <link rel="icon" href="./tank.png" />
+    <meta property="og:description" content="Watch AI models such as Claude and GPT play a tank game, move by move, or play it yourself." />
+    <link rel="icon" href="/tank.png" />
   </head>
   <body data-view="home">
     <header class="topbar">
-      <a class="brand" href="#/" aria-label="BattleCityBench home">
-        <img id="logo-tank" class="tank-icon" src="./tank.png" width="30" height="30" alt="" />
+      <a class="brand" href="/" aria-label="BattleCityBench home">
+        <img id="logo-tank" class="tank-icon" src="/tank.png" width="30" height="30" alt="" />
         <span class="brand-text">
           <span class="brand-name">BattleCityBench</span>
           <span class="brand-sub">AI models in a tank game</span>
         </span>
       </a>
       <nav class="nav" aria-label="Main">
-        <a href="#/" data-nav="home">Home</a>
-        <a href="#/watch" data-nav="library">Watch games</a>
-        <a href="#/new" data-nav="setup" data-local-only>New AI game</a>
-        <a href="human.html" data-nav="human">Play yourself</a>
+        <a href="/" data-nav="home">Home</a>
+        <a href="/watch" data-nav="library">Watch games</a>
+        <a href="/new" data-nav="setup" data-local-only>New AI game</a>
+        <a href="/human.html" data-nav="human">Play it yourself</a>
       </nav>
-      <a id="live-pill" class="live-pill" href="#/" hidden><span class="dot"></span><span id="live-pill-text">A game is running</span></a>
+      <a id="live-pill" class="live-pill" href="/" hidden><span class="dot"></span><span id="live-pill-text">A game is running</span></a>
     </header>
     <script>
       // Before anything below is drawn: show the page the address asks for, so no other page flashes first.
       ;(() => {
-        const path = location.hash.replace(/^#\/?/, '')
-        const view = path.startsWith('game/') || new URLSearchParams(location.search).has('run') ? 'game' : path.startsWith('watch') ? 'library' : 'home'
+        const path = location.hash.startsWith('#/') ? location.hash.slice(1) : location.pathname
+        const view = path.startsWith('/game/') || new URLSearchParams(location.search).has('run') ? 'game' : path.startsWith('/watch') ? 'library' : 'home'
         document.body.dataset.view = view
         document.querySelector(`[data-nav="${view}"]`)?.setAttribute('aria-current', 'page')
       })()
@@ -42,20 +42,22 @@
         <div class="home-hero">
           <div class="hero-board">
             <div id="hero-game" class="hero-screen"></div>
-            <a id="hero-caption" class="hero-caption" href="#/watch"><span class="live-dot"></span><span id="hero-caption-text">Loading a game…</span></a>
+            <a id="hero-caption" class="hero-caption" href="/watch"><span class="live-dot"></span><span id="hero-caption-text">Loading a game…</span></a>
           </div>
           <div class="hero-text">
-            <h1 id="home-title">Language models, playing a tank game.</h1>
-            <p class="hero-lead">Every half second of game time, the game stops and asks each model what to do. The model reads
-              the board as text and answers with a move, whether to fire, and a short plan. You can watch every answer.</p>
+            <h1 id="home-title">Watch AI models play a tank game</h1>
+            <p class="hero-lead">Models such as Claude and GPT drive a tank in Battle City, a 1985 console game. They must destroy
+              20 enemy tanks and protect the eagle at the bottom of the map.</p>
+            <p class="hero-lead">Every half second the game pauses. The model reads the board as text, then says where to drive,
+              whether to fire, and why. You can watch each game and read every answer.</p>
             <div class="hero-actions">
-              <a class="button primary big" href="#/watch">Watch the games</a>
-              <a class="button ghost big" href="human.html">Play it yourself</a>
+              <a class="button primary big" href="/watch">Watch the games</a>
+              <a class="button ghost big keyboard-only" href="/human.html">Play it yourself</a>
             </div>
-            <p class="hero-small" data-local-only><a href="#/new">Run a new game with your own API key →</a></p>
-            <p class="hero-small">From the research paper <i>BattleCityBench</i> (WMAC 2027 workshop, AAAI-27) ·
-              <a href="https://github.com/anonymous/battlecitybench" target="_blank" rel="noopener">Code</a> ·
-              <a href="https://huggingface.co/datasets/anonymous/battlecitybench" target="_blank" rel="noopener">Game logs</a></p>
+            <p class="hero-small" data-local-only><a href="/new">Run a new game with your own API key →</a></p>
+            <p class="hero-small hero-links">These games come from our research on what game scores say about AI models.
+              Paper coming soon · <a href="https://github.com/anonymous/battlecitybench" target="_blank" rel="noopener">Code</a> ·
+              <a href="https://huggingface.co/datasets/anonymous/battlecitybench" target="_blank" rel="noopener">Game data</a></p>
           </div>
         </div>
         <div id="home-featured" class="featured"></div>
@@ -66,8 +68,8 @@
         <div class="library-head">
           <h1 id="library-title">Watch games</h1>
           <div class="tabs" role="tablist">
-            <a href="#/watch" role="tab" id="tab-featured">Start here</a>
-            <a href="#/watch?all=1" role="tab" id="tab-all">All saved games <span id="all-count"></span></a>
+            <a href="/watch" role="tab" id="tab-featured">Best games to start with</a>
+            <a href="/watch?all=1" role="tab" id="tab-all">All games <span id="all-count"></span></a>
           </div>
         </div>
         <div id="library-featured" class="featured"></div>
@@ -75,26 +77,27 @@
           <div class="filters" role="search">
             <div class="chips format-chips" id="filter-format" role="group" aria-label="Format"></div>
             <div class="filter-row">
-              <label class="filter">Player<select id="filter-player"></select></label>
+              <label class="filter">Model<select id="filter-player"></select></label>
               <label class="filter">Result<select id="filter-result">
                 <option value="">Any result</option>
                 <option value="won">Won</option>
                 <option value="lost">Lost</option>
-                <option value="draw">Draw</option>
+                <option value="draw">No winner</option>
               </select></label>
               <label class="filter">Rules<select id="filter-rules"></select></label>
               <label class="filter">Map<select id="filter-map"></select></label>
-              <label class="filter">Game clock<select id="filter-mode">
-                <option value="">Either</option>
-                <option value="turn">Waits for each answer</option>
-                <option value="realtime">Runs in real time</option>
+              <label class="filter">Pace<select id="filter-mode">
+                <option value="">Any pace</option>
+                <option value="turn">Waits for the model</option>
+                <option value="realtime">Real time</option>
               </select></label>
-              <label class="filter grow">Search<input id="filter-text" type="search" placeholder="a model, a map…" /></label>
+              <label class="filter grow" data-local-only>Search<input id="filter-text" type="search" placeholder="a model, a map…" /></label>
               <label class="check-inline" data-local-only><input id="filter-broken" type="checkbox" /> Include games that failed</label>
             </div>
-            <p class="legend">Not every player is a language model. <b>Hint follower</b> is a short script that does
-              whatever the game's hints say. <b>Jev</b> is a commercial decision model that picks from fixed options.
-              <span data-local-only><b>Human player</b> is a person at the keyboard.</span></p>
+            <p class="legend"><b>Hints:</b> with the board, a model normally reads hints such as what a shot would hit. In
+              &ldquo;No hints&rdquo; games it reads the board without them. <b>Jev</b> is a commercial model that picks from fixed options and
+              writes no text. <span data-local-only><b>Hint follower</b> is a short script that does whatever the hints say.
+              <b>Human player</b> is a person at the keyboard.</span></p>
           </div>
           <p id="library-count" class="library-count muted"></p>
           <div id="library-list" class="library-list"></div>
@@ -129,9 +132,9 @@
             <div class="score-card" id="score-enemies-card"><span class="label" id="score-enemies-label">Enemies</span><span id="score-enemies">-</span></div>
             <div class="score-card score-arena" id="score-arena-card" hidden><span class="label" id="score-arena-label">Tanks</span><span id="score-arena">-</span></div>
             <div class="score-card"><span class="label">Game time</span><span id="score-time">-</span></div>
-            <div class="score-card"><span class="label">Spent (estimate)</span><span id="score-spend">-</span></div>
+            <div class="score-card"><span class="label" title="What all the model's answers in this game cost at list prices">AI cost, whole game</span><span id="score-spend">-</span></div>
           </div>
-          <p class="keys-hint muted keyboard-only" id="keys-hint">Space: pause · ← →: one turn · Shift + ← →: ten turns</p>
+          <p class="keys-hint muted keyboard-only" id="keys-hint">Space: pause · ← →: one turn back or forward · Shift + ← →: ten turns</p>
           <p id="sync" class="muted"></p>
         </section>
 
@@ -139,7 +142,7 @@
           <div id="setup-view"></div>
 
           <div id="game-view">
-            <a class="back-link" href="#/watch" id="back-link">← All games</a>
+            <a class="back-link" href="/watch" id="back-link">← Back to games</a>
             <div class="game-head">
               <span id="mode-chip" class="chip-mode"></span>
               <div class="game-head-text">
@@ -157,27 +160,27 @@
               <div id="result-series" class="result-series" hidden></div>
               <div class="result-actions">
                 <button id="result-again" type="button" class="ghost">Watch again</button>
-                <a href="#/watch" class="button ghost">More games</a>
-                <a href="#/new" class="button primary" id="result-new" data-local-only>New game</a>
+                <a href="/watch" class="button ghost">More games</a>
+                <a href="/new" class="button primary" id="result-new" data-local-only>New game</a>
               </div>
             </div>
 
             <div id="run-error" class="run-error" hidden>
               <p><strong>The game stopped before it began.</strong> This is what it printed:</p>
               <pre id="run-error-output"></pre>
-              <a href="#/new" class="button primary" id="error-back">Back to setup</a>
+              <a href="/new" class="button primary" id="error-back">Back to setup</a>
             </div>
 
             <div class="feed-head">
               <h2>Moves</h2>
-              <span class="muted">latest on top, up to the turn on the board</span>
+              <span class="muted">newest first</span>
               <div id="feed-chips" class="chips" role="group" aria-label="Show moves of" hidden>
                 <button type="button" data-filter="all" aria-pressed="true">Both</button>
                 <button type="button" data-filter="p1" aria-pressed="false">P1</button>
                 <button type="button" data-filter="p2" aria-pressed="false">P2</button>
               </div>
             </div>
-            <p id="feed-note" class="muted" hidden></p>
+            <p id="feed-note" class="muted"></p>
             <div id="feed" class="feed" aria-live="off"></div>
           </div>
         </section>
@@ -185,6 +188,6 @@
 
       <div id="series-view" hidden><div id="series-table"></div></div>
     </main>
-    <script type="module" src="./main.ts"></script>
+    <script type="module" src="/main.ts"></script>
   </body>
 </html>

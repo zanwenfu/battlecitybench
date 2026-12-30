@@ -19,7 +19,7 @@ import { renderStagePreview } from '../../battle-city/src/render/stagePreview'
 import { BattleCityEnv, type Observation, type Pilot, type PlayerAction } from '../src/env'
 import { STAGES } from '../src/stages'
 import { TOP_EAGLE } from '../src/versus'
-import { Feed, formatCost, moveWords } from './feed'
+import { Feed, formatCost, moveWords, onScreen } from './feed'
 import { RealtimeReplay, Replay, RunLog, ruleLabel, type Playback, type RunConfig, type Summary } from './replay'
 import type { GameSettings, SetupInfo } from './settings'
 import { renderSeries, renderSeriesSummary, type SeriesReport, type SeriesTableDeps } from './series'
@@ -28,7 +28,8 @@ import type { LibraryEntry } from './library'
 import { shortModel } from './names'
 import { STATIC_SITE } from './backend'
 import { HERO_GAMES } from './featured'
-import { LibraryView, renderFeatured } from './watch'
+import { currentPath, gamePath, isAppPath } from './routes'
+import { LibraryView, longLabel, renderFeatured } from './watch'
 
 /** What a real-time player's held keys do, in the move log's words. */
 function keyWords(action: PlayerAction): string {
@@ -68,21 +69,30 @@ interface ServerStatus {
   } | null
 }
 
+/**
+ * The enemies on the map and destroyed so far. Counted from the enemies left, not from the players' kills: when a bullet
+ * hits after its shooter is gone, the game credits no one.
+ */
+function countEnemies(obs: Playback['observation']): { onMap: number; destroyed: number } {
+  const onMap = obs.tanks.filter((t) => t.side === 'bot').length + obs.spawning.filter((s) => s.side === 'bot').length
+  return { onMap, destroyed: 20 - obs.remainingBots - onMap }
+}
+
 /** Headline and explanation for each way a game can end. */
 const RESULTS: Record<string, [string, string]> = {
-  won: ['Stage cleared', 'All 20 enemy tanks were destroyed.'],
-  eagle: ['Base lost', 'The eagle was destroyed.'],
-  dead: ['Out of lives', 'The player tanks were destroyed with no lives left.'],
-  timeout: ['Time is up', 'The game-time limit was reached.'],
+  won: ['Won', 'All 20 enemy tanks were destroyed.'],
+  eagle: ['Lost: the eagle was hit', 'One hit on the eagle ends the game.'],
+  dead: ['Lost: out of lives', ''],
+  timeout: ['Time ran out', 'Nobody won before the time limit.'],
   turn_limit: ['Answer limit reached', 'The AI answered as many times as you allowed.'],
-  ammo: ['Out of bullets', 'The last of the limited bullets was gone (the limited-bullets rule).'],
+  ammo: ['Lost: out of bullets', 'The last bullet was used before all the enemies were destroyed.'],
   cost_limit: ['Spending cap reached', 'The estimated spend reached your cap.'],
   stopped: ['Stopped', 'The game was stopped before the end.'],
   invalid: ['Stopped: unusable answers', 'The AI gave 5 unusable answers in a row.'],
   error: ['Stopped by an error', 'The model could not be reached.'],
   // Versus duels (a timeout is a draw too).
-  p1: ['P1 won', 'P1 won the duel.'],
-  p2: ['P2 won', 'P2 won the duel.'],
+  p1: ['Player 1 won', ''],
+  p2: ['Player 2 won', ''],
   draw: ['Draw', 'Both players lost at the same moment.'],
 }
 
@@ -90,23 +100,26 @@ const RESULTS: Record<string, [string, string]> = {
 function arenaOutcome(config: RunConfig, summary: Summary, name: (slot: number) => string): [string, string] | null {
   if (summary.seats == null || !['timeout', 'team0', 'team1', 'last_standing', 'draw'].includes(summary.result ?? '')) return null
   const line = (s: NonNullable<Summary['seats']>[number]) =>
-    `${s.place}. ${name(s.slot)} (tank ${s.slot + 1}): ${s.kills_total} kill${s.kills_total === 1 ? '' : 's'}, lost ${s.deaths_total}`
-  const ranking = [...summary.seats].sort((a, b) => a.place - b.place || a.slot - b.slot).map(line).join('; ')
+    `${s.place}. ${name(s.slot)}: ${s.kills_total} kill${s.kills_total === 1 ? '' : 's'}`
+  const ordered = [...summary.seats].sort((a, b) => a.place - b.place || a.slot - b.slot)
+  const ranking = ordered.map(line).join('\n')
   if (config.arena_game === 'free-for-all') {
     const why = summary.result === 'timeout' ? 'Time ran out.' : summary.result === 'draw' ? 'The last tanks went at the same moment.' : 'Only one player had tanks left.'
-    return ['Rule 2 game over', `${why} ${ranking}.`]
+    const first = ordered.filter((s) => s.place === 1).map((s) => name(s.slot))
+    return [first.length === 1 ? `${first[0]} won` : `Tie: ${first.join(' and ')}`, `${why} The most kills win. Ties go to the tank that was destroyed less often.\n${ranking}`]
   }
   const lone = summary.seats.find((s) => summary.seats!.filter((o) => o.team === s.team).length === 1)
-  const title = summary.winning_team == null ? 'Draw' : summary.winning_team === lone?.team ? 'The lone tank won' : 'The pair won'
+  const pair = summary.seats.filter((s) => s.team !== lone?.team).map((s) => name(s.slot)).join(' and ')
+  const title = summary.winning_team == null ? 'Draw' : summary.winning_team === lone?.team ? `${lone == null ? 'The lone tank' : name(lone.slot)} won alone` : `${pair} won`
   const why = summary.result === 'timeout' ? 'Time ran out, so the side with more kills wins.' : summary.result === 'draw' ? 'Both sides ran out of tanks at the same moment.' : 'One side has no tanks left.'
-  return [title, `${why} ${ranking}.`]
+  return [title, `${why}\n${ranking}`]
 }
 
 /** How a duel was decided, from which eagles were hit; or a power-up race's score. */
-function duelDetail(result: string | null, eagles: { p1: boolean; p2: boolean } | undefined, collected?: [number, number]): string | null {
+function duelDetail(result: string | null, eagles: { p1: boolean; p2: boolean } | undefined, collected: [number, number] | undefined, name: (slot: number) => string): string | null {
   if (collected != null && (result === 'p1' || result === 'p2' || result === 'draw')) {
     const [a, b] = collected
-    return `${result === 'draw' ? 'Equal' : 'More'} power-ups: P1 took ${a}, P2 took ${b}.`
+    return `${result === 'draw' ? 'Equal' : 'More'} power-ups: ${name(0)} took ${a}, ${name(1)} took ${b}.`
   }
   if (eagles == null || (result !== 'p1' && result !== 'p2' && result !== 'draw')) return null
   if (result === 'draw') {
@@ -114,8 +127,8 @@ function duelDetail(result: string | null, eagles: { p1: boolean; p2: boolean } 
   }
   const loser = result === 'p1' ? 'p2' : 'p1'
   return eagles[loser]
-    ? `${loser.toUpperCase()}'s eagle was hit.`
-    : `${loser.toUpperCase()} was destroyed with no spare lives left.`
+    ? `${name(loser === 'p1' ? 0 : 1)}'s eagle was hit.`
+    : `${name(loser === 'p1' ? 0 : 1)}'s tank was destroyed and had no lives left.`
 }
 
 /** Plain words for the errors a first run is likely to hit. A request the API rejects isn't charged. */
@@ -132,12 +145,16 @@ const ERROR_HINTS: [RegExp, string][] = [
   [/rate_limit_error|overloaded_error/i, 'Anthropic was too busy or a rate limit was reached, even after retrying. Try again in a minute.'],
 ]
 
-/** A duel's P2 answers in its own view, turned 180 degrees: its "up" is down on this screen. */
-const TURNED: Record<string, string> = {
-  up: 'down', down: 'up', left: 'right', right: 'left',
-  face_up: 'face_down', face_down: 'face_up', face_left: 'face_right', face_right: 'face_left',
+/** What is left of a player, in words: "2 spare lives", "last life", "out". */
+function lifeWords(player: { lives: number; state: string }): string {
+  if (player.state === 'out') return 'out of the game'
+  return player.lives === 0 ? 'last life' : `${player.lives} spare ${player.lives === 1 ? 'life' : 'lives'}`
 }
-const onScreen = (direction: string | null | undefined) => (direction == null ? direction : TURNED[direction] ?? direction)
+
+/** A changed rule, for a game's title: "Claude Opus 5.5 alone, with only 30 bullets". */
+const RULE_TITLES: Record<string, string> = {
+  'Only 30 bullets': ', with only 30 bullets', 'No hints': ', without hints', 'Standing still costs a life': ': standing still costs a life',
+}
 
 type View = 'home' | 'library' | 'setup' | 'game'
 
@@ -212,12 +229,13 @@ class App {
     this.seenSeries = this.server.series?.id ?? null
     // Old links (?run=<name>) still open their game.
     const wanted = new URLSearchParams(location.search).get('run')
-    if (wanted != null && location.hash === '') history.replaceState(null, '', `${location.pathname}#/game/${encodeURIComponent(wanted)}`)
+    if (wanted != null) history.replaceState(null, '', gamePath({ name: wanted }))
     // A game running when the page opens is shown, unless the address asks for something else.
-    if (this.server.running && this.server.name != null && (location.hash === '' || location.hash === '#/')) {
-      history.replaceState(null, '', `#/game/${encodeURIComponent(this.server.name)}`)
+    if (this.server.running && this.server.name != null && currentPath() === '/') {
+      history.replaceState(null, '', gamePath({ name: this.server.name }))
     }
-    window.addEventListener('hashchange', () => void this.route())
+    window.addEventListener('popstate', () => void this.route())
+    document.addEventListener('click', (event) => this.followLink(event))
     await this.route()
     void this.loadLibrary()
     setInterval(() => void this.pollLog(), POLL_MS)
@@ -262,7 +280,13 @@ class App {
       this.setPaused(false)
     })
     $('stop').addEventListener('click', () => void this.stop())
-    $('pause').addEventListener('click', () => this.setPaused(!this.paused))
+    $('pause').addEventListener('click', () => {
+      // At the end, the play button plays the game again.
+      if (this.resultShownAt != null && !$('result').hidden) {
+        this.seekTo(0)
+        this.setPaused(false)
+      } else this.setPaused(!this.paused)
+    })
     $('restart').addEventListener('click', () => this.seekTo(0))
     const scrubber = $('scrubber') as HTMLInputElement
     scrubber.addEventListener('input', () => {
@@ -374,7 +398,7 @@ class App {
     if (config == null) return '-'
     if (config.arena != null) {
       const seat = config.seats?.[slot]
-      return config.names?.[slot] ?? (seat == null ? '-' : shortModel(seat.model))
+      return seat != null ? shortModel(seat.model) : config.names?.[slot] ?? '-'
     }
     if ((config as { provider?: string }).provider === 'human') return 'Human player'
     if (slot === 0) return config.model === 'idle' ? 'Stand-in (practice)' : shortModel(config.model)
@@ -399,6 +423,7 @@ class App {
       if (link.dataset.nav === view) link.setAttribute('aria-current', 'page')
       else link.removeAttribute('aria-current')
     }
+    document.title = view === 'home' ? 'BattleCityBench · Watch AI models play a tank game' : `${view === 'library' ? 'Watch games' : view === 'setup' ? 'New AI game' : 'Game'} · BattleCityBench`
     if (changed) {
       this.hideBoard()
       this.scrollTo(0)
@@ -411,15 +436,38 @@ class App {
   }
 
   /** The list the reader came from (its tab), and how far down they were, for the way back from a game. */
-  private libraryHash = '#/watch'
+  private libraryPath = '/watch'
   private libraryScroll = 0
 
-  /** Follow the address: #/ home, #/watch the library, #/new the setup, #/game/<name> one game. */
+  /** A link to another view of this page: change the address and the view without loading the page again. */
+  private followLink(event: MouseEvent): void {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+    const link = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[href]') : null
+    if (link == null || link.target !== '' || link.origin !== location.origin || !isAppPath(link.pathname)) return
+    event.preventDefault()
+    const path = `${link.pathname}${link.search}`
+    if (path !== `${location.pathname}${location.search}`) history.pushState(null, '', path)
+    else this.scrollTo(0)
+    void this.route()
+  }
+
+  /** The log's file name for a game's address: the public site's addresses use short names. */
+  private async nameOf(id: string): Promise<string> {
+    if (!STATIC_SITE) return id
+    await this.loadLibrary()
+    return this.library.find((e) => e.slug === id || e.name === id)?.name ?? id
+  }
+
+  /** Follow the address: / home, /watch the library, /new the setup, /game/<name> one game. */
   private async route(): Promise<void> {
-    const hash = location.hash.replace(/^#\/?/, '')
-    const [path, query] = hash.split('?')
+    if (location.hash.startsWith('#/')) history.replaceState(null, '', currentPath())
+    const address = currentPath()
+    const [full, query] = address.split('?')
+    const path = full.replace(/^\//, '')
     if (path.startsWith('game/')) {
-      const name = decodeURIComponent(path.slice('game/'.length))
+      if (this.view !== 'game' && this.library.length === 0) this.setView('game')
+      const name = await this.nameOf(decodeURIComponent(path.slice('game/'.length)))
+      if (currentPath() !== address) return // the reader went on to another page meanwhile
       if (this.view !== 'game' || this.log?.name !== name) {
         const live = this.server.running && this.server.name === name
         await this.openRun(name, live)
@@ -429,8 +477,8 @@ class App {
     if (path === 'watch') {
       const params = new URLSearchParams(query ?? '')
       // Back from a game to the same list: the filters and the place in the list are kept.
-      const back = this.view === 'game' && location.hash === this.libraryHash
-      this.libraryHash = location.hash
+      const back = this.view === 'game' && address === this.libraryPath
+      this.libraryPath = address
       this.setView('library')
       this.libraryView.setTab(params.get('all') === '1' || params.has('format'))
       if (!back) this.libraryView.setFormat(params.get('format'))
@@ -442,7 +490,7 @@ class App {
       this.showSetup()
       return
     }
-    if (path !== '') history.replaceState(null, '', '#/')
+    if (path !== '') history.replaceState(null, '', '/')
     this.setView('home')
     this.renderHome()
     void this.loadLibrary()
@@ -462,7 +510,7 @@ class App {
     this.accumulator = 0
     this.heroDoneAt = null
     $('hero-caption-text').textContent = `${pick.title}. Watch it from the start →`
-    ;($('hero-caption') as HTMLAnchorElement).href = `#/game/${encodeURIComponent(pick.name)}`
+    ;($('hero-caption') as HTMLAnchorElement).href = gamePath(this.library.find((e) => e.name === pick.name) ?? pick)
     try {
       await log.poll()
     } catch {
@@ -528,7 +576,7 @@ class App {
     const onScreen = this.view === 'game' && this.log?.name === name
     pill.hidden = name == null || onScreen
     if (name != null) {
-      pill.href = `#/game/${encodeURIComponent(name)}`
+      pill.href = gamePath({ name })
       $('live-pill-text').textContent = 'A game is running · watch live'
     }
   }
@@ -633,9 +681,9 @@ class App {
     this.feed.reset(null)
     this.clearGame()
     const params = new URLSearchParams(location.search)
-    const target = `#/game/${encodeURIComponent(name)}`
-    if (location.hash !== target) history.replaceState(null, '', `${location.pathname}${params.has('speed') ? `?speed=${params.get('speed')}` : ''}${target}`)
-    $('back-link').setAttribute('href', this.server.running && this.server.name === name ? '#/new' : this.libraryHash)
+    const target = gamePath(this.library.find((e) => e.name === name) ?? { name })
+    if (location.pathname !== target) history.replaceState(null, '', `${target}${params.has('speed') ? `?speed=${params.get('speed')}` : ''}`)
+    $('back-link').setAttribute('href', this.server.running && this.server.name === name ? '/new' : this.libraryPath)
     this.updateLivePill()
     try {
       await log.poll()
@@ -657,6 +705,7 @@ class App {
     this.shownText.clear()
     $('result').hidden = true
     for (const id of ['screen-label', 'run-title', 'run-detail', 'status', 'sync', 'scrub-total']) $(id).textContent = ''
+    $('status').hidden = false
     for (const id of ['score-p1', 'score-p2', 'score-enemies', 'score-arena', 'score-time', 'score-spend']) $(id).textContent = '-'
     $('scrub-now').textContent = 'Turn 0'
     const scrubber = $('scrubber') as HTMLInputElement
@@ -704,6 +753,7 @@ class App {
     } catch (error) {
       // Keep the page alive (the menus, the next game) and say what failed.
       console.error('drawing failed', error)
+      $('status').hidden = false
       this.text('status', `Something went wrong while showing this game: ${error instanceof Error ? error.message : String(error)}`)
     }
     requestAnimationFrame(this.frame)
@@ -831,7 +881,12 @@ class App {
   }
 
   private updateGame(now: number): void {
-    const log = this.log!
+    const log = this.log
+    if (log == null) {
+      $('status').hidden = false
+      this.text('status', 'Loading…') // a game link opened directly: its name is still being looked up
+      return
+    }
     const replay = this.replay
     const live = this.isLive()
     const ended = log.summary != null
@@ -858,10 +913,14 @@ class App {
     const scrubber = $('scrubber') as HTMLInputElement
     scrubber.max = String(Math.max(total, 1))
     if (!this.scrubbing) scrubber.value = String(Math.min(replay.shownTurns, total))
-    const unit = config.arena != null ? 'Move' : config.mode === 'realtime' ? 'Answer' : 'Turn'
-    this.text('scrub-now', `${unit} ${Math.min(replay.shownTurns, total)} of ${total}`)
+    const unit = config.mode === 'realtime' ? 'Answer' : 'Turn'
+    // In the games of three or more every answer is its own record: count the turns, as the rest of the page does.
+    const at = Math.min(replay.shownTurns, total)
+    const now_ = config.arena != null ? log.turns[at - 1]?.turn ?? 0 : at
+    this.text('scrub-now', `${unit} ${now_} of ${config.arena != null ? log.turns.at(-1)?.turn ?? 0 : total}`)
     this.text('scrub-total', live ? '● live' : '')
     this.text('run-title', this.headTitle(config))
+    if (document.title !== `${this.headTitle(config)} · BattleCityBench`) document.title = `${this.headTitle(config)} · BattleCityBench`
     this.text('run-detail', this.runTitle(config))
     this.updateStatus(log, replay, now, live)
     this.updateScoreboard(log, replay.observation, config, replay)
@@ -872,21 +931,34 @@ class App {
   private headTitle(config: RunConfig): string {
     if (config.arena != null) {
       const n = config.seats?.length ?? config.players.length
-      return `${config.arena_game === 'free-for-all' ? 'Free-for-all' : 'One against two'} · ${n} models`
+      return config.arena_game === 'free-for-all' ? `Free-for-all: ${n} models` : `One against two: ${this.arenaSides(config)}`
     }
-    const p1 = this.playerName(0)
-    if (config.versus === true) return `${p1} vs ${this.playerName(1)}`
+    const p1 = longLabel(this.playerName(0))
+    if (config.versus === true) return `${p1} against ${longLabel(this.playerName(1))}`
     const version = String((config as { prompt_version?: string }).prompt_version ?? '')
     if (config.players.length === 2) {
-      const p2 = this.playerName(1)
-      if (/joint/.test(version)) return `${p1} drives both tanks`
+      const p2 = longLabel(this.playerName(1))
+      if (/joint/.test(version)) return `One ${p1} drives both tanks`
       const pair = p1 === p2 ? `Two ${p1} tanks` : `${p1} + ${p2}`
-      return /talk/.test(version) ? `${pair} that talk` : pair
+      return /talk/.test(version) ? `${pair} that send messages` : pair
     }
-    return `${p1} · solo`
+    const rules = this.library.find((e) => e.name === this.log?.name)?.rules ?? ''
+    return `${p1} alone${RULE_TITLES[rules] ?? ''}${config.mode === 'realtime' ? ', in real time' : ''}`
+  }
+
+  /** "GPT-6.1 Sol against GLM 5 and Jev 1.14": the lone tank first. */
+  private arenaSides(config: RunConfig): string {
+    const teams = (config.arena as { teams?: number[] } | undefined)?.teams
+    const slots = config.players.map((_, slot) => slot)
+    const lone = slots.find((slot) => teams != null && teams.filter((t) => t === teams[slot]).length === 1)
+    if (lone == null) return slots.map((slot) => this.playerName(slot)).join(', ')
+    return `${this.playerName(lone)} against ${slots.filter((slot) => slot !== lone).map((slot) => this.playerName(slot)).join(' and ')}`
   }
 
   private runTitle(config: RunConfig): string {
+    if (STATIC_SITE) {
+      return `Map ${config.stage} · ${config.mode === 'realtime' ? 'The game kept moving while the model was thinking' : 'The game waited for each answer. This replay skips the waiting.'}`
+    }
     const mode = config.mode === 'realtime'
       ? `real time${(config.speed ?? 1) !== 1 ? ` at ${config.speed}×` : ''}`
       : `turn-based, ${(config.decision_ticks / 60).toFixed(1)} s per turn`
@@ -905,18 +977,19 @@ class App {
     let status: string
     if (replay.mismatch != null) status = 'Replay stopped: it no longer matches the log'
     else if (replay instanceof Replay) {
-      if (replay.done) status = `Finished: ${result(summary?.result ?? replay.observation.status)}`
-      else if (summary != null && replay.next >= replay.total) status = `Run ended: ${result(summary.result)}`
+      if (replay.done) status = STATIC_SITE ? 'Finished' : `Finished: ${result(summary?.result ?? replay.observation.status)}`
+      else if (summary != null && replay.next >= replay.total) status = STATIC_SITE ? 'Finished' : `Run ended: ${result(summary.result)}`
       else if (replay.waiting) status = `Turn ${replay.next + 1}: ${thinking}… ${((now - this.waitingSince) / 1000).toFixed(0)} s`
       else status = `Playing turn ${replay.next + 1} of ${replay.total}${summary == null ? ' so far (live)' : ''}`
     } else {
       const realtime = replay as RealtimeReplay
-      if (realtime.done) status = `Finished: ${result(summary?.result ?? replay.observation.status)}`
+      if (realtime.done) status = STATIC_SITE ? 'Finished' : `Finished: ${result(summary?.result ?? replay.observation.status)}`
       else if (realtime.waiting) status = live ? 'Following the live game…' : 'Waiting for the log…'
-      else if (summary != null && realtime.observation.tick >= Math.max(...log.turns.map((t) => t.tick), 0)) status = 'Playing the end of the run (no more answers)'
-      else status = `Real time: the game runs while the AI thinks${summary == null ? ' (live)' : ''}`
+      else if (summary != null && realtime.observation.tick >= Math.max(...log.turns.map((t) => t.tick), 0)) status = 'Playing the end of the game (no more answers)'
+      else status = `Playing${summary == null ? ' (live)' : ''}`
     }
     this.text('status', status, `status ${replay.mismatch != null ? 'bad' : ''}`)
+    $('status').hidden = status === 'Finished' // the result box says how it ended
 
     let sync = ''
     let syncClass = 'muted'
@@ -926,10 +999,10 @@ class App {
     } else if (replay instanceof Replay && replay.current != null && replay.current.after == null) {
       sync = 'This log was written before checkpoints existed: replayed, but nothing to check against'
     } else if (replay instanceof Replay && replay.next > 0) {
-      sync = `✓ Replay matches the log: this is exactly how the game went (checked ${replay.next} turns)`
+      sync = STATIC_SITE ? '✓ This is the real game, replayed move by move' : `✓ Replay matches the log: this is exactly how the game went (checked ${replay.next} turns)`
       syncClass = 'good'
     } else if (replay instanceof RealtimeReplay && replay.checked > 0) {
-      sync = `✓ Replay matches the log: this is exactly how the game went (checked ${replay.checked} answers)`
+      sync = STATIC_SITE ? '✓ This is the real game, replayed move by move' : `✓ Replay matches the log: this is exactly how the game went (checked ${replay.checked} answers)`
       syncClass = 'good'
     }
     this.text('sync', sync, syncClass)
@@ -940,8 +1013,10 @@ class App {
     let total = 0
     let priced = 0
     let unknown = false
+    // One model driving both tanks gives one answer: its price stands with the first tank.
+    const joint = /joint/.test(String((log.config as { prompt_version?: string } | null)?.prompt_version ?? ''))
     for (const turn of log.turns) {
-      for (const cost of [turn.cost_usd, turn.p2?.cost_usd]) {
+      for (const cost of [turn.cost_usd, joint ? undefined : turn.p2?.cost_usd]) {
         if (cost === null) unknown = true
         if (typeof cost === 'number') {
           total += cost
@@ -950,7 +1025,7 @@ class App {
       }
     }
     if (priced === 0) return unknown ? 'unknown' : '—'
-    return `${formatCost(total)}${unknown ? ' + unknown' : ''}`
+    return `${total >= 0.01 ? `$${total.toFixed(2)}` : formatCost(total)}${unknown ? ' + unknown' : ''}`
   }
 
   private updateScoreboard(log: RunLog, obs: Observation, config: RunConfig, replay: Playback): void {
@@ -962,18 +1037,18 @@ class App {
       const row = (slot: number) => {
         const kills = arena.kills[slot].reduce((a, b) => a + b, 0)
         const tag = config.arena_game === 'one-against-two' ? (arena.teams.filter((t) => t === arena.teams[slot]).length === 1 ? ' (alone)' : ' (pair)') : ''
-        return `${slot + 1} ${this.playerName(slot)}${tag}: ${kills} kill${kills === 1 ? '' : 's'}, lost ${arena.deaths[slot]}, ${obs.players[slot].lives} spare`
+        return `Tank ${slot + 1} · ${this.playerName(slot)}${tag}: ${kills} kill${kills === 1 ? '' : 's'}, ${lifeWords(obs.players[slot])}`
       }
       this.text('score-arena', obs.players.map((_, slot) => row(slot)).join('\n'))
     } else obs.players.forEach((p, slot) => {
       const kills = Object.values(p.kills).reduce((a, b) => a + b, 0)
       this.text(`score-p${slot + 1}-name`, `P${slot + 1} · ${this.playerName(slot)}`)
-      const lives = `${p.lives} spare ${p.lives === 1 ? 'life' : 'lives'}`
+      const lives = lifeWords(p)
       // A duel has no enemy tanks: no kills or points to count. In the power-up race lives never run out: the score
       // is the power-ups taken.
       const race = config.versus_game === 'collect'
       const took = obs.collected?.[slot] ?? 0
-      this.text(`score-p${slot + 1}`, race ? `${took} power-up${took === 1 ? '' : 's'}` : config.versus ? lives : `${p.score} points\n${lives} · ${kills} kills`)
+      this.text(`score-p${slot + 1}`, race ? `${took} power-up${took === 1 ? '' : 's'}` : config.versus ? lives : `${kills} kill${kills === 1 ? '' : 's'}\n${lives}${p.bulletsLeft == null ? '' : `\n${p.bulletsLeft} bullets left`}`)
     })
     $('score-p2-card').hidden = obs.players.length < 2 || arena != null
     if (config.versus_game === 'collect') {
@@ -982,19 +1057,20 @@ class App {
     } else if (config.versus) {
       const state = (eagle: { broken: boolean } | null | undefined) => (eagle?.broken ? 'hit' : 'standing')
       this.text('score-enemies-label', 'Eagles')
-      this.text('score-enemies', `P1's ${state(obs.eagle)}\nP2's ${state(obs.topEagle)}`)
+      this.text('score-enemies', `P1: ${state(obs.eagle)}\nP2: ${state(obs.topEagle)}`)
     } else {
-      const killed = obs.players.reduce((sum, p) => sum + Object.values(p.kills).reduce((a, b) => a + b, 0), 0)
-      const onField = obs.tanks.filter((t) => t.side === 'bot').length
+      const { onMap, destroyed } = countEnemies(obs)
       this.text('score-enemies-label', 'Enemies')
-      this.text('score-enemies', `${killed} of 20 destroyed\n${onField} on field · ${obs.remainingBots} to come`)
+      this.text('score-enemies', `${destroyed} of 20 destroyed\n${onMap} on the map\n${obs.remainingBots} to come`)
     }
-    $('feed-note').hidden = !config.versus
-    if (config.versus) {
-      const own = config.versus_game === 'collect' ? 'its start' : 'its base'
-      this.text('feed-note', `P2 sees the board turned around (${own} at the bottom), so the moves and plans it writes have ` +
-        'up and down, and left and right, swapped. The line under the board shows its moves as they look here.')
-    }
+    // The words in the models' answers that the board does not show.
+    const p2 = longLabel(this.playerName(1))
+    const grid = 'Rows count from the top and columns from the left, starting at 0. A tank is 2 cells wide.'
+    this.text('feed-note', config.versus
+      ? `${p2} reads the board upside down, so in its own words up means down and left means right. ${config.versus_game === 'collect' ? '' : grid}`
+      : config.arena != null ? grid
+      : !log.turns.some((t) => t.decision?.plan) ? '' // a model that writes no text
+      : `In their answers the models call the enemy tanks A, B, C, in the order they appear. ${grid}`)
     this.text('score-time', `${time.toFixed(1)} s\nof ${config.max_seconds} s`)
     this.text('score-spend', this.spend(log))
     // The latest order of each model, on the big screen's caption.
@@ -1011,14 +1087,14 @@ class App {
         ? { ...latest.p2.decision, move: onScreen(latest.p2.decision.move) ?? null, then_face: onScreen(latest.p2.decision.then_face) }
         : latest.p2.decision
       const parts = [`P1: ${order(latest.decision)}`, ...(p2 != null ? [`P2: ${order(p2)}`] : [])]
-      this.text('screen-label', parts.join('   '))
+      this.text('screen-label', parts.join('\n'))
     } else if (config.arena != null && obs.players.length > 3) {
       this.text('screen-label', '') // seven tanks' orders don't fit under the board; the move log has them
     } else if (replay instanceof RealtimeReplay) {
       const keys = replay.keys
-        .map((k, slot) => (k == null ? null : `${config.arena != null ? 'Tank ' : 'P'}${slot + 1} holds: ${k.source === 'release' ? 'nothing' : `${keyWords(k.action)}${k.action.fire ? ' + fire' : ''}`}`))
+        .map((k, slot) => (k == null ? null : `${config.arena != null ? 'Tank ' : 'P'}${slot + 1} is doing: ${k.source === 'release' ? 'nothing' : `${keyWords(k.action)}${k.action.fire ? ' + fire' : ''}`}`))
         .filter(Boolean)
-      this.text('screen-label', keys.join('   '))
+      this.text('screen-label', keys.join('\n'))
     }
   }
 
@@ -1056,19 +1132,24 @@ class App {
     const summary = log.summary
     const atEnd = summary != null && (replay.done || (replay instanceof Replay && replay.next >= replay.total))
     $('result').hidden = !atEnd
+    $('pause').textContent = atEnd || this.paused ? '▶' : '❚❚'
     if (!atEnd) return
     this.resultShownAt ??= performance.now()
-    const arena = log.config?.arena != null ? arenaOutcome(log.config, summary, (slot) => this.playerName(slot)) : null
+    const names = (slot: number) => longLabel(this.playerName(slot))
+    const arena = log.config?.arena != null ? arenaOutcome(log.config, summary, names) : null
     const [title, generic] = arena ?? RESULTS[summary.result ?? ''] ?? [summary.result ?? 'Ended', '']
-    const detail = duelDetail(summary.result, summary.eagles, summary.collected) ?? generic
-    this.text('result-title', title, `result-title ${summary.result === 'won' ? 'good' : ''}`)
+    const lost = arena == null && (summary.result === 'dead' || summary.result === 'eagle' || summary.result === 'ammo')
+    const kills = replay.observation.players.reduce((n, player) => n + Object.values(player.kills).reduce((x, y) => x + y, 0), 0)
+    const late = countEnemies(replay.observation).destroyed - kills
+    const reached = !lost ? '' : `${kills} of the 20 enemy tanks were shot.${late <= 0 ? ''
+      : ` ${late === 1 ? 'One more was' : `${late} more were`} hit by a bullet that landed after the tank that fired it was gone, which the game does not count.`}`
+    const detail = duelDetail(summary.result, summary.eagles, summary.collected, names) ?? `${generic} ${reached}`.trim()
+    const winner = arena == null && (summary.result === 'p1' || summary.result === 'p2') ? `${names(summary.result === 'p1' ? 0 : 1)} won` : null
+    this.text('result-title', winner ?? title, `result-title ${summary.result === 'won' ? 'good' : ''}`)
     const error = summary.result === 'error' ? summary.api_error : null
     const hint = error != null ? ERROR_HINTS.find(([pattern]) => pattern.test(error))?.[1] : undefined
-    const score = replay.observation.players.map((p, i) => `P${i + 1} ${p.score} pts`).join(', ')
     const explained = hint != null ? `${hint} Nothing was charged for the rejected request.` : detail
-    // A duel has no points: the result says who won and how.
-    const final = log.config?.versus || log.config?.arena != null ? '' : ` Final score: ${score}.`
-    this.text('result-detail', `${explained}${final} Spent: ${this.spend(log)}.${this.seriesNote(log)}`)
+    this.text('result-detail', `${explained}${STATIC_SITE ? '' : ` API cost: ${this.spend(log)}.`}${this.seriesNote(log)}`)
     this.updateSeriesBox(log)
     $('result-raw').hidden = error == null
     if (error != null) this.text('result-raw', `Anthropic's message: ${error}`)

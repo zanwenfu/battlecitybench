@@ -10,9 +10,10 @@ import { execFileSync } from 'node:child_process'
 import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { gzipSync } from 'node:zlib'
+import { gunzipSync, gzipSync } from 'node:zlib'
 import { FEATURED } from '../featured.ts'
 import { Library } from '../library.ts'
+import { addDetails, addSlugs } from '../site-entries.ts'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const viewer = resolve(here, '..')
@@ -47,6 +48,13 @@ let raw = 0
 let packed = 0
 if (codeOnly) entries.push(...JSON.parse(readFileSync(resolve(site, 'public', 'games', 'index.json'), 'utf8')))
 else exportGames()
+// The games' short names, for their addresses (/game/claude-opus-5-5-map-14), and who won, from each log.
+const detailed = entries.map((e) => {
+  const lines = gunzipSync(readFileSync(resolve(site, 'public', 'games', `${e.name}.gz`))).toString('utf8').trim().split('\n')
+  return addDetails(e, { config: JSON.parse(lines[0]), summary: JSON.parse(lines.at(-1)) })
+})
+entries.splice(0, entries.length, ...addSlugs(detailed))
+writeFileSync(resolve(site, 'public', 'games', 'index.json'), JSON.stringify(entries))
 
 // ---------- 2. The games ----------
 function exportGames() {
@@ -112,7 +120,6 @@ function exportGames() {
     entries.push({ ...entry, collection: null })
   }
   entries.sort((a, b) => (a.date < b.date ? 1 : -1))
-  writeFileSync(resolve(games, 'index.json'), JSON.stringify(entries))
 }
 
 // ---------- 4. The site's own settings ----------
@@ -145,7 +152,7 @@ const mapsBuiltIn = {
 // The public site: the app in env/viewer, built as static pages with no server (env/viewer/backend.ts).
 export default defineConfig({
   root: 'env/viewer',
-  plugins: [mapsBuiltIn],
+  plugins: [mapsBuiltIn, { name: 'play-address', transformIndexHtml: (html: string) => html.replaceAll('href="/human.html"', 'href="/play"') }],
   publicDir: resolve(import.meta.dirname, 'public'),
   define: { __STATIC_SITE__: 'true' },
   build: {
@@ -160,6 +167,9 @@ export default defineConfig({
   'vercel.json': JSON.stringify({
     buildCommand: 'npm run build',
     outputDirectory: 'dist',
+    // Plain addresses: the views of the app are one file, and the play page is human.html.
+    rewrites: [{ source: '/watch', destination: '/index.html' }, { source: '/game/:name', destination: '/index.html' }, { source: '/play', destination: '/human.html' }],
+    redirects: [{ source: '/human.html', destination: '/play', permanent: true }, { source: '/index.html', destination: '/', permanent: true }],
     // Built files carry a hash of their content in their name, so a browser can keep them for good.
     headers: [{ source: '/assets/(.*)', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
       { source: '/games/(.*)', headers: [{ key: 'Cache-Control', value: 'public, max-age=3600' }] },

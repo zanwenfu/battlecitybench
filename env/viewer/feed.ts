@@ -8,6 +8,13 @@
 import type { PlayerAction } from '../src/env'
 import type { Decision, RunConfig, RunLog, TurnRecord } from './replay'
 
+/** A duel's P2 answers in its own view, turned 180 degrees: its "up" is down on this screen. */
+const TURNED: Record<string, string> = {
+  up: 'down', down: 'up', left: 'right', right: 'left',
+  face_up: 'face_down', face_down: 'face_up', face_left: 'face_right', face_right: 'face_left',
+}
+export const onScreen = (direction: string | null | undefined) => (direction == null ? direction : TURNED[direction] ?? direction)
+
 const ARROWS: Record<string, string> = { up: '↑', down: '↓', left: '←', right: '→' }
 
 /** One card's worth of facts, from either kind of log. */
@@ -41,7 +48,7 @@ export function moveWords(
     const direction = move.slice('face_'.length)
     return { arrow: ARROWS[direction] ?? '?', words: `Turn to face ${direction}` }
   }
-  return { arrow: '■', words: 'Hold still' }
+  return { arrow: '■', words: 'Stay still' }
 }
 
 export function formatCost(dollars: number): string {
@@ -58,25 +65,25 @@ function entriesOf(record: TurnRecord, realtime: boolean): Entry[] {
     return [{
       slot: record.player ?? 0,
       title: `Answer ${record.turn}`,
-      when: `asked at ${(asked / 60).toFixed(1)} s · arrived ${(waited / 60).toFixed(1)} s later`,
+      when: `asked at ${(asked / 60).toFixed(1)} s of game time, answered ${(waited / 60).toFixed(1)} s later`,
       decision: record.decision,
       action: record.action,
-      outcomeLabel: 'Its previous order did',
+      outcomeLabel: 'The game told it, about its last answer:',
       outcome: record.outcome_of_previous_order,
       cost: record.cost_usd,
       prompt: record.prompt,
     }]
   }
-  const when = `game time ${(record.tick / 60).toFixed(1)} s`
+  const when = `at ${(record.tick / 60).toFixed(1)} s of game time`
   const entries: Entry[] = [{
     slot: record.player ?? 0, title: `Turn ${record.turn}`, when, decision: record.decision, action: record.action,
-    outcomeLabel: 'What happened', outcome: record.outcome, cost: record.cost_usd, prompt: record.prompt, message: record.message,
+    outcomeLabel: 'The game told it:', outcome: record.outcome, cost: record.cost_usd, prompt: record.prompt, message: record.message,
   }]
   if (record.p2 != null) {
     const p2 = record.p2
     entries.push({
       slot: 1, title: `Turn ${record.turn}`, when, decision: p2.decision, action: p2.action,
-      outcomeLabel: 'What happened', outcome: p2.outcome, cost: p2.cost_usd, prompt: p2.prompt, message: p2.message,
+      outcomeLabel: 'The game told it:', outcome: p2.outcome, cost: p2.cost_usd, prompt: p2.prompt, message: p2.message,
     })
   }
   return entries
@@ -93,6 +100,8 @@ export class Feed {
   private rendered = 0
   private filter: 'all' | 'p1' | 'p2' = 'all'
   private arena = false
+  private versus = false
+  private joint = false
 
   /**
    * @param list where the cards go
@@ -118,7 +127,9 @@ export class Feed {
   reset(config: RunConfig | null): void {
     this.rendered = 0
     this.arena = config?.arena != null
-    this.list.replaceChildren(this.placeholder('The moves will appear here as the AI makes them.'))
+    this.versus = config?.versus === true
+    this.joint = /joint/.test(String((config as { prompt_version?: string } | null)?.prompt_version ?? ''))
+    this.list.replaceChildren(this.placeholder('The model\u2019s moves appear here as the game plays.'))
     const two = config?.p2 != null
     this.chips.hidden = !two
     this.filter = 'all'
@@ -159,7 +170,8 @@ export class Feed {
     const who = el('span', 'move-who', `${this.arena ? 'Tank ' : 'P'}${entry.slot + 1} · ${this.nameOf(entry.slot)}`)
     const title = el('span', 'move-title', entry.title)
     const meta = el('span', 'move-meta')
-    meta.append(el('span', undefined, `${d.latency_s.toFixed(1)} s`))
+    if (this.joint && entry.slot === 1) meta.append(el('span', undefined, 'same answer as P1'))
+    else meta.append(el('span', undefined, `answered in ${d.latency_s.toFixed(1)} s`))
     if (entry.cost != null) meta.append(el('span', undefined, formatCost(entry.cost)))
     head.append(icon, title, who, meta)
     card.append(head, el('p', 'move-when', entry.when))
@@ -169,9 +181,10 @@ export class Feed {
       order.append(el('span', 'chip chip-bad', '× Unusable reply'))
       card.append(order, el('p', 'move-error', `${d.error}. ${entry.action == null ? 'Its keys did not change.' : 'Its tank stood still.'}`))
     } else {
-      const { arrow, words } = moveWords(d.move, d.cells, d.then_face)
+      const turned = this.versus && entry.slot === 1
+      const { arrow, words } = moveWords(turned ? onScreen(d.move) ?? null : d.move, d.cells, turned ? onScreen(d.then_face) : d.then_face)
       order.append(el('span', 'chip chip-move', `${arrow} ${words}`))
-      order.append(el('span', d.fire ? 'chip chip-fire' : 'chip chip-off', d.fire ? '✸ Fire' : 'No fire'))
+      order.append(el('span', d.fire ? 'chip chip-fire' : 'chip chip-off', d.fire ? '✸ Fire' : 'Don\u2019t fire'))
       card.append(order)
     }
     if (entry.message) {
@@ -183,19 +196,23 @@ export class Feed {
 
     if (d.thinking) {
       const box = el('div', 'move-reasoning')
-      box.append(el('span', 'label', 'Reasoning'), el('p', undefined, d.thinking))
-      box.title = 'Click to show all of it'
-      box.addEventListener('click', () => box.classList.toggle('expanded'))
+      box.append(el('span', 'label', 'Its reasoning'), el('p', undefined, d.thinking))
       card.append(box)
+      if (d.thinking.length > 160) {
+        const more = el('button', 'link move-more', 'Show all')
+        more.type = 'button'
+        more.addEventListener('click', () => { more.textContent = box.classList.toggle('expanded') ? 'Show less' : 'Show all' })
+        card.append(more)
+      }
     }
-    if (entry.outcome) {
+    if (entry.outcome && entry.outcome !== 'nothing') {
       const outcome = el('p', 'move-outcome')
-      outcome.append(el('span', 'label', entry.outcomeLabel), document.createTextNode(` ${entry.outcome}`))
+      outcome.append(el('span', 'label', entry.outcomeLabel), document.createTextNode(` \u201c${entry.outcome}\u201d`))
       card.append(outcome)
     }
     if (entry.prompt) {
       const details = el('details', 'move-prompt')
-      details.append(el('summary', undefined, 'What it saw (the exact text sent to the model)'))
+      details.append(el('summary', undefined, 'Show the exact text the model read'))
       const pre = el('pre')
       details.append(pre)
       details.addEventListener('toggle', () => {
