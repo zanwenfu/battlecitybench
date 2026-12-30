@@ -745,7 +745,8 @@ input[type='range']::-moz-range-thumb { width: 16px; height: 16px; border: 0; bo
 
 /* Live AI games and saved human games need the local server (./play). These parts stay hidden until the local app says
    it is one, so on the public site they never appear, not even while the page loads. */
-body:not(.local-app) [data-local-only] { display: none !important; }
+body:not(.local-app) [data-local-only],
+body.local-app [data-public-only] { display: none !important; }
 
 /* The board's place while it loads, in the game's own shape (256 x 240), so nothing below it jumps. */
 #game:empty::before, #hero-game:empty::before { content: ''; display: block; aspect-ratio: 16 / 15; }
@@ -756,6 +757,7 @@ body:not(.local-app) [data-local-only] { display: none !important; }
 
 #result-detail { white-space: pre-line; }
 #keys { margin-top: 18px; }
+.run-own { margin-top: 24px; }
 .touch-top { padding-top: 16px; }
 .move-more { margin: 2px 0 6px; font-size: 13px; }
 @media (max-width: 560px) { .move-head { flex-wrap: wrap; } .move-who { order: 3; flex-basis: 100%; } }
