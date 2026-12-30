@@ -196,6 +196,8 @@ export class RunLog {
   summary: Summary | null = null
   /** Real time: the game is known to have reached this frame with no key change still unlogged before it. */
   knownTick = 0
+  /** The public site: there is no such game, so it is not asked for again. */
+  missing = false
   private offset = 0
   private partial = ''
   /** The read in progress. Two reads from the same offset would both add the same records. */
@@ -219,8 +221,11 @@ export class RunLog {
     if (STATIC_SITE) {
       // The public site: the whole log at once, read only the first time.
       if (this.offset > 0) return true
-      const whole = await fetchStaticLog(this.name)
-      if (whole == null) return false
+      const whole = this.missing ? null : await fetchStaticLog(this.name)
+      if (whole == null) {
+        this.missing = true
+        return false
+      }
       this.offset = whole.length
       text = whole.endsWith('\n') ? whole : `${whole}\n`
     } else {

@@ -69,7 +69,7 @@ class LogWriter {
 
 class Page {
   private pixi = new Application()
-  private renderer!: Renderer
+  private renderer: Renderer | null = null
   private mounted: BattleScene | null = null
   private game: HumanGame | null = null
   private writer: LogWriter | null = null
@@ -86,10 +86,7 @@ class Page {
   private preview: BattleCityEnv | null = null
 
   async start(): Promise<void> {
-    if (STATIC_SITE) document.body.classList.add('static-site')
-    await this.pixi.init({ width: SCREEN_WIDTH * ZOOM_LEVEL, height: SCREEN_HEIGHT * ZOOM_LEVEL, background: 0x000000, autoStart: false, roundPixels: true })
-    $('game').prepend(this.pixi.canvas)
-    this.renderer = new Renderer(this.pixi, sharedAtlas())
+    if (!STATIC_SITE) document.body.classList.add('local-app')
     this.fillMaps()
     for (const id of ['map', 'variation', 'mode', 'player']) $(id).addEventListener('change', () => this.onSettings())
     $('player').addEventListener('input', () => this.onSettings())
@@ -101,9 +98,23 @@ class Page {
     window.addEventListener('blur', () => {
       this.keys = { arrows: [], fire: false }
     })
-    await this.loadPlayed()
+    this.onSettings()
+    await Promise.all([this.loadPlayed(), this.startGraphics()])
     this.onSettings()
     requestAnimationFrame(this.frame)
+  }
+
+  /** The board. The menus and choices work without waiting for it; Start waits. */
+  private async startGraphics(): Promise<void> {
+    try {
+      await this.pixi.init({ width: SCREEN_WIDTH * ZOOM_LEVEL, height: SCREEN_HEIGHT * ZOOM_LEVEL, background: 0x000000, autoStart: false, roundPixels: true })
+      this.renderer = new Renderer(this.pixi, sharedAtlas())
+      $('game').prepend(this.pixi.canvas)
+    } catch (error) {
+      console.error('the graphics could not start', error)
+      $('graphics-note').textContent = 'Your browser could not start its graphics, so the game cannot be drawn or played here. Try another browser.'
+      $('graphics-note').hidden = false
+    }
   }
 
   private fillMaps(): void {
@@ -157,7 +168,7 @@ class Page {
     void again
     if (this.game == null) this.drawPreview(s.stage, s.seed)
     $('player-note').hidden = valid
-    $<HTMLButtonElement>('start').disabled = !valid
+    $<HTMLButtonElement>('start').disabled = !valid || this.renderer == null
     $('controls-turn').hidden = s.mode !== 'turn'
     $('controls-realtime').hidden = s.mode !== 'realtime'
   }
@@ -312,7 +323,7 @@ class Page {
     if (STATIC_SITE) {
       $('saved').textContent = 'Games played on this site are not saved.'
     } else if (writer.failed != null) {
-      $('saved').textContent = `Not saved: ${writer.failed}. Don't close this tab; tell Claude.`
+      $('saved').textContent = `Not saved: ${writer.failed}. Keep this tab open: the game is only here.`
     } else {
       $('saved').textContent = `Saved as ${writer.name}.`
       const link = $<HTMLAnchorElement>('watch')
@@ -341,7 +352,7 @@ class Page {
   }
 
   private draw(scene: BattleScene | null): void {
-    if (scene == null) return
+    if (scene == null || this.renderer == null) return
     if (scene !== this.mounted) {
       this.renderer.mountStage(scene.map)
       this.mounted = scene

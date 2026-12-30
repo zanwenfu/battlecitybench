@@ -72,7 +72,6 @@ export function gameCard(entry: LibraryEntry, deps: WatchDeps, variant: 'card' |
     const img = el('img')
     img.src = deps.thumb(entry.stage)
     img.alt = ''
-    img.loading = 'lazy'
     thumb.append(img)
   }
   thumb.append(el('span', 'thumb-map', entry.stage != null ? `Map ${entry.stage}` : ''))
@@ -134,7 +133,6 @@ function featuredCard(title: string, blurb: string, entry: LibraryEntry, deps: W
     const img = el('img')
     img.src = deps.thumb(entry.stage)
     img.alt = ''
-    img.loading = 'lazy'
     thumb.append(img)
   }
   thumb.append(el('span', 'feature-play', '▶'))
@@ -240,9 +238,11 @@ export class LibraryView {
     }
     player.replaceChildren(
       Object.assign(el('option', undefined, 'Anyone'), { value: '' }),
-      group('Language models', (f) => ['claude', 'gpt', 'glm', 'grok', 'other'].includes(f)),
-      group('Not language models', (f) => f === 'jev' || f === 'script'),
-      group('People', (f) => f === 'human'),
+      ...[
+        group('Language models', (f) => ['claude', 'gpt', 'glm', 'grok', 'other'].includes(f)),
+        group('Not language models', (f) => f === 'jev' || f === 'script'),
+        group('People', (f) => f === 'human'),
+      ].filter((g) => g.children.length > 0),
     )
     player.value = labels.includes(keep) ? keep : ''
     const rules = document.getElementById('filter-rules') as HTMLSelectElement

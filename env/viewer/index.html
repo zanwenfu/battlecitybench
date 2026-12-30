@@ -4,12 +4,15 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>BattleCityBench · watch AI models play</title>
-    <link rel="icon" href="data:," />
+    <meta name="description" content="Watch language models play a tank game, move by move: every answer they gave, replayed exactly. From the BattleCityBench paper." />
+    <meta property="og:title" content="BattleCityBench" />
+    <meta property="og:description" content="Watch language models play a tank game, move by move, or play it yourself." />
+    <link rel="icon" href="./tank.png" />
   </head>
   <body data-view="home">
     <header class="topbar">
       <a class="brand" href="#/" aria-label="BattleCityBench home">
-        <img id="logo-tank" class="tank-icon" alt="" />
+        <img id="logo-tank" class="tank-icon" src="./tank.png" width="30" height="30" alt="" />
         <span class="brand-text">
           <span class="brand-name">BattleCityBench</span>
           <span class="brand-sub">AI models in a tank game</span>
@@ -23,6 +26,15 @@
       </nav>
       <a id="live-pill" class="live-pill" href="#/" hidden><span class="dot"></span><span id="live-pill-text">A game is running</span></a>
     </header>
+    <script>
+      // Before anything below is drawn: show the page the address asks for, so no other page flashes first.
+      ;(() => {
+        const path = location.hash.replace(/^#\/?/, '')
+        const view = path.startsWith('game/') || new URLSearchParams(location.search).has('run') ? 'game' : path.startsWith('watch') ? 'library' : 'home'
+        document.body.dataset.view = view
+        document.querySelector(`[data-nav="${view}"]`)?.setAttribute('aria-current', 'page')
+      })()
+    </script>
 
     <main>
       <!-- Home: a game playing, two sentences, three ways in. -->
@@ -41,6 +53,9 @@
               <a class="button ghost big" href="human.html">Play it yourself</a>
             </div>
             <p class="hero-small" data-local-only><a href="#/new">Run a new game with your own API key →</a></p>
+            <p class="hero-small">From the research paper <i>BattleCityBench</i> (WMAC 2027 workshop, AAAI-27) ·
+              <a href="https://github.com/anonymous/battlecitybench" target="_blank" rel="noopener">Code</a> ·
+              <a href="https://huggingface.co/datasets/anonymous/battlecitybench" target="_blank" rel="noopener">Game logs</a></p>
           </div>
         </div>
         <div id="home-featured" class="featured"></div>
@@ -75,11 +90,11 @@
                 <option value="realtime">Runs in real time</option>
               </select></label>
               <label class="filter grow">Search<input id="filter-text" type="search" placeholder="a model, a map…" /></label>
-              <label class="check-inline"><input id="filter-broken" type="checkbox" /> Include games that failed</label>
+              <label class="check-inline" data-local-only><input id="filter-broken" type="checkbox" /> Include games that failed</label>
             </div>
             <p class="legend">Not every player is a language model. <b>Hint follower</b> is a short script that does
               whatever the game's hints say. <b>Jev</b> is a commercial decision model that picks from fixed options.
-              <b>Human player</b> is a person at the keyboard.</p>
+              <span data-local-only><b>Human player</b> is a person at the keyboard.</span></p>
           </div>
           <p id="library-count" class="library-count muted"></p>
           <div id="library-list" class="library-list"></div>
@@ -116,7 +131,7 @@
             <div class="score-card"><span class="label">Game time</span><span id="score-time">-</span></div>
             <div class="score-card"><span class="label">Spent (estimate)</span><span id="score-spend">-</span></div>
           </div>
-          <p class="keys-hint muted" id="keys-hint">Space: pause · ← →: one turn · Shift + ← →: ten turns</p>
+          <p class="keys-hint muted keyboard-only" id="keys-hint">Space: pause · ← →: one turn · Shift + ← →: ten turns</p>
           <p id="sync" class="muted"></p>
         </section>
 

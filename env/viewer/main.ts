@@ -144,6 +144,10 @@ type View = 'home' | 'library' | 'setup' | 'game'
 class App {
   private pixi = new Application()
   private renderer!: Renderer
+  /** The board's graphics start on their own; the menus, lists and moves never wait for them. */
+  private graphics: 'starting' | 'ready' | 'failed' = 'starting'
+  /** What stands where the board goes: the canvas, a note when graphics cannot start, or nothing yet. */
+  private boardElement: HTMLElement | null = null
   private tankNumbers: Container | null = null
   /** Versus replays: P2's eagle, drawn over the steel block that stands for it in the game. */
   private topEagle: Sprite | null = null
@@ -189,17 +193,9 @@ class App {
   }
 
   async start(): Promise<void> {
-    await this.pixi.init({
-      width: SCREEN_WIDTH * ZOOM_LEVEL,
-      height: SCREEN_HEIGHT * ZOOM_LEVEL,
-      background: 0x000000,
-      autoStart: false,
-      roundPixels: true,
-    })
-    $('game').prepend(this.pixi.canvas)
-    this.renderer = new Renderer(this.pixi, sharedAtlas())
-    ;($('logo-tank') as HTMLImageElement).src = TANK_ICONS[0]
-    ;(document.querySelector('link[rel="icon"]') as HTMLLinkElement).href = TANK_ICONS[0]
+    if (!STATIC_SITE) document.body.classList.add('local-app')
+    // Each page decides where it opens (route); the browser's own guess fights with it.
+    history.scrollRestoration = 'manual'
     this.feed = new Feed($('feed'), $('feed-chips'), (slot) => this.playerName(slot), (slot) => TANK_ICONS[slot % TANK_ICONS.length])
     this.setup = new SetupPanel($('setup-view'), {
       stageThumb: (i) => renderStagePreview(STAGES[i]),
@@ -209,8 +205,9 @@ class App {
       onRecheck: (keys) => void this.loadInfo(keys),
     })
     this.libraryView = new LibraryView({ thumb: (stage) => this.thumb(stage) })
-    if (STATIC_SITE) document.body.classList.add('static-site')
     this.bindControls()
+    void this.startGraphics()
+    requestAnimationFrame(this.frame)
     if (!STATIC_SITE) await Promise.all([this.loadInfo(this.setup.extraKeys()), this.pollStatus()])
     this.seenSeries = this.server.series?.id ?? null
     // Old links (?run=<name>) still open their game.
@@ -225,7 +222,38 @@ class App {
     void this.loadLibrary()
     setInterval(() => void this.pollLog(), POLL_MS)
     if (!STATIC_SITE) setInterval(() => void this.pollStatus(), 2 * POLL_MS)
-    requestAnimationFrame(this.frame)
+  }
+
+  private async startGraphics(): Promise<void> {
+    try {
+      await this.pixi.init({
+        width: SCREEN_WIDTH * ZOOM_LEVEL,
+        height: SCREEN_HEIGHT * ZOOM_LEVEL,
+        background: 0x000000,
+        autoStart: false,
+        roundPixels: true,
+      })
+      this.renderer = new Renderer(this.pixi, sharedAtlas())
+      this.graphics = 'ready'
+      this.boardElement = this.pixi.canvas
+    } catch (error) {
+      console.error('the graphics could not start', error)
+      this.graphics = 'failed'
+      this.boardElement = Object.assign(document.createElement('p'), {
+        className: 'board-note',
+        textContent: 'Your browser could not start its graphics, so the board cannot be drawn. The list of games and the models\u2019 moves still work.',
+      })
+    }
+    this.mounted = null
+    this.lastFrame = performance.now()
+    this.placeBoard()
+    if (this.view === 'setup') this.drawPreview(this.setup.settings)
+  }
+
+  /** One board: on the home page it plays the featured game; elsewhere it is the main screen. */
+  private placeBoard(): void {
+    const host = this.view === 'home' ? $('hero-game') : $('game')
+    if (this.boardElement != null && this.boardElement.parentElement !== host) host.prepend(this.boardElement)
   }
 
   private bindControls(): void {
@@ -362,17 +390,29 @@ class App {
       this.following = null
     }
     if (view !== this.view) this.mounted = null
-    // One canvas: on the home page it plays the featured game; elsewhere it is the main screen.
-    const host = view === 'home' ? $('hero-game') : $('game')
-    if (this.pixi.canvas.parentElement !== host) host.prepend(this.pixi.canvas)
+    if (this.view === 'library' && view !== 'library') this.libraryScroll = window.scrollY
+    const changed = view !== this.view
     this.view = view
+    this.placeBoard()
     document.body.dataset.view = view
     for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-nav]')) {
       if (link.dataset.nav === view) link.setAttribute('aria-current', 'page')
       else link.removeAttribute('aria-current')
     }
+    if (changed) {
+      this.hideBoard()
+      this.scrollTo(0)
+    }
     this.updateLivePill()
   }
+
+  private scrollTo(top: number): void {
+    window.scrollTo({ top, behavior: 'instant' })
+  }
+
+  /** The list the reader came from (its tab), and how far down they were, for the way back from a game. */
+  private libraryHash = '#/watch'
+  private libraryScroll = 0
 
   /** Follow the address: #/ home, #/watch the library, #/new the setup, #/game/<name> one game. */
   private async route(): Promise<void> {
@@ -388,17 +428,21 @@ class App {
     }
     if (path === 'watch') {
       const params = new URLSearchParams(query ?? '')
+      // Back from a game to the same list: the filters and the place in the list are kept.
+      const back = this.view === 'game' && location.hash === this.libraryHash
+      this.libraryHash = location.hash
       this.setView('library')
       this.libraryView.setTab(params.get('all') === '1' || params.has('format'))
-      this.libraryView.setFormat(params.get('format'))
+      if (!back) this.libraryView.setFormat(params.get('format'))
+      this.scrollTo(back ? this.libraryScroll : 0)
       void this.loadLibrary()
-      window.scrollTo(0, 0)
       return
     }
     if (path === 'new' && !STATIC_SITE) {
       this.showSetup()
       return
     }
+    if (path !== '') history.replaceState(null, '', '#/')
     this.setView('home')
     this.renderHome()
     void this.loadLibrary()
@@ -430,7 +474,7 @@ class App {
   /** The saved games, from the dev server; again only when asked or older than a minute. */
   private loadLibrary(force = false): Promise<void> {
     if (this.libraryLoading != null) return this.libraryLoading
-    if (!force && this.library.length > 0 && performance.now() - this.libraryLoadedAt < 60_000) return Promise.resolve()
+    if (!force && this.library.length > 0 && (STATIC_SITE || performance.now() - this.libraryLoadedAt < 60_000)) return Promise.resolve()
     this.libraryLoading = (async () => {
       try {
         const response = await fetch(STATIC_SITE ? '/games/index.json' : '/api/library')
@@ -440,7 +484,10 @@ class App {
         this.libraryView.setEntries(this.library)
         this.renderHome()
       } catch {
-        $('library-count').textContent = 'The list of saved games could not be loaded. Is ./play still running?'
+        const why = `The list of saved games could not be loaded. ${STATIC_SITE ? 'Check your connection, then reload the page.' : 'Is ./play still running?'}`
+        for (const id of ['home-featured', 'library-featured', 'library-count']) {
+          if (this.library.length === 0 || id === 'library-count') $(id).textContent = why
+        }
       } finally {
         this.libraryLoading = null
       }
@@ -449,8 +496,12 @@ class App {
   }
 
   private libraryLoadedAt = 0
+  /** The list the cards were last drawn from: drawn again only for a new list, so they don't blink on every visit. */
+  private drawnLibrary: LibraryEntry[] | null = null
 
   private renderHome(): void {
+    if (this.drawnLibrary === this.library) return
+    this.drawnLibrary = this.library
     const byName = new Map(this.library.map((e) => [e.name, e]))
     renderFeatured($('home-featured'), byName, { thumb: (stage) => this.thumb(stage) }, true)
     renderFeatured($('library-featured'), byName, { thumb: (stage) => this.thumb(stage) })
@@ -580,19 +631,38 @@ class App {
     this.waitingSince = performance.now()
     this.resultShownAt = null
     this.feed.reset(null)
-    this.shownText.clear()
-    $('screen-label').textContent = ''
+    this.clearGame()
     const params = new URLSearchParams(location.search)
     const target = `#/game/${encodeURIComponent(name)}`
     if (location.hash !== target) history.replaceState(null, '', `${location.pathname}${params.has('speed') ? `?speed=${params.get('speed')}` : ''}${target}`)
-    $('back-link').setAttribute('href', this.server.running && this.server.name === name ? '#/new' : '#/watch')
+    $('back-link').setAttribute('href', this.server.running && this.server.name === name ? '#/new' : this.libraryHash)
     this.updateLivePill()
     try {
       await log.poll()
     } catch {
       // Shown as "waiting" until the next poll succeeds.
     }
-    if (this.log === log) this.ensureReplay()
+    if (this.log !== log) return
+    if (log.missing) this.replayError = 'There is no saved game at this address. Choose one from the list of all games.'
+    this.ensureReplay()
+  }
+
+  /** The canvas keeps its last picture: it stays hidden until the next game is drawn on it. */
+  private hideBoard(): void {
+    if (this.graphics === 'ready') this.pixi.canvas.style.visibility = 'hidden'
+  }
+
+  /** Empty the game page, so nothing of the last game stands there while the next one loads. */
+  private clearGame(): void {
+    this.shownText.clear()
+    $('result').hidden = true
+    for (const id of ['screen-label', 'run-title', 'run-detail', 'status', 'sync', 'scrub-total']) $(id).textContent = ''
+    for (const id of ['score-p1', 'score-p2', 'score-enemies', 'score-arena', 'score-time', 'score-spend']) $(id).textContent = '-'
+    $('scrub-now').textContent = 'Turn 0'
+    const scrubber = $('scrubber') as HTMLInputElement
+    scrubber.max = '0'
+    scrubber.value = '0'
+    this.hideBoard()
   }
 
   private ensureReplay(): void {
@@ -615,10 +685,12 @@ class App {
   private async pollLog(): Promise<void> {
     const log = this.log
     if (log == null) return
+    if (log.missing) return
     if (log.summary == null) {
       try {
         await log.poll()
       } catch {
+        if (STATIC_SITE && this.log === log) this.replayError = 'This game could not be loaded yet. Check your connection; the page keeps trying.'
         return
       }
     }
@@ -640,7 +712,8 @@ class App {
   private step(now: number): void {
     const delta = Math.min(250, now - this.lastFrame)
     this.lastFrame = now
-    const replay = this.replay
+    // The game waits for its board, so its first moves are not missed.
+    const replay = this.graphics === 'starting' ? null : this.replay
     const home = this.view === 'home'
     if ((this.view === 'game' && !this.paused) || home) {
       if (home && replay != null && (replay.done || replay.mismatch != null)) {
@@ -669,7 +742,7 @@ class App {
   }
 
   private draw(scene: BattleScene | null, topEagle?: { broken: boolean }): void {
-    if (scene == null) return
+    if (scene == null || this.graphics !== 'ready') return
     if (scene !== this.mounted) {
       this.renderer.mountStage(scene.map)
       this.mounted = scene
@@ -692,6 +765,7 @@ class App {
     this.renderer.syncScorePopups(scene.scorePopups)
     this.syncTankNumbers(scene)
     this.renderer.render()
+    this.pixi.canvas.style.visibility = ''
   }
 
   /**
@@ -699,6 +773,7 @@ class App {
    * was written from; it moves when the next answer starts). Drawn above everything on the field; hidden for other games.
    */
   private syncWindows(observation: Observation): void {
+    if (this.graphics !== 'ready') return
     const views = this.log?.config?.view_window != null ? observation.views : undefined
     if (this.windows == null) {
       if (views == null) return
