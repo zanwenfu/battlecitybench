@@ -1,0 +1,542 @@
+{
+ "endings": {
+  "draw: both eagles hit in the same frame": 24,
+  "eagle hit": 630,
+  "out of lives": 44,
+  "time limit": 2
+ },
+ "seconds": {
+  "median": 7.2,
+  "within_10": 469,
+  "within_20": 658,
+  "games": 700
+ },
+ "divergence": {
+  "All": {
+   "games": 700,
+   "answer_median": 1.0,
+   "state_median": 2.0,
+   "position_median": 4.0
+  },
+  "gpt-6.1-sol - Opus": {
+   "games": 70,
+   "answer_median": 2.0,
+   "state_median": 5.0,
+   "position_median": 6.0
+  },
+  "gpt-6.1-sol - gpt-6-luna": {
+   "games": 70,
+   "answer_median": 1.0,
+   "state_median": 3.0,
+   "position_median": 4.0
+  },
+  "gpt-6.1-sol - Haiku": {
+   "games": 70,
+   "answer_median": 1.0,
+   "state_median": 2.5,
+   "position_median": 3.0
+  },
+  "gpt-6.1-sol - Jev": {
+   "games": 70,
+   "answer_median": 1.0,
+   "state_median": 2.0,
+   "position_median": 2.0
+  },
+  "Opus - gpt-6-luna": {
+   "games": 70,
+   "answer_median": 1.0,
+   "state_median": 2,
+   "position_median": 4
+  },
+  "Opus - Haiku": {
+   "games": 70,
+   "answer_median": 1.0,
+   "state_median": 4,
+   "position_median": 4.0
+  },
+  "Opus - Jev": {
+   "games": 70,
+   "answer_median": 1.0,
+   "state_median": 2.0,
+   "position_median": 2.0
+  },
+  "gpt-6-luna - Haiku": {
+   "games": 70,
+   "answer_median": 1.0,
+   "state_median": 2.0,
+   "position_median": 4.0
+  },
+  "gpt-6-luna - Jev": {
+   "games": 70,
+   "answer_median": 1.0,
+   "state_median": 1.0,
+   "position_median": 2.0
+  },
+  "Haiku - Jev": {
+   "games": 70,
+   "answer_median": 1.0,
+   "state_median": 2.0,
+   "position_median": 2
+  }
+ },
+ "to_end": {
+  "First state difference": {
+   "games": 674,
+   "median_answers": 13.0,
+   "within": [
+    9,
+    26,
+    32
+   ]
+  },
+  "First position difference": {
+   "games": 670,
+   "median_answers": 12.0,
+   "within": [
+    22,
+    39,
+    48
+   ]
+  }
+ },
+ "counterfactual": {
+  "All": {
+   "loser_copies_winner": {
+    "same": 561,
+    "unresolved": 98,
+    "reversed": 4,
+    "draw": 11
+   },
+   "winner_copies_loser": {
+    "same": 288,
+    "unresolved": 350,
+    "reversed": 29,
+    "draw": 7
+   }
+  },
+  "gpt-6.1-sol - Opus": {
+   "loser_copies_winner": {
+    "same": 48,
+    "draw": 3,
+    "unresolved": 16,
+    "reversed": 1
+   },
+   "winner_copies_loser": {
+    "same": 36,
+    "reversed": 3,
+    "unresolved": 26,
+    "draw": 3
+   }
+  },
+  "gpt-6.1-sol - gpt-6-luna": {
+   "loser_copies_winner": {
+    "same": 59,
+    "unresolved": 9,
+    "draw": 2
+   },
+   "winner_copies_loser": {
+    "unresolved": 27,
+    "same": 40,
+    "reversed": 2,
+    "draw": 1
+   }
+  },
+  "gpt-6.1-sol - Haiku": {
+   "loser_copies_winner": {
+    "same": 64,
+    "draw": 3,
+    "unresolved": 2,
+    "reversed": 1
+   },
+   "winner_copies_loser": {
+    "same": 31,
+    "unresolved": 32,
+    "draw": 2,
+    "reversed": 5
+   }
+  },
+  "gpt-6.1-sol - Jev": {
+   "loser_copies_winner": {
+    "same": 64,
+    "unresolved": 6,
+    "draw": 0
+   },
+   "winner_copies_loser": {
+    "same": 25,
+    "unresolved": 44,
+    "reversed": 1,
+    "draw": 0
+   }
+  },
+  "Opus - gpt-6-luna": {
+   "loser_copies_winner": {
+    "same": 55,
+    "unresolved": 6,
+    "draw": 0
+   },
+   "winner_copies_loser": {
+    "same": 40,
+    "unresolved": 19,
+    "reversed": 2,
+    "draw": 0
+   }
+  },
+  "Opus - Haiku": {
+   "loser_copies_winner": {
+    "same": 52,
+    "unresolved": 8,
+    "draw": 0
+   },
+   "winner_copies_loser": {
+    "unresolved": 31,
+    "same": 21,
+    "reversed": 8,
+    "draw": 0
+   }
+  },
+  "Opus - Jev": {
+   "loser_copies_winner": {
+    "same": 60,
+    "unresolved": 10,
+    "draw": 0
+   },
+   "winner_copies_loser": {
+    "unresolved": 53,
+    "same": 16,
+    "reversed": 1,
+    "draw": 0
+   }
+  },
+  "gpt-6-luna - Haiku": {
+   "loser_copies_winner": {
+    "same": 54,
+    "unresolved": 9,
+    "draw": 2
+   },
+   "winner_copies_loser": {
+    "same": 35,
+    "unresolved": 28,
+    "reversed": 2,
+    "draw": 0
+   }
+  },
+  "gpt-6-luna - Jev": {
+   "loser_copies_winner": {
+    "unresolved": 12,
+    "same": 57,
+    "reversed": 1,
+    "draw": 0
+   },
+   "winner_copies_loser": {
+    "same": 26,
+    "unresolved": 42,
+    "draw": 1,
+    "reversed": 1
+   }
+  },
+  "Haiku - Jev": {
+   "loser_copies_winner": {
+    "same": 48,
+    "unresolved": 20,
+    "reversed": 1,
+    "draw": 1
+   },
+   "winner_copies_loser": {
+    "unresolved": 48,
+    "same": 18,
+    "reversed": 4,
+    "draw": 0
+   }
+  }
+ },
+ "jstar": {
+  "All": {
+   "games": 674,
+   "bins": [
+    113,
+    77,
+    48,
+    75,
+    177,
+    184
+   ],
+   "median": 6.0
+  },
+  "gpt-6.1-sol - Opus": {
+   "games": 68,
+   "bins": [
+    20,
+    4,
+    5,
+    4,
+    24,
+    11
+   ],
+   "median": 6.0
+  },
+  "gpt-6.1-sol - gpt-6-luna": {
+   "games": 70,
+   "bins": [
+    11,
+    8,
+    4,
+    6,
+    28,
+    13
+   ],
+   "median": 7.0
+  },
+  "gpt-6.1-sol - Haiku": {
+   "games": 70,
+   "bins": [
+    6,
+    5,
+    10,
+    15,
+    14,
+    20
+   ],
+   "median": 5.0
+  },
+  "gpt-6.1-sol - Jev": {
+   "games": 70,
+   "bins": [
+    6,
+    10,
+    4,
+    13,
+    18,
+    19
+   ],
+   "median": 6.0
+  },
+  "Opus - gpt-6-luna": {
+   "games": 61,
+   "bins": [
+    6,
+    5,
+    2,
+    4,
+    23,
+    21
+   ],
+   "median": 8
+  },
+  "Opus - Haiku": {
+   "games": 60,
+   "bins": [
+    8,
+    8,
+    3,
+    9,
+    18,
+    14
+   ],
+   "median": 6.0
+  },
+  "Opus - Jev": {
+   "games": 70,
+   "bins": [
+    10,
+    11,
+    9,
+    5,
+    12,
+    23
+   ],
+   "median": 5.5
+  },
+  "gpt-6-luna - Haiku": {
+   "games": 65,
+   "bins": [
+    11,
+    6,
+    3,
+    5,
+    19,
+    21
+   ],
+   "median": 8
+  },
+  "gpt-6-luna - Jev": {
+   "games": 70,
+   "bins": [
+    13,
+    12,
+    7,
+    6,
+    9,
+    23
+   ],
+   "median": 5.0
+  },
+  "Haiku - Jev": {
+   "games": 70,
+   "bins": [
+    22,
+    8,
+    1,
+    8,
+    12,
+    19
+   ],
+   "median": 5.0
+  }
+ },
+ "at_eagle_line": {
+  "drives, holds fire | drives and fires": 1,
+  "drives and fires | turns and fires": 15,
+  "stands and fires | stands, holds fire": 2,
+  "drives and fires | stands and fires": 15,
+  "drives and fires | drives and fires": 12,
+  "turns and fires | drives and fires": 6,
+  "turns and fires | turns, holds fire": 6,
+  "drives and fires | turns, holds fire": 5,
+  "drives, holds fire | stands and fires": 4,
+  "turns, holds fire | turns and fires": 2,
+  "turns and fires | drives, holds fire": 1,
+  "drives and fires | drives, holds fire": 3,
+  "drives and fires | stands, holds fire": 1
+ },
+ "contrast": {
+  "only fire: the loser fired": 29,
+  "drove different ways": 165,
+  "different end facing": 58,
+  "same way, different distance": 235,
+  "one stood or turned in place, the other drove": 140,
+  "only fire: the winner fired": 47
+ },
+ "habits": {
+  "sol won": {
+   "turns and fires": 4,
+   "drives, holds fire": 93,
+   "drives and fires": 151
+  },
+  "sol lost": {
+   "drives and fires": 21,
+   "drives, holds fire": 8,
+   "turns and fires": 1
+  },
+  "opus won": {
+   "turns and fires": 23,
+   "drives and fires": 77,
+   "drives, holds fire": 75,
+   "stands and fires": 18
+  },
+  "opus lost": {
+   "drives and fires": 23,
+   "drives, holds fire": 28,
+   "stands and fires": 10,
+   "turns and fires": 4,
+   "turns, holds fire": 1
+  },
+  "luna won": {
+   "drives, holds fire": 38,
+   "drives and fires": 76,
+   "stands and fires": 9,
+   "turns and fires": 1
+  },
+  "luna lost": {
+   "drives and fires": 89,
+   "stands and fires": 15,
+   "drives, holds fire": 38
+  },
+  "haiku won": {
+   "drives, holds fire": 53,
+   "drives and fires": 31,
+   "stands and fires": 6,
+   "turns and fires": 2,
+   "stands, holds fire": 1
+  },
+  "haiku lost": {
+   "drives, holds fire": 110,
+   "stands and fires": 18,
+   "drives and fires": 29,
+   "turns and fires": 10,
+   "stands, holds fire": 5
+  },
+  "jev won": {
+   "drives and fires": 3,
+   "drives, holds fire": 11,
+   "turns, holds fire": 2
+  },
+  "jev lost": {
+   "drives, holds fire": 210,
+   "drives and fires": 22,
+   "turns, holds fire": 25,
+   "turns and fires": 6,
+   "stands, holds fire": 1
+  }
+ },
+ "sol_opus": {
+  "Opus | drives and fires | drives and fires | drove different ways": 1,
+  "gpt-6.1-sol | drives, holds fire | drives, holds fire | drove different ways": 2,
+  "gpt-6.1-sol | drives and fires | drives, holds fire | same way, different distance": 2,
+  "gpt-6.1-sol | drives, holds fire | drives, holds fire | different end facing": 3,
+  "Opus | turns and fires | drives and fires | one stood or turned in place, the other drove": 4,
+  "gpt-6.1-sol | drives and fires | drives, holds fire | drove different ways": 1,
+  "Opus | drives, holds fire | drives and fires | only fire: the loser fired": 5,
+  "gpt-6.1-sol | drives and fires | stands and fires | one stood or turned in place, the other drove": 7,
+  "gpt-6.1-sol | drives, holds fire | drives and fires | only fire: the loser fired": 1,
+  "gpt-6.1-sol | drives and fires | drives and fires | same way, different distance": 7,
+  "gpt-6.1-sol | drives and fires | drives and fires | drove different ways": 2,
+  "gpt-6.1-sol | drives and fires | drives, holds fire | only fire: the winner fired": 9,
+  "gpt-6.1-sol | drives and fires | drives, holds fire | different end facing": 2,
+  "Opus | stands and fires | drives and fires | one stood or turned in place, the other drove": 3,
+  "gpt-6.1-sol | drives, holds fire | drives and fires | same way, different distance": 2,
+  "gpt-6.1-sol | drives, holds fire | turns and fires | one stood or turned in place, the other drove": 2,
+  "gpt-6.1-sol | drives, holds fire | drives and fires | drove different ways": 3,
+  "gpt-6.1-sol | drives and fires | drives and fires | different end facing": 1,
+  "Opus | drives and fires | drives and fires | same way, different distance": 1,
+  "Opus | drives and fires | drives, holds fire | drove different ways": 1,
+  "Opus | stands and fires | drives, holds fire | one stood or turned in place, the other drove": 1,
+  "Opus | turns and fires | drives, holds fire | one stood or turned in place, the other drove": 2,
+  "gpt-6.1-sol | drives and fires | turns and fires | one stood or turned in place, the other drove": 2,
+  "Opus | drives, holds fire | drives and fires | different end facing": 1,
+  "Opus | drives and fires | drives, holds fire | only fire: the winner fired": 1,
+  "gpt-6.1-sol | drives, holds fire | turns, holds fire | one stood or turned in place, the other drove": 1,
+  "Opus | drives and fires | drives and fires | different end facing": 1
+ },
+ "eagle_line": {
+  "sol": {
+   "stands and fires": 337,
+   "drives and fires": 421,
+   "turns and fires": 34,
+   "drives, holds fire": 4
+  },
+  "opus": {
+   "stands and fires": 799,
+   "turns and fires": 75,
+   "drives and fires": 134,
+   "drives, holds fire": 8,
+   "stands, holds fire": 4
+  },
+  "luna": {
+   "stands and fires": 252,
+   "turns and fires": 51,
+   "drives and fires": 195,
+   "stands, holds fire": 67,
+   "drives, holds fire": 12
+  },
+  "haiku": {
+   "stands and fires": 488,
+   "drives, holds fire": 25,
+   "stands, holds fire": 34,
+   "turns and fires": 44,
+   "drives and fires": 83
+  },
+  "jev": {
+   "drives and fires": 56,
+   "stands, holds fire": 39,
+   "drives, holds fire": 71,
+   "turns, holds fire": 28,
+   "stands and fires": 16,
+   "turns and fires": 18
+  }
+ },
+ "agreement": {
+  "a draw in at least one": 19,
+  "same winner": 278,
+  "split (each side won once)": 53
+ }
+}

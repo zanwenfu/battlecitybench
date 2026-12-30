@@ -1,0 +1,371 @@
+{
+ "label": "rt-aim-480-v78",
+ "commit": "b52a08c4cdf089e13b689e0e221a7b535093f513",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage1_seed7.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage1_seed8.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage2_seed7.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage2_seed8.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage3_seed7.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage3_seed8.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage4_seed7.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage4_seed8.jsonl"
+  },
+  {
+   "stage": 5,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage5_seed7.jsonl"
+  },
+  {
+   "stage": 5,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage5_seed8.jsonl"
+  },
+  {
+   "stage": 6,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage6_seed7.jsonl"
+  },
+  {
+   "stage": 6,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage6_seed8.jsonl"
+  },
+  {
+   "stage": 7,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage7_seed7.jsonl"
+  },
+  {
+   "stage": 7,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage7_seed8.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage8_seed7.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage8_seed8.jsonl"
+  },
+  {
+   "stage": 9,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage9_seed7.jsonl"
+  },
+  {
+   "stage": 9,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage9_seed8.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage10_seed7.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage10_seed8.jsonl"
+  },
+  {
+   "stage": 11,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage11_seed7.jsonl"
+  },
+  {
+   "stage": 11,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage11_seed8.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage12_seed7.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage12_seed8.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage13_seed7.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage13_seed8.jsonl"
+  },
+  {
+   "stage": 14,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage14_seed7.jsonl"
+  },
+  {
+   "stage": 14,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage14_seed8.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage15_seed7.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage15_seed8.jsonl"
+  },
+  {
+   "stage": 16,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage16_seed7.jsonl"
+  },
+  {
+   "stage": 16,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage16_seed8.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage17_seed7.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage17_seed8.jsonl"
+  },
+  {
+   "stage": 18,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage18_seed7.jsonl"
+  },
+  {
+   "stage": 18,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage18_seed8.jsonl"
+  },
+  {
+   "stage": 19,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage19_seed7.jsonl"
+  },
+  {
+   "stage": 19,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage19_seed8.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage20_seed7.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage20_seed8.jsonl"
+  },
+  {
+   "stage": 21,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage21_seed7.jsonl"
+  },
+  {
+   "stage": 21,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage21_seed8.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage22_seed7.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage22_seed8.jsonl"
+  },
+  {
+   "stage": 23,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage23_seed7.jsonl"
+  },
+  {
+   "stage": 23,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage23_seed8.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage24_seed7.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage24_seed8.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage25_seed7.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage25_seed8.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage26_seed7.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage26_seed8.jsonl"
+  },
+  {
+   "stage": 27,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage27_seed7.jsonl"
+  },
+  {
+   "stage": 27,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage27_seed8.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage28_seed7.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage28_seed8.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage29_seed7.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage29_seed8.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage30_seed7.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage30_seed8.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage31_seed7.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage31_seed8.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage32_seed7.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage32_seed8.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage33_seed7.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage33_seed8.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage34_seed7.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage34_seed8.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 7,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage35_seed7.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 8,
+   "log": "search-rt-aim-480-v78_none-rt-aim-480-v78_realtime_stage35_seed8.jsonl"
+  }
+ ],
+ "settings": {
+  "width": 40,
+  "k": 3,
+  "h": 8,
+  "delay": 480,
+  "blind": 0,
+  "kill": 1000,
+  "life": 400,
+  "end": 20000,
+  "level": 60,
+  "near": 6,
+  "guard": 8,
+  "guardCells": 10
+ },
+ "note": "A search player, no model and no key (results/2026-11-06-search-players)."
+}

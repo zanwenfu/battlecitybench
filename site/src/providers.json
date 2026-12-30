@@ -1,0 +1,23 @@
+{
+  "comment": "The only places the Play page sends a request to, besides this site. The build writes these origins into each page's Content-Security-Policy (connect-src), so the browser itself refuses any other destination.",
+  "providers": {
+    "anthropic": {
+      "label": "Anthropic",
+      "url": "https://api.anthropic.com/v1/messages",
+      "keyPage": "https://console.anthropic.com/settings/keys",
+      "keyHint": "sk-ant-…"
+    },
+    "openai": {
+      "label": "OpenAI",
+      "url": "https://api.openai.com/v1/chat/completions",
+      "keyPage": "https://platform.openai.com/api-keys",
+      "keyHint": "sk-…"
+    },
+    "openrouter": {
+      "label": "OpenRouter",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "keyPage": "https://openrouter.ai/settings/keys",
+      "keyHint": "sk-or-…"
+    }
+  }
+}

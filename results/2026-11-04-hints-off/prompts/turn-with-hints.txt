@@ -1,0 +1,86 @@
+TURN 45 - game time 22.6 s of at most 180 s - stage 1
+RIGHT NOW (most urgent first; the details are below):
+  - Enemy F faces you with a clear shot, 4.1 cells away, and fires about half the time this close. Safest: move right 0.2 cells (out of its line in 1 frame): none of its shots can hit you (DANGER has the details).
+  - Your gun: ready.
+
+THE STAGE SO FAR:
+  Enemy tanks: 4 of 20 destroyed (4 by you); 3 on the field and 1 appearing; 12 still to come, in this order: 10 basic, 2 fast.
+  Still to come with a power-up: the 3rd of them (enemy #11), the 10th of them (enemy #18).
+  You have been destroyed 0 times so far.
+
+YOU (P1): row 13.0, col 9.2, facing left - 0 stars - gun ready, bullets in flight 0 of 1 - spare lives 2, score 400
+EAGLE: row 24.0, col 12.0 (2 x 2 cells), intact. Its wall: top intact (brick); left intact (brick); right intact (brick).
+
+LINES OF FIRE (what your bullet hits first if you face each way):
+  up    -> brick at 0.0 cells; behind it enemy F (basic, 1 hp) at 4.1 cells (about 4 shots to break through)
+  down  -> brick at 0.0 cells
+  left  -> brick at 3.7 cells  <- you face this way
+  right -> brick at 6.8 cells
+
+DRIVING (how far you can drive each way, and where you would enter the line of fire of an enemy within 12 cells of it; a drive that ends inside one leaves you there, facing the way you drove, until your next answer):
+  up    -> blocked right in front of you
+  down  -> blocked right in front of you
+  left  -> 3.7 cells free; DANGER after 0.0 cells: enemy F's line of fire (F faces down); stop at 0.0 cells or less to stay out
+  right -> 6.8 cells free; DANGER after 5.5 cells: enemy G's line of fire (G faces down); stop at 5.5 cells or less to stay out
+
+WHERE TO SHOOT FROM (one straight drive, then turn to face the enemy; for where the enemies are now):
+  Enemy F (basic, 6.1 rows above you, 1.2 cols to the left of you): drive left 1.2 cells to col 8.0, then face up: clear shot at 4.1 cells; about 14 frames to get there. It faces that spot (down): be ready to shoot first.
+  Enemy E (basic, 2.0 rows below you, 3.4 cols to the left of you): drive left 3.2 cells to col 6.0, then face down: clear shot at 0.0 cells; about 1.2 turns to get there. It faces left, not that spot. DANGER: on the way there you cross the line of fire of enemy F.
+  Enemy G (basic, 12.6 rows above you, 6.8 cols to the right of you): drive right 6.8 cells to col 16.0, then face up: clear shot at 10.6 cells; about 2.5 turns to get there. It faces that spot (down): be ready to shoot first.
+
+DANGER:
+  Enemy F is facing you with a clear shot, 4.1 cells away (basic, 1 hp). Your shot back would not hit it.
+    Safest: move right 0.2 cells (out of its line in 1 frame): none of its shots can hit you.
+    Or: move left 2.6 cells (out of its line in 26 frames): a shot it fires in the next 9 frames still hits you.
+
+ENEMIES ON THE FIELD:
+  E: basic, 1 hp, row 15.0, col 5.8, facing left (2.0 rows below you, 3.4 cols to the left of you)
+  F: basic, 1 hp, row 6.9, col 8.0, facing down (6.1 rows above you, 1.2 cols to the left of you)
+  G: basic, 1 hp, row 0.4, col 16.0, facing down (12.6 rows above you, 6.8 cols to the right of you)
+  a new enemy is appearing at row 0.0, col 24.0
+
+BULLETS:
+  enemy F's bullet at row 12.2, col 8.9, flying down
+
+POWER-UPS:
+  helmet at row 22.0, col 7.0 (9.0 rows below you, 2.2 cols to the left of you). Its middle: rows 22.5-23.5, cols 7.5-8.5, with brick under its left half. To take it: drive left 1.2 cells, then down 7.7 cells (about 3.1 turns).
+
+MAP (rows down the left, cols across the top; positions rounded to whole cells):
+    00000000001111111111222222
+    01234567890123456789012345
+ 0  ................Gv......oo
+ 1  ................GG......oo
+ 2  ..##..##..##..##..##..##..
+ 3  ..##..##..##..##..##..##..
+ 4  ..##..##..##..##..##..##..
+ 5  ..##..##..##..##..##..##..
+ 6  ..##..##..##@@##..##..##..
+ 7  ..##..##Fv##@@##..##..##..
+ 8  ..##..##FF++..##..##..##..
+ 9  ..##..##..........+#..##..
+10  ..##..##..........+#..##..
+11  ..........##..+...........
+12  ........*.##..+...........
+13  ##..#+...1<.......####....
+14  @@..#+...11.......####..@@
+15  ......E<..##..++..........
+16  ......EE..##++##..........
+17  ..##..##..######..##..##..
+18  ..##..##..##..##..##..##..
+19  ..##..##..##..##..##..##..
+20  ..##..##..##..##..##..##..
+21  ..##..##..........##..##..
+22  ..##..##?.........##..##..
+23  ..##..##?..####...##..##..
+24  ...........#EE#...........
+25  ...........#EE#...........
+
+YOUR LAST TURNS:
+  turn 40: left 1 cells, then face down + fire -> turned, then moved 1.0 cells left and stopped there, as you asked, then turned down; fired
+  turn 41: left 2 cells, then face down + fire -> turned, then moved 2.0 cells left and stopped there, as you asked, then turned down; fired
+  turn 42: down 4 cells, then face left + fire -> moved 2.8 of the 4 cells down you asked for; did not fire (your gun was reloading)
+  turn 43: down 1.2 cells, then face left + fire -> moved 1.2 cells down and stopped there, as you asked, then turned left; fired
+  turn 44: left 2.8 cells -> moved 2.8 cells left and stopped there, as you asked
+YOUR PLAN FROM LAST TURN: Advance left 2.8 cells, the safe limit before enemy F's line of fire, to get beside enemy E. Then turn and shoot from its side next turn.
+
+Choose your action for the next turn.

@@ -1,0 +1,16 @@
+key file read and removed
+code ce656c3, server 108c9872353cac3b, on node-31, started 2026-11-08T23:05:03Z
+free practice passed 2026-11-08T23:05:14Z
+== q-opus-nh2-v6.out
+  12 of 12 games played to the end
+  answers per game 121, 13.4 s per answer, unusable replies 0; cost $27.083 ($2.257 a game)
+== q-opus-nh2-v7.out
+  OVER THE ESTIMATE: the spend $22.637 passed --estimate $22.60; every game still plays to its end (emergency stop at $38.00)
+  10 of 10 games played to the end
+  answers per game 118, 12.6 s per answer, unusable replies 0; cost $22.812 ($2.281 a game)
+== q-opus-nh2-v8.out
+  OVER THE ESTIMATE: the spend $22.771 passed --estimate $22.60; every game still plays to its end (emergency stop at $38.00)
+  10 of 10 games played to the end
+  answers per game 131, 13.1 s per answer, unusable replies 0; cost $25.609 ($2.561 a game)
+replay: 32 of 32 exact
+finished 2026-11-08T23:41:24Z

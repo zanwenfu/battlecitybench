@@ -1,0 +1,17 @@
+Prices from 35 free-for-all logs and 692 of the 1,470 one-on-one logs (those in runs/).
+Mean logged price per answer (US cents):
+  Sol     free-for-all 0.496   one-on-one 1.060
+  Opus    free-for-all 1.634   one-on-one 1.610
+  Luna    free-for-all 0.058   one-on-one 0.078
+  Sonnet  free-for-all 0.520   one-on-one 0.520  (no one-on-one log on the laptop: free-for-all price used)
+  Haiku   free-for-all 0.046   one-on-one 0.061
+  GLM     free-for-all 0.452   one-on-one 0.452  (no one-on-one log on the laptop: free-for-all price used)
+  Jev     free-for-all 0.018   one-on-one 0.024
+Free-for-all: 1.75 dollars a game; one-on-one 0.227.
+
+ k a pair  balanced 1-on-1: agree  answers a set  dollars a set  free-for-all at those answers  at those dollars
+        1                     72%            849           4.79               60% (2000 draws)  62% (2000 draws)
+        2                     59%           1696           9.53               70% (2000 draws)  72% (2000 draws)
+        4                     78%           3388          19.04               80% (2000 draws)  82% (2000 draws)
+        6                     85%           5085          28.60               86% (2000 draws)  88% (2000 draws)
+       10                     90%           8483          47.77               not enough games  not enough games

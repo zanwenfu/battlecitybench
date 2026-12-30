@@ -1,0 +1,16 @@
+Free-for-all: 35 games, 12,259 answers (350 a game). Duels: 1470 games, 59,358 answers (40 a game).
+
+Split-half agreement: two disjoint random sets of games, each with at least B model answers; the share of the 21 pairs
+of players ordered the same way in both (undecided in either = not agreeing). 2,000 draws each.
+
+ answers B    free-for-all: agree  decided in both  games a set    duels: agree  decided in both  games a set
+     1,000                  62.2%            87.4%          3.4           34.6%            41.5%         25.8
+     2,000                  72.4%            93.0%          6.2           60.6%            69.3%         50.6
+     4,000                  82.4%            96.5%         11.9           79.7%            87.3%        100.1
+     6,000                  87.9%            98.0%         17.5           86.5%            92.9%        149.7
+
+Full-data orders. Free-for-all, kills a game: Sol 4.03, Opus 3.51, Sonnet 2.86, Luna 2.80, Haiku 2.26, GLM 1.97, Jev 1.46
+The free-for-all and the duels order the same way 20 of 21 pairs; differently: Luna-Sonnet (duels: Luna ahead)
+
+H1. At every budget the duels' halves agree on more pairs than the free-for-all's: WRONG
+H2. The free-for-all order agrees with the duels' on at least 17 of 21 pairs: 20. RIGHT

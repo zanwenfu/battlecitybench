@@ -1,0 +1,64 @@
+sweep d35-hj: 54 games, 16 at a time, code 3a2eb34
+Duels d35-hj: haiku, jev, code 3a2eb34
+  54 of 54 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      2    6  haiku        jev          p1       eagle           5.5      20  0.007
+      2    6  jev          haiku        p2       eagle           5.5      20  0.008
+      5    6  haiku        jev          p1       eagle           7.1      28  0.010
+      5    6  jev          haiku        p2       eagle           7.1      28  0.010
+      6    6  haiku        jev          p1       eagle           8.6      32  0.013
+      6    6  jev          haiku        p2       eagle          10.6      42  0.014
+      7    6  haiku        jev          p2       lives          19.4      76  0.029
+      7    6  jev          haiku        p2       lives          20.2      80  0.030
+      9    6  haiku        jev          p1       eagle           7.7      30  0.011
+      9    6  jev          haiku        p1       eagle           5.2      20  0.009
+     10    6  haiku        jev          p1       eagle           9.2      36  0.015
+     10    6  jev          haiku        p2       eagle          12.8      50  0.022
+     11    6  haiku        jev          p1       eagle           6.4      24  0.010
+     11    6  jev          haiku        p2       eagle           7.6      30  0.013
+     13    6  haiku        jev          p1       eagle           8.1      30  0.012
+     13    6  jev          haiku        p2       eagle           8.3      32  0.011
+     14    6  haiku        jev          p1       eagle          15.0      58  0.025
+     14    6  jev          haiku        p2       eagle          14.5      56  0.024
+     16    6  haiku        jev          p2       eagle           5.6      22  0.010
+     16    6  jev          haiku        p2       eagle           6.7      26  0.010
+     17    6  haiku        jev          p1       eagle           6.5      24  0.011
+     17    6  jev          haiku        p2       eagle          16.2      64  0.033
+     18    6  haiku        jev          p1       lives          34.6     136  0.055
+     18    6  jev          haiku        p2       eagle          18.0      70  0.029
+     19    6  haiku        jev          p1       eagle           6.7      26  0.010
+     19    6  jev          haiku        p2       eagle           6.7      26  0.010
+     20    6  haiku        jev          p1       eagle          13.6      52  0.022
+     20    6  jev          haiku        p2       eagle           6.6      26  0.010
+     21    6  haiku        jev          p1       eagle          15.3      60  0.022
+     21    6  jev          haiku        p2       eagle          13.6      52  0.020
+     23    6  haiku        jev          p1       eagle          16.1      62  0.026
+     23    6  jev          haiku        p1       lives          20.7      82  0.034
+     24    6  haiku        jev          p2       eagle           4.9      18  0.009
+     24    6  jev          haiku        p2       eagle           6.7      26  0.009
+     25    6  haiku        jev          p1       eagle           5.8      22  0.008
+     25    6  jev          haiku        p2       eagle           5.5      20  0.007
+     26    6  haiku        jev          p1       eagle           6.8      26  0.010
+     26    6  jev          haiku        p2       eagle           6.6      24  0.009
+     27    6  haiku        jev          p1       eagle          12.9      50  0.020
+     27    6  jev          haiku        p2       eagle           6.4      24  0.009
+     28    6  haiku        jev          p1       eagle           5.9      22  0.008
+     28    6  jev          haiku        p1       eagle           5.2      20  0.008
+     29    6  haiku        jev          p1       eagle           7.0      26  0.011
+     29    6  jev          haiku        p2       eagle           6.9      26  0.010
+     30    6  haiku        jev          p1       eagle           7.1      26  0.010
+     30    6  jev          haiku        p2       eagle           7.0      26  0.011
+     31    6  haiku        jev          p1       eagle          11.0      42  0.018
+     31    6  jev          haiku        p2       eagle           7.5      28  0.013
+     32    6  haiku        jev          p1       eagle           6.6      24  0.010
+     32    6  jev          haiku        p2       eagle           5.5      20  0.008
+     33    6  haiku        jev          p2       lives          21.7      86  0.036
+     33    6  jev          haiku        p1       lives          24.7      98  0.040
+     35    6  haiku        jev          p1       eagle           9.8      38  0.017
+     35    6  jev          haiku        p2       eagle          16.1      62  0.029
+  per model:
+    haiku        46 won, 0 drawn, 8 lost of 54; points 85% (95% CI 76%-94%); cost $0.625
+    jev          8 won, 0 drawn, 46 lost of 54; points 15% (95% CI 6%-24%); cost $0.265
+  per pairing (the first model's results):
+    haiku vs jev: 46 won, 0 drawn, 8 lost of 54; points 85% (95% CI 76%-94%)
+  sides: P1 won 27, P2 won 27, drawn 0, timed out 0

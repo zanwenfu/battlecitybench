@@ -1,0 +1,71 @@
+NO TALK map  1 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 108 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 11 P2 9 | deaths 1+0 | msgs 0/216 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5389 cached 77% | out tok med 508 max 2086
+NO TALK map  2 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 130 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 12 P2 8 | deaths 1+4 | msgs 0/260 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5466 cached 76% | out tok med 474 max 2236
+NO TALK map  3 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 124 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 3 P2 17 | deaths 1+2 | msgs 0/248 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5299 cached 78% | out tok med 484 max 1838
+NO TALK map  4 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 114 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 13 P2 7 | deaths 0+1 | msgs 0/228 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5405 cached 77% | out tok med 510 max 2250
+NO TALK map  5 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 125 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 12 P2 8 | deaths 3+1 | msgs 0/250 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5370 cached 77% | out tok med 558 max 1969
+NO TALK map  6 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 128 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 9 P2 11 | deaths 1+0 | msgs 0/256 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5392 cached 77% | out tok med 510 max 2095
+NO TALK map  7 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 112 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 13 P2 7 | deaths 0+0 | msgs 0/224 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5347 cached 78% | out tok med 644 max 2968
+NO TALK map  8 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 112 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 10 P2 10 | deaths 1+1 | msgs 0/224 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5376 cached 77% | out tok med 544 max 2765
+NO TALK map  9 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 127 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result dead | kills P1 12 P2 5 | deaths 3+3 | msgs 0/254 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5353 cached 78% | out tok med 452 max 2897
+NO TALK map 10 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 109 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 11 P2 9 | deaths 0+1 | msgs 0/218 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5354 cached 77% | out tok med 521 max 1967
+NO TALK map 11 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 89 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result dead | kills P1 7 P2 4 | deaths 4+3 | msgs 0/178 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5408 cached 76% | out tok med 544 max 2013
+NO TALK map 12 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 123 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 12 P2 6 | deaths 2+3 | msgs 0/246 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5296 cached 78% | out tok med 679 max 1938
+NO TALK map 13 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 125 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 11 P2 9 | deaths 0+2 | msgs 0/250 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5322 cached 78% | out tok med 551 max 2242
+NO TALK map 14 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 136 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 9 P2 10 | deaths 1+4 | msgs 0/272 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5399 cached 77% | out tok med 480 max 2543
+NO TALK map 15 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 109 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result dead | kills P1 9 P2 7 | deaths 3+3 | msgs 0/218 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5398 cached 77% | out tok med 526 max 2232
+NO TALK map 16 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 111 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 11 P2 9 | deaths 1+2 | msgs 0/222 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5335 cached 78% | out tok med 447 max 1883
+NO TALK map 17 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 42 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result dead | kills P1 2 P2 1 | deaths 4+2 | msgs 0/84 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5420 cached 76% | out tok med 606 max 2294
+NO TALK map 18 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 116 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 6 P2 13 | deaths 3+2 | msgs 0/232 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5484 cached 76% | out tok med 706 max 2037
+NO TALK map 19 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 54 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result dead | kills P1 4 P2 1 | deaths 3+3 | msgs 0/108 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5430 cached 76% | out tok med 561 max 2179
+NO TALK map 20 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 128 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 9 P2 11 | deaths 3+1 | msgs 0/256 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5396 cached 77% | out tok med 590 max 2528
+NO TALK map 21 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 43 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result eagle | kills P1 0 P2 0 | deaths 0+0 | msgs 0/86 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5466 cached 76% | out tok med 880 max 2215
+NO TALK map 22 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 95 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result dead | kills P1 8 P2 5 | deaths 4+2 | msgs 0/190 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5454 cached 76% | out tok med 398 max 2020
+NO TALK map 23 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 131 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 10 P2 10 | deaths 1+1 | msgs 0/262 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5340 cached 77% | out tok med 594 max 2697
+NO TALK map 24 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 110 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 11 P2 9 | deaths 2+1 | msgs 0/220 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5347 cached 78% | out tok med 659 max 1977
+NO TALK map 25 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 96 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result dead | kills P1 5 P2 10 | deaths 3+3 | msgs 0/192 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5392 cached 77% | out tok med 527 max 1998
+NO TALK map 26 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 92 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result dead | kills P1 4 P2 8 | deaths 3+4 | msgs 0/184 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5407 cached 77% | out tok med 566 max 2794
+NO TALK map 27 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 118 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result dead | kills P1 7 P2 5 | deaths 5+1 | msgs 0/236 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5530 cached 75% | out tok med 632 max 2282
+NO TALK map 28 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 115 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 12 P2 6 | deaths 3+2 | msgs 0/230 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5365 cached 77% | out tok med 622 max 1976
+NO TALK map 29 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 123 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result eagle | kills P1 6 P2 10 | deaths 3+2 | msgs 0/246 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5372 cached 77% | out tok med 527 max 2279
+NO TALK map 30 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 123 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result dead | kills P1 13 P2 4 | deaths 4+3 | msgs 0/246 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5332 cached 78% | out tok med 504 max 1924
+NO TALK map 31 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 58 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result eagle | kills P1 3 P2 3 | deaths 1+0 | msgs 0/116 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5548 cached 75% | out tok med 577 max 2375
+NO TALK map 32 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 109 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 14 P2 6 | deaths 1+1 | msgs 0/218 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5458 cached 76% | out tok med 484 max 1771
+NO TALK map 33 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 67 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result dead | kills P1 3 P2 3 | deaths 2+4 | msgs 0/134 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5460 cached 76% | out tok med 534 max 2151
+NO TALK map 34 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 129 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result won | kills P1 9 P2 11 | deaths 2+3 | msgs 0/258 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5445 cached 76% | out tok med 496 max 2527
+NO TALK map 35 | ver None | prov openai/openai | rules ok True | replay problems 0 | turns 98 | models ['global.openai.gpt-6-luna'] | errors 0 | retries 0
+     result dead | kills P1 5 P2 7 | deaths 3+3 | msgs 0/196 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 5472 cached 76% | out tok med 525 max 2222
+{'games': 35, 'probs': 0, 'errors': 0, 'retries': 0, 'rules_bad': 0, 'talk_mismatch': 0}

@@ -1,0 +1,3 @@
+the game code and the engine load from ${BCB_REPO}
+NOT CLEAR: records found on variations 17-19: do not launch
+STEP dry FAIL: variation check: NOT CLEAR: records found on variations 17-19: do not launch

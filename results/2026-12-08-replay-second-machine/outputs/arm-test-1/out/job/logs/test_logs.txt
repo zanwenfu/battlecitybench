@@ -1,0 +1,13 @@
+test_a_tampered_human_game_is_caught (test_logs.LogFormatsTest.test_a_tampered_human_game_is_caught) ... ok
+test_a_tampered_log_is_caught (test_logs.LogFormatsTest.test_a_tampered_log_is_caught) ... ok
+test_command_line (test_logs.LogFormatsTest.test_command_line) ... ok
+test_every_fixture_format_is_present (test_logs.LogFormatsTest.test_every_fixture_format_is_present) ... ok
+test_every_log_with_checkpoints_reproduces_exactly (test_logs.LogFormatsTest.test_every_log_with_checkpoints_reproduces_exactly) ... ok
+test_logs_without_checkpoints_replay_but_say_they_were_not_checked (test_logs.LogFormatsTest.test_logs_without_checkpoints_replay_but_say_they_were_not_checked) ... ok
+test_the_armor_rule_log_replayed_without_its_rule_is_caught (test_logs.LogFormatsTest.test_the_armor_rule_log_replayed_without_its_rule_is_caught) ... ok
+test_the_drive_distance_is_what_the_replay_follows (test_logs.LogFormatsTest.test_the_drive_distance_is_what_the_replay_follows) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 11.818s
+
+OK

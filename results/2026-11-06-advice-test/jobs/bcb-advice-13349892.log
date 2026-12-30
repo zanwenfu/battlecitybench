@@ -1,0 +1,35 @@
+key file read and removed
+advice-b2-luna: code 90ad74e on node-38, started 2026-11-06T23:42:55Z 
+round 1 done 2026-11-06T23:44:40Z
+round 2 done 2026-11-06T23:46:10Z
+== adv-b2-luna-cur-1.txt
+  16 of 16 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/16 (0%, 95% CI 0%-19%); base lost 7
+  mean kills 4.50 (95% CI 2.56-6.56)
+  answers per game 4, 10.0 s per answer, unusable replies 0; cost $0.055 ($0.003 a game), plus $0.016 for 16 answers that arrived after their game ended
+  real-time clock: 0 of 67 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 3 answers delayed by a retried request
+== adv-b2-luna-cur-2.txt
+  17 of 17 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/17 (0%, 95% CI 0%-18%); base lost 7
+  mean kills 4.12 (95% CI 2.71-5.76)
+  answers per game 4, 9.4 s per answer, unusable replies 0; cost $0.054 ($0.003 a game), plus $0.017 for 17 answers that arrived after their game ended
+  real-time clock: 0 of 68 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 3 answers delayed by a retried request
+== adv-b2-luna-noa-1.txt
+  17 of 17 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/17 (0%, 95% CI 0%-18%); base lost 5
+  mean kills 5.47 (95% CI 3.71-7.29)
+  answers per game 5, 9.0 s per answer, unusable replies 0; cost $0.066 ($0.004 a game), plus $0.017 for 17 answers that arrived after their game ended
+  real-time clock: 0 of 87 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 1 answers delayed by a retried request
+== adv-b2-luna-noa-2.txt
+  16 of 16 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/16 (0%, 95% CI 0%-19%); base lost 9
+  mean kills 4.50 (95% CI 2.81-6.19)
+  answers per game 4, 9.0 s per answer, unusable replies 0; cost $0.055 ($0.003 a game), plus $0.014 for 16 answers that arrived after their game ended
+  real-time clock: 0 of 70 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 0 answers delayed by a retried request
+luna, batch b2: 66 logs; maps 33 a version; first turn same as Table 6's 62/62 asked at the same frame; problems 0
+check exit 0
+finished 2026-11-06T23:46:30Z

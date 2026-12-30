@@ -1,0 +1,79 @@
+Checks of the blind reviewers' points on saved data (15 Nov 2026). Maps 1-35, variation 6, one game a map and team.
+Intervals: 95%, maps resampled (10,000 draws, seed 1). CLEAR: the interval excludes 0.
+
+C1. The model route on measures of play: the talk test's no-talk arm (command line) against the API Haiku pair (2 Nov), paired by map:
+    staying put (points)                           no-talk   45.7  API   42.9  difference +2.8 (-0.3 to +5.9)
+    nearer tank's distance from the base (cells)   no-talk   7.83  API   7.58  difference +0.25 (-0.76 to +1.27)
+    same target above chance (points)              no-talk    2.6  API    6.5  difference -3.9 (-9.0 to +1.8)
+    unusable answers (%)                           no-talk   0.00  API   0.00  difference +0.00 (+0.00 to +0.00)
+  Same check, talk arm against API pair (for reference):
+    staying put (points)                           talk   61.0  API   42.9  difference +18.2 (+15.2 to +21.0)  CLEAR
+    nearer tank's distance from the base (cells)   talk   5.97  API   7.58  difference -1.61 (-2.40 to -0.79)  CLEAR
+    same target above chance (points)              talk    0.3  API    6.5  difference -6.2 (-11.6 to -0.7)  CLEAR
+    unusable answers (%)                           talk   0.00  API   0.00  difference +0.00 (+0.00 to +0.00)
+
+C7. The talk test on the 23 held-out maps alone (13-35), talk minus no talk:
+    staying put (points)                           talk   61.2  no-talk   46.9  difference +14.3 (+9.5 to +19.0)  CLEAR
+    nearer tank's distance from the base (cells)   talk   5.62  no-talk   7.26  difference -1.64 (-2.76 to -0.55)  CLEAR
+    same target above chance (points)              talk    1.1  no-talk    3.6  difference -2.5 (-8.2 to +2.9)
+    unusable answers (%)                           talk   0.00  no-talk   0.00  difference +0.00 (+0.00 to +0.00)
+  And on the 12 maps the measures were chosen on (1-12):
+    staying put (points)                           talk   60.7  no-talk   43.3  difference +17.4 (+12.7 to +22.2)  CLEAR
+    nearer tank's distance from the base (cells)   talk   6.51  no-talk   8.87  difference -2.36 (-4.27 to -0.26)  CLEAR
+    same target above chance (points)              talk   -1.0  no-talk    0.1  difference -1.2 (-12.0 to +9.8)
+    unusable answers (%)                           talk   0.00  no-talk   0.00  difference +0.00 (+0.00 to +0.00)
+
+C2. Same target above chance, the Haiku pair minus each script team (paired by map):
+  minus heeding scripts    Haiku  +6.5, heeding scripts  +2.5: +4.0 (-1.3 to +9.3)
+  minus careful scripts    Haiku  +6.5, careful scripts  +1.5: +5.0 (-0.2 to +9.4)
+  minus splitting scripts  Haiku  +6.5, splitting scripts  -7.8: +14.2 (+9.3 to +18.9)  CLEAR
+  minus focus fire         Haiku  +6.5, focus fire  +9.1: -2.7 (-8.5 to +2.9)
+  minus guard and hunt     Haiku  +6.5, guard and hunt  +3.9: +2.6 (-3.5 to +8.4)
+
+C3. Room captured by the second teammate: (team kills - alone) / (20 - alone), pooled over maps; Haiku pair minus each reference:
+  Haiku x2             alone 10.34  team 16.17  room captured 0.604
+  careful scripts      alone 11.49  team 16.71  room captured 0.614
+  heeding scripts      alone 11.49  team 16.80  room captured 0.624
+  splitting scripts    alone 11.49  team 16.11  room captured 0.544
+  guard and hunt       alone 11.49  team 16.60  room captured 0.601
+  focus fire           alone 11.49  team 14.97  room captured 0.409
+  game AI x2           alone 15.11  team 18.86  room captured 0.766
+  Jev x2               alone  5.40  team  8.80  room captured 0.233
+  Haiku pair minus careful scripts    -0.011 (-0.200 to +0.179)
+  Haiku pair minus heeding scripts    -0.021 (-0.221 to +0.184)
+  Haiku pair minus splitting scripts  +0.060 (-0.129 to +0.248)
+  Haiku pair minus game AI x2         -0.163 (-0.384 to +0.086)
+
+C4. Won games: seconds to clear minus the arrival floor (19 intervals + flicker, two players), mean (games):
+  Haiku x2                       maps 1-10:  18.6 s (10)   maps 11-20:  34.9 s (5)   maps 21-35:  44.8 s (4)
+  Haiku x2, talk test, no talk   maps 1-10:  11.4 s (7)   maps 11-20:  33.9 s (5)   maps 21-35:  47.2 s (7)
+  Haiku x2, talk test, talk      maps 1-10:  16.5 s (8)   maps 11-20:  31.4 s (5)   maps 21-35:  42.0 s (3)
+  Jev x2                         maps 1-10:  10.2 s (2)   maps 11-20:  28.6 s (1)   maps 21-35:   -   (0)
+  game AI x2                     maps 1-10:  11.2 s (10)   maps 11-20:  25.6 s (6)   maps 21-35:  40.9 s (12)
+  careful scripts                maps 1-10:  15.8 s (8)   maps 11-20:  27.8 s (6)   maps 21-35:  53.3 s (3)
+  heeding scripts                maps 1-10:  17.0 s (6)   maps 11-20:  28.1 s (5)   maps 21-35:  46.4 s (7)
+  splitting scripts              maps 1-10:  25.1 s (7)   maps 11-20:  26.8 s (3)   maps 21-35:  42.9 s (5)
+  guard and hunt                 maps 1-10:  20.3 s (9)   maps 11-20:  33.8 s (1)   maps 21-35:  44.0 s (5)
+  focus fire                     maps 1-10:  13.9 s (6)   maps 11-20:  40.2 s (5)   maps 21-35:  51.4 s (4)
+  The fastest won game on each map, any team, minus the floor: 1: 2.2, 2: 3.6, 3: 6.6, 4: 8.9, 5: 7.0, 6: 8.9, 7: 13.2, 8: 12.7, 9: 14.8, 10: 16.1, 11: 16.8, 12: 20.0, 13: 23.6, 14: 25.7, 16: 26.1, 17: 24.6, 18: 26.6, 19: 25.2, 20: 37.2, 21: 34.1, 22: 34.6, 23: 30.8, 24: 31.5, 25: 43.4, 26: 34.8, 27: 41.5, 28: 36.8, 29: 45.5, 30: 46.7, 31: 54.9, 32: 42.4, 34: 51.1, 35: 73.8
+  The arrival floor itself: map 1 53.5 s, map 10 42.1 s, map 20 29.4 s, map 35 10.4 s.
+
+C5. Win ratio, paired by map: net share of maps where the first team's game is better (a win beats a loss; two wins: the faster; two losses: more kills, then the later end); maps better / worse / neither:
+  game AI x2 vs heeding scripts: +0.60 (+0.31 to +0.83)  CLEAR  (28 / 7 / 0)
+  Haiku x2 vs heeding scripts: -0.09 (-0.43 to +0.26)  (16 / 19 / 0)
+  Haiku x2 vs careful scripts: +0.03 (-0.31 to +0.37)  (18 / 17 / 0)
+  guard and hunt vs heeding scripts: -0.23 (-0.54 to +0.09)  (13 / 21 / 1)
+  focus fire vs heeding scripts: -0.14 (-0.43 to +0.17)  (13 / 18 / 4)
+  splitting scripts vs heeding scripts: -0.09 (-0.43 to +0.26)  (16 / 19 / 0)
+  careful scripts vs heeding scripts: -0.03 (-0.31 to +0.26)  (12 / 13 / 10)
+  Haiku x2, talk test, talk vs Haiku x2, talk test, no talk: -0.26 (-0.54 to +0.09)  (13 / 22 / 0)
+  Haiku x2, talk test, no talk vs Haiku x2: +0.09 (-0.26 to +0.43)  (19 / 16 / 0)
+
+C6. Round robin: the agent with more solo kills wins (decided games):
+  all 21 pairs                                    81.2% (78.8 to 83.6), 1413 games
+  without the 6 pairs with Jev                    77.0% (74.4 to 79.8), 993 games
+  the 10 pairs among the five above the turret    70.7% (66.9 to 74.7), 649 games
+  the 17 pairs the solo screen calls clear        90.4% (87.9 to 92.6), 1154 games
+  the 4 close pairs                               40.5% (32.3 to 49.2), 259 games
+
+C8. Guard and hunt against heeding, exact paired test (McNemar): base lost on maps only the guard team lost it 2, only the heeding team 7: p = 0.180. Both tanks out: only the guard team 11, only the heeding team 3: p = 0.057.

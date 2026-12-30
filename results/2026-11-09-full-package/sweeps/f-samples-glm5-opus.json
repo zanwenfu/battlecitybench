@@ -1,0 +1,91 @@
+{
+ "label": "f-samples-glm5-opus",
+ "started": "20261109T075548Z",
+ "commit": "",
+ "games": [
+  {
+   "stage": 2,
+   "seed": 6,
+   "p1": {
+    "name": "glm5",
+    "provider": "openai",
+    "model": "zai.glm-5",
+    "effort": "default",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 4096
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T075548Z_f-samples-glm5-opus_glm5_vs_opus_stage2_seed6.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "glm5",
+    "provider": "openai",
+    "model": "zai.glm-5",
+    "effort": "default",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 4096
+   },
+   "log": "20261109T075548Z_f-samples-glm5-opus_opus_vs_glm5_stage2_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.95,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2",
+  "team": "none",
+  "cache_rules": false,
+  "versus": [
+   {
+    "name": "glm5",
+    "provider": "openai",
+    "model": "zai.glm-5",
+    "effort": "default",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 4096
+   },
+   {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   }
+  ],
+  "game": "duel",
+  "versus_prompt": "versus-4",
+  "mirrored": true,
+  "fair_pickups": false,
+  "hard_max_cost": 5.95
+ }
+}

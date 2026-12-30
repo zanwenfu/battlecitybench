@@ -1,0 +1,24 @@
+hf-o map  3 seed 6: opus vs hint -> p1 (7.2 s) spent $0.00
+hf-o map  3 seed 6: hint vs opus -> p2 (7.2 s) spent $0.00
+turn 20: t=10s score=0/0 kills=0 tokens in/out=35632/2477
+hf-o map  4 seed 6: opus vs hint -> p1 (10.5 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=35735/2861
+hf-o map  4 seed 6: hint vs opus -> p2 (10.7 s) spent $0.00
+hf-o map  8 seed 6: opus vs hint -> p1 (7.2 s) spent $0.00
+hf-o map  1 seed 6: opus vs hint -> p1 (6.1 s) spent $0.00
+hf-o map  1 seed 6: hint vs opus -> p2 (9.3 s) spent $0.00
+hf-o map 22 seed 6: opus vs hint -> p1 (5.4 s) spent $0.00
+hf-o map 22 seed 6: hint vs opus -> p2 (6.3 s) spent $0.00
+hf-o map  8 seed 6: hint vs opus -> p2 (8.8 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=35420/6294
+hf-o map 12 seed 6: opus vs hint -> p1 (10.6 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=35106/7561
+hf-o map 12 seed 6: hint vs opus -> p2 (10.8 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=37492/2195
+hf-o map 34 seed 6: hint vs opus -> p2 (10.7 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=38781/7376
+hf-o map 34 seed 6: opus vs hint -> p1 (9.6 s) spent $0.00
+hf-o map 15 seed 6: hint vs opus -> p2 (13.1 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=38570/11019
+hf-o map 15 seed 6: opus vs hint -> p2 (11.0 s) spent $0.00
+hf-o: 16 games, $0.00

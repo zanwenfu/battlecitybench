@@ -1,0 +1,12 @@
+key file read and removed
+rtlow-bo: code b52a08c on node-41, started 2026-11-06T02:11:38Z 
+== rtl-bo-opus.txt
+  OVER THE ESTIMATE: the spend $5.591 passed --estimate $4.70; every game still plays to its end (emergency stop at $10.00)
+  33 of 33 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/33 (0%, 95% CI 0%-10%); base lost 13
+  mean kills 4.21 (95% CI 2.94-5.73)
+  answers per game 18, 2.3 s per answer, unusable replies 1; cost $6.994 ($0.212 a game), plus $0.488 for 33 answers that arrived after their game ended
+  real-time clock: 0 of 579 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.03 s; 0 answers delayed by a retried request
+opus: 33 logs; replay problems 0; results {'dead': 20, 'eagle': 13}; rules same as Table 6 33/33; first turn same 33/33; effort low, cache_rules False, cap None
+finished 2026-11-06T02:14:07Z

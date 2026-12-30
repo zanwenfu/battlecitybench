@@ -1,0 +1,37 @@
+Held-out test: the free-for-all traced (arena_report.py). 35 games, one a map. Per game.
+Games whose traced kills or lost lives differ from their own summary: 11 ['20261107T075157Z_paid6-rule2_stage15_seed6_r4_s0.jsonl', '20261107T230832Z_paid7-rule1_stage12_seed6_r1_s0.jsonl', '20261108T004639Z_paid10-rule1-weak_stage25_seed6_r1_s0.jsonl', '20261108T004639Z_paid10-rule1-weak_stage34_seed6_r1_s0.jsonl', '20261109T081643Z_f-half1-ffa_stage18_seed6_r2_s0.jsonl', '20261109T081643Z_f-half1-ffa_stage4_seed6_r0_s0.jsonl', '20261109T081643Z_f-half1-ffa_stage7_seed6_r3_s0.jsonl', '20261109T081643Z_f-half1-r1_stage25_seed6_r1_s1.jsonl', '20261109T091102Z_f-half2-ffa_stage22_seed6_r5_s0.jsonl', '20261109T091102Z_f-half2-ffa_stage32_seed6_r4_s0.jsonl', '20261109T091102Z_f-half2-r1_stage30_seed6_r0_s0.jsonl']
+
+player   games  answers  kills  hinted  other  (own line   led  appeared)  no shot/text  lives lost  flagged  not flagged  shown /1000  converted  empty-line shots   hit
+Opus        35     61.0   3.51    2.51   1.03       0.54  0.49       0.00          0.00        2.29     0.86         1.43          329         8%               107   13%
+Sol         35     47.8   4.03    2.97   1.06       0.40  0.66       0.00          0.00        2.66     1.20         1.46          378         9%                16   19%
+Sonnet      35     53.9   2.86    2.37   0.37       0.09  0.29       0.00          0.00        2.69     1.40         1.29          280        10%                23    9%
+Haiku       35     63.3   2.26    2.06   0.20       0.03  0.17       0.00          0.00        2.63     1.37         1.26          216         8%                 7    0%
+Luna        35     44.6   2.80    2.17   0.60       0.40  0.20       0.00          0.00        2.86     1.69         1.17          284         9%                 0    0%
+GLM         35     37.4   1.97    1.60   0.26       0.11  0.14       0.00          0.00        2.91     1.69         1.23          251        13%                10    0%
+Jev         35     42.3   1.46    1.17   0.26       0.03  0.23       0.00          0.00        2.86     1.43         1.43          199        14%                 1  100%
+
+Top two (Opus, Sol) minus the four (Sonnet, Haiku, Luna, GLM), per game (95% interval, games resampled):
+  kills         +1.30 (+0.88 to +1.73)
+  hinted        +0.69 (+0.30 to +1.09)
+  other         +0.69 (+0.47 to +0.91)
+  lives         -0.30 (-0.51 to -0.09)
+  flagged       -0.51 (-0.83 to -0.19)
+  not flagged   +0.21 (-0.10 to +0.52)
+
+P1. Other kills a game, top two minus the four: +0.69 (+0.47 to +0.91). Predicted: above zero, interval excluding zero.
+P2. Share of the top two's lead in kills that is other kills: 53% (36 to 76). Predicted: at least 50%.
+P3. Shown targets turned into a shown kill: top two 8.2%, the four 9.8%; difference -1.5 points (-3.3 to +0.4). Predicted: within 10 points.
+P4. Shots at an empty line that destroyed a tank: top two 13.8% of 123, the four 5.0% of 40; difference +8.8 points (-1.0 to +21.1). Predicted: at least twice the four's share, interval excluding zero; not testable under 30 shots for the top two (testable).
+P5. Lives lost a game, top two minus the four: not flagged +0.21 (-0.10 to +0.52); predicted: interval including zero. Flagged -0.51 (-0.83 to -0.19); predicted: below zero, interval excluding zero.
+
+One against two, Sol against GLM and Jev: 24 games (descriptive; no prediction). Per game.
+player   games  answers  kills  hinted  other  (own line   led  appeared)  no shot/text  lives lost  flagged  not flagged  shown /1000  converted  empty-line shots   hit
+Sol         24     58.0   4.67    1.96   2.62       1.08  1.54       0.00          0.00        2.12     0.62         1.50          233         8%               188    3%
+GLM         24     41.7   1.46    1.33   0.12       0.04  0.08       0.00          0.00        2.38     1.88         0.50          162        13%                 1    0%
+Jev         24     51.0   0.67    0.58   0.00       0.00  0.00       0.00          0.00        2.29     1.33         0.96          122         9%                 0    0%
+
+One against two, Sol against Haiku and Luna: 30 games (descriptive; no prediction). Per game.
+player   games  answers  kills  hinted  other  (own line   led  appeared)  no shot/text  lives lost  flagged  not flagged  shown /1000  converted  empty-line shots   hit
+Sol         30     47.4   3.63    1.77   1.80       0.63  1.17       0.00          0.00        2.57     0.50         2.07          286         7%               103    3%
+Haiku       30     42.7   1.17    1.00   0.13       0.10  0.03       0.00          0.00        1.90     1.23         0.67          164         8%                10    0%
+Luna        30     45.2   1.40    1.27   0.10       0.10  0.00       0.00          0.00        1.73     1.03         0.70          151         9%                11    0%

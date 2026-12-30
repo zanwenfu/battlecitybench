@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--security-->
+    <title>Play</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body data-view="setup" class="page-play">
+    <main>
+      <section class="stage-column">
+        <div class="screen">
+          <div id="game"></div>
+          <p class="screen-caption" id="screen-label"></p>
+        </div>
+        <div class="scoreboard" id="scoreboard">
+          <div class="score-card p1"><span class="label" id="score-p1-name">P1</span><span id="score-p1">-</span></div>
+          <div class="score-card p2" id="score-p2-card" hidden><span class="label" id="score-p2-name">P2</span><span id="score-p2">-</span></div>
+          <div class="score-card"><span class="label">Enemies</span><span id="score-enemies">-</span></div>
+          <div class="score-card"><span class="label">Game time</span><span id="score-time">-</span></div>
+          <div class="score-card"><span class="label">Spent (estimate)</span><span id="score-spend">-</span></div>
+        </div>
+        <div class="playback" id="playback">
+          <span class="label">Show each turn</span>
+          <div class="speeds" role="group" aria-label="How fast each turn is shown">
+            <button type="button" data-speed="1">1×</button>
+            <button type="button" data-speed="2">2×</button>
+            <button type="button" data-speed="4">4×</button>
+            <button type="button" data-speed="0">At once</button>
+          </div>
+        </div>
+        <p id="sync" class="muted"></p>
+      </section>
+
+      <section class="panel-column">
+        <div id="setup-view" class="setup">
+          <div class="setup-intro">
+            <h2>Play a game</h2>
+            <p>
+              Pick a model, give your own API key, and watch it play one map. It reads exactly the text the models read
+              in the study, every half second of game time, and the game waits for each answer.
+            </p>
+          </div>
+
+          <section class="step" aria-labelledby="who-title">
+            <header><span class="step-no">1</span><h3 id="who-title">Who plays</h3></header>
+            <div class="segmented" role="radiogroup" aria-label="Players">
+              <label><input type="radio" name="players" value="solo" checked /><span>One tank alone</span></label>
+              <label><input type="radio" name="players" value="team" /><span>Two tanks as a team</span></label>
+            </div>
+            <label class="field"><span class="field-label">P1's model</span><select id="model-p1"></select></label>
+            <p class="hint" id="model-p1-note"></p>
+            <label class="field" id="model-p2-field" hidden><span class="field-label">P2's model</span><select id="model-p2"></select></label>
+            <p class="hint" id="team-note" hidden>
+              Teammates see the same board but not each other's plans, as in the study. A teammate's bullet freezes you for a second.
+            </p>
+          </section>
+
+          <section class="step" aria-labelledby="key-title">
+            <header><span class="step-no">2</span><h3 id="key-title">Your API key</h3></header>
+            <div id="keys"></div>
+            <details class="key-facts">
+              <summary>Where your key goes</summary>
+              <ul>
+                <li>It stays in this tab's memory. Nothing saves it: no cookie, no browser storage, not the address bar, not the game's log.</li>
+                <li>Your browser sends it straight to the provider you chose, only to its API address, in the header that provider asks for. This site is static files with no server code, so no server of ours ever receives it.</li>
+                <li>The page's security policy lets it connect only to this site and the three providers' API addresses, and it loads no scripts from anywhere else: no analytics, no trackers.</li>
+                <li>Reloading or closing the tab forgets it. So does the Forget button.</li>
+                <li>A key typed into any web page can be read by that page's code. Use a key with a low spending limit, and delete it at the provider when you are done.</li>
+              </ul>
+            </details>
+          </section>
+
+          <section class="step" aria-labelledby="map-title">
+            <header><span class="step-no">3</span><h3 id="map-title">Map</h3></header>
+            <div class="inline-field field">
+              <label class="field"><span class="field-label">Map</span><select id="map"></select></label>
+              <label class="field"><span class="field-label">Variation</span><input id="seed" type="number" min="0" max="999" step="1" value="6" /></label>
+              <p class="hint">
+                The 35 maps of the original game. The variation sets how the enemies behave; the study played
+                variations 6, 7 and 8 of every map, so 6 replays a game you can compare on the Watch page.
+              </p>
+            </div>
+            <p class="stage-info" id="map-info"></p>
+          </section>
+
+          <section class="step" aria-labelledby="cap-title">
+            <header><span class="step-no">4</span><h3 id="cap-title">Spending cap</h3></header>
+            <div class="limit-row">
+              <label class="field"><span class="field-label">Stop when the estimate reaches</span>
+                <span class="with-unit">$<input id="cap" type="number" min="0.01" step="0.01" value="1.00" /></span></label>
+            </div>
+            <p class="estimate" id="estimate"></p>
+          </section>
+
+          <div class="play-bar">
+            <div class="problems" id="problems"></div>
+            <button id="play" class="play-button" type="button"><span>Play</span></button>
+          </div>
+        </div>
+
+        <div id="game-view">
+          <div class="game-head">
+            <span id="mode-chip" class="chip-mode">LIVE</span>
+            <div class="game-head-text">
+              <p id="status" class="status" aria-live="polite"></p>
+              <p id="run-title" class="muted"></p>
+            </div>
+            <button id="stop" class="danger" type="button">Stop game</button>
+          </div>
+
+          <div id="result" class="result" hidden>
+            <p id="result-title" class="result-title"></p>
+            <p id="result-detail"></p>
+            <p id="result-error" class="result-raw" hidden></p>
+            <p class="hint">
+              The log is in this tab only: download it to keep it. It is a run log like the study's (the same format),
+              with the exact text the model read each turn and its answers.
+            </p>
+            <div class="result-actions">
+              <button id="download" type="button" class="primary">Download the log</button>
+              <button id="new-game" type="button" class="ghost">New game</button>
+            </div>
+          </div>
+
+          <div class="feed-head">
+            <h2>Move log</h2>
+            <span class="muted">newest first</span>
+            <div id="feed-chips" class="chips" role="group" aria-label="Show moves of" hidden>
+              <button type="button" data-filter="all" aria-pressed="true">Both</button>
+              <button type="button" data-filter="p1" aria-pressed="false">P1</button>
+              <button type="button" data-filter="p2" aria-pressed="false">P2</button>
+            </div>
+          </div>
+          <div id="feed" class="feed" aria-live="off"></div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./src/play/play.ts"></script>
+  </body>
+</html>

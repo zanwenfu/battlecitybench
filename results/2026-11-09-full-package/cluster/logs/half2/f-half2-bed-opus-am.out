@@ -1,0 +1,12 @@
+sweep f-half2-bed-opus-am: 2 games, 2 at a time, code 
+  OVER THE ESTIMATE: the spend $3.892 passed --estimate $3.88; every game still plays to its end (emergency stop at $6.40)
+Sweep f-half2-bed-opus-am: claude-opus-5-5 (medium effort), turn mode, code 
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+     33    6  dead           6     3    68.0     135       8.3  2.448
+     35    6  dead           9     3    65.7     131       6.1  1.888
+  wins 0/2 (0%, 95% CI 0%-66%); base lost 0
+  mean kills 7.50 (95% CI 6.00-9.00)
+  mean lives lost 3.00 (95% CI 3.00-3.00)
+  mean game seconds 66.85 (95% CI 65.70-68.00)
+  answers per game 133, 7.2 s per answer, unusable replies 0; cost $4.336 ($2.168 a game)

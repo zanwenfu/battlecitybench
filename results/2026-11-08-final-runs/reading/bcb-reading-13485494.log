@@ -1,0 +1,61 @@
+sample: code 2a26637, server 4596c5aca704455d, on node-44, started 2026-11-09T04:30:54Z
+free: tests passed
+100 questions written to ${BCB_WORK}/reading/items.jsonl
+1d56d58cee723f1fde1c957932e06161  ${BCB_WORK}/reading/items.jsonl
+questions: [(('drive', 'no'), 25), (('drive', 'yes'), 25), (('first', 'brick'), 17), (('first', 'enemy'), 17), (('first', 'steel'), 5), (('first', 'the map edge'), 11)] check passed
+free: every model's stand-in answered 100 2026-11-09T04:31:42Z
+key file read and removed
+== Opus
+  "asked": 5,
+  "unusable": 0,
+  "cost_usd": 0.119676,
+  "stopped": false
+== Sonnet
+  "asked": 5,
+  "unusable": 0,
+  "cost_usd": 0.054442,
+  "stopped": false,
+  "over_estimate": true
+== Haiku
+  "asked": 5,
+  "unusable": 0,
+  "cost_usd": 0.003372,
+  "stopped": false
+== Sol
+  "asked": 5,
+  "unusable": 0,
+  "cost_usd": 0.036382,
+  "stopped": false,
+  "over_estimate": true
+== Luna
+  "asked": 5,
+  "unusable": 0,
+  "cost_usd": 0.002503,
+  "stopped": false
+== GLM
+  "asked": 5,
+  "unusable": 0,
+  "cost_usd": 0.0239,
+  "stopped": false
+== Jev
+  "asked": 5,
+  "unusable": 0,
+  "cost_usd": 0.000938,
+  "stopped": false
+| Model | Question | Asked | Unusable | Correct | 95% range | Chance |
+|---|---|---|---|---|---|---|
+| GLM | first | 3 | 0 | 33% | 0% to 100% | 16% |
+| GLM | drive | 2 | 0 | 0% | 0% to 0% | 50% |
+| Haiku | first | 3 | 0 | 100% | 100% to 100% | 16% |
+| Haiku | drive | 2 | 0 | 100% | 100% to 100% | 50% |
+| Jev | first | 3 | 0 | 67% | 0% to 100% | 16% |
+| Jev | drive | 2 | 0 | 50% | 0% to 100% | 50% |
+| Luna | first | 3 | 0 | 67% | 0% to 100% | 16% |
+| Luna | drive | 2 | 0 | 100% | 100% to 100% | 50% |
+| Opus | first | 3 | 0 | 100% | 100% to 100% | 16% |
+| Opus | drive | 2 | 0 | 100% | 100% to 100% | 50% |
+| Sol | first | 3 | 0 | 67% | 0% to 100% | 16% |
+| Sol | drive | 2 | 0 | 100% | 100% to 100% | 50% |
+| Sonnet | first | 3 | 0 | 67% | 0% to 100% | 16% |
+| Sonnet | drive | 2 | 0 | 50% | 0% to 100% | 50% |
+finished 2026-11-09T04:32:17Z

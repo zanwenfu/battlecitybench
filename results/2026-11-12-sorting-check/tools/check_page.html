@@ -1,0 +1,151 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kill check</title><style>
+:root{--bg:#f6f4ef;--card:#fff;--fg:#1b1a17;--mut:#625e55;--line:#dcd6ca;--acc:#1d5fa6;--yes:#1f7a3f;--no:#a33a2a;--hl:#ffe58a;--code:#f3f0e8}
+@media (prefers-color-scheme:dark){:root{--bg:#151619;--card:#1f2125;--fg:#ecebe6;--mut:#a7a39a;--line:#34373d;--acc:#7db3ec;--yes:#5cc085;--no:#ee8a77;--hl:#6b5a12;--code:#191b1e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:12px 16px}
+header{position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:3;border-bottom:1px solid var(--line)}
+h1{font-size:20px;margin:0 0 6px}.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);width:0}
+.status{display:flex;justify-content:space-between;color:var(--mut);font-size:13px;margin-top:5px;gap:8px;flex-wrap:wrap}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+.intro p{margin:.35em 0}.intro ol{margin:.3em 0 .3em 1.2em;padding:0}
+.title{color:var(--mut);font-size:14px}.big{font-size:18px;margin:.3em 0}
+.two{display:grid;grid-template-columns:minmax(300px,560px) 1fr;gap:14px;align-items:start}@media (max-width:900px){.two{grid-template-columns:1fr}}
+canvas{width:100%;height:auto;display:block;border-radius:8px;background:#14161a}
+.ctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}.ctl button{font:14px sans-serif;padding:6px 10px;border-radius:7px;border:1px solid var(--acc);background:var(--card);color:var(--acc);cursor:pointer}
+.ctl input[type=range]{flex:1 1 200px}.ctl label{font-size:14px;color:var(--mut)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mut);margin-top:8px}.legend span i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+h3{font-size:14px;margin:10px 0 4px}.hint{color:var(--mut);font-size:13px;margin:0 0 4px}
+pre{margin:0;font:12.5px/1.4 ui-monospace,Menlo,monospace;background:var(--code);border:1px solid var(--line);border-radius:8px;padding:8px;white-space:pre-wrap;word-break:break-word}
+mark{background:var(--hl);color:inherit;border-radius:3px;padding:0 2px;font-weight:600}
+.q{font-size:18px;font-weight:600;margin:4px 0 10px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}.btns button{flex:1 1 170px;font:600 17px -apple-system,BlinkMacSystemFont,sans-serif;padding:13px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.btns button.sel.yes{border-color:var(--yes);background:color-mix(in srgb,var(--yes) 18%,var(--card))}.btns button.sel.no{border-color:var(--no);background:color-mix(in srgb,var(--no) 18%,var(--card))}
+.btns button.sel.unsure{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--card))}
+input[type=text]{width:100%;margin-top:10px;font:15px sans-serif;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:12px}.nav button,.done button{font:15px sans-serif;padding:9px 16px;border-radius:8px;border:1px solid var(--acc);background:var(--card);color:var(--acc);cursor:pointer}
+.done button.primary{background:var(--acc);color:#fff}details summary{cursor:pointer;color:var(--mut)}
+.dots{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.dots span{width:22px;height:22px;border-radius:5px;border:1px solid var(--line);font-size:11px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.dots span.a{background:var(--acc);color:#fff;border-color:var(--acc)}.dots span.cur{outline:2px solid var(--fg)}
+textarea{width:100%;height:80px;font:12px ui-monospace,Menlo,monospace;margin-top:8px}
+</style></head><body><main>
+<header><h1>Kill check: did the hints point the model to this shot?</h1><div class="bar"><i id="bar"></i></div>
+<div class="status"><span id="pos"></span><span id="cnt"></span><span>Keys: <b>Y</b> yes · <b>N</b> no · <b>U</b> can't tell · <b>Space</b> play · ← → next kill</span></div><div class="dots" id="dots"></div></header>
+
+<div class="box intro" id="intro">
+<p><b>Why this matters.</b> The study's main finding is that the two strongest models make many more kills from shots the
+game's hints never pointed to. A program sorted every kill the six models made in their 630 classic games (about 7,300)
+into "the hints pointed to it" or "not". These 30 kills were drawn at random so a person can check that sorting. The
+program's answer is hidden from this page.</p>
+<p><b>The picture</b> is the real game, replayed exactly from its record: walls, your tank (yellow), the enemies (grey, with
+their letters), and the enemy that was destroyed (red). Press <b>Play</b> to watch the second in which the shot happened.
+Turn on <b>What the hints said</b> to see, drawn on the map, what the text told the model at the start of that answer:
+the teal arrow is how far a bullet would fly in the shot's direction and what it would hit first; a purple dashed square
+is a firing spot the hints suggested for the destroyed enemy.</p>
+<p><b>Answer Yes</b> if either: (1) the teal arrow ends on the red enemy (the hints named it as the first thing a bullet
+would hit in that direction); or (2) there is a purple spot for the red enemy and the model drove to it (give or take half
+a cell) and fired the way its arrow points. <b>Answer No</b> if neither, for example the model lined up the shot itself,
+fired where the enemy was about to be, or the enemy appeared after the shot. <b>Can't tell</b> is fine. Answers save in
+this browser as you go. When you finish, press <b>Copy my answers</b> and paste them into the chat.</p>
+<button onclick="document.getElementById('intro').style.display='none'">Got it, hide this</button>
+</div>
+
+<div id="card"></div>
+<div class="box done" id="done" style="display:none"><p class="big"><b>All 30 answered. Thank you.</b></p>
+<p>Press <b>Copy my answers</b> and paste them into the chat (or save the file and tell me).</p>
+<button class="primary" id="copy">Copy my answers</button> <button id="save">Save as a file</button> <span id="copied"></span>
+<textarea id="out" readonly></textarea></div>
+</main><script>
+const C=__DATA__,N=__N__,KEY='killcheck-v2';let A={};try{A=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){A={}}
+let i=0;for(let n=1;n<=N;n++){if(!A[n]||!A[n].answer){i=n-1;break}}
+let fi=0,playing=null,showHints=true,showPaths=true,zoom=true;{const h=/k=(\d+)/.exec(location.hash);if(h&&+h[1]>=1&&+h[1]<=N)i=+h[1]-1}
+const FIELD=208,M=14,COL={'#':'#b4532a','@':'#a9afb7','~':'#2f6fb5',':':'#d8e4ef'};
+function store(){try{localStorage.setItem(KEY,JSON.stringify(A))}catch(e){}}
+function count(){return Object.values(A).filter(a=>a&&a.answer).length}
+function esc(s){const d=document.createElement('div');d.textContent=s;return d.innerHTML}
+const DV={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]};
+function front(x,y,d){return {up:[x+8,y],down:[x+8,y+16],left:[x,y+8],right:[x+16,y+8]}[d]}
+function arrow(g,x1,y1,x2,y2,col,w){g.strokeStyle=col;g.fillStyle=col;g.lineWidth=w;g.beginPath();g.moveTo(x1,y1);g.lineTo(x2,y2);g.stroke();
+ const a=Math.atan2(y2-y1,x2-x1),h=4;g.beginPath();g.moveTo(x2,y2);g.lineTo(x2-h*Math.cos(a-0.5),y2-h*Math.sin(a-0.5));g.lineTo(x2-h*Math.cos(a+0.5),y2-h*Math.sin(a+0.5));g.closePath();g.fill()}
+function tank(g,x,y,d,fill,label,ring){g.fillStyle=fill;g.strokeStyle='#000';g.lineWidth=0.8;g.beginPath();g.roundRect?g.roundRect(x+1,y+1,14,14,2.5):g.rect(x+1,y+1,14,14);g.fill();g.stroke();
+ const [dx,dy]=DV[d]||[0,-1];g.strokeStyle='#111';g.lineWidth=2.4;g.beginPath();g.moveTo(x+8,y+8);g.lineTo(x+8+dx*9,y+8+dy*9);g.stroke();
+ if(ring){g.strokeStyle=ring;g.lineWidth=1.6;g.beginPath();g.arc(x+8,y+8,11.5,0,7);g.stroke()}
+ if(label){g.font='bold 8px sans-serif';g.textAlign='center';g.textBaseline='middle';g.lineWidth=2.2;g.strokeStyle='#000';g.strokeText(label,x+8,y+8.5);g.fillStyle='#fff';g.fillText(label,x+8,y+8.5)}}
+function view(c){const F=c.fr,P=[];F.frames.forEach(f=>{f.t.forEach(t=>{if(t[1]==='player'||t[0]===F.target){P.push([t[2],t[3]],[t[2]+16,t[3]+16])}});f.b.forEach(b=>{if(b[0]===F.bullet)P.push([b[3],b[4]])})});
+ const me0=F.frames[0].t.find(t=>t[1]==='player');if(me0&&c.spot){let x=me0[2],y=me0[3];if(c.spot.axis==='col')x=c.spot.to*8;else y=c.spot.to*8;P.push([x,y],[x+16,y+16])}
+ if(!P.length)return [0,0,FIELD];let x0=Math.min(...P.map(p=>p[0]))-20,x1=Math.max(...P.map(p=>p[0]))+20,y0=Math.min(...P.map(p=>p[1]))-20,y1=Math.max(...P.map(p=>p[1]))+20;
+ let w=Math.max(x1-x0,y1-y0,104);if(w>=FIELD)return [0,0,FIELD];const cx=(x0+x1)/2,cy=(y0+y1)/2;let vx=Math.min(Math.max(cx-w/2,0),FIELD-w),vy=Math.min(Math.max(cy-w/2,0),FIELD-w);return [vx,vy,w]}
+function draw(){const c=C[i],F=c.fr,cv=document.getElementById('cv');if(!cv)return;const g=cv.getContext('2d');
+ const [vx,vy,vw]=zoom?view(c):[0,0,FIELD],S=cv.width/(vw+M);g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,cv.width,cv.height);g.setTransform(S,0,0,S,0,0);
+ g.fillStyle='#0d0f12';g.fillRect(0,0,vw+M,vw+M);
+ g.fillStyle='#8a8f98';g.font=(vw<FIELD?4:5)+'px sans-serif';g.textAlign='center';g.textBaseline='middle';const st=vw<120?1:2;
+ for(let k=0;k<=26;k+=st){const px=k*8-vx,py=k*8-vy;if(px>=2&&px<=vw-2)g.fillText(k,M+px,M/2);if(py>=2&&py<=vw-2)g.fillText(k,M/2,M+py)}
+ g.save();g.beginPath();g.rect(M,M,vw,vw);g.clip();g.translate(M-vx,M-vy);g.fillStyle='#16191e';g.fillRect(0,0,FIELD,FIELD);
+ const T=fi>=F.kill?F.terrain_end:F.terrain;
+ for(let r=0;r<52;r++)for(let q=0;q<52;q++){const ch=T[r][q];if(COL[ch]){g.fillStyle=COL[ch];g.fillRect(q*4,r*4,4,4)}}
+ g.strokeStyle='rgba(255,255,255,0.05)';g.lineWidth=0.4;for(let k=0;k<=26;k+=2){g.beginPath();g.moveTo(k*8,0);g.lineTo(k*8,FIELD);g.stroke();g.beginPath();g.moveTo(0,k*8);g.lineTo(FIELD,k*8);g.stroke()}
+ if(F.eagle){const e=F.eagle;g.fillStyle=e.broken?'#555':'#e6b422';g.beginPath();g.moveTo(e.x+8,e.y+2);g.lineTo(e.x+14,e.y+8);g.lineTo(e.x+8,e.y+14);g.lineTo(e.x+2,e.y+8);g.closePath();g.fill()}
+ const fr=F.frames[fi],f0=F.frames[0],me0=f0.t.find(t=>t[1]==='player');
+ if(showPaths){const path=(sel,col,w,dash)=>{g.strokeStyle=col;g.lineWidth=w;g.setLineDash(dash);g.beginPath();let on=false;F.frames.forEach(f=>{const p=sel(f);if(p){on?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]);on=true}});g.stroke();g.setLineDash([])};
+  path(f=>{const b=f.b.find(b=>b[0]===F.bullet);return b?[b[3]+1.5,b[4]+1.5]:null},'rgba(255,159,28,0.9)',1.2,[2,1.5]);
+  path(f=>{const t=f.t.find(t=>t[0]===F.target);return t?[t[2]+8,t[3]+8]:null},'rgba(229,72,77,0.7)',1,[]);
+  path(f=>{const t=f.t.find(t=>t[1]==='player');return t?[t[2]+8,t[3]+8]:null},'rgba(242,194,48,0.7)',1,[]);
+  const last=F.frames[F.kill-1].t.find(t=>t[0]===F.target);if(last){g.strokeStyle='#ff9f1c';g.lineWidth=1.6;const x=last[2]+8,y=last[3]+8;g.beginPath();g.moveTo(x-4,y-4);g.lineTo(x+4,y+4);g.moveTo(x+4,y-4);g.lineTo(x-4,y+4);g.stroke()}}
+ if(showHints&&me0){const L=c.lofhit;if(L){const [sx,sy]=front(me0[2],me0[3],c.dir),[dx,dy]=DV[c.dir],ex=sx+dx*L.cells*8,ey=sy+dy*L.cells*8;
+   arrow(g,sx,sy,ex,ey,'#2bd1bf',1.4)}
+  const P=c.spot;if(P){let x=me0[2],y=me0[3];if(P.axis==='col')x=P.to*8;else y=P.to*8;g.strokeStyle='#b48cff';g.lineWidth=1.4;g.setLineDash([2,1.5]);g.strokeRect(x,y,16,16);g.setLineDash([]);
+   const [dx,dy]=DV[P.face];arrow(g,x+8,y+8,x+8+dx*13,y+8+dy*13,'#b48cff',1.2)}}
+ fr.s.forEach(s=>{g.strokeStyle='rgba(255,255,255,0.6)';g.lineWidth=0.8;g.setLineDash([1.5,1.5]);g.strokeRect(s[0]+1,s[1]+1,14,14);g.setLineDash([])});
+ fr.t.forEach(t=>{const [id,side,x,y,d,lev,hp,shield]=t;if(side==='player')tank(g,x,y,d,'#f2c230','',shield?'#7fd3ff':null);
+  else{const tgt=id===F.target;tank(g,x,y,d,tgt?'#e5484d':'#c9ccd1',F.letters[id]||'',tgt?'#ff9f1c':null)}});
+ fr.b.forEach(b=>{const [id,side,,x,y]=b;g.fillStyle=id===F.bullet?'#ff9f1c':side==='player'?'#ffe680':'#ffffff';g.beginPath();g.arc(x+1.5,y+1.5,id===F.bullet?2.2:1.7,0,7);g.fill()});
+ g.globalAlpha=0.6;for(let r=0;r<52;r++)for(let q=0;q<52;q++){if(T[r][q]==='%'){g.fillStyle='#2f7d32';g.fillRect(q*4,r*4,4,4)}}g.globalAlpha=1;
+ g.restore();
+ const lab=document.getElementById('flab');if(lab){let s=(fi/60).toFixed(2)+' s after the answer began';if(fi===F.fire)s+=' · the shot';if(fi===F.kill)s+=' · the hit';if(fi===0)s+=' · what the model saw';lab.textContent=s}
+ const sl=document.getElementById('sl');if(sl)sl.value=fi}
+function setF(v){fi=Math.max(0,Math.min(C[i].fr.frames.length-1,v));draw()}
+function play(){if(playing){clearInterval(playing);playing=null;document.getElementById('pb').textContent='▶ Play';return}
+ if(fi>=C[i].fr.frames.length-1)fi=0;document.getElementById('pb').textContent='❚❚ Pause';
+ playing=setInterval(()=>{if(fi>=C[i].fr.frames.length-1){clearInterval(playing);playing=null;document.getElementById('pb').textContent='▶ Play again';return}setF(fi+1)},70)}
+function sizeCanvas(){const cv=document.getElementById('cv');if(!cv)return;const w=cv.clientWidth||520,dpr=window.devicePixelRatio||1;cv.width=Math.round(w*dpr);cv.height=Math.round(w*dpr);draw()}
+function render(){if(playing){clearInterval(playing);playing=null}const c=C[i],a=A[c.n]||{};fi=0;
+ document.getElementById('pos').textContent='Kill '+c.n+' of '+N;document.getElementById('cnt').textContent=count()+' of '+N+' answered';
+ document.getElementById('bar').style.width=(100*count()/N)+'%';
+ document.getElementById('dots').innerHTML=C.map((x,j)=>'<span class="'+((A[x.n]&&A[x.n].answer)?'a ':'')+(j===i?'cur':'')+'" onclick="go('+j+')">'+x.n+'</span>').join('');
+ document.getElementById('card').innerHTML=`<div class="box"><div class="title">${esc(c.title)}</div>
+<p class="big"><b>What the model did:</b> ${esc(c.answer)}. Its bullet went <b>${c.dir}</b> and destroyed ${esc(c.who)} (${c.level}, red on the map) ${c.secs} s later.</p>
+<p style="margin:.2em 0">${esc(c.where)} <b>Its plan:</b> “${esc(c.plan)}”</p></div>
+<div class="two"><div class="box"><canvas id="cv" width="520" height="520" aria-label="The map at this moment"></canvas>
+<div class="ctl"><button id="pb" onclick="play()">▶ Play</button><button onclick="setF(0)">Start</button><button onclick="setF(C[i].fr.fire)">The shot</button><button onclick="setF(C[i].fr.kill)">The hit</button>
+<input type="range" id="sl" min="0" max="${c.fr.frames.length-1}" value="0" oninput="setF(+this.value)"></div>
+<div class="ctl"><span id="flab" style="font-size:14px"></span></div>
+<div style="font-size:14px;margin-top:6px;line-height:1.45"><b>What the hints said, in words:</b><br>
+<span style="color:#1aa597">■</span> Teal arrow: a bullet fired <b>${c.dir}</b> from where the tank stood would hit first: <b>${esc(c.lofhit?c.lofhit.what.replace(/ - never fire this way/,'')+' at '+c.lofhit.cells+' cells':'(not listed)')}</b>.<br>
+<span style="color:#9b6bff">■</span> Purple square: ${c.spot?('a firing spot listed for enemy <b>'+esc(c.letter)+'</b>: drive '+c.spot.drive+' '+c.spot.cells+' cells to '+c.spot.axis+' '+c.spot.to+', then face '+c.spot.face+'.'):('<b>no firing spot was listed for '+(c.letter?'enemy '+esc(c.letter):'this enemy')+'</b>.')}<br>
+<span style="color:#d98a00">■</span> The model's answer: <b>${esc(c.answer)}</b>; its bullet went <b>${c.dir}</b>.</div>
+<div class="ctl"><label><input type="checkbox" ${showHints?'checked':''} onchange="showHints=this.checked;draw()"> What the hints said</label><label><input type="checkbox" ${showPaths?'checked':''} onchange="showPaths=this.checked;draw()"> Paths</label><label><input type="checkbox" ${zoom?'checked':''} onchange="zoom=this.checked;draw()"> Zoom in on the action</label></div>
+<div class="legend"><span><i style="background:#f2c230"></i>the model's tank</span><span><i style="background:#e5484d"></i>the enemy it destroyed</span><span><i style="background:#c9ccd1"></i>other enemies</span><span><i style="background:#ff9f1c"></i>the killing bullet and its path</span>
+<span><i style="background:#2bd1bf"></i>hint: what a bullet would hit first</span><span><i style="background:#b48cff"></i>hint: suggested firing spot</span><span><i style="background:#b4532a"></i>brick</span><span><i style="background:#a9afb7"></i>steel</span><span><i style="background:#2f6fb5"></i>water</span><span><i style="background:#2f7d32"></i>trees</span><span><i style="background:#d8e4ef"></i>ice</span><span>dashed white: an enemy appearing</span></div></div>
+<div class="box"><h3>Your tank at that moment</h3><pre>${c.you}</pre>
+<h3>LINES OF FIRE</h3><p class="hint">What a bullet would hit first in each direction, from where the tank stood. The shot went <b>${c.dir}</b>.</p><pre>${c.lof}</pre>
+<h3>WHERE TO SHOOT FROM</h3><p class="hint">Firing spots the hints listed. The model's answer: <b>${esc(c.answer)}</b>.</p><pre>${c.spots}</pre>
+<h3>Enemies on the field</h3><pre>${c.enemies}</pre></div></div>
+<div class="box"><p class="q">Did the hints point the model to this shot?</p><div class="btns">
+<button class="yes ${a.answer==='yes'?'sel':''}" onclick="pick('yes')">Yes (Y)</button>
+<button class="no ${a.answer==='no'?'sel':''}" onclick="pick('no')">No (N)</button>
+<button class="unsure ${a.answer==='unsure'?'sel':''}" onclick="pick('unsure')">Can't tell (U)</button></div>
+<input type="text" id="note" placeholder="A note, if you want (optional)" value="${esc(a.note||'')}" oninput="note(this.value)">
+<div class="nav"><button onclick="go(i-1)">← Previous kill</button><button onclick="go(i+1)">Next kill →</button></div></div>
+<div class="box"><details><summary>The whole text the model read</summary><pre>${c.full}</pre></details></div>`;
+ document.getElementById('done').style.display=count()===N?'block':'none';out();requestAnimationFrame(sizeCanvas)}
+function pick(v){const n=C[i].n;A[n]=Object.assign(A[n]||{},{answer:v});store();if(i<N-1){i++;render();window.scrollTo(0,0)}else render()}
+function note(v){const n=C[i].n;A[n]=Object.assign(A[n]||{},{note:v});store();out()}
+function go(j){if(j<0||j>=N)return;i=j;render();window.scrollTo(0,0)}
+function out(){const o={};for(let n=1;n<=N;n++)o[n]=A[n]||{};document.getElementById('out').value='KILL CHECK ANSWERS '+JSON.stringify(o)}
+document.addEventListener('keydown',ev=>{if(ev.target.tagName==='INPUT'||ev.target.tagName==='TEXTAREA')return;const k=ev.key.toLowerCase();
+ if(k==='y')pick('yes');else if(k==='n')pick('no');else if(k==='u')pick('unsure');else if(ev.key==='ArrowRight')go(i+1);else if(ev.key==='ArrowLeft')go(i-1);else if(ev.key===' '){ev.preventDefault();play()}});
+window.addEventListener('resize',sizeCanvas);
+document.getElementById('copy').onclick=async()=>{out();const t=document.getElementById('out').value;try{await navigator.clipboard.writeText(t);document.getElementById('copied').textContent='Copied.'}catch(e){document.getElementById('out').select();document.getElementById('copied').textContent='Select the text below and copy it.'}};
+document.getElementById('save').onclick=()=>{out();const b=new Blob([document.getElementById('out').value],{type:'text/plain'});const u=URL.createObjectURL(b);const l=document.createElement('a');l.href=u;l.download='kill-check-answers.txt';document.body.appendChild(l);l.click();l.remove();URL.revokeObjectURL(u)};
+render();
+</script></body></html>

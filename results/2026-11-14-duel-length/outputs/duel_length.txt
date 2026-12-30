@@ -1,0 +1,6 @@
+1,470 games, 1413 decided. Length of decided games: median 7.8 s, quartiles 6.1 and 11.9 s.
+all decided games                  better solo player won 1148/1413 = 81.2% (95% 78.8% to 83.6%)
+at or under the median length      better solo player won 586/710 = 82.5% (95% 79.6% to 85.8%)
+over the median length             better solo player won 562/703 = 79.9% (95% 75.6% to 84.0%)
+over 15 s                          better solo player won 152/209 = 72.7% (95% 65.6% to 81.9%)
+over 30 s                          better solo player won 27/30 = 90.0% (95% 83.3% to 100.0%)

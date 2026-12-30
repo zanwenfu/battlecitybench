@@ -1,0 +1,9 @@
+Sweep confirm-v1.2-sonnet-high-redo-a: claude-sonnet-5-5 (high effort), turn mode, code 62222f1
+  1 of 1 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      3    6  won           20     3    78.0     155       4.6  1.308
+  wins 1/1 (100%, 95% CI 21%-100%); base lost 0
+  mean kills 20.00 (95% CI 20.00-20.00)
+  mean lives lost 3.00 (95% CI 3.00-3.00)
+  mean game seconds 78.00 (95% CI 78.00-78.00)
+  answers per game 155, 4.6 s per answer, unusable replies 0; cost $1.308 ($1.308 a game)

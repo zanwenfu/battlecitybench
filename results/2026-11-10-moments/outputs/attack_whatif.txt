@@ -1,0 +1,51 @@
+Head-on attacks, what if (each attack's moment replayed from the log with another answer; one draw each; 1 s).
+Check: the logged answers replayed reproduce every logged outcome: Opus 158/158, Sol 152/152, Haiku 244/244, GLM 377/377, Sonnet 197/197, Luna 274/274
+
+Unshielded attacks. Lost a life within 1 s / destroyed the target with own bullet within 1 s, by answer:
+  real = as played; actual = the attack answer, then stay and fire; listed = the WHERE TO SHOOT FROM spot, then stay
+  and fire; exact = the attack's own way and facing, driven exactly into the target's lane; hold = stay, don't fire.
+  Opus   real 13%/39% (n=108); actual 22%/32% (n=108); listed 25%/21% (n=108); exact 24%/35% (n=103); hold 10%/0% (n=108)
+  Sol    real 20%/21% (n=123); actual 23%/26% (n=123); listed 25%/23% (n=121); exact 26%/28% (n=111); hold 13%/0% (n=123)
+  Haiku  real 25%/11% (n=203); actual 31%/11% (n=203); listed 29%/12% (n=203); exact 30%/19% (n=192); hold 9%/0% (n=203)
+  GLM    real 24%/13% (n=347); actual 27%/13% (n=347); listed 27%/14% (n=319); exact 27%/17% (n=262); hold 11%/0% (n=347)
+  Sonnet real 29%/12% (n=178); actual 32%/11% (n=178); listed 32%/12% (n=176); exact 34%/16% (n=154); hold 11%/0% (n=178)
+  Luna   real 32%/15% (n=238); actual 39%/16% (n=238); listed 39%/19% (n=236); exact 37%/22% (n=218); hold 9%/0% (n=238)
+
+The offered spot against lining up exactly, on the same moments: unshielded attacks whose listed spot ends beside the
+target's lane (3 px or more off), with both answers replayed. Lost a life, destroyed the target; paired difference
+(listed minus exact) with a 95% bootstrap interval over attacks.
+  Opus   n= 51: lost a life listed 24%, exact 22%; destroyed target listed 6%, exact 29%
+  Sol    n= 59: lost a life listed 25%, exact 29%; destroyed target listed 3%, exact 12%
+  Haiku  n=140: lost a life listed 31%, exact 33%; destroyed target listed 6%, exact 16%
+  GLM    n=153: lost a life listed 29%, exact 27%; destroyed target listed 9%, exact 14%
+  Sonnet n=100: lost a life listed 28%, exact 32%; destroyed target listed 6%, exact 14%
+  Luna   n=145: lost a life listed 41%, exact 39%; destroyed target listed 8%, exact 15%
+  all    n=648: lost a life listed 31%, exact 31% (difference +0.0 points, -3.1 to +3.2); destroyed target listed 7%, exact 16% (-8.6 points, -11.9 to -5.1)
+
+Attacking against holding back, on the same moments (unshielded): actual (attack, then stay and fire) against hold.
+  Opus   n=108: lost a life attacking 22%, holding 10%
+  Sol    n=123: lost a life attacking 23%, holding 13%
+  Haiku  n=203: lost a life attacking 31%, holding 9%
+  GLM    n=347: lost a life attacking 27%, holding 11%
+  Sonnet n=178: lost a life attacking 32%, holding 11%
+  Luna   n=238: lost a life attacking 39%, holding 9%
+  all    n=1197: attacking 30%, holding 11% (difference +19.5 points, +16.5 to +22.3)
+
+What a head-on attack buys, as played, against holding back at the same moment (unshielded; 1 s): extra lives lost
+(real minus hold, paired) and targets destroyed by the player's bullet (real); 95% bootstrap intervals over attacks.
+  Opus   n=108: extra lives lost +3 points (-6 to +11); targets destroyed 39% (30 to 48); extra lives lost per target destroyed 0.07 (-0.14 to 0.30)
+  Sol    n=123: extra lives lost +7 points (-1 to +15); targets destroyed 21% (14 to 28); extra lives lost per target destroyed 0.35 (-0.04 to 0.86)
+  Haiku  n=203: extra lives lost +16 points (+9 to +23); targets destroyed 11% (7 to 16); extra lives lost per target destroyed 1.39 (0.71 to 2.62)
+  GLM    n=347: extra lives lost +13 points (+8 to +19); targets destroyed 13% (10 to 17); extra lives lost per target destroyed 1.00 (0.56 to 1.67)
+  Sonnet n=178: extra lives lost +18 points (+10 to +25); targets destroyed 12% (7 to 17); extra lives lost per target destroyed 1.52 (0.75 to 2.91)
+  Luna   n=238: extra lives lost +23 points (+16 to +29); targets destroyed 15% (11 to 19); extra lives lost per target destroyed 1.54 (0.98 to 2.48)
+
+Where the gap in lives lost comes from (unshielded; 1 s): hold = the moment's danger when not attacking; listed = the
+offered spot then stay and fire (the same answer for every model: the moments differ); actual = the model's own attack
+answer then stay and fire; real = as played (adds the model's own next answer).
+  Opus   n=108: hold 10%, listed 25%, actual 22%, real 13%
+  Sol    n=121: hold 12%, listed 25%, actual 23%, real 21%
+  Haiku  n=203: hold 9%, listed 29%, actual 31%, real 25%
+  GLM    n=319: hold 9%, listed 27%, actual 29%, real 26%
+  Sonnet n=176: hold 10%, listed 32%, actual 32%, real 29%
+  Luna   n=236: hold 9%, listed 39%, actual 39%, real 32%

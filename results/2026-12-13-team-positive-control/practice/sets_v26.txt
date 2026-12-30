@@ -1,0 +1,11 @@
+# practice_replay.py sets on practice variation 26: the four strict pairings (sp-AB, sp-BA, sp-AA, sp-BB) on maps 1-35, played again by pc_teams.py with --prompts in a scratch folder, Sun 13 Dec 2026 about 2:54-2:56 am ET; read about 10:59 am ET
+sp-AB: 35 games, 7 won; set A destroyed 7.46 a game, set B 7.17
+sp-BA: 35 games, 5 won; set A destroyed 6.26 a game, set B 5.54
+sp-AA: 35 games, 1 won; set A destroyed 5.83 a game, set B 3.97
+sp-BB: 35 games, 0 won; set A destroyed 4.37 a game, set B 5.54
+matched: set A 6.86, set B 6.36 a game (70 games)
+doubled: hunted set 5.69, unhunted set 4.17 a game (70 games); unhunted minus hunted -1.51
+turns an enemy stays on the field (a description only): matched 21.7, doubled, hunted set 18.0, doubled, unhunted set 28.7
+
+# practice_replay.py same on the same 140 logs
+140 of 140 logs the same as practice, answer for answer; 0 different

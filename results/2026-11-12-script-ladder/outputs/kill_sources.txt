@@ -1,0 +1,15 @@
+careful: 105 games, 11.11 kills traced a game; by the reason of the answer that fired:
+    Clear shot.       4.91 kills a game    15.8 such answers a game    31 kills per 100 such answers
+    Firing spot.      2.73 kills a game    23.8 such answers a game    11 kills per 100 such answers
+    Turret.           1.86 kills a game    56.6 such answers a game     3 kills per 100 such answers
+    Right now.        1.26 kills a game     9.8 such answers a game    13 kills per 100 such answers
+    no shot found     0.28 kills a game     0.0 such answers a game
+    Dodge.            0.08 kills a game     0.9 such answers a game     8 kills per 100 such answers
+careful+ahead: 105 games, 11.26 kills traced a game; by the reason of the answer that fired:
+    Clear shot.       4.75 kills a game    14.6 such answers a game    32 kills per 100 such answers
+    Firing spot.      2.35 kills a game    22.0 such answers a game    11 kills per 100 such answers
+    Turret.           1.42 kills a game    56.8 such answers a game     2 kills per 100 such answers
+    Ahead.            1.39 kills a game     5.0 such answers a game    28 kills per 100 such answers
+    Right now.        1.14 kills a game     9.4 such answers a game    12 kills per 100 such answers
+    no shot found     0.13 kills a game     0.0 such answers a game
+    Dodge.            0.07 kills a game     0.7 such answers a game     9 kills per 100 such answers

@@ -1,0 +1,21 @@
+Limited bullets: the second part of the rule, one bullet an answer, on each player's own base games
+(35 maps, variation 6; the scripted players' base games on the same maps and variation).
+
+Player                              extra of first 30  reach 30  stretch   base    cf1    cf2    cf3  cf2-cf1  cf3-cf1
+Opus                                             26%     33 of 35     20.6  15.71   6.80  10.03   3.37    +3.23    -3.43
+Sol                                              28%     33 of 35     21.9  15.57   7.03   9.83   2.80    +2.80    -4.23
+Sonnet                                           28%     25 of 35     21.4  10.34   5.54   7.51   2.03    +1.97    -3.51
+Haiku                                            24%     20 of 35     23.7  10.34   8.00   9.40   4.11    +1.40    -3.89
+Luna                                             24%     30 of 35     20.5  11.74   5.54   8.26   3.26    +2.71    -2.29
+GLM                                              32%     20 of 35     27.8   8.31   5.26   6.94   2.97    +1.69    -2.29
+Jev                                              34%      3 of 35      0.0   5.40   5.14   5.40   2.86    +0.26    -2.29
+Scripted (careful hint follower)                 16%     35 of 35      8.3  11.49   3.66   4.80   3.37    +1.14    -0.29
+Turret (never moves)                              9%     34 of 35      4.3   9.49   3.49   4.00   3.51    +0.51    +0.03
+
+extra: share of the first 30 bullets fired as a second or later bullet of one answer. reach 30: games that fired 30
+bullets. stretch: mean answers from the 30th bullet to the 30th firing answer, in the games that reach both.
+
+The scripts played again on the same games (checked: with no limit they give their logged base games, and with the
+stock alone they give cf1). Their true score under the full rule against the three estimates, kills a game:
+  Scripted (careful hint follower)   full rule 3.83; cf1 3.66 (-0.17), cf2 4.80 (+0.97), cf3 3.37 (-0.46); the limit's true effect, full rule minus stock alone, +0.17
+  Turret (never moves)               full rule 3.51; cf1 3.49 (-0.03), cf2 4.00 (+0.49), cf3 3.51 (+0.00); the limit's true effect, full rule minus stock alone, +0.03

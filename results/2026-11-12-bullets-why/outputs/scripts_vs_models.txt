@@ -1,0 +1,14 @@
+The 35 maps, variation 6. Kills a game; 95% intervals, the maps resampled, 10,000 draws.
+
+player                                                         classic   rule   keeps   out of bullets   bullets left   thrifty minus this player, under the rule (95%)
+Thrifty script (fires only at targets the hints point to)       10.63    9.23    87%   11 of 35           7.9          
+Careful hint follower (fires when idle)                         11.49    3.83    33%   32 of 35           0.3          +5.40 (+3.77 to +7.11)
+Turret (never moves, fires every answer)                         9.49    3.51    37%   33 of 35           0.1          +5.71 (+4.03 to +7.54)
+Opus                                                            15.71   10.66    68%   12 of 35           6.4          -1.43 (-3.11 to +0.29)
+Sol                                                             15.57   11.57    74%    3 of 35           6.4          -2.34 (-3.69 to -1.00)
+Sonnet                                                          10.34    7.20    70%   11 of 35           7.5          +2.03 (+0.63 to +3.34)
+Haiku                                                           10.34    9.26    90%    5 of 35           8.8          -0.03 (-1.46 to +1.54)
+Luna                                                            11.74    8.00    68%   14 of 35           5.3          +1.23 (+0.03 to +2.43)
+GLM                                                              8.31    5.49    66%    8 of 35           9.9          +3.74 (+2.11 to +5.43)
+
+G4. Thrifty scores at least as many kills a game under the rule as four of the six models: at or below thrifty (9.23): Sonnet, Luna, GLM (3 of 6). WRONG

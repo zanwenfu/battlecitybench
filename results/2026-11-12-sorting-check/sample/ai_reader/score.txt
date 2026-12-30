@@ -1,0 +1,10 @@
+Answered yes or no: 30 of 30; can't tell 0; blank 0.
+Agreement with the program: 29 of 30 = 97%; Cohen's kappa 0.93. Pass mark 80% and 0.6: PASS.
+By the program's label:
+  shown      6 of 6 agree
+  offered    6 of 6 agree
+  own line   8 of 8 agree
+  led        5 of 6 agree
+  at a spawn 4 of 4 agree
+Disagreements:
+  kill 28: program 'led' (no), answer yes. WHERE TO SHOOT FROM lists J: drive down 1.0 cells, face right; the model did exactly that.

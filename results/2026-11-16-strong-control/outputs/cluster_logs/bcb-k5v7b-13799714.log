@@ -1,0 +1,6 @@
+k5v7b: arms [separate joint] maps [19-35] variations [7] settings [k=5] on node-35 with 16 cores, started Mon Nov 16 01:45:00 AM EST 2026
+search exit 0 at Mon Nov 16 01:59:06 AM EST 2026
+plans: 34
+joint: 17 games; as predicted 17; replay problems 0; errors 0; won 11; team kills a game 17.29
+separate: 17 games; as predicted 17; replay problems 0; errors 0; won 11; team kills a game 16.82
+harness exit 0 at Mon Nov 16 01:59:15 AM EST 2026

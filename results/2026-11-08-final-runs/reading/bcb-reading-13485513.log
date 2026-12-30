@@ -1,0 +1,56 @@
+rest: code 41ee7b0, server 4596c5aca704455d, on node-44, started 2026-11-09T04:35:10Z
+key file read and removed
+== Opus
+  "asked": 95,
+  "unusable": 0,
+  "cost_usd": 1.2714,
+  "stopped": false,
+  "over_estimate": true
+== Sonnet
+  "asked": 48,
+  "unusable": 7,
+  "cost_usd": 1.338148,
+  "stopped": true,
+  "over_estimate": true
+== Haiku
+  "asked": 95,
+  "unusable": 0,
+  "cost_usd": 0.04811,
+  "stopped": false
+== Sol
+  "asked": 95,
+  "unusable": 0,
+  "cost_usd": 0.337857,
+  "stopped": false
+== Luna
+  "asked": 95,
+  "unusable": 0,
+  "cost_usd": 0.031443,
+  "stopped": false
+== GLM
+  "asked": 95,
+  "unusable": 0,
+  "cost_usd": 0.453808,
+  "stopped": false
+== Jev
+  "asked": 95,
+  "unusable": 0,
+  "cost_usd": 0.017787,
+  "stopped": false
+| Model | Question | Asked | Unusable | Correct | 95% range | Chance |
+|---|---|---|---|---|---|---|
+| GLM | first | 50 | 0 | 34% | 22% to 48% | 16% |
+| GLM | drive | 50 | 0 | 56% | 42% to 70% | 50% |
+| Haiku | first | 50 | 0 | 88% | 78% to 96% | 16% |
+| Haiku | drive | 50 | 0 | 98% | 94% to 100% | 50% |
+| Jev | first | 50 | 0 | 54% | 40% to 68% | 16% |
+| Jev | drive | 50 | 0 | 58% | 44% to 72% | 50% |
+| Luna | first | 50 | 0 | 76% | 64% to 88% | 16% |
+| Luna | drive | 50 | 0 | 90% | 80% to 98% | 50% |
+| Opus | first | 50 | 0 | 98% | 94% to 100% | 16% |
+| Opus | drive | 50 | 0 | 100% | 100% to 100% | 50% |
+| Sol | first | 50 | 0 | 92% | 84% to 98% | 16% |
+| Sol | drive | 50 | 0 | 100% | 100% to 100% | 50% |
+| Sonnet | first | 3 | 0 | 67% | 0% to 100% | 16% |
+| Sonnet | drive | 50 | 7 | 78% | 66% to 88% | 50% |
+finished 2026-11-09T04:39:19Z

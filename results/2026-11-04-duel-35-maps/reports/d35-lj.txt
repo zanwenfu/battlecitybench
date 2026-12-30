@@ -1,0 +1,73 @@
+sweep d35-lj: 54 games, 12 at a time, code 3a2eb34
+  stage 23 seed 6: exited 1: turn 20: t=11s score=0/0 kills=0 tokens in/out=201374/15794
+log: ${BCB_WORK}/repo/runs/20261104T060819Z_d35-lj_jev_vs_luna_stage23_seed6.jsonl
+  stage 30 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T060819Z_d35-lj_jev_vs_luna_stage30_seed6.jsonl
+  stage 32 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T060819Z_d35-lj_jev_vs_luna_stage32_seed6.jsonl
+  stage 35 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T060819Z_d35-lj_jev_vs_luna_stage35_seed6.jsonl
+  stage 27 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T060819Z_d35-lj_jev_vs_luna_stage27_seed6.jsonl
+  stage 31 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T060819Z_d35-lj_jev_vs_luna_stage31_seed6.jsonl
+  stage 18 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T060819Z_d35-lj_jev_vs_luna_stage18_seed6.jsonl
+  stage 33 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T060819Z_d35-lj_jev_vs_luna_stage33_seed6.jsonl
+Duels d35-lj: luna, jev, code 3a2eb34
+  46 of 54 games played to the end (8 stopped or failed)
+  stage seed  P1           P2           result   how          game s answers   cost
+      2    6  jev          luna         p2       eagle           5.5      20  0.008
+      2    6  luna         jev          p1       eagle           5.5      20  0.009
+      5    6  jev          luna         p2       eagle           6.8      26  0.011
+      5    6  luna         jev          p1       eagle           6.3      24  0.011
+      6    6  jev          luna         p2       eagle           7.9      30  0.014
+      6    6  luna         jev          p1       eagle           8.1      30  0.016
+      7    6  jev          luna         p2       eagle          14.1      54  0.026
+      7    6  luna         jev          p1       eagle          14.1      56  0.027
+      9    6  jev          luna         p2       eagle           7.4      28  0.014
+      9    6  luna         jev          p1       eagle           4.8      18  0.009
+     10    6  jev          luna         p2       eagle          12.9      50  0.024
+     10    6  luna         jev          p1       eagle          11.4      44  0.022
+     11    6  jev          luna         p2       eagle           4.6      16  0.007
+     11    6  luna         jev          p1       eagle           5.8      22  0.011
+     13    6  jev          luna         p2       eagle           6.9      26  0.011
+     13    6  luna         jev          p1       eagle           7.1      26  0.012
+     14    6  jev          luna         p2       eagle           7.3      28  0.015
+     14    6  luna         jev          p1       eagle          13.5      52  0.026
+     16    6  jev          luna         p2       eagle           4.8      18  0.009
+     16    6  luna         jev          p1       eagle           4.3      16  0.008
+     17    6  jev          luna         p2       eagle           6.0      22  0.011
+     17    6  luna         jev          p1       eagle           5.9      22  0.011
+     18    6  jev          luna         error                   10.1      38  0.021
+     18    6  luna         jev          p2       lives          18.7      74  0.041
+     19    6  jev          luna         p2       eagle           8.4      32  0.018
+     19    6  luna         jev          p1       eagle           5.8      22  0.011
+     20    6  jev          luna         p1       eagle           7.2      28  0.015
+     20    6  luna         jev          p1       eagle          16.6      64  0.034
+     21    6  jev          luna         p2       eagle          12.4      48  0.021
+     21    6  luna         jev          p1       eagle          11.7      46  0.021
+     23    6  jev          luna         error                   13.1      50  0.022
+     23    6  luna         jev          p1       eagle          15.1      58  0.028
+     24    6  jev          luna         p1       eagle           4.6      18  0.010
+     24    6  luna         jev          p2       eagle           5.0      18  0.011
+     25    6  jev          luna         p2       eagle           5.5      20  0.008
+     25    6  luna         jev          p1       eagle           5.5      20  0.009
+     26    6  jev          luna         p2       eagle           6.6      24  0.011
+     26    6  luna         jev          p1       eagle           6.6      24  0.011
+     27    6  jev          luna         error                    7.1      26  0.012
+     27    6  luna         jev          p1       eagle           7.0      26  0.012
+     28    6  jev          luna         p2       eagle           4.3      16  0.008
+     28    6  luna         jev          p1       eagle           4.1      16  0.008
+     29    6  jev          luna         p2       eagle           6.3      24  0.011
+     29    6  luna         jev          p1       eagle           9.3      36  0.018
+     30    6  jev          luna         error                    4.1      14  0.007
+     30    6  luna         jev          p1       eagle           5.8      22  0.011
+     31    6  jev          luna         error                    3.1      10  0.005
+     31    6  luna         jev          p1       eagle           9.2      36  0.017
+     32    6  jev          luna         error                    3.6      12  0.005
+     32    6  luna         jev          p1       eagle           5.5      20  0.010
+     33    6  jev          luna         error                    4.1      14  0.006
+     33    6  luna         jev          p1       eagle          14.7      58  0.027
+     35    6  jev          luna         error                    4.1      14  0.006
+     35    6  luna         jev          p1       eagle          10.8      42  0.021
+  per model:
+    luna         42 won, 0 drawn, 4 lost of 46; points 91% (95% CI 83%-98%); cost $0.594
+    jev          4 won, 0 drawn, 42 lost of 46; points 9% (95% CI 2%-17%); cost $0.197
+  per pairing (the first model's results):
+    luna vs jev: 42 won, 0 drawn, 4 lost of 46; points 91% (95% CI 83%-98%)
+  sides: P1 won 27, P2 won 19, drawn 0, timed out 0

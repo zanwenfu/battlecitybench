@@ -1,0 +1,26 @@
+1. The miscount at the re-asked moments: 47 of 385 moments (12.2%) show enemy counts that do not sum to 20.
+   Contrast (points of staying put)            all 385 moments            without them
+   A - D                                        +12.2 (+8.3 to +16.1), n=385+12.1 (+7.7 to +16.4), n=338
+   A - F                                         +7.5 (+4.2 to +10.9), n=385 +7.4 (+3.7 to +11.0), n=338
+   F - D                                         +4.7 (+1.3 to +8.3), n=385  +4.7 (+0.6 to +9.0), n=338
+   A - N                                         +7.8 (+4.4 to +11.4), n=385 +7.4 (+3.8 to +10.9), n=338
+   N - F                                         -0.3 (-3.4 to +2.9), n=385  +0.0 (-3.5 to +3.4), n=338
+   A - S                                         +3.6 (+0.8 to +6.5), n=385  +3.3 (+0.3 to +6.2), n=338
+   A - C                                         +2.1 (-1.3 to +5.7), n=385  +2.7 (-0.9 to +6.3), n=338
+   C - L                                         +0.0 (-2.3 to +2.6), n=385  -0.6 (-3.2 to +2.2), n=338
+
+2. Games needed as functions of an assumed effect (normal approximation):
+   Team comparisons of wins, paired games (SE over 105 games from 4.4 to 6.6 points):
+     smallest difference detected (80% power) at  35 games: 21.3 to 32.0 points
+     smallest difference detected (80% power) at 105 games: 12.3 to 18.5 points
+     smallest difference detected (80% power) at 210 games:  8.7 to 13.1 points
+     games needed for a true difference of  5 points:   637 to 1,434
+     games needed for a true difference of  7 points:   325 to   732
+     games needed for a true difference of 10 points:   159 to   359
+     games needed for a true difference of 12 points:   111 to   249
+     games needed for a true difference of 15 points:    71 to   159
+   Head-to-head pairs: rho = 0.20 for the two games of a map (edge 0.64 implied by 54%), design effect 1.20:
+     a true edge of 55% a game: about   445 games for two arenas to agree 95% of the time
+     a true edge of 60% a game: about   108 games for two arenas to agree 95% of the time
+     a true edge of 65% a game: about    45 games for two arenas to agree 95% of the time
+     a true edge of 70% a game: about    24 games for two arenas to agree 95% of the time

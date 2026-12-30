@@ -1,0 +1,35 @@
+advice-dry2-luna: code 90ad74e on node-36, started 2026-11-06T23:07:55Z dry
+round 1 done 2026-11-06T23:09:41Z
+round 2 done 2026-11-06T23:11:27Z
+== adv-dry2-luna-cur-1.txt
+  18 of 18 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/18 (0%, 95% CI 0%-18%); base lost 12
+  mean kills 0.00 (95% CI 0.00-0.00)
+  answers per game 43, 1.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game), plus $0.000 for 18 answers that arrived after their game ended
+  real-time clock: 0 of 770 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.00 s; 0 answers delayed by a retried request
+== adv-dry2-luna-cur-2.txt
+  17 of 17 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/17 (0%, 95% CI 0%-18%); base lost 9
+  mean kills 0.00 (95% CI 0.00-0.00)
+  answers per game 48, 1.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game), plus $0.000 for 17 answers that arrived after their game ended
+  real-time clock: 0 of 823 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.00 s; 0 answers delayed by a retried request
+== adv-dry2-luna-noa-1.txt
+  17 of 17 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/17 (0%, 95% CI 0%-18%); base lost 9
+  mean kills 0.00 (95% CI 0.00-0.00)
+  answers per game 48, 1.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game), plus $0.000 for 17 answers that arrived after their game ended
+  real-time clock: 0 of 823 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.00 s; 0 answers delayed by a retried request
+== adv-dry2-luna-noa-2.txt
+  18 of 18 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/18 (0%, 95% CI 0%-18%); base lost 12
+  mean kills 0.00 (95% CI 0.00-0.00)
+  answers per game 43, 1.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game), plus $0.000 for 18 answers that arrived after their game ended
+  real-time clock: 0 of 770 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.00 s; 0 answers delayed by a retried request
+luna, batch dry2: 70 logs; maps 35 a version; first turn same as Table 6's 64/64 asked at the same frame; problems 0
+check exit 0
+swapped on purpose: the check found it, as it should
+finished 2026-11-06T23:12:17Z

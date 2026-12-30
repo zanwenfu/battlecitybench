@@ -1,0 +1,18 @@
+sweep f-half2-k2-opus-am: 9 games, 9 at a time, code 
+Sweep f-half2-k2-opus-am: claude-opus-5-5 (medium effort), turn mode, code 
+  9 of 9 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+     19    6  dead           6     3    34.6      68       6.1  1.248
+     21    6  eagle          3     1    47.8      95       8.5  2.075
+     22    6  eagle          6     0    28.6      56       7.6  1.170
+     23    6  ammo           2     2    52.7     105       5.0  1.647
+     24    6  ammo          12     2    68.3     136       6.0  2.494
+     26    6  dead           6     3    36.2      72       6.1  1.296
+     27    6  eagle          2     1    31.9      63       5.8  1.062
+     31    6  ammo          11     2    70.4     140       5.8  2.462
+     32    6  dead           3     3    39.0      77       5.5  1.289
+  wins 0/9 (0%, 95% CI 0%-30%); base lost 3
+  mean kills 5.67 (95% CI 3.56-8.00)
+  mean lives lost 1.89 (95% CI 1.22-2.56)
+  mean game seconds 45.50 (95% CI 36.31-55.11)
+  answers per game 90, 6.3 s per answer, unusable replies 0; cost $14.743 ($1.638 a game)

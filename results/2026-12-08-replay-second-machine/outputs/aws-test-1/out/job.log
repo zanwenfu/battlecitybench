@@ -1,0 +1,18 @@
+BCB-JOB 06:24:24 test job start: commit b992566ac56dff8ac8d3f732d656eb6afb7b6544, dry=0
+BCB-JOB 06:24:24 machine_facts: exit 0, 0 s cores 16 Model name:                              Intel(R) Xeon(R) Platinum 8488C 
+BCB-JOB 06:24:26 env_build: exit 0, 1.9 s esbuild 0.25.12
+BCB-JOB 06:24:26 server_bundle_same_as_laptop: exit 0, 0 s e5e82c08c3c496bf710ba08a0cd1c4447cb2a906cf03be76d295268dff606d45
+BCB-JOB 06:24:26 search_build: exit 0, 0.1 s 
+BCB-JOB 06:24:26 search_bundle_same_as_laptop: exit 0, 0 s b433c413c8a6f549f38f0a957ce465b8e38c8329be69407bde58cb77fe36d679
+BCB-JOB 06:24:26 search games start (k=5)
+BCB-JOB 06:24:33 test_partial_view: exit 0, 6.7 s Ran 23 tests in 6.586s OK 
+BCB-JOB 06:24:42 test_logs: exit 0, 9.4 s Ran 8 tests in 9.298s OK 
+BCB-JOB 06:24:46 replay_20_fixture_logs: exit 0, 4.0 s 20 replayed, 0 failed
+BCB-JOB 06:24:46 waiting for the search games
+BCB-JOB 06:27:16 search_game_repro-joint: exit 0, 135.3 s result won turns 108 kills [10, 10] tool wall_s 135 settings k 5
+BCB-JOB 06:27:16 search_game_test-joint: exit 0, 170.0 s result won turns 108 kills [4, 16] tool wall_s 170 settings k 5
+BCB-JOB 06:27:16 search_game_test-separate: exit 0, 118.3 s result won turns 110 kills [8, 12] tool wall_s 118 settings k 5
+BCB-JOB 06:27:17 plans_to_logs: exit 0, 1.1 s joint: 2 games; as predicted 2; replay problems 0; errors 0; won 2; team kills a game 20.00 separate: 1 games; as predicted 1; replay problems 0; errors 0; won 1; team kills a game 20.00 
+BCB-JOB 06:27:17 games_as_predicted_and_replayed: exit 0, 0 s 3 games, 0 not as predicted or with replay problems []
+BCB-JOB 06:27:17 repro_saved_game_answer_for_answer: exit 0, 0 s wall time: this machine 135 s, saved run 275 s SAME answer for answer (player, arm, settings, stage, seed, result, kills, destroyed, lives_lost, turns, joint_differs, answers) 
+BCB-JOB 06:27:17 VERDICT PASS

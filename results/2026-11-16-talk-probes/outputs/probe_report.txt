@@ -1,0 +1,44 @@
+Talk probes. Claude Haiku 5.5 re-asked at saved talk moments.
+Answers read: 1540 (0 duplicates ignored). Moments with all four versions usable: 385 of 385, on 35 maps.
+Unusable answers by version: A 0, B 0, C 0, D 0
+Models named in answers: {'claude-haiku-5-5': 1540}
+Retries: 0
+
+Staying put, share of moments (95% interval, maps resampled):
+  A unchanged                 :  61.6% (55.8 to 67.3)
+  B teammate silent           :  61.8% (56.6 to 67.3)
+  C teammate's words swapped  :  59.5% (53.8 to 65.5)
+  D no channel                :  49.4% (43.4 to 55.6)
+  the game's own answer        :  60.5% (54.5 to 66.8)
+
+Contrasts, points of staying put, paired at the same moments (95% interval, maps resampled):
+  A - D, the whole channel                           : +12.2 (+8.3 to +16.1)  CLEAR; discordant moments 69 of 385
+  A - B, what the teammate says (against silence)    :  -0.3 (-3.1 to +2.6); discordant moments 31 of 385
+  B - D, the channel without the teammate's words    : +12.5 (+8.1 to +16.9)  CLEAR; discordant moments 74 of 385
+  A - C, words that fit the board (against swapped)  :  +2.1 (-1.3 to +5.7); discordant moments 44 of 385
+  share of A - D left without the teammate's words, (B - D) / (A - D): 1.02 (0.79 to 1.29)
+
+Noise: A and the game's own answer agree on staying put at 92.2% of moments (89.6 to 94.5); A minus the game's answer +1.0 points (-1.8 to +4.2).
+
+Firing, contrasts in points (95% interval):
+  A - D:  +0.3 (-2.3 to +3.1)
+  A - B:  -0.5 (-3.1 to +2.1)
+  B - D:  +0.8 (-1.8 to +3.4)
+  A - C:  +0.3 (-3.4 to +4.2)
+
+Sensitivity, without moments whose previous plan refers to a message (2 left out):
+  A - D: +11.7
+  A - B:  -0.3
+  B - D: +12.0
+  A - C:  +1.8
+
+Exploratory: in C, staying put by the swapped latest teammate message's request (C minus A at the same moments):
+  swapped hold   :  22 moments, C  63.6%, A  63.6%
+  swapped move   :  30 moments, C  63.3%, A  66.7%
+  swapped neutral: 333 moments, C  58.9%, A  61.0%
+
+Exploratory (added after the results): answers that repeat a position only the teammate's words contained:
+  words in C: 2 of 248 moments in C's answer, against 1 in A's (which never saw them)
+  words in A: 4 of 251 moments in A's answer, against 7 in C's (which never saw them)
+
+Tokens: input 3080, cache read 10098017, cache write 4177764, output 1191467; median latency 4.2 s.

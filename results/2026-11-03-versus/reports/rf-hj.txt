@@ -1,0 +1,26 @@
+sweep rf-hj: 16 games, 16 at a time, code 3a2eb34
+Duels rf-hj: haiku, jev, code 3a2eb34
+  16 of 16 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  haiku        jev          p1       12-10 power-ups   60.0     238  0.087
+      1    6  jev          haiku        p2       11-13 power-ups   60.0     238  0.076
+      3    6  haiku        jev          p1       17-6 power-ups   60.0     238  0.082
+      3    6  jev          haiku        p2       8-14 power-ups   60.0     238  0.082
+      4    6  haiku        jev          p1       18-2 power-ups   60.0     238  0.083
+      4    6  jev          haiku        p2       2-17 power-ups   60.0     238  0.088
+      8    6  haiku        jev          p1       13-9 power-ups   60.0     238  0.082
+      8    6  jev          haiku        p2       3-20 power-ups   60.0     238  0.092
+     12    6  haiku        jev          p1       15-6 power-ups   60.0     238  0.079
+     12    6  jev          haiku        p2       7-15 power-ups   60.0     238  0.081
+     15    6  haiku        jev          p1       22-1 power-ups   60.0     238  0.080
+     15    6  jev          haiku        p2       3-18 power-ups   60.0     238  0.079
+     22    6  haiku        jev          draw     12-12 power-ups   60.0     238  0.071
+     22    6  jev          haiku        draw     12-12 power-ups   60.0     238  0.069
+     34    6  haiku        jev          p1       12-0 power-ups   60.0     238  0.090
+     34    6  jev          haiku        p2       0-20 power-ups   60.0     238  0.086
+  per model:
+    haiku        14 won, 2 drawn, 0 lost of 16; points 94% (95% CI 84%-100%); cost $0.888
+    jev          0 won, 2 drawn, 14 lost of 16; points 6% (95% CI 0%-16%); cost $0.420
+  per pairing (the first model's results):
+    haiku vs jev: 14 won, 2 drawn, 0 lost of 16; points 94% (95% CI 84%-100%)
+  sides: P1 won 7, P2 won 7, drawn 2, timed out 0

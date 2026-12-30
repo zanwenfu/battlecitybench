@@ -1,0 +1,14 @@
+{
+ "after_cut_logs": 9182,
+ "after_cut_expected": 9182,
+ "archive_game_logs": 430,
+ "archive_other_files": 166,
+ "classes": {
+  "equals a git log": 6758,
+  "in the list": 2784,
+  "UNMATCHED": 70
+ },
+ "bad": 70,
+ "listed_duke_logs_read": 4247,
+ "pass": false
+}

@@ -1,0 +1,5 @@
+calC: arms [separate] maps [1-35] variations [1] settings [k=5 guard=40] on node-43 with 16 cores, started Mon Nov 16 01:16:18 AM EST 2026
+search exit 0 at Mon Nov 16 01:27:57 AM EST 2026
+plans: 35
+separate: 35 games; as predicted 35; replay problems 0; errors 0; won 25; team kills a game 17.40
+harness exit 0 at Mon Nov 16 01:28:06 AM EST 2026

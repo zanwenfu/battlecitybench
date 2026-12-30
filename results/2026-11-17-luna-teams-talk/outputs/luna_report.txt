@@ -1,0 +1,27 @@
+Luna for teams and talk. Luna pair games: 105; Luna talk games: 35.
+Unusable answers: pair 0 of 23602, talk 0 of 7906. Kills from the turn outcomes match every summary: yes.
+
+T, the Luna pair, against the heeding scripts (105 pairs, maps 1-35):
+    Luna pair        won  61 of 105; kills 16.70; base lost 5; both out 39; hits on mate 1.43; staying put 9.8%
+    heeding scripts  won  59 of 105; kills 16.98; base lost 17; both out 29; hits on mate 0.85; staying put 8.6%
+    Haiku pair       won  59 of 105; kills 16.31; base lost 15; both out 31; hits on mate 0.88; staying put 45.2%
+  PL1 wins (points)                                +1.90  (-9.52 to +12.38); p = 0.8657 (sign-flip, exact)
+  win ratio (net share of pairs)                   +0.16  (-0.05 to +0.37)
+  PL2 team kills                                   -0.28  (-1.31 to +0.73)
+  gain over alone, kills                           +0.54  (-0.98 to +2.13)
+  gain over alone, wins (points)                   -3.81  (-16.19 to +8.57)
+  base lost (points)                              -11.43  (-20.00 to -3.81)  CLEAR
+  both tanks out (points)                          +9.52  (-0.95 to +20.00)
+  lives lost                                       -0.07  (-0.50 to +0.34)
+  hits on the teammate a game                      +0.58  (+0.27 to +0.91)  CLEAR
+  same target above chance (points)                -0.89  (-4.49 to +2.88)
+  staying put (points)                             +1.15  (+0.07 to +2.31)  CLEAR
+  Alone on the same games: Luna 10.24 kills, 18 wins; careful script 11.06 kills, 12 wins.
+
+K, Luna with the channel, against the Luna pair on variation 6 (35 pairs):
+  PL3 standing still (points)                       +4.07  (+2.04 to +6.24); p = 0.0004 (label swap by map)  CLEAR   [talk 13.4%, no talk 9.3%]
+  PL4 wins (points)                                 +2.86  (-14.29 to +22.86); p = 1.0000 (sign-flip, exact)   [talk 20, no talk 19 of 35]
+  nearer tank from the eagle (cells)                +0.19; p = 0.7355 (label swap by map)
+  team kills                                       +0.29  (-1.23 to +1.89)
+  hits on the teammate a game                      -0.63  (-1.17 to -0.09)
+  standing still at the first turn                  -1.43 points; p = 1.0000   [talk 2, no talk 3 of 70]

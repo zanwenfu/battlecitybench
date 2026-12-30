@@ -1,0 +1,9 @@
+Team kills against two independent hunters under the 20-enemy cap; maps 1-35, variation 6. Intervals: maps resampled.
+
+team                  alone   team  predicted    observed minus predicted (95%)  share of what one leaves, added
+Haiku                 10.34  16.17      14.03            +2.15 (+0.07 to +4.32)                   60% (43 to 76)
+Jev                    5.40   8.80       8.26            +0.54 (-1.00 to +2.14)                   23% (15 to 32)
+game AI               15.11  18.86      17.55            +1.31 (-0.21 to +2.94)                   77% (52 to 94)
+script                11.49  16.71      14.59            +2.12 (+0.27 to +4.02)                   61% (45 to 75)
+script (heeding)      11.49  16.80      14.59            +2.21 (+0.18 to +4.33)                   62% (43 to 78)
+script (splitting)    11.49  16.11      14.59            +1.52 (-0.23 to +3.39)                   54% (38 to 69)

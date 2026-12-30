@@ -1,0 +1,5 @@
+laptop on laptop (Apple M4 Pro, Darwin arm64, macOS 15.7.3), code ce656c3 python package (git archive), server 108c9872353cac3b, Python 3.12.11, node v24.11.0, 2 workers at nice 10, started 2026-11-08T22:36:14Z
+replay module: <temporary folder>
+257 logs
+written ${BCB_REPO}/results/2026-11-08-replay-newer/outputs/laptop.jsonl
+finished 2026-11-08T22:36:33Z

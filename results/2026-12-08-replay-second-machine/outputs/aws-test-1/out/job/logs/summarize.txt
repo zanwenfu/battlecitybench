@@ -1,0 +1,47 @@
+{
+ "failed_steps": [],
+ "search_plans": {
+  "repro-joint": {
+   "arm": "joint",
+   "stage": 1,
+   "seed": 6,
+   "result": "won",
+   "turns": 108,
+   "kills": [
+    10,
+    10
+   ],
+   "wall_s": 135,
+   "k": 5,
+   "seconds_a_turn": 1.25
+  },
+  "test-joint": {
+   "arm": "joint",
+   "stage": 1,
+   "seed": 1,
+   "result": "won",
+   "turns": 108,
+   "kills": [
+    4,
+    16
+   ],
+   "wall_s": 170,
+   "k": 5,
+   "seconds_a_turn": 1.574
+  },
+  "test-separate": {
+   "arm": "separate",
+   "stage": 1,
+   "seed": 1,
+   "result": "won",
+   "turns": 110,
+   "kills": [
+    8,
+    12
+   ],
+   "wall_s": 118,
+   "k": 5,
+   "seconds_a_turn": 1.073
+  }
+ }
+}

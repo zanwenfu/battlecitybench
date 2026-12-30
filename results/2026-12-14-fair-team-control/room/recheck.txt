@@ -1,0 +1,64 @@
+ok   pf: wins heed 107 107
+ok   pf: wins pf-AB 106 106
+ok   pf: wins pf-BA 117 117
+ok   pf: wins pf-AA 97 97
+ok   pf: wins pf-BB 106 106
+ok   pf F1 points 4.8 4.8
+ok   pf F1 p 0.13190942257642746 0.13190942257642746
+ok   pf F1: end -1.1 kept True True
+ok   pf F1: -1.2 rejected True True
+ok   pf F1: end 10.7 kept True True
+ok   pf F1: 10.8 rejected True True
+ok   pf F2 points 2.1 2.1
+ok   pf F2 p 0.5802151933312416 0.5802151933312416
+ok   pf F2: end -4.6 kept True True
+ok   pf F2: -4.7 rejected True True
+ok   pf F2: end 8.9 kept True True
+ok   pf F2: 9.0 rejected True True
+ok   pf F3 points -2.6 -2.6
+ok   pf F3 p 0.5942087890580297 0.5942087890580297
+ok   pf F3: end -11.5 kept True True
+ok   pf F3: -11.6 rejected True True
+ok   pf F3: end 6.3 kept True True
+ok   pf F3: 6.4 rejected True True
+ok   pfs: wins heed 107 107
+ok   pfs: wins pfs-AB 83 83
+ok   pfs: wins pfs-BA 76 76
+ok   pfs: wins pfs-AA 70 70
+ok   pfs: wins pfs-BB 67 67
+ok   pfs F1 points 5.2 5.2
+ok   pfs F1 p 0.048625826835632324 0.048625826835632324
+ok   pfs F1: end 0.5 kept True True
+ok   pfs F1: 0.4 rejected True True
+ok   pfs F1: end 10.1 kept True True
+ok   pfs F1: 10.2 rejected True True
+ok   pfs F2 points -13.1 -13.1
+ok   pfs F2 p 0.0011436790227890015 0.0011436790227890015
+ok   pfs F2: end -20.3 kept True True
+ok   pfs F2: -20.4 rejected True True
+ok   pfs F2: end -5.8 kept True True
+ok   pfs F2: -5.7 rejected True True
+ok   pfs F3 points -18.3 -18.3
+ok   pfs F3 p 0.00012098345905542374 0.00012098345905542374
+ok   pfs F3: end -26.8 kept True True
+ok   pfs F3: -26.9 rejected True True
+ok   pfs F3: end -9.9 kept True True
+ok   pfs F3: -9.8 rejected True True
+ok   pf F1 Holm p 0.13190942257642746 0.13190942257642746
+ok   pfs F1 Holm p 0.09725165367126465 0.09725165367126465
+ok   trend: pf gain points 4.8 4.8
+ok   trend: pr gain points 8.6 8.6
+ok   trend: pfs gain points 5.2 5.2
+ok   trend: half gain points 2.1 2.1
+ok   trend: par gain points 0.0 0.0
+ok   trend: sh gain points 14.3 14.3
+ok   trend: sdp gain points 14.3 14.3
+ok   trend: sp gain points 11.4 11.4
+ok   trend b10 1.09 1.09
+ok   trend p (dense) 0.2282944618491456 0.2282944618491456
+ok   trend p (split count) 0.2282944618491456 0.2282944618491456
+ok   trend: end -0.69 kept True True
+ok   trend: -0.7 rejected True True
+ok   trend: end 2.88 kept True True
+ok   trend: 2.89 rejected True True
+ALL SAME

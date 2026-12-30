@@ -1,0 +1,12 @@
+sweep top-oh-t: 2 games, 2 at a time, code 3a2eb34
+Duels top-oh-t: opus, haiku, code 3a2eb34
+  2 of 2 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  haiku        opus         p2       eagle           6.7      26  0.231
+      1    6  opus         haiku        p2       eagle           5.4      20  0.231
+  per model:
+    opus         1 won, 0 drawn, 1 lost of 2; points 50% (95% CI 0%-100%); cost $0.449
+    haiku        1 won, 0 drawn, 1 lost of 2; points 50% (95% CI 0%-100%); cost $0.014
+  per pairing (the first model's results):
+    opus vs haiku: 1 won, 0 drawn, 1 lost of 2; points 50% (95% CI 0%-100%)
+  sides: P1 won 0, P2 won 2, drawn 0, timed out 0

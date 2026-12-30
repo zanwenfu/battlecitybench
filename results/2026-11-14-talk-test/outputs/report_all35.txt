@@ -1,0 +1,66 @@
+The talk test: maps 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35 (variation 6); 35 pairs. Intervals: maps resampled.
+
+arm        games  won   kills   lives  seconds  same target  chance  above chance  friendly hits  answers  unusable  stays put
+no talk       35   19   16.40    4.37     59.9        56.2%   53.6%         +2.6           0.77     8336         0      45.7%
+talk          35   16   16.00    4.11     60.5        49.6%   49.3%         +0.3           0.60     8418         0      61.0%
+
+Talk minus no talk, paired by map (95%):
+  team kills a game          -0.40   (-1.54 to +0.80)
+  lives lost a game          -0.26   (-1.03 to +0.54)
+  game seconds               +0.63   (-3.29 to +4.64)
+  friendly hits a game       -0.17   (-0.57 to +0.23)
+  wins (share of games)      -0.09   (-0.29 to +0.11)
+  same target above chance    -2.3   (-7.7 to +2.8) points
+  stays put (added)          +15.3   (+11.9 to +18.7) points, the share of answers on the field; exploratory, added after batch 1
+  gap between the tanks (added)    +2.5   (-1.8 to +6.9) points of staying put, the tank that stays put more minus the other; no talk 11.4, talk 13.9
+  nearer tank from eagle (added)    -1.7   (-2.6 to -0.7) cells, turns with both tanks on the field; no talk 7.6, talk 5.9
+  farther tank from eagle (added)    -2.1   (-3.4 to -0.9) cells; no talk 12.4, talk 10.3
+  maps needed (added): the paired differences in team kills spread 3.57 (SD); to detect 1 kill a game takes about 100 maps, 2 kills about 25 (80% power, two-sided 5%)
+
+Messages (talk arm): 8416 in 8418 answers (100%), median 168 characters; claim or assign a side or target 3060, warn the teammate 603, mention the eagle 4408, ask for help 71 (crude word counts).
+
+Claims (the plan's measure 5, last part; crude word matches, written after batch 1): when a tank's text offers it enemy E, how often it goes for E, by what the messages it is shown (the last 3 turns) said about E:
+  no claim                  5232 cases, goes for E 33.3%
+  teammate claimed it        255 cases, goes for E 28.6%; minus no claim -4.7 points (-10.3 to +1.3)
+  teammate handed it over    121 cases, goes for E 58.7%; minus no claim +25.4 points (+16.4 to +35.9)
+  I claimed it               413 cases, goes for E 50.4%; minus no claim +17.1 points (+11.2 to +22.4)
+  (no-talk arm, for reference: goes for an offered enemy 42.5% of the time)
+
+Route check: no-talk arm (subscription) minus the API team games, team kills on 35 maps: +0.23 (-1.23 to +1.63). Wins (added after batch 1): 19 of 35 through the subscription, 19 of 35 through the API.
+
+Per map (kills / lives; no talk | talk):
+  map  1: 20 / 3    won | 20 / 1    won
+  map  2: 20 / 1    won | 19 / 3    won
+  map  3: 20 / 3    won | 20 / 1    won
+  map  4: 20 / 3    won | 19 / 4  eagle
+  map  5: 14 / 4  eagle | 20 / 2    won
+  map  6: 19 / 4    won | 19 / 3    won
+  map  7: 13 / 6   dead |  9 / 6   dead
+  map  8: 19 / 3    won | 20 / 3    won
+  map  9: 19 / 5  eagle | 20 / 3    won
+  map 10: 20 / 1    won | 19 / 6    won
+  map 11: 13 / 6   dead | 20 / 2    won
+  map 12: 20 / 4    won | 20 / 4    won
+  map 13: 20 / 1    won | 18 / 6   dead
+  map 14: 16 / 6   dead | 19 / 4    won
+  map 15:  1 / 3  eagle |  6 / 1  eagle
+  map 16: 20 / 2    won | 18 / 6  eagle
+  map 17: 12 / 6   dead | 20 / 3    won
+  map 18: 19 / 4    won | 20 / 5    won
+  map 19:  6 / 6   dead |  4 / 6   dead
+  map 20: 20 / 5    won | 14 / 6  eagle
+  map 21: 16 / 1  eagle | 11 / 2  eagle
+  map 22: 19 / 4    won | 20 / 4    won
+  map 23: 17 / 7   dead | 10 / 6   dead
+  map 24: 20 / 4    won | 17 / 6   dead
+  map 25: 12 / 6   dead | 15 / 6   dead
+  map 26: 16 / 6   dead | 12 / 2  eagle
+  map 27: 10 / 6  eagle | 10 / 3  eagle
+  map 28: 20 / 5    won | 19 / 2    won
+  map 29: 20 / 6    won | 20 / 1    won
+  map 30: 20 / 3    won | 18 / 7   dead
+  map 31: 15 / 6   dead | 11 / 6   dead
+  map 32: 20 / 5    won | 14 / 6   dead
+  map 33:  6 / 6   dead |  5 / 6   dead
+  map 34: 20 / 6    won | 18 / 6   dead
+  map 35: 12 / 6   dead | 16 / 6   dead

@@ -1,0 +1,33 @@
+key file read and removed
+rtlow-a: code b52a08c on node-35, started 2026-11-06T01:42:02Z 
+== rtl-a-haiku.txt
+  stage 1 seed 6: exited 1: ame runs on while the model thinks (log: ${BCB_WORK}/repo/runs/20261106T014202Z_rtl-a-haiku_anthropic-claude-haiku-5-5_re
+  stage 15 seed 6: exited 1: e runs on while the model thinks (log: ${BCB_WORK}/repo/runs/20261106T014202Z_rtl-a-haiku_anthropic-claude-haiku-5-5_rea
+  0 of 2 games played to the end (2 stopped or failed)
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  real-time clock: 0 of 0 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.00 s; 0 answers delayed by a retried request
+== rtl-a-luna.txt
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/2 (0%, 95% CI 0%-66%); base lost 2
+  mean kills 4.00 (95% CI 2.00-6.00)
+  answers per game 9, 3.9 s per answer, unusable replies 0; cost $0.007 ($0.004 a game), plus $0.001 for 2 answers that arrived after their game ended
+  real-time clock: 0 of 18 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 0 answers delayed by a retried request
+== rtl-a-opus.txt
+  stage 1 seed 6: exited 1: he game runs on while the model thinks (log: ${BCB_WORK}/repo/runs/20261106T014202Z_rtl-a-opus_anthropic-claude-opus-5-5_
+  stage 15 seed 6: exited 1:  game runs on while the model thinks (log: ${BCB_WORK}/repo/runs/20261106T014202Z_rtl-a-opus_anthropic-claude-opus-5-5_r
+  0 of 2 games played to the end (2 stopped or failed)
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  real-time clock: 0 of 0 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.00 s; 0 answers delayed by a retried request
+== rtl-a-sol.txt
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/2 (0%, 95% CI 0%-66%); base lost 1
+  mean kills 8.00 (95% CI 3.00-13.00)
+  answers per game 18, 3.1 s per answer, unusable replies 0; cost $0.164 ($0.082 a game), plus $0.009 for 2 answers that arrived after their game ended
+  real-time clock: 0 of 36 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 0 answers delayed by a retried request
+opus: 2 logs; replay problems 0; results {'error': 2}; rules same as Table 6 2/2; first turn same 0/0; effort low, cache_rules False, cap None
+sol: 2 logs; replay problems 0; results {'eagle': 1, 'dead': 1}; rules same as Table 6 2/2; first turn same 2/2; effort low, cache_rules True, cap 2048
+haiku: 2 logs; replay problems 0; results {'error': 2}; rules same as Table 6 2/2; first turn same 0/0; effort low, cache_rules False, cap None
+luna: 2 logs; replay problems 0; results {'eagle': 2}; rules same as Table 6 2/2; first turn same 1/1; effort low, cache_rules True, cap 4096
+finished 2026-11-06T01:43:24Z

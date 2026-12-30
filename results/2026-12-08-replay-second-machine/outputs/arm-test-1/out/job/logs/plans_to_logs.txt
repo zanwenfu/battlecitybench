@@ -1,0 +1,2 @@
+joint: 2 games; as predicted 2; replay problems 0; errors 0; won 2; team kills a game 20.00
+separate: 1 games; as predicted 1; replay problems 0; errors 0; won 1; team kills a game 20.00

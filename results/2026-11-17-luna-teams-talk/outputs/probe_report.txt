@@ -1,0 +1,16 @@
+Luna re-asked at its own talk moments: 385 moments with all five versions asked, 385 with all five usable; unusable answers 0 of 1925; models {'global.openai.gpt-6-luna': 1925}; logged cost $1.012
+
+Staying put at the same moments (95%: the maps resampled):
+  A:  14.8%  (10.6 to 19.2)
+  D:  10.9%  (7.5 to 14.3)
+  F:  12.5%  (8.6 to 16.6)
+  G:  15.6%  (11.7 to 19.5)
+  H:  13.0%  (9.4 to 17.1)
+
+Contrasts, paired by moment (exact sign-flip p by map):
+  A - D    +3.9 points (+1.0 to +6.8); p = 0.0212   PL5 the channel (as played - no channel)
+  A - F    +2.3 points (-0.3 to +5.2); p = 0.1519   PL5 the message text (as played - empty)
+  H - G    -2.6 points (-5.2 to +0.0); p = 0.0992   PL5 author (own lines - teammate's lines)
+  F - D    +1.6 points (-0.5 to +3.6); p = 0.2437   the channel's rules alone
+  H - F    +0.5 points (-1.8 to +3.1); p = 0.8477   the tank's own lines alone
+  G - F    +3.1 points (+0.8 to +5.5); p = 0.0273   the teammate's lines alone

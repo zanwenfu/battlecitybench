@@ -1,0 +1,4 @@
+cut8-r1: 2 games, 2 at a time, estimate $6.00, emergency stop $12.00
+cut8-r1 map 20 seed 6: opus vs haiku -> p1 (5.9 s); all games $0.39
+cut8-r1 map 15 seed 6: opus vs haiku -> p1 (7.5 s); all games $0.42
+cut8-r1: done, $0.42

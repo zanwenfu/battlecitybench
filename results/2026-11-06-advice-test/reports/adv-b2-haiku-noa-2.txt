@@ -1,0 +1,26 @@
+sweep adv-b2-haiku-noa-2: 16 games, 35 at a time, code 90ad74e
+Sweep adv-b2-haiku-noa-2: claude-haiku-5-5 (medium effort), realtime mode, code 90ad74e
+  16 of 16 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      3    6  dead           5     3    54.2      11       4.5  0.007
+      5    6  dead           8     3    69.3      27       2.4  0.012
+      7    6  dead           4     3    38.5      15       2.5  0.007
+      9    6  eagle          2     1    48.4      20       2.4  0.008
+     11    6  eagle          3     2    40.9      10       3.6  0.005
+     13    6  dead          15     3    68.1      25       2.6  0.011
+     17    6  dead           3     3    39.9      14       2.7  0.007
+     19    6  eagle          5     1    43.2      10       3.9  0.006
+     21    6  eagle          0     2    65.7      37       1.7  0.013
+     23    6  eagle          1     2    50.6      15       3.3  0.007
+     25    6  dead           8     3    49.8      18       2.7  0.008
+     27    6  dead           4     3    37.8      11       3.2  0.006
+     29    6  dead           0     3    40.5      12       3.0  0.006
+     31    6  eagle          0     0    28.7      10       2.4  0.004
+     33    6  eagle          0     1    27.6       9       2.8  0.004
+     35    6  eagle          1     1    48.2      21       2.2  0.008
+  wins 0/16 (0%, 95% CI 0%-19%); base lost 8
+  mean kills 3.69 (95% CI 2.00-5.69)
+  mean lives lost 2.12 (95% CI 1.62-2.56)
+  mean game seconds 46.96 (95% CI 41.43-52.98)
+  answers per game 17, 2.9 s per answer, unusable replies 0; cost $0.120 ($0.007 a game), plus $0.011 for 16 answers that arrived after their game ended
+  real-time clock: 0 of 265 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 0 answers delayed by a retried request

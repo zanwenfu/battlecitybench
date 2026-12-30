@@ -1,0 +1,128 @@
+sweep top-sj: 68 games, 3 at a time, code 3a2eb34
+  stage 20 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage20_seed6.jsonl
+  stage 19 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage19_seed6.jsonl
+  stage 21 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage21_seed6.jsonl
+  stage 23 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage23_seed6.jsonl
+  stage 25 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage25_seed6.jsonl
+  stage 18 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage18_seed6.jsonl
+  stage 26 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage26_seed6.jsonl
+  stage 27 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage27_seed6.jsonl
+  stage 24 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage24_seed6.jsonl
+  stage 29 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage29_seed6.jsonl
+  stage 28 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage28_seed6.jsonl
+  stage 30 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage30_seed6.jsonl
+  stage 31 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage31_seed6.jsonl
+  stage 32 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage32_seed6.jsonl
+  stage 33 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage33_seed6.jsonl
+  stage 35 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_sol_vs_jev_stage35_seed6.jsonl
+  stage 3 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage3_seed6.jsonl
+  stage 4 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage4_seed6.jsonl
+  stage 8 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage8_seed6.jsonl
+  stage 12 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage12_seed6.jsonl
+  stage 15 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage15_seed6.jsonl
+  stage 34 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage34_seed6.jsonl
+  stage 22 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage22_seed6.jsonl
+  stage 2 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage2_seed6.jsonl
+  stage 5 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage5_seed6.jsonl
+  stage 6 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage6_seed6.jsonl
+  stage 7 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage7_seed6.jsonl
+  stage 9 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage9_seed6.jsonl
+  stage 10 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage10_seed6.jsonl
+  stage 11 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage11_seed6.jsonl
+  stage 13 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage13_seed6.jsonl
+  stage 14 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage14_seed6.jsonl
+  stage 16 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage16_seed6.jsonl
+  stage 17 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage17_seed6.jsonl
+  stage 18 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage18_seed6.jsonl
+  stage 19 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage19_seed6.jsonl
+  stage 21 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage21_seed6.jsonl
+  stage 20 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage20_seed6.jsonl
+  stage 24 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage24_seed6.jsonl
+  stage 23 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage23_seed6.jsonl
+  stage 25 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage25_seed6.jsonl
+  stage 26 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage26_seed6.jsonl
+  stage 27 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage27_seed6.jsonl
+  stage 28 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage28_seed6.jsonl
+  stage 29 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage29_seed6.jsonl
+  stage 30 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage30_seed6.jsonl
+  stage 31 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage31_seed6.jsonl
+  stage 32 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage32_seed6.jsonl
+  stage 33 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage33_seed6.jsonl
+  stage 35 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sj_jev_vs_sol_stage35_seed6.jsonl
+Duels top-sj: sol, jev, code 3a2eb34
+  18 of 68 games played to the end (50 stopped or failed)
+  stage seed  P1           P2           result   how          game s answers   cost
+      2    6  jev          sol          error                    0.6       0  0.000
+      2    6  sol          jev          p1       eagle           5.5      20  0.101
+      3    6  jev          sol          error                    0.6       0  0.000
+      3    6  sol          jev          p1       eagle           7.1      26  0.143
+      4    6  jev          sol          error                    0.6       0  0.000
+      4    6  sol          jev          p1       eagle          10.0      38  0.204
+      5    6  jev          sol          error                    0.6       0  0.000
+      5    6  sol          jev          p1       eagle           7.1      26  0.130
+      6    6  jev          sol          error                    0.6       0  0.000
+      6    6  sol          jev          p1       eagle           5.7      22  0.115
+      7    6  jev          sol          error                    0.6       0  0.000
+      7    6  sol          jev          p1       eagle           7.8      30  0.158
+      8    6  jev          sol          error                    0.6       0  0.000
+      8    6  sol          jev          p1       eagle           8.8      34  0.187
+      9    6  jev          sol          error                    0.6       0  0.000
+      9    6  sol          jev          p1       eagle           4.1      16  0.081
+     10    6  jev          sol          error                    0.6       0  0.000
+     10    6  sol          jev          p1       eagle           8.8      34  0.176
+     11    6  jev          sol          error                    0.6       0  0.000
+     11    6  sol          jev          p1       eagle           4.9      18  0.092
+     12    6  jev          sol          error                    0.6       0  0.000
+     12    6  sol          jev          p1       lives          31.9     126  0.707
+     13    6  jev          sol          error                    0.6       0  0.000
+     13    6  sol          jev          p1       eagle           7.1      26  0.131
+     14    6  jev          sol          error                    0.6       0  0.000
+     14    6  sol          jev          p1       eagle           7.3      28  0.151
+     15    6  jev          sol          error                    0.6       0  0.000
+     15    6  sol          jev          p1       eagle           6.2      24  0.123
+     16    6  jev          sol          error                    0.6       0  0.000
+     16    6  sol          jev          p1       eagle           4.1      16  0.084
+     17    6  jev          sol          error                    0.6       0  0.000
+     17    6  sol          jev          p1       eagle           5.7      22  0.114
+     18    6  jev          sol          error                    0.6       0  0.000
+     18    6  sol          jev          error                    4.1      14  0.068
+     19    6  jev          sol          error                    0.6       0  0.000
+     19    6  sol          jev          error                    3.1      10  0.048
+     20    6  jev          sol          error                    0.6       0  0.000
+     20    6  sol          jev          error                    1.1       2  0.002
+     21    6  jev          sol          error                    0.6       0  0.000
+     21    6  sol          jev          error                    0.6       0  0.000
+     22    6  jev          sol          error                    0.6       0  0.000
+     22    6  sol          jev          p1       eagle          11.2      44  0.240
+     23    6  jev          sol          error                    0.6       0  0.000
+     23    6  sol          jev          error                    0.6       0  0.000
+     24    6  jev          sol          error                    0.6       0  0.000
+     24    6  sol          jev          error                    1.1       2  0.001
+     25    6  jev          sol          error                    0.6       0  0.000
+     25    6  sol          jev          error                    0.6       0  0.000
+     26    6  jev          sol          error                    0.6       0  0.000
+     26    6  sol          jev          error                    0.6       0  0.000
+     27    6  jev          sol          error                    0.6       0  0.000
+     27    6  sol          jev          error                    0.6       0  0.000
+     28    6  jev          sol          error                    0.6       0  0.000
+     28    6  sol          jev          error                    0.6       0  0.000
+     29    6  jev          sol          error                    0.6       0  0.000
+     29    6  sol          jev          error                    0.6       0  0.000
+     30    6  jev          sol          error                    0.6       0  0.000
+     30    6  sol          jev          error                    0.6       0  0.000
+     31    6  jev          sol          error                    0.6       0  0.000
+     31    6  sol          jev          error                    0.6       0  0.000
+     32    6  jev          sol          error                    0.6       0  0.000
+     32    6  sol          jev          error                    0.6       0  0.000
+     33    6  jev          sol          error                    0.6       0  0.000
+     33    6  sol          jev          error                    0.6       0  0.000
+     34    6  jev          sol          error                    0.6       0  0.000
+     34    6  sol          jev          p1       eagle          10.2      40  0.212
+     35    6  jev          sol          error                    0.6       0  0.000
+     35    6  sol          jev          error                    0.6       0  0.000
+  per model:
+    sol          18 won, 0 drawn, 0 lost of 18; points 100% (95% CI 100%-100%); cost $3.192
+    jev          0 won, 0 drawn, 18 lost of 18; points 0% (95% CI 0%-0%); cost $0.075
+  per pairing (the first model's results):
+    sol vs jev: 18 won, 0 drawn, 0 lost of 18; points 100% (95% CI 100%-100%)
+  sides: P1 won 18, P2 won 0, drawn 0, timed out 0

@@ -1,0 +1,48 @@
+ammo30once-haiku-b: 8 games
+  ok   ammo30once-haiku-b map 15: ended 'eagle'
+  ok   ammo30once-haiku-b map 15: replays exactly
+  ok   ammo30once-haiku-b map 17: ended 'dead'
+  ok   ammo30once-haiku-b map 17: replays exactly
+  ok   ammo30once-haiku-b map 20: ended 'dead'
+  ok   ammo30once-haiku-b map 20: replays exactly
+  ok   ammo30once-haiku-b map 25: ended 'dead'
+  ok   ammo30once-haiku-b map 25: replays exactly
+  ok   ammo30once-haiku-b map 28: ended 'dead'
+  ok   ammo30once-haiku-b map 28: replays exactly
+  ok   ammo30once-haiku-b map 29: ended 'dead'
+  ok   ammo30once-haiku-b map 29: replays exactly
+  ok   ammo30once-haiku-b map 30: ended 'dead'
+  ok   ammo30once-haiku-b map 30: replays exactly
+  ok   ammo30once-haiku-b map 34: ended 'ammo'
+  ok   ammo30once-haiku-b map 34: replays exactly
+ammo30once-luna-b: 8 games
+  ok   ammo30once-luna-b map 15: ended 'eagle'
+  ok   ammo30once-luna-b map 15: replays exactly
+  ok   ammo30once-luna-b map 17: ended 'eagle'
+  ok   ammo30once-luna-b map 17: replays exactly
+  ok   ammo30once-luna-b map 20: ended 'ammo'
+  ok   ammo30once-luna-b map 20: replays exactly
+  ok   ammo30once-luna-b map 25: ended 'ammo'
+  ok   ammo30once-luna-b map 25: replays exactly
+  ok   ammo30once-luna-b map 28: ended 'dead'
+  ok   ammo30once-luna-b map 28: replays exactly
+  ok   ammo30once-luna-b map 29: ended 'dead'
+  ok   ammo30once-luna-b map 29: replays exactly
+  ok   ammo30once-luna-b map 30: ended 'dead'
+  ok   ammo30once-luna-b map 30: replays exactly
+  ok   ammo30once-luna-b map 34: ended 'ammo'
+  ok   ammo30once-luna-b map 34: replays exactly
+ammo30once-sol-a: 2 games
+  ok   ammo30once-sol-a map 1: ended 'won'
+  ok   ammo30once-sol-a map 1: replays exactly
+  ok   ammo30once-sol-a map 1: 0 unusable, refused or fallback answers
+  ok   ammo30once-sol-a map 1: 125 answers (bound 200)
+  ok   ammo30once-sol-a map 1: $0.00371 an answer (bound $0.0065)
+  ok   ammo30once-sol-a map 1: 3814 cached tokens read an answer
+  ok   ammo30once-sol-a map 10: ended 'dead'
+  ok   ammo30once-sol-a map 10: replays exactly
+  ok   ammo30once-sol-a map 10: 0 unusable, refused or fallback answers
+  ok   ammo30once-sol-a map 10: 120 answers (bound 200)
+  ok   ammo30once-sol-a map 10: $0.00463 an answer (bound $0.0065)
+  ok   ammo30once-sol-a map 10: 3845 cached tokens read an answer
+GATE PASSED

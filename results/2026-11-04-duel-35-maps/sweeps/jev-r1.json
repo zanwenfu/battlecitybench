@@ -1,0 +1,27 @@
+{
+ "label": "jev-r1",
+ "games": [
+  {
+   "stage": 10,
+   "seed": 6,
+   "p1": {
+    "name": "jev"
+   },
+   "p2": {
+    "name": "sol"
+   },
+   "log": "20261104T072041Z_jev-r1_jev_vs_sol_stage10_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "p1": {
+    "name": "opus"
+   },
+   "p2": {
+    "name": "jev"
+   },
+   "log": "20261104T072041Z_jev-r1_opus_vs_jev_stage12_seed6.jsonl"
+  }
+ ]
+}

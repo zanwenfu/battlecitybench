@@ -1,0 +1,49 @@
+{
+ "view": 8,
+ "pairs": 105,
+ "practice": {
+  "P1": 2.857142857142857,
+  "P2a": 4.761904761904762,
+  "P2b": -3.3333333333333335
+ },
+ "se": {
+  "P1": 4.786603329953609,
+  "P2a": 6.372100935742269,
+  "P2b": 5.450417488001697
+ },
+ "correlation": [
+  [
+   0.9999999999999999,
+   0.5450531214464012,
+   -0.19811910603144567
+  ],
+  [
+   0.5450531214464012,
+   0.9999999999999998,
+   -0.929768114798441
+  ],
+  [
+   -0.19811910603144567,
+   -0.929768114798441,
+   1.0000000000000002
+  ]
+ ],
+ "expected_test": {
+  "P1": -1.9294604728107516,
+  "P2a": -0.02469856804884696,
+  "P2b": -0.9400316683565291
+ },
+ "SE_S": 4.786603329953609,
+ "detectable_single": 13.410077134168336,
+ "detectable_holm_strictest": 15.487538680832719,
+ "MDE_105": 21.723142402761454,
+ "MDE_210": 15.360581301673655,
+ "simulations": 20000,
+ "chance": {
+  "P1": 0.0031,
+  "P1_and_P2a": 0.0013,
+  "gate_105": 0.0,
+  "gate_210_only": 0.0001
+ },
+ "method": "normal approximation: the three estimates drawn jointly around the expected test values with the practice bootstrap covariance; two-sided normal p from each estimate over its standard error; Holm over the three; M1-M3 assumed to hold"
+}

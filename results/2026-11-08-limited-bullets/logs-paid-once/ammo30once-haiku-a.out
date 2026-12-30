@@ -1,0 +1,13 @@
+sweep ammo30once-haiku-a: 4 games, 4 at a time, code ce656c3
+Sweep ammo30once-haiku-a: claude-haiku-5-5 (medium effort), turn mode, code ce656c3
+  4 of 4 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  won           19     1    70.2     140       3.6  0.072
+     10    6  dead          16     4    75.5     150       3.2  0.070
+     12    6  dead          14     3    59.3     118       3.5  0.058
+     13    6  eagle          8     1    48.8      97       3.5  0.049
+  wins 1/4 (25%, 95% CI 5%-70%); base lost 1
+  mean kills 14.25 (95% CI 10.00-17.75)
+  mean lives lost 2.25 (95% CI 1.00-3.50)
+  mean game seconds 63.45 (95% CI 54.05-72.85)
+  answers per game 126, 3.4 s per answer, unusable replies 0; cost $0.248 ($0.062 a game)

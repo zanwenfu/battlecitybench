@@ -1,0 +1,44 @@
+sweep f-half2-glm5-sol: 34 games, 3 at a time, code 
+Duels f-half2-glm5-sol: glm5, sol, code 
+  34 of 34 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+     19    6  glm5         sol          p2       eagle           4.8      18  0.093
+     19    6  sol          glm5         p1       eagle           4.7      18  0.092
+     20    6  glm5         sol          p2       eagle           5.4      20  0.101
+     20    6  sol          glm5         p1       eagle           5.5      20  0.101
+     21    6  glm5         sol          p2       eagle          10.9      42  0.203
+     21    6  sol          glm5         p1       eagle          11.2      44  0.212
+     22    6  glm5         sol          p2       eagle           5.0      18  0.089
+     22    6  sol          glm5         p1       eagle           5.7      22  0.112
+     23    6  glm5         sol          p2       eagle          20.5      80  0.379
+     23    6  sol          glm5         p2       lives          18.7      74  0.360
+     24    6  glm5         sol          p2       eagle           4.9      18  0.097
+     24    6  sol          glm5         p1       eagle           4.9      18  0.094
+     25    6  glm5         sol          p2       eagle           5.5      20  0.097
+     25    6  sol          glm5         p1       eagle           5.5      20  0.095
+     26    6  glm5         sol          p2       eagle          13.6      52  0.252
+     26    6  sol          glm5         p1       eagle           7.2      28  0.134
+     27    6  glm5         sol          p2       eagle          10.6      42  0.207
+     27    6  sol          glm5         p1       eagle          12.9      50  0.254
+     28    6  glm5         sol          p2       eagle           4.1      16  0.085
+     28    6  sol          glm5         p1       eagle           4.1      16  0.083
+     29    6  glm5         sol          p2       eagle           5.7      22  0.109
+     29    6  sol          glm5         p1       eagle           5.7      22  0.110
+     30    6  glm5         sol          p2       eagle          12.7      50  0.254
+     30    6  sol          glm5         p1       eagle           5.7      22  0.109
+     31    6  glm5         sol          p2       eagle           9.8      38  0.201
+     31    6  sol          glm5         p1       eagle          20.0      78  0.450
+     32    6  glm5         sol          p2       eagle           5.5      20  0.097
+     32    6  sol          glm5         p1       eagle           5.5      20  0.096
+     33    6  glm5         sol          p1       lives          23.2      92  0.475
+     33    6  sol          glm5         p2       eagle          15.8      62  0.315
+     34    6  glm5         sol          p2       eagle          10.2      40  0.197
+     34    6  sol          glm5         p1       eagle          10.4      40  0.196
+     35    6  glm5         sol          p2       eagle          11.4      44  0.229
+     35    6  sol          glm5         p1       eagle           9.6      38  0.204
+  per model:
+    glm5         3 won, 0 drawn, 31 lost of 34; points 9% (95% CI 0%-21%); cost $3.725
+    sol          31 won, 0 drawn, 3 lost of 34; points 91% (95% CI 79%-100%); cost $2.457
+  per pairing (the first model's results):
+    glm5 vs sol: 3 won, 0 drawn, 31 lost of 34; points 9% (95% CI 0%-21%)
+  sides: P1 won 16, P2 won 18, drawn 0, timed out 0

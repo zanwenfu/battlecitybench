@@ -1,0 +1,26 @@
+sweep d7-hl: 16 games, 4 at a time, code 3a2eb34
+Duels d7-hl: haiku, luna, code 3a2eb34
+  16 of 16 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    7  haiku        luna         p1       eagle           7.0      26  0.018
+      1    7  luna         haiku        p2       eagle           5.4      20  0.013
+      3    7  haiku        luna         draw     eagle           7.7      30  0.019
+      3    7  luna         haiku        p2       eagle           7.2      28  0.018
+      4    7  haiku        luna         p2       eagle          10.7      42  0.025
+      4    7  luna         haiku        p1       eagle          11.6      44  0.027
+      8    7  haiku        luna         p2       eagle           9.5      36  0.024
+      8    7  luna         haiku        p2       eagle          11.4      44  0.033
+     12    7  haiku        luna         p2       eagle          16.6      64  0.042
+     12    7  luna         haiku        p1       eagle          31.6     124  0.083
+     15    7  haiku        luna         p1       eagle           8.1      32  0.022
+     15    7  luna         haiku        p2       eagle          14.1      54  0.039
+     22    7  haiku        luna         p2       eagle           9.0      34  0.025
+     22    7  luna         haiku        p2       eagle           5.3      20  0.013
+     34    7  haiku        luna         p1       eagle          12.0      46  0.027
+     34    7  luna         haiku        p1       eagle          10.5      40  0.025
+  per model:
+    haiku        8 won, 1 drawn, 7 lost of 16; points 53% (95% CI 31%-75%); cost $0.200
+    luna         7 won, 1 drawn, 8 lost of 16; points 47% (95% CI 25%-69%); cost $0.255
+  per pairing (the first model's results):
+    haiku vs luna: 8 won, 1 drawn, 7 lost of 16; points 53% (95% CI 31%-75%)
+  sides: P1 won 6, P2 won 9, drawn 1, timed out 0

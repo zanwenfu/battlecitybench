@@ -1,0 +1,74 @@
+[
+ {
+  "player": "Claude Opus 5.5",
+  "deaths": 214,
+  "visible_pct": 29,
+  "point_blank_pct": 30,
+  "during_turn_pct": 41,
+  "named_in_prompt_pct": 47
+ },
+ {
+  "player": "gpt-6.1-sol",
+  "deaths": 219,
+  "visible_pct": 30,
+  "point_blank_pct": 29,
+  "during_turn_pct": 41,
+  "named_in_prompt_pct": 41
+ },
+ {
+  "player": "gpt-6-luna",
+  "deaths": 278,
+  "visible_pct": 40,
+  "point_blank_pct": 23,
+  "during_turn_pct": 37,
+  "named_in_prompt_pct": 48
+ },
+ {
+  "player": "Claude Haiku 5.5",
+  "deaths": 275,
+  "visible_pct": 33,
+  "point_blank_pct": 22,
+  "during_turn_pct": 45,
+  "named_in_prompt_pct": 47
+ },
+ {
+  "player": "Claude Sonnet 5.5",
+  "deaths": 274,
+  "visible_pct": 41,
+  "point_blank_pct": 23,
+  "during_turn_pct": 36,
+  "named_in_prompt_pct": 54
+ },
+ {
+  "player": "GLM 5 (open weights)",
+  "deaths": 271,
+  "visible_pct": 34,
+  "point_blank_pct": 25,
+  "during_turn_pct": 41,
+  "named_in_prompt_pct": 40
+ },
+ {
+  "player": "TypeSafe Jev 1.14",
+  "deaths": 293,
+  "visible_pct": 31,
+  "point_blank_pct": 30,
+  "during_turn_pct": 39,
+  "named_in_prompt_pct": 47
+ },
+ {
+  "player": "Random moves (baseline)",
+  "deaths": 66,
+  "visible_pct": 64,
+  "point_blank_pct": 21,
+  "during_turn_pct": 15,
+  "named_in_prompt_pct": null
+ },
+ {
+  "player": "Standing still (baseline)",
+  "deaths": 227,
+  "visible_pct": 55,
+  "point_blank_pct": 20,
+  "during_turn_pct": 25,
+  "named_in_prompt_pct": null
+ }
+]

@@ -1,0 +1,11 @@
+Price against kills, classic games (105 each). Logged price at the harness's prices when played.
+
+model     price a game  kills a game  above careful script  per dollar  above turret  per dollar
+Opus             2.077         15.69                 +4.63       +2.23         +6.44       +3.10
+Sol              1.257         15.45                 +4.39       +3.49         +6.20       +4.93
+Sonnet           0.547         10.53                 -0.52           -         +1.29       +2.35
+Haiku            0.059         10.43                 -0.63           -         +1.18      +19.85
+Luna             0.080         10.24                 -0.82           -         +0.99      +12.38
+GLM              0.486          8.67                 -2.39           -         -0.58           -
+careful script   0.000         11.06
+turret           0.000          9.25

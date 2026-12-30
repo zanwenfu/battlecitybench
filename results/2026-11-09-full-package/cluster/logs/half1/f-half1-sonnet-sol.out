@@ -1,0 +1,44 @@
+sweep f-half1-sonnet-sol: 34 games, 3 at a time, code 
+Duels f-half1-sonnet-sol: sonnet, sol, code 
+  34 of 34 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  sol          sonnet       p1       eagle           6.1      22  0.105
+      1    6  sonnet       sol          p2       eagle           5.4      20  0.092
+      3    6  sol          sonnet       p1       eagle           7.1      26  0.121
+      3    6  sonnet       sol          p2       eagle           7.1      26  0.125
+      4    6  sol          sonnet       p1       eagle          10.0      38  0.170
+      4    6  sonnet       sol          p2       eagle          10.0      38  0.170
+      5    6  sol          sonnet       p1       eagle           6.9      26  0.121
+      5    6  sonnet       sol          p2       eagle           6.0      22  0.098
+      6    6  sol          sonnet       p1       eagle           6.2      24  0.127
+      6    6  sonnet       sol          p2       eagle           8.1      30  0.162
+      7    6  sol          sonnet       p1       eagle           7.1      26  0.119
+      7    6  sonnet       sol          p2       lives          18.5      72  0.333
+      8    6  sol          sonnet       p1       eagle          11.2      44  0.251
+      8    6  sonnet       sol          p2       eagle          25.3     100  0.600
+      9    6  sol          sonnet       p1       eagle           5.3      20  0.104
+      9    6  sonnet       sol          p2       eagle           6.7      26  0.153
+     10    6  sol          sonnet       p1       eagle           8.6      32  0.148
+     10    6  sonnet       sol          p2       eagle           8.8      34  0.155
+     11    6  sol          sonnet       p1       eagle           4.8      18  0.099
+     11    6  sonnet       sol          p2       eagle           6.8      26  0.141
+     12    6  sol          sonnet       p1       eagle          16.8      66  0.298
+     12    6  sonnet       sol          p1       eagle          13.5      52  0.240
+     13    6  sol          sonnet       p1       eagle           7.1      26  0.113
+     13    6  sonnet       sol          p2       eagle          12.1      46  0.204
+     14    6  sol          sonnet       p1       eagle           6.2      24  0.114
+     14    6  sonnet       sol          p2       eagle           6.3      24  0.114
+     15    6  sol          sonnet       p1       eagle           6.7      26  0.125
+     15    6  sonnet       sol          p2       eagle          11.4      44  0.216
+     16    6  sol          sonnet       p1       eagle           4.3      16  0.082
+     16    6  sonnet       sol          p2       eagle           5.3      20  0.109
+     17    6  sol          sonnet       p1       eagle           6.0      22  0.110
+     17    6  sonnet       sol          p2       eagle           4.9      18  0.081
+     18    6  sol          sonnet       p1       eagle          10.9      42  0.193
+     18    6  sonnet       sol          p2       eagle          13.9      54  0.269
+  per model:
+    sonnet       1 won, 0 drawn, 33 lost of 34; points 3% (95% CI 0%-9%); cost $3.260
+    sol          33 won, 0 drawn, 1 lost of 34; points 97% (95% CI 91%-100%); cost $2.402
+  per pairing (the first model's results):
+    sonnet vs sol: 1 won, 0 drawn, 33 lost of 34; points 3% (95% CI 0%-9%)
+  sides: P1 won 18, P2 won 16, drawn 0, timed out 0

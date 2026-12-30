@@ -1,0 +1,87 @@
+# A10: the pinned clone rehearsed (plan section 11). Sun 13 Dec 2026, about 4:58-5:05 pm ET, on the laptop, free. REH is a scratch folder;
+# GITSRC a scratch clone of the repo (sparse, as in plan section 9) whose commit cb6d84d6d3831712f4cf0a69e517ae7ae65ee060 holds the second check's fixes
+# (job, tools, practice/power.txt; plan.md text as before its section 14), and whose commit c79a8707ac314c3828c50bfb90695705bb07e929 adds only a
+# sabotaged pc_gate.py (--broken never catches). CODE and CODE2 are pinned clones of those commits made with the plan's
+# section 9 commands (GITSRC in place of MAIN as the history). MAIN is the repo's working copy. No game on 29-34 was played.
+
+$ bash MAIN/.../jobs/job_a10.sh check REH/never      # the counted check from the working copy itself
+STEP check FAIL: run the counted job from a clone pinned at the registered commit (plan section 9), with A10_WORKTREE set to the main working copy
+exit 1
+
+$ bash CODE/.../job_a10.sh check attempt0           # from the clone, without A10_WORKTREE
+STEP check FAIL: run the counted job from a clone pinned at the registered commit (plan section 9), with A10_WORKTREE set to the main working copy
+exit 1
+
+$ A10_WORKTREE=MAIN bash CODE/.../job_a10.sh check attempt1     (39 s)
+the game code and the engine load from CODE
+CLEAR: NO GAME ON 29-34 (outside results/2026-12-13-team-positive-control/practice/)
+draw table: sha256 5320f14ca1c3f23552f77c946a4a36e055246fc2c181cf32f0db8d7dd89d1e33, as in the plan
+tests: Ran 27 tests in 5.446s OK 
+STEP check PASS
+exit 0
+
+COMMIT.txt:
+cb6d84d6d3831712f4cf0a69e517ae7ae65ee060 e5e82c08c3c496bf710ba08a0cd1c4447cb2a906cf03be76d295268dff606d45 counted
+check passed: 2026-12-13T21:59:22Z; no game on variations 29-34 outside MAIN/results/2026-12-13-team-positive-control/practice; draw table 5320f14ca1c3f23552f77c946a4a36e055246fc2c181cf32f0db8d7dd89d1e33; tests Ran 27 tests in 5.446s OK 
+code: CODE
+
+$ # a stand-in for a killed gate call: heed, map 3, variation 6, played into attempt1/gate/runs first
+$ bash CODE/.../job_a10.sh gate attempt1     (45 s)
+2026-12-13T21:59:31Z the gate's killed call moved to gate/killed_20261213T215931Z; the gate is played again from its first game
+heed: 35 games, 18 won, 9 base lost, 8 both out, 0 time; team kills a game 16.80
+half-LR: 35 games, 15 won, 7 base lost, 13 both out, 0 time; team kills a game 16.11
+replay problems in 0 games
+1 of 1 the same
+GATE PASS
+BROKEN COPY CAUGHT
+STEP gate PASS
+exit 0
+gate/PASSED: gate passed: 2026-12-13T22:00:16Z; GATE PASS; BROKEN COPY CAUGHT
+
+$ bash CODE/.../job_a10.sh batch attempt1 26 sp
+STEP batch FAIL: variation 26 is not counted (29-34)
+exit 1
+$ bash CODE/.../job_a10.sh gate attempt1
+STEP gate FAIL: the gate was already run in REH/attempt1 (it reached its comparison); a gate that failed needs a new folder
+exit 1
+$ bash CODE/.../job_a10.sh pack attempt1 gate      (a relative folder; 8 s)
+runs_gate.tar.xz: 70 logs packed and listed back, sha256 1c098ed16ee7661c81468ba0e80210d98b947d2f80d28b9a0edf47b63cffb212 (Python's tarfile: 70 members, 0 named ._)
+$ bash MAIN/.../job_a10.sh batch attempt1 26 sp     # the working copy's job on the clone's folder
+STEP batch FAIL: this job runs from MAIN; the check ran from CODE
+exit 1
+
+$ A10_WORKTREE=MAIN bash CODE2/.../job_a10.sh check attempt2     (40 s)
+the game code and the engine load from CODE2
+CLEAR: NO GAME ON 29-34 (outside results/2026-12-13-team-positive-control/practice/)
+draw table: sha256 5320f14ca1c3f23552f77c946a4a36e055246fc2c181cf32f0db8d7dd89d1e33, as in the plan
+tests: Ran 27 tests in 5.380s OK 
+STEP check PASS
+exit 0
+
+$ bash CODE2/.../job_a10.sh gate attempt2     (43 s)
+heed: 35 games, 18 won, 9 base lost, 8 both out, 0 time; team kills a game 16.80
+half-LR: 35 games, 15 won, 7 base lost, 13 both out, 0 time; team kills a game 16.11
+replay problems in 0 games
+GATE PASS
+BROKEN COPY NOT CAUGHT
+STEP gate FAIL: the broken copy was not caught
+exit 1
+files in attempt2/gate: broken.txt compare.txt play.txt rows.jsonl runs 
+$ bash CODE2/.../job_a10.sh batch attempt2 26 sp
+STEP batch FAIL: the identity gate has not passed in REH/attempt2 (no gate/PASSED)
+exit 1
+$ bash CODE2/.../job_a10.sh report attempt2 
+STEP report FAIL: the identity gate has not passed in REH/attempt2 (no gate/PASSED)
+exit 1
+$ bash CODE2/.../job_a10.sh pack attempt2 gate
+STEP pack FAIL: the identity gate has not passed in REH/attempt2 (no gate/PASSED)
+exit 1
+$ bash CODE2/.../job_a10.sh gate attempt2 
+STEP gate FAIL: the gate was already run in REH/attempt2 (it reached its comparison); a gate that failed needs a new folder
+exit 1
+
+$ bash CODE2/.../old_job/job_a10.sh batch attempt2 26 sp     # the job before this fix, on the same folder
+STEP batch FAIL: variation 26 is not counted (29-34)
+exit 1
+
+MAIN/runs: 3282 files (3,282 before)

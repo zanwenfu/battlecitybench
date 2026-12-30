@@ -1,0 +1,22 @@
+Anchors over the 105 base games: random moves 0.32 kills (0), the search that sees the future 19.99 (100).
+
+Player                                            kills    normalised (95% CI)     kills/min (95% CI)  wins eagles lost  at 20
+Search that sees the future (baseline)            19.99   100.0 ( 99.9 to 100.0)  19.00 (18.76 to 19.21)   105           0    104
+Search that knows the enemies' plans (baseline)   17.47    87.2 ( 80.8 to  92.6)  15.18 (14.40 to 15.93)    71          16     67
+Claude Opus 5.5                                   15.69    78.1 ( 70.8 to  84.8)  14.87 (14.08 to 15.59)    54           5     50
+gpt-6.1-sol                                       15.45    76.9 ( 70.5 to  83.1)  16.19 (15.65 to 16.72)    49           5     47
+Search, no enemy plans (baseline)                 15.32    76.3 ( 68.0 to  83.9)  13.91 (12.98 to 14.81)    46          32     43
+Built-in game AI                                  15.07    75.0 ( 68.9 to  80.6)  14.35 (13.71 to 14.98)    41          11     38
+Search, rules text only (baseline)                12.68    62.8 ( 54.8 to  70.6)  13.45 (12.44 to 14.42)    24          24     22
+Hint follower, careful (baseline)                 11.06    54.6 ( 47.5 to  61.5)  11.60 (10.56 to 12.60)    12          20     10
+Claude Sonnet 5.5                                 10.53    51.9 ( 44.6 to  59.3)  12.39 (11.31 to 13.38)     8          16      6
+Claude Haiku 5.5                                  10.43    51.4 ( 44.8 to  58.5)  10.96 (10.06 to 11.85)    11          16      9
+gpt-6-luna                                        10.24    50.4 ( 42.1 to  58.8)  12.19 (11.13 to 13.15)    18           7     15
+Hint follower, stays home (baseline)               9.32    45.8 ( 39.1 to  52.2)   8.98 ( 7.91 to 10.08)     3          41      3
+Hint follower, literal (baseline)                  9.30    45.6 ( 39.6 to  51.7)  11.00 ( 9.99 to 11.99)     4          15      3
+Turret (baseline)                                  9.25    45.4 ( 37.2 to  53.8)   8.41 ( 7.14 to  9.62)     9          64      9
+GLM 5 (open weights)                               8.67    42.4 ( 35.2 to  50.0)  10.79 ( 9.53 to 11.96)     4          24      4
+TypeSafe Jev 1.14                                  4.67    22.1 ( 17.3 to  27.3)   7.15 ( 5.87 to  8.45)     1          11      1
+Built-in game AI at the models' pace (baseline)    3.45    15.9 ( 12.7 to  19.2)   6.56 ( 5.75 to  7.34)     0           7      0
+Random moves (baseline)                            0.32     0.0 ( -0.7 to   0.8)   1.21 ( 0.71 to  1.76)     0          97      0
+Standing still (baseline)                          0.00    -1.6 ( -1.6 to  -1.6)   0.00 ( 0.00 to  0.00)     0          48      0

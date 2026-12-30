@@ -1,0 +1,78 @@
+sweep top-sh: 68 games, 6 at a time, code 3a2eb34
+Duels top-sh: sol, haiku, code 3a2eb34
+  68 of 68 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      2    6  haiku        sol          p2       eagle           5.4      20  0.096
+      2    6  sol          haiku        p1       eagle           5.4      20  0.105
+      3    6  haiku        sol          p2       eagle           7.1      26  0.139
+      3    6  sol          haiku        p1       eagle           7.1      26  0.139
+      4    6  haiku        sol          p2       eagle          10.0      38  0.184
+      4    6  sol          haiku        p1       eagle          10.0      38  0.201
+      5    6  haiku        sol          p2       eagle           6.1      24  0.122
+      5    6  sol          haiku        p1       eagle           6.0      22  0.114
+      6    6  haiku        sol          p2       eagle           6.8      26  0.141
+      6    6  sol          haiku        p1       eagle           4.9      18  0.095
+      7    6  haiku        sol          p2       lives          19.2      76  0.405
+      7    6  sol          haiku        p1       lives          26.0     102  0.615
+      8    6  haiku        sol          p2       eagle          17.7      70  0.415
+      8    6  sol          haiku        p1       eagle          15.9      62  0.387
+      9    6  haiku        sol          p2       eagle           4.3      16  0.077
+      9    6  sol          haiku        p1       eagle           4.3      16  0.087
+     10    6  haiku        sol          p2       eagle           8.6      32  0.163
+     10    6  sol          haiku        p1       eagle           8.8      34  0.181
+     11    6  haiku        sol          p2       eagle           4.9      18  0.085
+     11    6  sol          haiku        p2       eagle          11.3      44  0.274
+     12    6  haiku        sol          p2       lives          17.0      66  0.346
+     12    6  sol          haiku        p1       eagle          10.2      40  0.213
+     13    6  haiku        sol          p1       lives          17.4      68  0.376
+     13    6  sol          haiku        p1       eagle           7.0      26  0.151
+     14    6  haiku        sol          p2       eagle           6.2      24  0.130
+     14    6  sol          haiku        p1       eagle           6.2      24  0.139
+     15    6  haiku        sol          p2       eagle          11.4      44  0.250
+     15    6  sol          haiku        p1       eagle           6.5      24  0.128
+     16    6  haiku        sol          p2       eagle           4.3      16  0.087
+     16    6  sol          haiku        p1       eagle           4.3      16  0.087
+     17    6  haiku        sol          p2       eagle           4.9      18  0.096
+     17    6  sol          haiku        p1       eagle           6.8      26  0.150
+     18    6  haiku        sol          p2       eagle           6.3      24  0.116
+     18    6  sol          haiku        p1       eagle           6.2      24  0.138
+     19    6  haiku        sol          p2       eagle           5.7      22  0.123
+     19    6  sol          haiku        p1       eagle           4.9      18  0.106
+     20    6  haiku        sol          p2       eagle           5.5      20  0.095
+     20    6  sol          haiku        p1       eagle           5.5      20  0.106
+     21    6  haiku        sol          p2       eagle          10.9      42  0.216
+     21    6  sol          haiku        p2       eagle          16.5      64  0.368
+     22    6  haiku        sol          p2       eagle          10.3      40  0.223
+     22    6  sol          haiku        p1       eagle           5.0      18  0.086
+     23    6  haiku        sol          p2       eagle          11.6      44  0.230
+     23    6  sol          haiku        p1       eagle          11.2      44  0.270
+     24    6  haiku        sol          p2       eagle           4.2      16  0.082
+     24    6  sol          haiku        p1       eagle           4.2      16  0.097
+     25    6  haiku        sol          p2       eagle           5.4      20  0.104
+     25    6  sol          haiku        p1       eagle           5.4      20  0.116
+     26    6  haiku        sol          p2       eagle           6.6      24  0.126
+     26    6  sol          haiku        p1       eagle           6.5      24  0.127
+     27    6  haiku        sol          p2       eagle          11.0      42  0.223
+     27    6  sol          haiku        p1       eagle           6.0      22  0.117
+     28    6  haiku        sol          p1       eagle           5.7      22  0.133
+     28    6  sol          haiku        p1       eagle           4.2      16  0.089
+     29    6  haiku        sol          p2       eagle           5.7      22  0.120
+     29    6  sol          haiku        p1       eagle           6.0      22  0.119
+     30    6  haiku        sol          p2       lives          16.1      62  0.344
+     30    6  sol          haiku        p1       eagle          16.3      64  0.360
+     31    6  haiku        sol          p2       eagle          15.1      58  0.358
+     31    6  sol          haiku        p1       eagle           9.2      36  0.218
+     32    6  haiku        sol          p2       eagle           5.5      20  0.104
+     32    6  sol          haiku        p1       eagle           5.4      20  0.107
+     33    6  haiku        sol          p2       eagle           8.1      30  0.166
+     33    6  sol          haiku        p1       eagle           8.1      30  0.162
+     34    6  haiku        sol          p2       eagle          11.3      44  0.241
+     34    6  sol          haiku        p1       eagle          10.4      40  0.218
+     35    6  haiku        sol          p2       eagle          10.6      40  0.231
+     35    6  sol          haiku        p1       eagle          22.2      88  0.562
+  per model:
+    sol          64 won, 0 drawn, 4 lost of 68; points 94% (95% CI 88%-99%); cost $12.066
+    haiku        4 won, 0 drawn, 64 lost of 68; points 6% (95% CI 1%-12%); cost $0.714
+  per pairing (the first model's results):
+    sol vs haiku: 64 won, 0 drawn, 4 lost of 68; points 94% (95% CI 88%-99%)
+  sides: P1 won 34, P2 won 34, drawn 0, timed out 0

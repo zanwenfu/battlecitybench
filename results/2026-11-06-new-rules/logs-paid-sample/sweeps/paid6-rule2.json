@@ -1,0 +1,433 @@
+{
+ "label": "paid6-rule2",
+ "started": "20261107T075157Z",
+ "commit": "bb71273",
+ "prompt_version": "arena-1",
+ "games": [
+  {
+   "stage": 10,
+   "seed": 6,
+   "rotation": 1,
+   "lone_side": 0,
+   "lone_slot": 0,
+   "seats": [
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    },
+    {
+     "name": "luna",
+     "provider": "openai",
+     "model": "global.openai.gpt-6-luna",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "cache_rules": true,
+     "dry_delay_s": 15.5
+    },
+    {
+     "name": "sonnet",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+     "effort": "medium",
+     "dry_delay_s": 1.7
+    },
+    {
+     "name": "haiku",
+     "provider": "anthropic",
+     "model": "claude-haiku-5-5",
+     "effort": "medium",
+     "dry_delay_s": 3.4
+    },
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    },
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    },
+    {
+     "name": "opus",
+     "provider": "anthropic",
+     "model": "claude-opus-5-5",
+     "effort": "medium",
+     "dry_delay_s": 7.5
+    }
+   ],
+   "log": "20261107T075157Z_paid6-rule2_stage10_seed6_r1_s0.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "rotation": 2,
+   "lone_side": 0,
+   "lone_slot": 0,
+   "seats": [
+    {
+     "name": "luna",
+     "provider": "openai",
+     "model": "global.openai.gpt-6-luna",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "cache_rules": true,
+     "dry_delay_s": 15.5
+    },
+    {
+     "name": "sonnet",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+     "effort": "medium",
+     "dry_delay_s": 1.7
+    },
+    {
+     "name": "haiku",
+     "provider": "anthropic",
+     "model": "claude-haiku-5-5",
+     "effort": "medium",
+     "dry_delay_s": 3.4
+    },
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    },
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    },
+    {
+     "name": "opus",
+     "provider": "anthropic",
+     "model": "claude-opus-5-5",
+     "effort": "medium",
+     "dry_delay_s": 7.5
+    },
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    }
+   ],
+   "log": "20261107T075157Z_paid6-rule2_stage12_seed6_r2_s0.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 6,
+   "rotation": 3,
+   "lone_side": 0,
+   "lone_slot": 0,
+   "seats": [
+    {
+     "name": "sonnet",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+     "effort": "medium",
+     "dry_delay_s": 1.7
+    },
+    {
+     "name": "haiku",
+     "provider": "anthropic",
+     "model": "claude-haiku-5-5",
+     "effort": "medium",
+     "dry_delay_s": 3.4
+    },
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    },
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    },
+    {
+     "name": "opus",
+     "provider": "anthropic",
+     "model": "claude-opus-5-5",
+     "effort": "medium",
+     "dry_delay_s": 7.5
+    },
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    },
+    {
+     "name": "luna",
+     "provider": "openai",
+     "model": "global.openai.gpt-6-luna",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "cache_rules": true,
+     "dry_delay_s": 15.5
+    }
+   ],
+   "log": "20261107T075157Z_paid6-rule2_stage13_seed6_r3_s0.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "rotation": 4,
+   "lone_side": 0,
+   "lone_slot": 0,
+   "seats": [
+    {
+     "name": "haiku",
+     "provider": "anthropic",
+     "model": "claude-haiku-5-5",
+     "effort": "medium",
+     "dry_delay_s": 3.4
+    },
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    },
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    },
+    {
+     "name": "opus",
+     "provider": "anthropic",
+     "model": "claude-opus-5-5",
+     "effort": "medium",
+     "dry_delay_s": 7.5
+    },
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    },
+    {
+     "name": "luna",
+     "provider": "openai",
+     "model": "global.openai.gpt-6-luna",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "cache_rules": true,
+     "dry_delay_s": 15.5
+    },
+    {
+     "name": "sonnet",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+     "effort": "medium",
+     "dry_delay_s": 1.7
+    }
+   ],
+   "log": "20261107T075157Z_paid6-rule2_stage15_seed6_r4_s0.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 6,
+   "rotation": 5,
+   "lone_side": 0,
+   "lone_slot": 0,
+   "seats": [
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    },
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    },
+    {
+     "name": "opus",
+     "provider": "anthropic",
+     "model": "claude-opus-5-5",
+     "effort": "medium",
+     "dry_delay_s": 7.5
+    },
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    },
+    {
+     "name": "luna",
+     "provider": "openai",
+     "model": "global.openai.gpt-6-luna",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "cache_rules": true,
+     "dry_delay_s": 15.5
+    },
+    {
+     "name": "sonnet",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+     "effort": "medium",
+     "dry_delay_s": 1.7
+    },
+    {
+     "name": "haiku",
+     "provider": "anthropic",
+     "model": "claude-haiku-5-5",
+     "effort": "medium",
+     "dry_delay_s": 3.4
+    }
+   ],
+   "log": "20261107T075157Z_paid6-rule2_stage17_seed6_r5_s0.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "rotation": 6,
+   "lone_side": 0,
+   "lone_slot": 0,
+   "seats": [
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    },
+    {
+     "name": "opus",
+     "provider": "anthropic",
+     "model": "claude-opus-5-5",
+     "effort": "medium",
+     "dry_delay_s": 7.5
+    },
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    },
+    {
+     "name": "luna",
+     "provider": "openai",
+     "model": "global.openai.gpt-6-luna",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "cache_rules": true,
+     "dry_delay_s": 15.5
+    },
+    {
+     "name": "sonnet",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+     "effort": "medium",
+     "dry_delay_s": 1.7
+    },
+    {
+     "name": "haiku",
+     "provider": "anthropic",
+     "model": "claude-haiku-5-5",
+     "effort": "medium",
+     "dry_delay_s": 3.4
+    },
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    }
+   ],
+   "log": "20261107T075157Z_paid6-rule2_stage20_seed6_r6_s0.jsonl"
+  }
+ ],
+ "settings": {
+  "game": "free-for-all",
+  "mode": "turn",
+  "max_seconds": 60,
+  "lives": 3,
+  "decision_ticks": 30,
+  "estimate": 10.3,
+  "hard_max_cost": 20.0,
+  "dry_run": false,
+  "parallel": 6
+ }
+}

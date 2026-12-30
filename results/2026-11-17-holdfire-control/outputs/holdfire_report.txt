@@ -1,0 +1,29 @@
+Hold-fire search teams: 105 games common to every team (maps 1-35, variations [6, 7, 8]).
+Kills counted from the turn outcomes match every game's summary: yes.
+
+  team                            won  kills base lost both out lives lost hits on mate
+  separate, hold                   47  14.87        29       29       3.69         1.36
+  joint, hold                      54  15.93        26       25       3.61         0.98
+  stronger separate, hold          72  17.63        17       16       3.47         1.50
+  separate (original)              44  14.92        32       29       3.71         3.16
+  joint (original)                 57  16.10        20       28       3.47         2.90
+  stronger separate (original)     69  17.10        26       10       3.06         3.54
+  heeding scripts                  59  16.98        17       29       4.24         0.85
+
+Differences, paired by map and variation (95% interval, maps resampled; exact sign-flip p by map for wins):
+  PH1 wins: joint, hold - separate, hold (points)             +6.67  (-1.90 to +15.24); p = 0.234
+  PH2 wins: separate, hold - separate (points)                +2.86  (-6.67 to +13.33); p = 0.714
+  PH3 hits on the teammate: separate, hold - separate         -1.80  (-2.41 to -1.25)  CLEAR
+  PH3 hits on the teammate: joint, hold - joint               -1.92  (-2.52 to -1.35)  CLEAR
+  Exploratory:
+  wins: stronger separate, hold - joint, hold (equal computation) +17.14  (+4.76 to +30.48); p = 0.0207  CLEAR
+  wins: joint, hold - joint (points)                          -2.86  (-13.33 to +6.67); p = 0.714
+  wins: stronger separate, hold - stronger separate           +2.86  (-8.57 to +15.24); p = 0.765
+  wins: separate, hold - heeding scripts (points)            -11.43  (-23.81 to +0.95); p = 0.112
+  wins: joint, hold - heeding scripts (points)                -4.76  (-19.05 to +9.52); p = 0.606
+  base lost: joint, hold - separate, hold (points)            -2.86  (-13.33 to +7.62)
+  both out: joint, hold - separate, hold (points)             -3.81  (-12.38 to +4.76)
+  team kills: joint, hold - separate, hold                    +1.07  (-0.08 to +2.18)
+  variation 6: wins separate, hold 16, joint, hold 19, stronger separate, hold 20, separate (original) 17, joint (original) 17, stronger separate (original) 20, heeding scripts 18
+  variation 7: wins separate, hold 17, joint, hold 20, stronger separate, hold 26, separate (original) 16, joint (original) 24, stronger separate (original) 26, heeding scripts 20
+  variation 8: wins separate, hold 14, joint, hold 15, stronger separate, hold 26, separate (original) 11, joint (original) 16, stronger separate (original) 23, heeding scripts 21

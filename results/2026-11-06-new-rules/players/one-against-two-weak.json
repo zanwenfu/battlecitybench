@@ -1,0 +1,29 @@
+[
+ {
+  "name": "sol",
+  "provider": "openai",
+  "model": "global.openai.gpt-6.1-sol",
+  "effort": "medium",
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+  "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+  "max_output_tokens": 2048,
+  "cache_rules": true,
+  "dry_delay_s": 3.8
+ },
+ {
+  "name": "glm5",
+  "provider": "openai",
+  "model": "zai.glm-5",
+  "effort": "default",
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+  "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+  "max_output_tokens": 4096,
+  "dry_delay_s": 1.6
+ },
+ {
+  "name": "jev",
+  "provider": "typesafe",
+  "model": "jev-1.14.0",
+  "dry_delay_s": 0.2
+ }
+]

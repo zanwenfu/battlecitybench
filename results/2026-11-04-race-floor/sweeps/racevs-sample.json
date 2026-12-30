@@ -1,0 +1,79 @@
+{
+ "label": "racevs-sample",
+ "started": "20261104T232922Z",
+ "games": [
+  {
+   "stage": 15,
+   "seed": 6,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T232922Z_racevs-sample_haiku_vs_text_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T232922Z_racevs-sample_text_vs_haiku_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T232922Z_racevs-sample_luna_vs_text_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T232922Z_racevs-sample_text_vs_luna_stage15_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "game": "collect",
+  "collect_hit": "respawn",
+  "mirrored": true,
+  "fair_pickups": false,
+  "decision_ticks": 30,
+  "max_seconds": 60,
+  "versus": [
+   {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   {
+    "name": "luna",
+    "provider": "openai",
+    "model": "global.openai.gpt-6-luna",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 4096
+   }
+  ],
+  "opponent": "text-follower",
+  "estimate": 0.26,
+  "hard_max_cost": 0.52,
+  "dry_run": false
+ }
+}

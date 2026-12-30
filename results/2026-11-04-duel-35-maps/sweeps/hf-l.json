@@ -1,0 +1,775 @@
+{
+ "label": "hf-l",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage2_seed6.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage2_seed6.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage3_seed6.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage3_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 5,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage5_seed6.jsonl"
+  },
+  {
+   "stage": 5,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage5_seed6.jsonl"
+  },
+  {
+   "stage": 6,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage6_seed6.jsonl"
+  },
+  {
+   "stage": 6,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage6_seed6.jsonl"
+  },
+  {
+   "stage": 7,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage7_seed6.jsonl"
+  },
+  {
+   "stage": 7,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage7_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 9,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage9_seed6.jsonl"
+  },
+  {
+   "stage": 9,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage9_seed6.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage10_seed6.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage10_seed6.jsonl"
+  },
+  {
+   "stage": 11,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage11_seed6.jsonl"
+  },
+  {
+   "stage": 11,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage11_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage13_seed6.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage13_seed6.jsonl"
+  },
+  {
+   "stage": 14,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage14_seed6.jsonl"
+  },
+  {
+   "stage": 14,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage14_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 16,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage16_seed6.jsonl"
+  },
+  {
+   "stage": 16,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage16_seed6.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage17_seed6.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage17_seed6.jsonl"
+  },
+  {
+   "stage": 18,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage18_seed6.jsonl"
+  },
+  {
+   "stage": 18,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage18_seed6.jsonl"
+  },
+  {
+   "stage": 19,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage19_seed6.jsonl"
+  },
+  {
+   "stage": 19,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage19_seed6.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage20_seed6.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage20_seed6.jsonl"
+  },
+  {
+   "stage": 21,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage21_seed6.jsonl"
+  },
+  {
+   "stage": 21,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage21_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 23,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage23_seed6.jsonl"
+  },
+  {
+   "stage": 23,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage23_seed6.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage24_seed6.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage24_seed6.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage25_seed6.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage25_seed6.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage26_seed6.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage26_seed6.jsonl"
+  },
+  {
+   "stage": 27,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage27_seed6.jsonl"
+  },
+  {
+   "stage": 27,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage27_seed6.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage28_seed6.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage28_seed6.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage29_seed6.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage29_seed6.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage30_seed6.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage30_seed6.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage31_seed6.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage31_seed6.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage32_seed6.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage32_seed6.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage33_seed6.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage33_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage34_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage34_seed6.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T062223Z_hf-l_hint_vs_luna_stage35_seed6.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-l_luna_vs_hint_stage35_seed6.jsonl"
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BattleCityBench · watch AI models play</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body data-view="home">
+    <header class="topbar">
+      <a class="brand" href="#/" aria-label="BattleCityBench home">
+        <img id="logo-tank" class="tank-icon" alt="" />
+        <span class="brand-text">
+          <span class="brand-name">BattleCityBench</span>
+          <span class="brand-sub">AI models in a tank game</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/watch" data-nav="library">Watch games</a>
+        <a href="#/new" data-nav="setup" data-local-only>New AI game</a>
+        <a href="human.html" data-nav="human">Play yourself</a>
+      </nav>
+      <a id="live-pill" class="live-pill" href="#/" hidden><span class="dot"></span><span id="live-pill-text">A game is running</span></a>
+    </header>
+
+    <main>
+      <!-- Home: a game playing, two sentences, three ways in. -->
+      <section id="home-view" class="home" aria-labelledby="home-title">
+        <div class="home-hero">
+          <div class="hero-board">
+            <div id="hero-game" class="hero-screen"></div>
+            <a id="hero-caption" class="hero-caption" href="#/watch"><span class="live-dot"></span><span id="hero-caption-text">Loading a game…</span></a>
+          </div>
+          <div class="hero-text">
+            <h1 id="home-title">Language models, playing a tank game.</h1>
+            <p class="hero-lead">Every half second of game time, the game stops and asks each model what to do. The model reads
+              the board as text and answers with a move, whether to fire, and a short plan. You can watch every answer.</p>
+            <div class="hero-actions">
+              <a class="button primary big" href="#/watch">Watch the games</a>
+              <a class="button ghost big" href="human.html">Play it yourself</a>
+            </div>
+            <p class="hero-small" data-local-only><a href="#/new">Run a new game with your own API key →</a></p>
+          </div>
+        </div>
+        <div id="home-featured" class="featured"></div>
+      </section>
+
+      <!-- Watch: the hand-picked games first, every saved game on the second tab. -->
+      <section id="library-view" class="library" aria-labelledby="library-title">
+        <div class="library-head">
+          <h1 id="library-title">Watch games</h1>
+          <div class="tabs" role="tablist">
+            <a href="#/watch" role="tab" id="tab-featured">Start here</a>
+            <a href="#/watch?all=1" role="tab" id="tab-all">All saved games <span id="all-count"></span></a>
+          </div>
+        </div>
+        <div id="library-featured" class="featured"></div>
+        <div id="library-all">
+          <div class="filters" role="search">
+            <div class="chips format-chips" id="filter-format" role="group" aria-label="Format"></div>
+            <div class="filter-row">
+              <label class="filter">Player<select id="filter-player"></select></label>
+              <label class="filter">Result<select id="filter-result">
+                <option value="">Any result</option>
+                <option value="won">Won</option>
+                <option value="lost">Lost</option>
+                <option value="draw">Draw</option>
+              </select></label>
+              <label class="filter">Rules<select id="filter-rules"></select></label>
+              <label class="filter">Map<select id="filter-map"></select></label>
+              <label class="filter">Game clock<select id="filter-mode">
+                <option value="">Either</option>
+                <option value="turn">Waits for each answer</option>
+                <option value="realtime">Runs in real time</option>
+              </select></label>
+              <label class="filter grow">Search<input id="filter-text" type="search" placeholder="a model, a map…" /></label>
+              <label class="check-inline"><input id="filter-broken" type="checkbox" /> Include games that failed</label>
+            </div>
+            <p class="legend">Not every player is a language model. <b>Hint follower</b> is a short script that does
+              whatever the game's hints say. <b>Jev</b> is a commercial decision model that picks from fixed options.
+              <b>Human player</b> is a person at the keyboard.</p>
+          </div>
+          <p id="library-count" class="library-count muted"></p>
+          <div id="library-list" class="library-list"></div>
+          <div class="library-more"><button id="library-more" class="ghost" type="button" hidden>Show more</button></div>
+        </div>
+      </section>
+
+      <!-- Setup and game: the board on the left, the panel on the right. -->
+      <div class="workspace">
+        <section class="stage-column">
+          <div class="screen">
+            <div id="game"></div>
+            <p class="screen-caption" id="screen-label"></p>
+          </div>
+          <div class="transport" id="playback">
+            <button id="restart" class="icon-btn" type="button" title="Watch from the start" aria-label="Watch from the start">⟲</button>
+            <button id="pause" class="icon-btn play" type="button" title="Pause (space)" aria-label="Pause">❚❚</button>
+            <div class="scrub">
+              <input id="scrubber" type="range" min="0" max="0" value="0" step="1" aria-label="Turn" />
+              <div class="scrub-labels"><span id="scrub-now">Turn 0</span><span id="scrub-total"></span></div>
+            </div>
+            <div class="speeds" role="group" aria-label="Replay speed">
+              <button type="button" data-speed="1">1×</button>
+              <button type="button" data-speed="2">2×</button>
+              <button type="button" data-speed="4">4×</button>
+              <button type="button" data-speed="16">16×</button>
+            </div>
+          </div>
+          <div class="scoreboard" id="scoreboard">
+            <div class="score-card p1" id="score-p1-card"><span class="label" id="score-p1-name">P1</span><span id="score-p1">-</span></div>
+            <div class="score-card p2" id="score-p2-card"><span class="label" id="score-p2-name">P2</span><span id="score-p2">-</span></div>
+            <div class="score-card" id="score-enemies-card"><span class="label" id="score-enemies-label">Enemies</span><span id="score-enemies">-</span></div>
+            <div class="score-card score-arena" id="score-arena-card" hidden><span class="label" id="score-arena-label">Tanks</span><span id="score-arena">-</span></div>
+            <div class="score-card"><span class="label">Game time</span><span id="score-time">-</span></div>
+            <div class="score-card"><span class="label">Spent (estimate)</span><span id="score-spend">-</span></div>
+          </div>
+          <p class="keys-hint muted" id="keys-hint">Space: pause · ← →: one turn · Shift + ← →: ten turns</p>
+          <p id="sync" class="muted"></p>
+        </section>
+
+        <section class="panel-column">
+          <div id="setup-view"></div>
+
+          <div id="game-view">
+            <a class="back-link" href="#/watch" id="back-link">← All games</a>
+            <div class="game-head">
+              <span id="mode-chip" class="chip-mode"></span>
+              <div class="game-head-text">
+                <p id="run-title" class="run-title"></p>
+                <p id="run-detail" class="run-detail"></p>
+                <p id="status" class="status" aria-live="polite"></p>
+              </div>
+              <button id="stop" class="danger" type="button" hidden>Stop game</button>
+            </div>
+
+            <div id="result" class="result" hidden>
+              <p id="result-title" class="result-title"></p>
+              <p id="result-detail"></p>
+              <p id="result-raw" class="result-raw" hidden></p>
+              <div id="result-series" class="result-series" hidden></div>
+              <div class="result-actions">
+                <button id="result-again" type="button" class="ghost">Watch again</button>
+                <a href="#/watch" class="button ghost">More games</a>
+                <a href="#/new" class="button primary" id="result-new" data-local-only>New game</a>
+              </div>
+            </div>
+
+            <div id="run-error" class="run-error" hidden>
+              <p><strong>The game stopped before it began.</strong> This is what it printed:</p>
+              <pre id="run-error-output"></pre>
+              <a href="#/new" class="button primary" id="error-back">Back to setup</a>
+            </div>
+
+            <div class="feed-head">
+              <h2>Moves</h2>
+              <span class="muted">latest on top, up to the turn on the board</span>
+              <div id="feed-chips" class="chips" role="group" aria-label="Show moves of" hidden>
+                <button type="button" data-filter="all" aria-pressed="true">Both</button>
+                <button type="button" data-filter="p1" aria-pressed="false">P1</button>
+                <button type="button" data-filter="p2" aria-pressed="false">P2</button>
+              </div>
+            </div>
+            <p id="feed-note" class="muted" hidden></p>
+            <div id="feed" class="feed" aria-live="off"></div>
+          </div>
+        </section>
+      </div>
+
+      <div id="series-view" hidden><div id="series-table"></div></div>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

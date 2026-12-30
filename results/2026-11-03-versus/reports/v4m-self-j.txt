@@ -1,0 +1,13 @@
+sweep v4m-self-j: 8 games, 8 at a time, code 3a2eb34
+Duels v4m-self-j: jev, code 3a2eb34
+  8 of 8 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  jev          jev          p1       eagle          12.6      48  0.012
+      3    6  jev          jev          timeout                180.0     718  0.178
+      4    6  jev          jev          timeout                180.0     718  0.176
+      8    6  jev          jev          timeout                180.0     718  0.179
+     12    6  jev          jev          timeout                180.0     718  0.175
+     15    6  jev          jev          timeout                180.0     718  0.178
+     22    6  jev          jev          draw     eagle           7.3      28  0.007
+     34    6  jev          jev          timeout                180.0     718  0.180
+  jev against itself: P1 won 1, P2 won 0, drawn 1, timed out 6 of 8

@@ -1,0 +1,177 @@
+{
+ "label": "confirm-v1.2-sonnet",
+ "started": "20261102T015026Z",
+ "commit": "62222f1",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 7,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage1_seed7.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 8,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage1_seed8.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 9,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage1_seed9.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 10,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage1_seed10.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 11,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage1_seed11.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 12,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage1_seed12.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 13,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage1_seed13.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 6,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage2_seed6.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 7,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage2_seed7.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 8,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage2_seed8.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 9,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage2_seed9.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 10,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage2_seed10.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 11,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage2_seed11.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 12,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage2_seed12.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 13,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage2_seed13.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 6,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage3_seed6.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 7,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage3_seed7.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 8,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage3_seed8.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 9,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage3_seed9.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 10,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage3_seed10.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 11,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage3_seed11.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 12,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage3_seed12.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 13,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage3_seed13.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 7,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage4_seed7.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 8,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage4_seed8.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 9,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage4_seed9.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 10,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage4_seed10.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 11,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage4_seed11.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 12,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage4_seed12.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 13,
+   "log": "20261102T015026Z_confirm-v1.2-sonnet_anthropic-claude-sonnet-5-5_turn_stage4_seed13.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180,
+  "max_cost": 28.0,
+  "dry_run": false
+ }
+}

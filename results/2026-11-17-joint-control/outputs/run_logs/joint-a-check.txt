@@ -1,0 +1,69 @@
+map  2 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 123 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 18 P2 2 | deaths 2+0 | calls 123 (P2 0) | read med 10447 cached 65% | written med 717 max 4590 | plan len med 201
+map  3 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 138 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 16 P2 4 | deaths 2+1 | calls 138 (P2 0) | read med 10578 cached 64% | written med 742 max 2907 | plan len med 200
+map  4 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 147 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 19 P2 0 | deaths 2+0 | calls 147 (P2 0) | read med 10469 cached 64% | written med 638 max 2149 | plan len med 191
+map  5 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 48 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result eagle | kills P1 0 P2 1 | deaths 1+1 | calls 48 (P2 0) | read med 10544 cached 64% | written med 586 max 6126 | plan len med 197
+map  6 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 121 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 4 P2 15 | deaths 2+1 | calls 121 (P2 0) | read med 10844 cached 62% | written med 1143 max 4059 | plan len med 201
+map  7 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 123 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 5 P2 14 | deaths 3+1 | calls 123 (P2 0) | read med 10725 cached 63% | written med 811 max 2893 | plan len med 209
+map  8 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 165 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 14 P2 6 | deaths 2+3 | calls 165 (P2 0) | read med 10665 cached 63% | written med 766 max 4488 | plan len med 205
+map  9 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 137 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 12 P2 8 | deaths 0+1 | calls 137 (P2 0) | read med 10705 cached 63% | written med 817 max 4345 | plan len med 205
+map 10 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 150 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 19 P2 1 | deaths 3+0 | calls 150 (P2 0) | read med 10615 cached 63% | written med 612 max 2472 | plan len med 187
+map 11 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 74 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result dead | kills P1 4 P2 3 | deaths 3+3 | calls 74 (P2 0) | read med 10928 cached 62% | written med 938 max 2493 | plan len med 198
+map 12 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 147 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 14 P2 6 | deaths 3+1 | calls 147 (P2 0) | read med 10629 cached 63% | written med 639 max 2109 | plan len med 203
+map 13 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 123 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result dead | kills P1 7 P2 9 | deaths 4+2 | calls 123 (P2 0) | read med 10689 cached 63% | written med 752 max 4893 | plan len med 204
+map 14 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 148 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 12 P2 7 | deaths 2+1 | calls 148 (P2 0) | read med 10582 cached 63% | written med 644 max 3385 | plan len med 194
+map 15 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 71 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result eagle | kills P1 0 P2 3 | deaths 0+1 | calls 71 (P2 0) | read med 10826 cached 62% | written med 421 max 2258 | plan len med 199
+map 16 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 127 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 14 P2 5 | deaths 2+2 | calls 127 (P2 0) | read med 10790 cached 62% | written med 874 max 6339 | plan len med 190
+map 17 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 98 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result dead | kills P1 9 P2 1 | deaths 3+3 | calls 98 (P2 0) | read med 10977 cached 61% | written med 785 max 3905 | plan len med 192
+map 18 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 133 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 7 P2 13 | deaths 2+2 | calls 133 (P2 0) | read med 10818 cached 63% | written med 783 max 2477 | plan len med 210
+map 19 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 115 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result dead | kills P1 9 P2 5 | deaths 3+3 | calls 115 (P2 0) | read med 11141 cached 61% | written med 913 max 3505 | plan len med 206
+map 20 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 99 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result eagle | kills P1 5 P2 6 | deaths 2+1 | calls 99 (P2 0) | read med 10785 cached 63% | written med 979 max 2854 | plan len med 206
+map 21 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 129 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result eagle | kills P1 11 P2 5 | deaths 0+2 | calls 129 (P2 0) | read med 10779 cached 62% | written med 745 max 4054 | plan len med 213
+map 22 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 131 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result eagle | kills P1 5 P2 10 | deaths 3+2 | calls 131 (P2 0) | read med 11157 cached 61% | written med 1002 max 3165 | plan len med 212
+map 23 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 120 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result dead | kills P1 5 P2 1 | deaths 4+2 | calls 120 (P2 0) | read med 10878 cached 62% | written med 896 max 3143 | plan len med 216
+map 24 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 127 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 14 P2 5 | deaths 3+2 | calls 127 (P2 0) | read med 10766 cached 63% | written med 1000 max 5696 | plan len med 198
+map 25 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 109 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result dead | kills P1 10 P2 6 | deaths 4+2 | calls 109 (P2 0) | read med 10618 cached 63% | written med 665 max 1906 | plan len med 202
+map 26 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 131 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result dead | kills P1 13 P2 2 | deaths 4+2 | calls 131 (P2 0) | read med 10776 cached 62% | written med 736 max 2804 | plan len med 197
+map 27 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 106 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result dead | kills P1 6 P2 1 | deaths 4+2 | calls 106 (P2 0) | read med 10910 cached 62% | written med 671 max 2570 | plan len med 195
+map 28 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 114 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 12 P2 5 | deaths 1+3 | calls 114 (P2 0) | read med 10922 cached 62% | written med 1082 max 3276 | plan len med 200
+map 29 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 72 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result dead | kills P1 2 P2 5 | deaths 2+4 | calls 72 (P2 0) | read med 10754 cached 63% | written med 702 max 2588 | plan len med 194
+map 30 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 126 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 17 P2 3 | deaths 1+1 | calls 126 (P2 0) | read med 11048 cached 61% | written med 1035 max 5189 | plan len med 202
+map 31 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 120 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result dead | kills P1 8 P2 7 | deaths 3+4 | calls 120 (P2 0) | read med 11328 cached 60% | written med 911 max 3864 | plan len med 203
+map 32 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 134 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result won | kills P1 10 P2 9 | deaths 4+1 | calls 134 (P2 0) | read med 11050 cached 61% | written med 870 max 2582 | plan len med 202
+map 33 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 124 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result dead | kills P1 8 P2 5 | deaths 3+3 | calls 124 (P2 0) | read med 10957 cached 62% | written med 846 max 4250 | plan len med 199
+map 34 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 161 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result eagle | kills P1 9 P2 8 | deaths 3+2 | calls 161 (P2 0) | read med 10627 cached 63% | written med 693 max 3237 | plan len med 205
+map 35 var 6 | ver 1.2-joint joint True | prov claude-cli | rules ok True | replay problems 0 | turns 161 | models ['claude-haiku-5-5'] | unusable 0 | retries 0 | orders mismatched 0 | text bad 0 | P2 part extra 0
+     result eagle | kills P1 9 P2 7 | deaths 0+2 | calls 161 (P2 0) | read med 10992 cached 61% | written med 734 max 3004 | plan len med 207
+{'games': 34, 'replay_problems': 0, 'rules_bad': 0, 'unusable': 0, 'calls': 4152, 'retries': 0, 'orders_mismatched': 0, 'text_bad': 0, 'p2_extra': 0, 'other_model': 0}

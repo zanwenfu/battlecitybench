@@ -1,0 +1,18 @@
+{
+  "comment": "Strings the scan's generic patterns match that were reviewed as third-party and harmless. Exact text only, each with where it comes from. Never add anything of the site's own authors here.",
+  "allow": [
+    { "text": "/home/pyodide", "why": "Pyodide's default home folder inside its own virtual file system (pyodide.mjs)" },
+    { "text": "/home/web_user", "why": "Emscripten's default home folder inside Pyodide's virtual file system (pyodide.asm.js)" },
+    { "text": "jkroso@gmail.com", "why": "licence notice of parse-svg-path, a dependency of pixi.js (licenses.txt)" },
+    { "text": "jindw@xidea.org", "why": "licence notice of @xmldom/xmldom, a dependency of pixi.js (licenses.txt)" },
+    { "text": "jseward@bzip.org", "why": "bzip2's author, in CPython's binary (pyodide.asm.wasm)" },
+    { "text": "mal@lemburg.com", "why": "a CPython author, in CPython's binary (pyodide.asm.wasm)" },
+    { "text": "guido@python.org", "why": "a CPython author, in CPython's binary (pyodide.asm.wasm)" },
+    { "text": "mike.verdone@gmail.com", "why": "an author of CPython's io module, in CPython's binary (pyodide.asm.wasm)" },
+    { "text": "mark.russell@zen.co.uk", "why": "an author of CPython's io module, in CPython's binary (pyodide.asm.wasm)" },
+    { "text": "solipsis@pitrou.net", "why": "an author of CPython's io module, in CPython's binary (pyodide.asm.wasm)" },
+    { "text": "amauryfa@gmail.com", "why": "an author of CPython's io module, in CPython's binary (pyodide.asm.wasm)" },
+    { "text": "benjamin@python.org", "why": "an author of CPython's io module, in CPython's binary (pyodide.asm.wasm)" },
+    { "text": "z@D.setdefault", "why": "not an address: two code fragments side by side in CPython's binary (pyodide.asm.wasm)" }
+  ]
+}

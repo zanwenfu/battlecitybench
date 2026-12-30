@@ -1,0 +1,546 @@
+{
+ "label": "tune-b36",
+ "commit": "b52a08c4cdf089e13b689e0e221a7b535093f513",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage1_seed1.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage1_seed2.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage1_seed3.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage2_seed1.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage2_seed2.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage2_seed3.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage3_seed1.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage3_seed2.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage3_seed3.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage4_seed1.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage4_seed2.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage4_seed3.jsonl"
+  },
+  {
+   "stage": 5,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage5_seed1.jsonl"
+  },
+  {
+   "stage": 5,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage5_seed2.jsonl"
+  },
+  {
+   "stage": 5,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage5_seed3.jsonl"
+  },
+  {
+   "stage": 6,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage6_seed1.jsonl"
+  },
+  {
+   "stage": 6,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage6_seed2.jsonl"
+  },
+  {
+   "stage": 6,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage6_seed3.jsonl"
+  },
+  {
+   "stage": 7,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage7_seed1.jsonl"
+  },
+  {
+   "stage": 7,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage7_seed2.jsonl"
+  },
+  {
+   "stage": 7,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage7_seed3.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage8_seed1.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage8_seed2.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage8_seed3.jsonl"
+  },
+  {
+   "stage": 9,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage9_seed1.jsonl"
+  },
+  {
+   "stage": 9,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage9_seed2.jsonl"
+  },
+  {
+   "stage": 9,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage9_seed3.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage10_seed1.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage10_seed2.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage10_seed3.jsonl"
+  },
+  {
+   "stage": 11,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage11_seed1.jsonl"
+  },
+  {
+   "stage": 11,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage11_seed2.jsonl"
+  },
+  {
+   "stage": 11,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage11_seed3.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage12_seed1.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage12_seed2.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage12_seed3.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage13_seed1.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage13_seed2.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage13_seed3.jsonl"
+  },
+  {
+   "stage": 14,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage14_seed1.jsonl"
+  },
+  {
+   "stage": 14,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage14_seed2.jsonl"
+  },
+  {
+   "stage": 14,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage14_seed3.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage15_seed1.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage15_seed2.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage15_seed3.jsonl"
+  },
+  {
+   "stage": 16,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage16_seed1.jsonl"
+  },
+  {
+   "stage": 16,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage16_seed2.jsonl"
+  },
+  {
+   "stage": 16,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage16_seed3.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage17_seed1.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage17_seed2.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage17_seed3.jsonl"
+  },
+  {
+   "stage": 18,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage18_seed1.jsonl"
+  },
+  {
+   "stage": 18,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage18_seed2.jsonl"
+  },
+  {
+   "stage": 18,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage18_seed3.jsonl"
+  },
+  {
+   "stage": 19,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage19_seed1.jsonl"
+  },
+  {
+   "stage": 19,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage19_seed2.jsonl"
+  },
+  {
+   "stage": 19,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage19_seed3.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage20_seed1.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage20_seed2.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage20_seed3.jsonl"
+  },
+  {
+   "stage": 21,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage21_seed1.jsonl"
+  },
+  {
+   "stage": 21,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage21_seed2.jsonl"
+  },
+  {
+   "stage": 21,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage21_seed3.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage22_seed1.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage22_seed2.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage22_seed3.jsonl"
+  },
+  {
+   "stage": 23,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage23_seed1.jsonl"
+  },
+  {
+   "stage": 23,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage23_seed2.jsonl"
+  },
+  {
+   "stage": 23,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage23_seed3.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage24_seed1.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage24_seed2.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage24_seed3.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage25_seed1.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage25_seed2.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage25_seed3.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage26_seed1.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage26_seed2.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage26_seed3.jsonl"
+  },
+  {
+   "stage": 27,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage27_seed1.jsonl"
+  },
+  {
+   "stage": 27,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage27_seed2.jsonl"
+  },
+  {
+   "stage": 27,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage27_seed3.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage28_seed1.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage28_seed2.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage28_seed3.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage29_seed1.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage29_seed2.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage29_seed3.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage30_seed1.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage30_seed2.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage30_seed3.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage31_seed1.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage31_seed2.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage31_seed3.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage32_seed1.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage32_seed2.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage32_seed3.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage33_seed1.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage33_seed2.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage33_seed3.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage34_seed1.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage34_seed2.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage34_seed3.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 1,
+   "log": "search-tune-b36_none-tune-b36_turn_stage35_seed1.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 2,
+   "log": "search-tune-b36_none-tune-b36_turn_stage35_seed2.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 3,
+   "log": "search-tune-b36_none-tune-b36_turn_stage35_seed3.jsonl"
+  }
+ ],
+ "settings": {
+  "width": 40,
+  "k": 3,
+  "h": 6,
+  "delay": 0,
+  "blind": 1,
+  "kill": 1000,
+  "life": 400,
+  "end": 20000,
+  "level": 60,
+  "near": 6,
+  "guard": 8,
+  "guardCells": 10
+ },
+ "note": "A search player, no model and no key (results/2026-11-06-search-players)."
+}

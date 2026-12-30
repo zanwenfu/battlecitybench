@@ -1,0 +1,29 @@
+{
+ "label": "s-luna-am",
+ "started": "20261109T042621Z",
+ "commit": "",
+ "games": [
+  {
+   "stage": 2,
+   "seed": 6,
+   "log": "20261109T042621Z_s-luna-am_openai-global.openai.gpt-6-luna_turn_stage2_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "openai",
+  "model": "global.openai.gpt-6-luna",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.05,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+  "max_output_tokens": 4096,
+  "prompt_version": "1.2-ammo2",
+  "team": "none",
+  "cache_rules": true,
+  "hard_max_cost": 0.2
+ }
+}

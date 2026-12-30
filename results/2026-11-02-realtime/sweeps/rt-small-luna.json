@@ -1,0 +1,31 @@
+{
+ "label": "rt-small-luna",
+ "started": "20261102T222441Z",
+ "commit": "fb317c7",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "log": "20261102T222441Z_rt-small-luna_openai-global.openai.gpt-6-luna_realtime_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "log": "20261102T222441Z_rt-small-luna_openai-global.openai.gpt-6-luna_realtime_stage22_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "openai",
+  "model": "global.openai.gpt-6-luna",
+  "effort": "medium",
+  "mode": "realtime",
+  "decision_ticks": 30,
+  "max_seconds": 180,
+  "max_cost": 0.3,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+  "max_output_tokens": 4096,
+  "prompt_version": "1.2"
+ }
+}

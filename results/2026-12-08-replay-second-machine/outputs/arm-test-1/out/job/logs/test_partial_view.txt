@@ -1,0 +1,28 @@
+test_the_full_view_hides_nothing_and_says_so (test_partial_view.FullViewTextTest.test_the_full_view_hides_nothing_and_says_so) ... ok
+test_25_the_global_observation_of_a_partial_view_game_is_refused (test_partial_view.GuardsTest.test_25_the_global_observation_of_a_partial_view_game_is_refused) ... ok
+test_a_view_the_text_cannot_state_is_refused (test_partial_view.GuardsTest.test_a_view_the_text_cannot_state_is_refused) ... ok
+test_only_the_stated_window_sizes (test_partial_view.GuardsTest.test_only_the_stated_window_sizes) ... ok
+test_refused_unless_two_scripts_in_the_team_game_with_no_other_change (test_partial_view.GuardsTest.test_refused_unless_two_scripts_in_the_team_game_with_no_other_change) ... ok
+test_18_the_fixtures_verify_and_their_prompts_render_word_for_word (test_partial_view.LogTest.test_18_the_fixtures_verify_and_their_prompts_render_word_for_word) ... ok
+test_26_a_changed_seen_letter_or_kill_is_caught (test_partial_view.LogTest.test_26_a_changed_seen_letter_or_kill_is_caught) ... ok
+test_27_a_message_reaches_the_teammate_word_for_word_one_turn_later (test_partial_view.LogTest.test_27_a_message_reaches_the_teammate_word_for_word_one_turn_later) ... ok
+test_a_fresh_partial_view_game_logs_what_the_replay_finds (test_partial_view.LogTest.test_a_fresh_partial_view_game_logs_what_the_replay_finds) ... ok
+test_the_fixtures_carry_the_new_fields (test_partial_view.LogTest.test_the_fixtures_carry_the_new_fields) ... ok
+test_only_the_listed_edits_differ (test_partial_view.RulesTextTest.test_only_the_listed_edits_differ) ... ok
+test_only_the_stated_sizes (test_partial_view.RulesTextTest.test_only_the_stated_sizes) ... ok
+test_the_draft_versions_cannot_be_chosen (test_partial_view.RulesTextTest.test_the_draft_versions_cannot_be_chosen) ... ok
+test_what_each_view_says (test_partial_view.RulesTextTest.test_what_each_view_says) ... ok
+test_2_old_turn_texts_render_word_for_word (test_partial_view.SwitchOffTest.test_2_old_turn_texts_render_word_for_word) ... ok
+test_2_the_rerender_check_catches_a_changed_word (test_partial_view.SwitchOffTest.test_2_the_rerender_check_catches_a_changed_word) ... ok
+test_4_no_partial_view_fields_with_the_switch_off (test_partial_view.SwitchOffTest.test_4_no_partial_view_fields_with_the_switch_off) ... ok
+test_v12_text_never_says_view (test_partial_view.SwitchOffTest.test_v12_text_never_says_view) ... ok
+test_13_no_hidden_enemy_in_the_text_or_on_the_map (test_partial_view.TurnTextTest.test_13_no_hidden_enemy_in_the_text_or_on_the_map) ... ok
+test_13_no_hidden_shooter_and_no_other_tanks_gun_in_the_view (test_partial_view.TurnTextTest.test_13_no_hidden_shooter_and_no_other_tanks_gun_in_the_view) ... ok
+test_13_the_views_hold_exactly_what_the_stated_window_shows (test_partial_view.TurnTextTest.test_13_the_views_hold_exactly_what_the_stated_window_shows) ... ok
+test_15_the_text_states_the_engine_window_and_counts (test_partial_view.TurnTextTest.test_15_the_text_states_the_engine_window_and_counts) ... ok
+test_16_letters_follow_creation_order_and_agree_between_teammates (test_partial_view.TurnTextTest.test_16_letters_follow_creation_order_and_agree_between_teammates) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 7.689s
+
+OK

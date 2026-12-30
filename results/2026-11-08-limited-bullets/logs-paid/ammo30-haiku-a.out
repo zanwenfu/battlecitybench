@@ -1,0 +1,5 @@
+sweep ammo30-haiku-a: 1 games, 1 at a time, code 701d75a
+Sweep ammo30-haiku-a: claude-haiku-5-5 (medium effort), turn mode, code 701d75a
+  0 of 1 games played to the end (1 stopped or failed)
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  ammo          19     1    62.8     125       3.9  0.069

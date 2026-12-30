@@ -1,0 +1,36 @@
+key file read and removed
+advice-b2-haiku: code 90ad74e on node-36, started 2026-11-06T23:42:55Z 
+round 1 done 2026-11-06T23:44:56Z
+round 2 done 2026-11-06T23:47:01Z
+== adv-b2-haiku-cur-1.txt
+  16 of 16 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/16 (0%, 95% CI 0%-19%); base lost 9
+  mean kills 2.44 (95% CI 1.31-3.88)
+  answers per game 13, 3.1 s per answer, unusable replies 0; cost $0.107 ($0.007 a game), plus $0.012 for 16 answers that arrived after their game ended
+  real-time clock: 0 of 215 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 0 answers delayed by a retried request
+== adv-b2-haiku-cur-2.txt
+  17 of 17 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/17 (0%, 95% CI 0%-18%); base lost 5
+  mean kills 4.53 (95% CI 2.65-6.71)
+  answers per game 16, 3.0 s per answer, unusable replies 0; cost $0.130 ($0.008 a game), plus $0.014 for 17 answers that arrived after their game ended
+  real-time clock: 0 of 269 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 0 answers delayed by a retried request
+== adv-b2-haiku-noa-1.txt
+  OVER THE ESTIMATE: the spend $0.153 passed --estimate $0.15; every game still plays to its end (emergency stop at $0.40)
+  17 of 17 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/17 (0%, 95% CI 0%-18%); base lost 7
+  mean kills 3.18 (95% CI 1.76-4.76)
+  answers per game 18, 2.8 s per answer, unusable replies 0; cost $0.143 ($0.008 a game), plus $0.012 for 17 answers that arrived after their game ended
+  real-time clock: 0 of 314 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 0 answers delayed by a retried request
+== adv-b2-haiku-noa-2.txt
+  16 of 16 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/16 (0%, 95% CI 0%-19%); base lost 8
+  mean kills 3.69 (95% CI 2.00-5.69)
+  answers per game 17, 2.9 s per answer, unusable replies 0; cost $0.120 ($0.007 a game), plus $0.011 for 16 answers that arrived after their game ended
+  real-time clock: 0 of 265 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 0 answers delayed by a retried request
+haiku, batch b2: 66 logs; maps 33 a version; first turn same as Table 6's 66/66 asked at the same frame; problems 0
+check exit 0
+finished 2026-11-06T23:47:22Z

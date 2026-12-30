@@ -1,0 +1,85 @@
+Thu Nov 12 00:16:38 UTC 2026
+4596c5aca704455d07efe12d0463be7c17986ff2fec3b543a666d896948f08f5  env/dist/server.mjs
+v22.23.4
+Python 3.12.16
+Thu Nov 12 00:21:25 UTC 2026
+turret 105 games, 13777 answers
+idle 105 games, 9891 answers
+hint-careful 105 games, 11941 answers
+hint-literal 105 games, 10565 answers
+hint-home 105 games, 12999 answers
+turret 105 games, 974 kills traced of 971 logged; 10 with no bullet; 44 point blank; 1 fired earlier
+idle 105 games, 0 kills traced of 0 logged; 0 with no bullet; 0 point blank; 0 fired earlier
+hint-careful 105 games, 1167 kills traced of 1161 logged; 27 with no bullet; 155 point blank; 2 fired earlier
+hint-literal 105 games, 978 kills traced of 976 logged; 16 with no bullet; 135 point blank; 2 fired earlier
+hint-home 105 games, 986 kills traced of 979 logged; 5 with no bullet; 74 point blank; 7 fired earlier
+turret 105 games, 172 lives lost; 0 failed the check
+idle 105 games, 227 lives lost; 0 failed the check
+hint-careful 105 games, 270 lives lost; 0 failed the check
+hint-literal 105 games, 292 lives lost; 0 failed the check
+hint-home 105 games, 238 lives lost; 0 failed the check
+Thu Nov 12 00:25:41 UTC 2026
+Opus-am 35 games replayed exactly, 3958 answers; 0 turn texts differ from the rebuild
+Sol-am 35 games replayed exactly, 3827 answers; 0 turn texts differ from the rebuild
+Sonnet-am 35 games replayed exactly, 3140 answers; 0 turn texts differ from the rebuild
+Haiku-am 35 games replayed exactly, 3818 answers; 0 turn texts differ from the rebuild
+Luna-am 35 games replayed exactly, 2961 answers; 0 turn texts differ from the rebuild
+GLM-am 35 games replayed exactly, 2810 answers; 0 turn texts differ from the rebuild
+Jev-am 35 games replayed exactly, 2827 answers; 0 turn texts differ from the rebuild
+Opus-st 12 games replayed exactly, 1486 answers; 0 turn texts differ from the rebuild
+Sol-st 12 games replayed exactly, 1311 answers; 0 turn texts differ from the rebuild
+Sonnet-st 12 games replayed exactly, 1312 answers; 0 turn texts differ from the rebuild
+Haiku-st 12 games replayed exactly, 1499 answers; 0 turn texts differ from the rebuild
+Luna-st 12 games replayed exactly, 1311 answers; 0 turn texts differ from the rebuild
+GLM-st 12 games replayed exactly, 1400 answers; 0 turn texts differ from the rebuild
+Jev-st 12 games replayed exactly, 1116 answers; 0 turn texts differ from the rebuild
+Opus-st2 12 games replayed exactly, 1410 answers; 0 turn texts differ from the rebuild
+Sol-st2 12 games replayed exactly, 1368 answers; 0 turn texts differ from the rebuild
+Sonnet-st2 12 games replayed exactly, 1339 answers; 0 turn texts differ from the rebuild
+Haiku-st2 12 games replayed exactly, 1495 answers; 0 turn texts differ from the rebuild
+Luna-st2 12 games replayed exactly, 1250 answers; 0 turn texts differ from the rebuild
+GLM-st2 12 games replayed exactly, 1074 answers; 0 turn texts differ from the rebuild
+Jev-st2 12 games replayed exactly, 1094 answers; 0 turn texts differ from the rebuild
+Opus-am 35 games, 374 kills traced of 373 logged; 13 with no bullet; 71 point blank; 1 fired earlier
+Sol-am 35 games, 406 kills traced of 405 logged; 8 with no bullet; 88 point blank; 0 fired earlier
+Sonnet-am 35 games, 252 kills traced of 252 logged; 2 with no bullet; 55 point blank; 0 fired earlier
+Haiku-am 35 games, 325 kills traced of 324 logged; 8 with no bullet; 58 point blank; 0 fired earlier
+Luna-am 35 games, 280 kills traced of 280 logged; 10 with no bullet; 62 point blank; 0 fired earlier
+GLM-am 35 games, 192 kills traced of 192 logged; 0 with no bullet; 33 point blank; 0 fired earlier
+Jev-am 35 games, 148 kills traced of 148 logged; 1 with no bullet; 42 point blank; 0 fired earlier
+Opus-st 12 games, 187 kills traced of 187 logged; 3 with no bullet; 31 point blank; 0 fired earlier
+Sol-st 12 games, 175 kills traced of 175 logged; 6 with no bullet; 43 point blank; 0 fired earlier
+Sonnet-st 12 games, 135 kills traced of 135 logged; 2 with no bullet; 22 point blank; 0 fired earlier
+Haiku-st 12 games, 137 kills traced of 136 logged; 2 with no bullet; 26 point blank; 1 fired earlier
+Luna-st 12 games, 146 kills traced of 146 logged; 4 with no bullet; 31 point blank; 0 fired earlier
+GLM-st 12 games, 148 kills traced of 148 logged; 2 with no bullet; 30 point blank; 0 fired earlier
+Jev-st 12 games, 58 kills traced of 58 logged; 4 with no bullet; 11 point blank; 0 fired earlier
+Opus-st2 12 games, 188 kills traced of 188 logged; 5 with no bullet; 28 point blank; 0 fired earlier
+Sol-st2 12 games, 188 kills traced of 188 logged; 8 with no bullet; 29 point blank; 0 fired earlier
+Sonnet-st2 12 games, 147 kills traced of 147 logged; 2 with no bullet; 27 point blank; 0 fired earlier
+Haiku-st2 12 games, 144 kills traced of 144 logged; 3 with no bullet; 24 point blank; 0 fired earlier
+Luna-st2 12 games, 151 kills traced of 151 logged; 3 with no bullet; 24 point blank; 0 fired earlier
+GLM-st2 12 games, 117 kills traced of 116 logged; 2 with no bullet; 35 point blank; 0 fired earlier
+Jev-st2 12 games, 70 kills traced of 70 logged; 0 with no bullet; 24 point blank; 0 fired earlier
+Opus-am 35 games, 74 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Sol-am 35 games, 97 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Sonnet-am 35 games, 82 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Haiku-am 35 games, 87 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Luna-am 35 games, 67 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+GLM-am 35 games, 83 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Jev-am 35 games, 98 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Opus-st 12 games, 29 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Sol-st 12 games, 25 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Sonnet-st 12 games, 34 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Haiku-st 12 games, 29 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Luna-st 12 games, 35 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+GLM-st 12 games, 36 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Jev-st 12 games, 30 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Opus-st2 12 games, 30 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Sol-st2 12 games, 21 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Sonnet-st2 12 games, 35 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Haiku-st2 12 games, 31 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Luna-st2 12 games, 30 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+GLM-st2 12 games, 32 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+Jev-st2 12 games, 30 lives lost; 0 failed the check; 0 lost to the standing-still rule; 0 stand-ins lost to it
+ALL DONE

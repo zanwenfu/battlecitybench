@@ -1,0 +1,13 @@
+sweep v4m-self-h: 8 games, 8 at a time, code 3a2eb34
+Duels v4m-self-h: haiku, code 3a2eb34
+  8 of 8 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  haiku        haiku        p2       eagle           5.8      22  0.012
+      3    6  haiku        haiku        draw     eagle           7.2      28  0.016
+      4    6  haiku        haiku        p2       eagle          10.7      42  0.024
+      8    6  haiku        haiku        p2       eagle          17.1      66  0.051
+     12    6  haiku        haiku        p2       lives          21.3      84  0.046
+     15    6  haiku        haiku        p1       eagle           7.9      30  0.017
+     22    6  haiku        haiku        p1       eagle           7.0      26  0.014
+     34    6  haiku        haiku        p2       eagle          10.1      38  0.022
+  haiku against itself: P1 won 2, P2 won 5, drawn 1, timed out 0 of 8

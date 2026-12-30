@@ -1,0 +1,73 @@
+# jobs/job_a10.sh dry, run Sun 13 Dec 2026 about 5:07-5:08 pm ET (69 s, exit 0), with the final code after the second independent check (uncommitted); the scratch dry folder is written DRY. A run at about 4:56 pm ET, before two docstring edits, gave the same output
+failed check, as it should: STEP dry FAIL: variation check: NOT CLEAR: records found on variations 17-19: do not launch; no COMMIT.txt written
+refused as it should: gate : STEP gate FAIL: no DRY/failed_check/COMMIT.txt: run the check step first (a failed check writes none)
+refused as it should: batch 29 sp: STEP batch FAIL: no DRY/failed_check/COMMIT.txt: run the check step first (a failed check writes none)
+refused as it should: report : STEP report FAIL: no DRY/failed_check/COMMIT.txt: run the check step first (a failed check writes none)
+refused as it should: pack gate: STEP pack FAIL: no DRY/failed_check/COMMIT.txt: run the check step first (a failed check writes none)
+refused as it should: pack 29 sp: STEP pack FAIL: no DRY/failed_check/COMMIT.txt: run the check step first (a failed check writes none)
+refused as it should: gate : STEP gate FAIL: DRY/no_pass_line/COMMIT.txt has no 'check passed' line: its check did not pass
+refused as it should: batch 29 sp: STEP batch FAIL: DRY/no_pass_line/COMMIT.txt has no 'check passed' line: its check did not pass
+refused as it should: report : STEP report FAIL: DRY/no_pass_line/COMMIT.txt has no 'check passed' line: its check did not pass
+refused as it should: pack gate: STEP pack FAIL: DRY/no_pass_line/COMMIT.txt has no 'check passed' line: its check did not pass
+refused as it should: pack 29 sp: STEP pack FAIL: DRY/no_pass_line/COMMIT.txt has no 'check passed' line: its check did not pass
+refused as it should: batch 26 sp: STEP batch FAIL: the identity gate has not passed in DRY/gate_failed (no gate/PASSED)
+refused as it should: report : STEP report FAIL: the identity gate has not passed in DRY/gate_failed (no gate/PASSED)
+refused as it should: pack gate: STEP pack FAIL: the identity gate has not passed in DRY/gate_failed (no gate/PASSED)
+refused as it should: variations [29] are not allowed here (allowed: [26]); no game played
+refused as it should: gate : STEP gate FAIL: DRY was made by a dry run; counted steps need a folder made by the check step
+refused as it should: batch 29 sp: STEP batch FAIL: DRY was made by a dry run; counted steps need a folder made by the check step
+refused as it should: report : STEP report FAIL: DRY was made by a dry run; counted steps need a folder made by the check step
+refused as it should: pack gate: STEP pack FAIL: DRY was made by a dry run; counted steps need a folder made by the check step
+heed: 2 games, 0 won, 1 base lost, 1 both out, 0 time; team kills a game 14.00
+half-LR: 2 games, 1 won, 0 base lost, 1 both out, 0 time; team kills a game 19.00
+replay problems in 0 games
+GATE PASS
+BROKEN COPY CAUGHT
+gate/PASSED: gate passed: 2026-12-13T22:08:16Z; GATE PASS; BROKEN COPY CAUGHT
+2026-12-13T22:08:16Z batch v26_sp: 1 logs of a killed call moved to counted/killed/v26_sp_20261213T220816Z; the batch is played again from its first game
+sp-AB: 3 games, 1 won, 1 base lost, 1 both out, 0 time; team kills a game 13.67
+sp-BA: 3 games, 1 won, 0 base lost, 2 both out, 0 time; team kills a game 14.33
+sp-AA: 3 games, 1 won, 0 base lost, 2 both out, 0 time; team kills a game 14.67
+sp-BB: 3 games, 0 won, 0 base lost, 3 both out, 0 time; team kills a game 14.00
+replay problems in 0 games
+batch v26_sp: 8 s
+1 of 1 the same
+half-LR: 3 games, 2 won, 0 base lost, 1 both out, 0 time; team kills a game 16.00
+half-RL: 3 games, 0 won, 0 base lost, 3 both out, 0 time; team kills a game 14.00
+half-LL: 3 games, 2 won, 1 base lost, 0 both out, 0 time; team kills a game 14.33
+half-RR: 3 games, 1 won, 0 base lost, 2 both out, 0 time; team kills a game 14.67
+replay problems in 0 games
+batch v26_half: 7 s
+heed: 3 games, 1 won, 1 base lost, 1 both out, 0 time; team kills a game 14.33
+ff: 3 games, 1 won, 0 base lost, 2 both out, 0 time; team kills a game 13.00
+replay problems in 0 games
+batch v26_ref: 5 s
+refused as it should: the same batch again: STEP dry FAIL: batch v26_sp was already played
+30 of 30 logs the same as practice, answer for answer; 0 different
+DRY RUN (practice games; not a result)
+A10 report: 3 games a team (maps 3-33, variations 26), commit b47cc435c73e
+wins of 3: sp-AB 1, sp-BA 1, sp-AA 1, sp-BB 0, heed 1, ff 1, half-LR 2, half-RL 0, half-LL 2, half-RR 1
+C1 strict letter specialists, matched minus doubled (6 matched games against 6 doubled): +0.5 games of 3 = +16.7 points (95% interval +0.0 to +50.0; exact p 1; Holm 1) -> (d) inconclusive
+C2 ff minus heed (3 games against 3): +0 games of 3 = +0.0 points (95% interval +0.0 to +0.0; exact p 1; Holm 1) -> (c) not found
+H secondary, outside the family: soft halves, matched minus doubled (6 against 6): -0.5 games of 3 = -16.7 points (95% interval -50.0 to +0.0; exact p 1; unadjusted) -> (a) small, as predicted: a soft-split gain as large as the margin (+12.4 points) is ruled out
+C1 minus H secondary, outside the family: C1's gain minus H's, on the same 3 games: +1.0 games of 3 = +33.3 points (95% interval +0.0 to +100.0; exact p 1; unadjusted) -> (c) not found: the two splits' gains are not told apart
+C1 read with H: not shown: C1 was not found
+descriptive, per team (counts a game):
+  sp-AB: {"won": 1, "base_lost": 1, "both_out": 1, "timeout": 0, "team_kills_a_game": 13.667, "teammate_freezes_a_game": 1.667, "held_for_teammate_a_game": 20.667, "held_not_mine_a_game": 10.333, "set_A_destroyed_a_game": 7.333, "set_B_destroyed_a_game": 6.667}
+  sp-BA: {"won": 1, "base_lost": 0, "both_out": 2, "timeout": 0, "team_kills_a_game": 14.333, "teammate_freezes_a_game": 0.333, "held_for_teammate_a_game": 8.333, "held_not_mine_a_game": 8.0, "set_A_destroyed_a_game": 7.667, "set_B_destroyed_a_game": 6.667}
+  sp-AA: {"won": 1, "base_lost": 0, "both_out": 2, "timeout": 0, "team_kills_a_game": 14.667, "teammate_freezes_a_game": 0.667, "held_for_teammate_a_game": 3.0, "held_not_mine_a_game": 15.0, "set_A_destroyed_a_game": 8.333, "set_B_destroyed_a_game": 6.667}
+  sp-BB: {"won": 0, "base_lost": 0, "both_out": 3, "timeout": 0, "team_kills_a_game": 14.0, "teammate_freezes_a_game": 0.333, "held_for_teammate_a_game": 7.0, "held_not_mine_a_game": 19.667, "set_A_destroyed_a_game": 6.333, "set_B_destroyed_a_game": 7.333}
+  heed: {"won": 1, "base_lost": 1, "both_out": 1, "timeout": 0, "team_kills_a_game": 14.333, "teammate_freezes_a_game": 1.333, "held_for_teammate_a_game": 5.0, "held_not_mine_a_game": 0.0, "set_A_destroyed_a_game": 7.333, "set_B_destroyed_a_game": 6.333}
+  ff: {"won": 1, "base_lost": 0, "both_out": 2, "timeout": 0, "team_kills_a_game": 13.0, "teammate_freezes_a_game": 13.0, "held_for_teammate_a_game": 2.333, "held_not_mine_a_game": 0.0, "set_A_destroyed_a_game": 6.333, "set_B_destroyed_a_game": 6.667}
+  half-LR: {"won": 2, "base_lost": 0, "both_out": 1, "timeout": 0, "team_kills_a_game": 16.0, "teammate_freezes_a_game": 0.333, "held_for_teammate_a_game": 1.667, "held_not_mine_a_game": 0.0, "set_A_destroyed_a_game": 7.333, "set_B_destroyed_a_game": 8.0}
+  half-RL: {"won": 0, "base_lost": 0, "both_out": 3, "timeout": 0, "team_kills_a_game": 14.0, "teammate_freezes_a_game": 0.667, "held_for_teammate_a_game": 5.667, "held_not_mine_a_game": 0.0, "set_A_destroyed_a_game": 7.333, "set_B_destroyed_a_game": 6.667}
+  half-LL: {"won": 2, "base_lost": 1, "both_out": 0, "timeout": 0, "team_kills_a_game": 14.333, "teammate_freezes_a_game": 0.0, "held_for_teammate_a_game": 38.333, "held_not_mine_a_game": 0.0, "set_A_destroyed_a_game": 7.333, "set_B_destroyed_a_game": 7.333}
+  half-RR: {"won": 1, "base_lost": 0, "both_out": 2, "timeout": 0, "team_kills_a_game": 14.667, "teammate_freezes_a_game": 0.0, "held_for_teammate_a_game": 2.667, "held_not_mine_a_game": 0.0, "set_A_destroyed_a_game": 8.0, "set_B_destroyed_a_game": 7.0}
+enemies of each set destroyed a game (strict pairings; described, not tested): matched, set A 7.50, matched, set B 6.67, doubled, hunted set 7.83, doubled, unhunted set 6.50; doubled, unhunted minus hunted -1.33; matched, set A minus set B +0.83
+  expected (plan section 4): in the doubled pairings, fewer of the unhunted set than of the hunted set; in the matched pairings, the two sets about equally (practice variation 26: 4.17 against 5.69; 6.86 and 6.36)
+turns an enemy stays on the field (strict pairings; a description only, it does not separate the arms and is not a mechanism check): matched 25.4, doubled, hunted set 13.9, doubled, unhunted set 26.6
+runs_gate.tar.xz: 4 logs packed and listed back, sha256 5f42c8ed2bd8d669bc8bb06c4103d9d38f63c41a521945c5ca3ba589e9de898d
+runs_v26_sp.tar.xz: 12 logs packed and listed back, sha256 a4c25d88b0f8f8a6727cb85b5c7382e8042eeb8b3acd1e83b7dbecf7c49256ff
+runs_v26_half.tar.xz: 12 logs packed and listed back, sha256 e69f88d6889f30aec40c3357b7ad371af4fa6d3e2da24a6e35726de0508efbfd
+runs_v26_ref.tar.xz: 6 logs packed and listed back, sha256 de4bae2747d04040ec1d4978d14de5595e3ba3462b1f64b6659be0c0be1c1ed9
+STEP dry PASS (uncommitted code)

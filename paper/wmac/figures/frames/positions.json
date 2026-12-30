@@ -1,0 +1,92 @@
+{
+ "8": {
+  "tanks": [
+   {
+    "side": "player",
+    "player": 0,
+    "x": 64,
+    "y": 152.25,
+    "dir": "up",
+    "letter": null
+   },
+   {
+    "side": "player",
+    "player": 1,
+    "x": 128,
+    "y": 192,
+    "dir": "up",
+    "letter": null
+   },
+   {
+    "side": "bot",
+    "player": null,
+    "x": 40,
+    "y": 32,
+    "dir": "down",
+    "letter": null
+   },
+   {
+    "side": "bot",
+    "player": null,
+    "x": 192,
+    "y": 0,
+    "dir": "down",
+    "letter": null
+   }
+  ],
+  "eagle": {
+   "x": 96,
+   "y": 192,
+   "broken": false
+  }
+ },
+ "83": {
+  "tanks": [
+   {
+    "side": "player",
+    "player": 0,
+    "x": 16,
+    "y": 184,
+    "dir": "up",
+    "letter": null
+   },
+   {
+    "side": "player",
+    "player": 1,
+    "x": 184,
+    "y": 160,
+    "dir": "up",
+    "letter": null
+   },
+   {
+    "side": "bot",
+    "player": null,
+    "x": 48,
+    "y": 16,
+    "dir": "left",
+    "letter": "M"
+   },
+   {
+    "side": "bot",
+    "player": null,
+    "x": 119,
+    "y": 0,
+    "dir": "left",
+    "letter": "N"
+   },
+   {
+    "side": "bot",
+    "player": null,
+    "x": 0,
+    "y": 5,
+    "dir": "down",
+    "letter": "O"
+   }
+  ],
+  "eagle": {
+   "x": 96,
+   "y": 192,
+   "broken": false
+  }
+ }
+}

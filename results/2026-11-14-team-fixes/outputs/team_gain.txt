@@ -1,0 +1,12 @@
+Team gain, maps 1-35, variation 6 (35 games each). Intervals: maps resampled.
+
+team                 team kills   won  per tank   alone      team minus alone (95%)    per tank minus alone (95%)
+Haiku                     16.17   54%      8.09   10.34      +5.83 (+3.77 to +7.94)        -2.26 (-3.97 to -0.51)
+Jev                        8.80    9%      4.40    5.40      +3.40 (+2.03 to +4.80)        -1.00 (-2.27 to +0.20)
+game AI                   18.86   80%      9.43   15.11      +3.74 (+2.06 to +5.63)        -5.69 (-7.24 to -3.94)
+script                    16.71   49%      8.36   11.49      +5.23 (+3.31 to +7.20)        -3.13 (-4.96 to -1.23)
+script (heeding)          16.80   51%      8.40   11.49      +5.31 (+3.23 to +7.49)        -3.09 (-4.96 to -1.13)
+script (splitting)        16.11   43%      8.06   11.49      +4.63 (+2.83 to +6.51)        -3.43 (-5.16 to -1.64)
+
+T4. Haiku team's gain minus the game AI pair's gain: +2.09 (-0.51 to +4.54) kills a game
+T2. Splitting team minus heeding team: -0.69 (-2.06 to +0.63) kills a game

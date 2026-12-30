@@ -1,0 +1,217 @@
+{
+ "games_a_team": 3,
+ "variations": [
+  26
+ ],
+ "maps": [
+  3,
+  7,
+  33
+ ],
+ "commit": "b47cc435c73eb9beabe9425fc66a68b16730c42b",
+ "wins": {
+  "sp-AB": 1,
+  "sp-BA": 1,
+  "sp-AA": 1,
+  "sp-BB": 0,
+  "heed": 1,
+  "ff": 1,
+  "half-LR": 2,
+  "half-RL": 0,
+  "half-LL": 2,
+  "half-RR": 1
+ },
+ "C1": {
+  "games": 0.5,
+  "points": 16.666666666666668,
+  "p": 1.0,
+  "interval_games": [
+   0.0,
+   1.5
+  ],
+  "interval_points": [
+   0.0,
+   50.0
+  ],
+  "p_holm": 1.0,
+  "reading": "(d) inconclusive"
+ },
+ "C2": {
+  "games": 0.0,
+  "points": 0.0,
+  "p": 1.0,
+  "interval_games": [
+   0.0,
+   0.0
+  ],
+  "interval_points": [
+   0.0,
+   0.0
+  ],
+  "p_holm": 1.0,
+  "reading": "(c) not found"
+ },
+ "H": {
+  "games": -0.5,
+  "points": -16.666666666666668,
+  "p": 1.0,
+  "interval_games": [
+   -1.5,
+   0.0
+  ],
+  "interval_points": [
+   -50.0,
+   0.0
+  ],
+  "reading": "(a) small, as predicted: a soft-split gain as large as the margin (+12.4 points) is ruled out"
+ },
+ "dose": "not shown: C1 was not found",
+ "C1_minus_H": {
+  "games": 1.0,
+  "points": 33.333333333333336,
+  "p": 1.0,
+  "interval_games": [
+   0.0,
+   3.0
+  ],
+  "interval_points": [
+   0.0,
+   100.0
+  ],
+  "reading": "(c) not found: the two splits' gains are not told apart"
+ },
+ "descriptive": {
+  "sp-AB": {
+   "won": 1,
+   "base_lost": 1,
+   "both_out": 1,
+   "timeout": 0,
+   "team_kills_a_game": 13.666666666666666,
+   "teammate_freezes_a_game": 1.6666666666666667,
+   "held_for_teammate_a_game": 20.666666666666668,
+   "held_not_mine_a_game": 10.333333333333334,
+   "set_A_destroyed_a_game": 7.333333333333333,
+   "set_B_destroyed_a_game": 6.666666666666667
+  },
+  "sp-BA": {
+   "won": 1,
+   "base_lost": 0,
+   "both_out": 2,
+   "timeout": 0,
+   "team_kills_a_game": 14.333333333333334,
+   "teammate_freezes_a_game": 0.3333333333333333,
+   "held_for_teammate_a_game": 8.333333333333334,
+   "held_not_mine_a_game": 8.0,
+   "set_A_destroyed_a_game": 7.666666666666667,
+   "set_B_destroyed_a_game": 6.666666666666667
+  },
+  "sp-AA": {
+   "won": 1,
+   "base_lost": 0,
+   "both_out": 2,
+   "timeout": 0,
+   "team_kills_a_game": 14.666666666666666,
+   "teammate_freezes_a_game": 0.6666666666666666,
+   "held_for_teammate_a_game": 3.0,
+   "held_not_mine_a_game": 15.0,
+   "set_A_destroyed_a_game": 8.333333333333334,
+   "set_B_destroyed_a_game": 6.666666666666667
+  },
+  "sp-BB": {
+   "won": 0,
+   "base_lost": 0,
+   "both_out": 3,
+   "timeout": 0,
+   "team_kills_a_game": 14.0,
+   "teammate_freezes_a_game": 0.3333333333333333,
+   "held_for_teammate_a_game": 7.0,
+   "held_not_mine_a_game": 19.666666666666668,
+   "set_A_destroyed_a_game": 6.333333333333333,
+   "set_B_destroyed_a_game": 7.333333333333333
+  },
+  "heed": {
+   "won": 1,
+   "base_lost": 1,
+   "both_out": 1,
+   "timeout": 0,
+   "team_kills_a_game": 14.333333333333334,
+   "teammate_freezes_a_game": 1.3333333333333333,
+   "held_for_teammate_a_game": 5.0,
+   "held_not_mine_a_game": 0.0,
+   "set_A_destroyed_a_game": 7.333333333333333,
+   "set_B_destroyed_a_game": 6.333333333333333
+  },
+  "ff": {
+   "won": 1,
+   "base_lost": 0,
+   "both_out": 2,
+   "timeout": 0,
+   "team_kills_a_game": 13.0,
+   "teammate_freezes_a_game": 13.0,
+   "held_for_teammate_a_game": 2.3333333333333335,
+   "held_not_mine_a_game": 0.0,
+   "set_A_destroyed_a_game": 6.333333333333333,
+   "set_B_destroyed_a_game": 6.666666666666667
+  },
+  "half-LR": {
+   "won": 2,
+   "base_lost": 0,
+   "both_out": 1,
+   "timeout": 0,
+   "team_kills_a_game": 16.0,
+   "teammate_freezes_a_game": 0.3333333333333333,
+   "held_for_teammate_a_game": 1.6666666666666667,
+   "held_not_mine_a_game": 0.0,
+   "set_A_destroyed_a_game": 7.333333333333333,
+   "set_B_destroyed_a_game": 8.0
+  },
+  "half-RL": {
+   "won": 0,
+   "base_lost": 0,
+   "both_out": 3,
+   "timeout": 0,
+   "team_kills_a_game": 14.0,
+   "teammate_freezes_a_game": 0.6666666666666666,
+   "held_for_teammate_a_game": 5.666666666666667,
+   "held_not_mine_a_game": 0.0,
+   "set_A_destroyed_a_game": 7.333333333333333,
+   "set_B_destroyed_a_game": 6.666666666666667
+  },
+  "half-LL": {
+   "won": 2,
+   "base_lost": 1,
+   "both_out": 0,
+   "timeout": 0,
+   "team_kills_a_game": 14.333333333333334,
+   "teammate_freezes_a_game": 0.0,
+   "held_for_teammate_a_game": 38.333333333333336,
+   "held_not_mine_a_game": 0.0,
+   "set_A_destroyed_a_game": 7.333333333333333,
+   "set_B_destroyed_a_game": 7.333333333333333
+  },
+  "half-RR": {
+   "won": 1,
+   "base_lost": 0,
+   "both_out": 2,
+   "timeout": 0,
+   "team_kills_a_game": 14.666666666666666,
+   "teammate_freezes_a_game": 0.0,
+   "held_for_teammate_a_game": 2.6666666666666665,
+   "held_not_mine_a_game": 0.0,
+   "set_A_destroyed_a_game": 8.0,
+   "set_B_destroyed_a_game": 7.0
+  },
+  "enemies_destroyed_a_game_by_set": {
+   "matched, set A": 7.5,
+   "matched, set B": 6.666666666666667,
+   "doubled, hunted set": 7.833333333333333,
+   "doubled, unhunted set": 6.5
+  },
+  "field_turns_a_enemy": {
+   "matched": 25.42156862745098,
+   "doubled, hunted set": 13.882352941176471,
+   "doubled, unhunted set": 26.607843137254903
+  }
+ },
+ "dry": true
+}

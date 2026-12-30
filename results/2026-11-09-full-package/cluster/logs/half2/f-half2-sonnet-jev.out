@@ -1,0 +1,44 @@
+sweep f-half2-sonnet-jev: 34 games, 2 at a time, code 
+Duels f-half2-sonnet-jev: sonnet, jev, code 
+  34 of 34 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+     19    6  jev          sonnet       p2       eagle           9.9      38  0.116
+     19    6  sonnet       jev          p1       eagle           5.7      22  0.080
+     20    6  jev          sonnet       p2       eagle          11.9      46  0.139
+     20    6  sonnet       jev          p1       eagle           5.5      20  0.057
+     21    6  jev          sonnet       p2       eagle          13.1      50  0.143
+     21    6  sonnet       jev          p1       eagle          13.6      52  0.148
+     22    6  jev          sonnet       p1       eagle           8.5      32  0.096
+     22    6  sonnet       jev          p1       eagle          10.4      40  0.117
+     23    6  jev          sonnet       p2       eagle          14.8      58  0.161
+     23    6  sonnet       jev          p1       eagle           9.6      36  0.099
+     24    6  jev          sonnet       p2       eagle           5.5      20  0.062
+     24    6  sonnet       jev          p1       eagle           6.7      26  0.080
+     25    6  jev          sonnet       p2       eagle           5.8      22  0.060
+     25    6  sonnet       jev          p1       eagle           5.8      22  0.060
+     26    6  jev          sonnet       p2       eagle           7.0      26  0.073
+     26    6  sonnet       jev          p1       eagle           7.4      28  0.079
+     27    6  jev          sonnet       p2       eagle           6.5      24  0.069
+     27    6  sonnet       jev          p1       eagle           6.9      26  0.076
+     28    6  jev          sonnet       p2       eagle           5.7      22  0.071
+     28    6  sonnet       jev          p1       eagle           5.6      20  0.064
+     29    6  jev          sonnet       p1       eagle          11.5      44  0.133
+     29    6  sonnet       jev          p2       eagle           8.7      34  0.101
+     30    6  jev          sonnet       p2       eagle           6.8      26  0.078
+     30    6  sonnet       jev          p1       eagle          13.4      52  0.157
+     31    6  jev          sonnet       p2       eagle           8.7      34  0.109
+     31    6  sonnet       jev          p1       eagle           8.7      34  0.106
+     32    6  jev          sonnet       p2       eagle           5.5      20  0.055
+     32    6  sonnet       jev          p1       eagle           5.5      20  0.055
+     33    6  jev          sonnet       p2       eagle           9.9      38  0.111
+     33    6  sonnet       jev          p1       lives          15.5      60  0.164
+     34    6  jev          sonnet       p2       eagle          14.6      56  0.155
+     34    6  sonnet       jev          p1       eagle          11.1      42  0.120
+     35    6  jev          sonnet       p2       eagle          11.1      42  0.125
+     35    6  sonnet       jev          p1       eagle          15.1      58  0.175
+  per model:
+    sonnet       31 won, 0 drawn, 3 lost of 34; points 91% (95% CI 82%-100%); cost $3.350
+    jev          3 won, 0 drawn, 31 lost of 34; points 9% (95% CI 0%-18%); cost $0.145
+  per pairing (the first model's results):
+    sonnet vs jev: 31 won, 0 drawn, 3 lost of 34; points 91% (95% CI 82%-100%)
+  sides: P1 won 18, P2 won 16, drawn 0, timed out 0

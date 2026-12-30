@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "battle-city-bench"
+version = "0.1.0"
+description = "Python client for the headless Battle City agent environment"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+# Only the LLM harness (battle_city_bench.llm) needs these: the provider SDKs and a TOML reader for Python 3.10.
+llm = ["anthropic>=2.3", "openai>=1.40", "tomli>=2; python_version < '3.11'"]
+
+[tool.setuptools]
+packages = ["battle_city_bench", "battle_city_bench.llm"]

@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "typeRoots": ["../env/node_modules/@types"],
+    "types": ["node"],
+    "strict": true,
+    "noEmit": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "paths": {
+      "pixi.js": ["../env/node_modules/pixi.js"],
+      "pixi.js/unsafe-eval": ["../env/node_modules/pixi.js/lib/unsafe-eval/init"]
+    }
+  },
+  "include": ["src", "test", "vite.config.ts"]
+}

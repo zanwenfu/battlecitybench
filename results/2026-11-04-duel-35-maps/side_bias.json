@@ -1,0 +1,59 @@
+{
+ "rows": [
+  {
+   "policy": "hint",
+   "rules": "engine",
+   "games": 35,
+   "p1": 4,
+   "p2": 17,
+   "draw": 4,
+   "timeout": 10
+  },
+  {
+   "policy": "hint",
+   "rules": "mirrored",
+   "games": 35,
+   "p1": 1,
+   "p2": 1,
+   "draw": 22,
+   "timeout": 11
+  },
+  {
+   "policy": "noisy",
+   "rules": "engine",
+   "games": 350,
+   "p1": 41,
+   "p2": 131,
+   "draw": 151,
+   "timeout": 27
+  },
+  {
+   "policy": "noisy",
+   "rules": "mirrored",
+   "games": 350,
+   "p1": 1,
+   "p2": 0,
+   "draw": 311,
+   "timeout": 38
+  },
+  {
+   "policy": "wild",
+   "rules": "engine",
+   "games": 350,
+   "p1": 47,
+   "p2": 129,
+   "draw": 156,
+   "timeout": 18
+  },
+  {
+   "policy": "wild",
+   "rules": "mirrored",
+   "games": 350,
+   "p1": 0,
+   "p2": 0,
+   "draw": 314,
+   "timeout": 36
+  }
+ ],
+ "note": "1,470 games on all 35 maps (hint: variation 6; noisy, 30% random answers, and wild, 60%: variations 1-10), code 3a2eb34, 2026-11-04; tools/scripted_duels.py bias, jobs/sidebias.sbatch (logs on the Drive copy). Under the mirrored rules the 3 side wins all come from the double pickup, since fixed by fair_pickups."
+}

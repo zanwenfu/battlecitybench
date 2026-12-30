@@ -1,0 +1,28 @@
+The Haiku team test with enough games: the Haiku pair (subscription, v1.2) against the heeding script team.
+105 pairs: maps 1-35 (35), variations [6, 7, 8].
+Kills counted from turn outcomes match every game's summary: yes. Unusable Haiku answers: 0 of 24998.
+
+  team              won  kills eagle lost both out lives lost s to clear* at 19-20 hits on mate  same target above chance staying put
+  Haiku pair         59  16.31         15       31       3.86       115.2      56%         0.88                     +3.7        45.2%
+  heeding scripts    59  16.98         17       29       4.24       116.3      55%         0.85                     +2.5         8.6%
+  variation 6: wins Haiku pair 19, heeding scripts 18 of 35
+  variation 7: wins Haiku pair 19, heeding scripts 20 of 35
+  variation 8: wins Haiku pair 21, heeding scripts 21 of 35
+  * the game's seconds if won, else 180.
+
+Haiku pair minus heeding scripts, paired by map and variation (95%; CLEAR: the interval excludes 0):
+  PRIMARY wins (points)                              +0.00  (-11.43 to +10.48); detectable 15.59; the planner's gain +12.38 is ABOVE the upper end: ruled out
+  PRIMARY win ratio (net share of pairs)             +0.09  (-0.12 to +0.28); detectable 0.29; the planner's gain +0.30 is ABOVE the upper end: ruled out
+  team kills                                         -0.67  (-1.57 to +0.16); detectable 1.24
+  gain over alone, kills (diff. in diff.)            -0.04  (-1.66 to +1.59); detectable 2.31
+  gain over alone, wins (points, diff. in diff.)     +0.95  (-12.38 to +14.29); detectable 18.46
+  seconds to clear                                   -1.09  (-13.49 to +11.85); detectable 17.99
+  eagle lost (points)                                -1.90  (-11.43 to +5.71); detectable 12.33
+  both tanks out (points)                            +1.90  (-12.38 to +17.14); detectable 20.56
+  lives lost                                         -0.38  (-0.79 to +0.01); detectable 0.58
+  hits on the teammate a game                        +0.03  (-0.22 to +0.30); detectable 0.37
+  same target above chance (points)                  +1.17  (-1.96 to +4.27); detectable 4.42
+  staying put (points)                              +36.57  (+33.64 to +39.55); detectable 4.23  CLEAR
+  Win ratio pairs: Haiku better 57, worse 48, neither 0.
+  Wins by pair: both 44, only Haiku 15, only scripts 15, neither 31.
+  Alone on the same games: Haiku 10.43 kills, 11 wins; careful script 11.06 kills, 12 wins.

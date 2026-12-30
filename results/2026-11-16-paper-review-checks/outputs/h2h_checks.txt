@@ -1,0 +1,10 @@
+decided games: 1413
+  agent with more solo kills: 1148 of 1413 = 81.2%
+  agent with more solo wins: 1171 of 1413 = 82.9%
+  agent with best possible order (each pair's own leader): 1206 of 1413 = 85.4%
+within the four close pairs (259 decided games):
+  more solo kills: 105 = 40.5%
+  more solo wins: 128 = 49.4%
+  each pair's own leader: 163 = 62.9%
+close pairs whose head-to-head leader is not the solo-kills leader: Sol-Opus (47-21; solo kills 15.45 and 15.69); Luna-Sonnet (40-25; solo kills 10.24 and 10.53); Luna-Haiku (41-24; solo kills 10.24 and 10.43)
+solo wins: {'Sol': 49, 'Opus': 54, 'Luna': 18, 'Sonnet': 8, 'Haiku': 11, 'GLM': 4, 'Jev': 1}

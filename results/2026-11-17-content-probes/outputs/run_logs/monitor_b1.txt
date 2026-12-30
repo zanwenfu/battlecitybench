@@ -1,0 +1,4 @@
+11:34 PM load 2.85 free 40% heat warnings 0 | probe CPU 0% | answers 0
+11:36 PM load 3.22 free 35% heat warnings 0 | probe CPU 11% | answers 96
+11:38 PM load 4.50 free 36% heat warnings 0 | probe CPU 93% | answers 201
+11:40 PM load 5.62 free 39% heat warnings 0 | probe CPU 17% | answers 294

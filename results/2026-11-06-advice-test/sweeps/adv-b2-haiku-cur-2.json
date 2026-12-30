@@ -1,0 +1,109 @@
+{
+ "label": "adv-b2-haiku-cur-2",
+ "started": "20261106T234456Z",
+ "commit": "90ad74e",
+ "games": [
+  {
+   "stage": 2,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage2_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 6,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage6_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage10_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 14,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage14_seed6.jsonl"
+  },
+  {
+   "stage": 16,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage16_seed6.jsonl"
+  },
+  {
+   "stage": 18,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage18_seed6.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage20_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage24_seed6.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage26_seed6.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage28_seed6.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage30_seed6.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage32_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "log": "20261106T234456Z_adv-b2-haiku-cur-2_anthropic-claude-haiku-5-5_realtime_stage34_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "realtime",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.15,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2",
+  "team": "none",
+  "cache_rules": false,
+  "hard_max_cost": 0.4
+ }
+}

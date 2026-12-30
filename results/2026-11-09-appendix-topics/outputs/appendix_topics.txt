@@ -1,0 +1,64 @@
+1. Team mode: 35 games each (every map, variation 6); alone = the same player's base game on the same map
+  Haiku: alone won 4/35, kills 10.34, base lost 5 | pair won 19/35, kills 16.17 (8.09 a tank), base lost 3 | pair minus alone: kills +5.83 (+3.80 to +7.94), wins +0.429 a game (+0.257 to +0.600)
+    a teammate's bullet froze a tank 1.29 times a game, in 19 of 35 games; spare lives taken from the teammate 17, in 16 games (8 of its 19 wins); within 4 cells of each other on 11% of turns, in the same half of the map on 26%; the tank with fewer kills made 36% of the pair's kills; eagle destroyed by: {'enemy': 2, 'P1': 0, 'P2': 1}
+  Jev: alone won 1/35, kills 5.40, base lost 4 | pair won 3/35, kills 8.80 (4.40 a tank), base lost 5 | pair minus alone: kills +3.40 (+2.06 to +4.77), wins +0.057 a game (+0.000 to +0.143)
+    a teammate's bullet froze a tank 0.40 times a game, in 11 of 35 games; spare lives taken from the teammate 21, in 16 games (1 of its 3 wins); within 4 cells of each other on 14% of turns, in the same half of the map on 21%; the tank with fewer kills made 27% of the pair's kills; eagle destroyed by: {'enemy': 5, 'P1': 0, 'P2': 0}
+  The game's own AI: alone won 13/35, kills 15.11, base lost 4 | pair won 28/35, kills 18.86 (9.43 a tank), base lost 2 | pair minus alone: kills +3.74 (+2.03 to +5.57), wins +0.429 a game (+0.257 to +0.600)
+  wins gained by pairing: {'Haiku': 15, 'Jev': 2, "The game's own AI": 15}
+
+2. Base games (105 a player): the four maps the prompt was developed on (1-4) against the other 31
+  Opus: all 35 maps 15.69 kills a game | maps 1-4 18.50, won 10/12 | maps 5-35 15.32, won 44/93
+  Sol: all 35 maps 15.45 kills a game | maps 1-4 17.17, won 9/12 | maps 5-35 15.23, won 40/93
+  Sonnet: all 35 maps 10.53 kills a game | maps 1-4 15.33, won 3/12 | maps 5-35 9.91, won 5/93
+  Haiku: all 35 maps 10.43 kills a game | maps 1-4 15.58, won 7/12 | maps 5-35 9.76, won 4/93
+  Luna: all 35 maps 10.24 kills a game | maps 1-4 16.75, won 7/12 | maps 5-35 9.40, won 11/93
+  GLM: all 35 maps 8.67 kills a game | maps 1-4 12.50, won 1/12 | maps 5-35 8.17, won 3/93
+  Jev: all 35 maps 4.67 kills a game | maps 1-4 6.08, won 1/12 | maps 5-35 4.48, won 0/93
+  The game's own AI: all 35 maps 15.07 kills a game | maps 1-4 18.67, won 10/12 | maps 5-35 14.60, won 31/93
+  order of the six LLMs on all 35 maps: ['Opus', 'Sol', 'Sonnet', 'Haiku', 'Luna', 'GLM']
+  order on the 31 maps outside development: ['Opus', 'Sol', 'Sonnet', 'Haiku', 'Luna', 'GLM'] (same order: True)
+  order on the 4 development maps: ['Opus', 'Sol', 'Luna', 'Haiku', 'Sonnet', 'GLM']
+
+3. Play in the new games against the base game (copied from results/2026-11-09-blind-review-2/opponent-behaviour.md)
+  duel Sol: fire **52% / 63%: +10.9 pts (+1.9 to +20.1)** | stay **7% / 12%: +5.1 pts (+0.8 to +10.0)**
+  duel Opus: fire **41% / 63%: +22.0 pts (+11.9 to +31.9)** | stay 36% / 33%: -2.7 pts (-10.6 to +5.3)
+  duel Luna: fire **44% / 60%: +16.3 pts (+9.7 to +22.7)** | stay 15% / 17%: +2.0 pts (-2.9 to +6.6)
+  duel Haiku: fire **14% / 50%: +35.8 pts (+28.8 to +42.4)** | stay 30% / 31%: +0.8 pts (-6.2 to +8.0)
+  duel Sonnet: fire 33% / 39%: +5.4 pts (-0.9 to +11.7) | stay 33% / 29%: -4.1 pts (-10.7 to +2.2)
+  duel GLM: fire 29% / 32%: +2.9 pts (-2.0 to +7.6) | stay 13% / 16%: +3.3 pts (-1.4 to +7.8)
+  duel Jev: fire **4% / 10%: +5.7 pts (+2.4 to +8.9)** | stay **39% / 30%: -8.7 pts (-16.3 to -0.9)**
+  race Luna: fire **49% / 33%: -15.4 pts (-26.4 to -7.5)** | stay 19% / 15%: -3.7 pts (-12.9 to +5.8)
+  race Haiku: fire **33% / 14%: -18.8 pts (-29.3 to -8.4)** | stay **39% / 28%: -11.3 pts (-21.2 to -1.0)**
+  race Jev: fire **10% / 3%: -6.5 pts (-9.0 to -4.7)** | stay **40% / 23%: -16.5 pts (-28.6 to -5.5)**
+  ffa Sol: fire **48% / 88%: +40.5 pts (+34.7 to +46.2)** | stay **11% / 20%: +9.0 pts (+3.7 to +14.5)**
+  ffa Opus: fire **44% / 59%: +14.3 pts (+6.5 to +21.7)** | stay **38% / 62%: +24.5 pts (+17.7 to +31.4)**
+  ffa Luna: fire **42% / 69%: +27.0 pts (+21.6 to +32.6)** | stay **16% / 22%: +6.0 pts (+2.1 to +10.2)**
+  ffa Haiku: fire 27% / 31%: +3.5 pts (-4.1 to +11.0) | stay **36% / 72%: +35.4 pts (+29.2 to +41.0)**
+  ffa Sonnet: fire 38% / 42%: +3.4 pts (-3.5 to +10.5) | stay **38% / 62%: +24.4 pts (+16.9 to +31.5)**
+  ffa GLM: fire 33% / 32%: -0.4 pts (-5.6 to +4.6) | stay **18% / 24%: +6.2 pts (+0.7 to +11.3)**
+  ffa Jev: fire **8% / 19%: +11.2 pts (+6.6 to +15.7)** | stay 42% / 42%: +0.1 pts (-7.9 to +8.2)
+  r1 Sol: fire **47% / 89%: +42.6 pts (+34.9 to +50.5)** | stay **13% / 20%: +7.9 pts (+0.1 to +15.7)**
+  r1 Luna: fire **40% / 69%: +28.1 pts (+19.6 to +37.8)** | stay 16% / 19%: +3.4 pts (-4.0 to +13.8)
+  r1 Haiku: fire 23% / 26%: +3.5 pts (-8.2 to +15.8) | stay **31% / 71%: +37.7 pts (+29.8 to +45.6)**
+  r1 GLM: fire **35% / 27%: -7.8 pts (-13.9 to -2.1)** | stay 18% / 16%: -2.4 pts (-8.5 to +4.3)
+  r1 Jev: fire 10% / 13%: +2.8 pts (-4.2 to +10.3) | stay 39% / 41%: +2.8 pts (-12.0 to +16.6)
+
+4. Later prompt versions: Haiku, 24 games on 16 maps, each paired with the frozen prompt on the same games
+  v1.2 (locked): won 9/24, eagle lost 1, kills 329 (13.71 a game)
+  v1.3: won 4/24, eagle lost 9, kills 291 (12.12 a game)
+  v1.3a: won 11/24, eagle lost 2, kills 361 (15.04 a game)
+  v1.3b: won 9/24, eagle lost 5, kills 330 (13.75 a game)
+   Higher effort: 32 games on maps 1-4 (variations 6-13)
+  Built-in game AI: won 25/32, eagle lost 1, kills 17.84 a game
+  Claude Haiku 5.5, high: won 20/32, eagle lost 3, kills 16.44 a game
+  Claude Haiku 5.5, medium: won 17/32, eagle lost 4, kills 15.56 a game
+  Claude Sonnet 5.5, high: won 18/32, eagle lost 1, kills 17.06 a game
+  Claude Sonnet 5.5, medium: won 11/32, eagle lost 3, kills 15.66 a game
+  gpt-6-luna, medium: won 16/32, eagle lost 1, kills 15.75 a game
+
+5. Games before the prompt was frozen (saved logs): 103
+  by model: haiku 85, sonnet 17, opus 1
+  by batch: map1-driving 10, map1-v1.1 10, single 35, v1-base 12, v1.1 12, v1.1-sonnet 12, v1.2 12
+  single games: 35: haiku realtime 3, haiku turn 26, opus realtime 1, sonnet realtime 3, sonnet turn 2
+  by map: map 1: 66, map 2: 13, map 3: 12, map 4: 12
+  starts of base games (variations 6-8) played before the freeze: map 1 variation 6: 4 (haiku), map 1 variation 7: 4 (haiku), map 1 variation 8: 2 (haiku)

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--security-->
+    <title>Watch</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body data-view="game" class="page-watch">
+    <main>
+      <section class="stage-column">
+        <div class="screen">
+          <div id="game"></div>
+          <p class="screen-caption" id="screen-label"></p>
+        </div>
+        <div class="scoreboard" id="scoreboard">
+          <div class="score-card p1"><span class="label" id="score-p1-name">P1</span><span id="score-p1">-</span></div>
+          <div class="score-card p2" id="score-p2-card" hidden><span class="label" id="score-p2-name">P2</span><span id="score-p2">-</span></div>
+          <div class="score-card"><span class="label">Enemies</span><span id="score-enemies">-</span></div>
+          <div class="score-card"><span class="label">Game time</span><span id="score-time">-</span></div>
+          <div class="score-card"><span class="label">Spent (logged)</span><span id="score-spend">-</span></div>
+        </div>
+        <div class="playback" id="playback">
+          <span class="label">Replay</span>
+          <button id="pause" type="button">❚❚ Pause</button>
+          <div class="speeds" role="group" aria-label="Replay speed">
+            <button type="button" data-speed="1">1×</button>
+            <button type="button" data-speed="2">2×</button>
+            <button type="button" data-speed="4">4×</button>
+            <button type="button" data-speed="16">16×</button>
+          </div>
+          <button id="restart" type="button">Watch from the start</button>
+        </div>
+        <p id="sync" class="muted"></p>
+      </section>
+
+      <section class="panel-column">
+        <div id="game-view">
+          <div class="game-head">
+            <span class="chip-mode">REPLAY</span>
+            <div class="game-head-text">
+              <p id="status" class="status" aria-live="polite">Loading the list of games…</p>
+              <p id="run-title" class="muted"></p>
+            </div>
+          </div>
+          <div class="games-pick">
+            <p class="muted" id="games-note"></p>
+            <div id="games" class="games"></div>
+          </div>
+          <div class="feed-head">
+            <h2>Move log</h2>
+            <span class="muted">newest first</span>
+            <div id="feed-chips" class="chips" role="group" aria-label="Show moves of" hidden>
+              <button type="button" data-filter="all" aria-pressed="true">Both</button>
+              <button type="button" data-filter="p1" aria-pressed="false">P1</button>
+              <button type="button" data-filter="p2" aria-pressed="false">P2</button>
+            </div>
+          </div>
+          <div id="feed" class="feed" aria-live="off"></div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./src/watch.ts"></script>
+  </body>
+</html>

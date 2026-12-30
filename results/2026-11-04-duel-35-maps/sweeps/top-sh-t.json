@@ -1,0 +1,82 @@
+{
+ "label": "top-sh-t",
+ "started": "20261104T060819Z",
+ "commit": "3a2eb34",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T060819Z_top-sh-t_sol_vs_haiku_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T060819Z_top-sh-t_haiku_vs_sol_stage1_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "max_cost": 1.5,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2",
+  "team": "none",
+  "versus": [
+   {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   }
+  ],
+  "game": "duel",
+  "versus_prompt": "versus-4",
+  "mirrored": true
+ }
+}

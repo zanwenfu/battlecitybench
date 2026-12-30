@@ -1,0 +1,29 @@
+{
+ "label": "adv-s1-haiku-noa-2",
+ "started": "20261106T233552Z",
+ "commit": "90ad74e",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "log": "20261106T233552Z_adv-s1-haiku-noa-2_anthropic-claude-haiku-5-5_realtime_stage1_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "realtime",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.02,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2-noadvice",
+  "team": "none",
+  "cache_rules": false,
+  "hard_max_cost": 0.1
+ }
+}

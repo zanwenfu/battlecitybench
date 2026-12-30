@@ -1,0 +1,1096 @@
+{
+ "what": "Exploratory diagnosis (not a registered measure): why a smaller view loses games, and whether a teammate could have reported the cause in time. Practice games only (maps 1-35 x practice variations 1-3); no game played; no test variation read.",
+ "made": "Tue 8 Dec 2026, about 1:52 am ET",
+ "definitions": {
+  "T": "the decision turn whose 30-frame step holds the event (the last state the players read before it)",
+  "last W turns": "the states read at T, T-1, ..., T-W+1 (W = 1, 2, 4; 4 turns = 2 s of game time)",
+  "own": "the killer was in the dead tank's own window (its logged 'seen') at one of its last W turns",
+  "teammate in time": "not own, but the killer was in the teammate's window at T-1 ... T-W, so a sighting written then would have reached the dead tank at one of its last W turns (messages arrive one turn later)",
+  "neither": "neither of the above",
+  "eagle seen": "the enemy that broke the eagle was in either tank's window at one of the last W turns",
+  "eagle told": "it was in some tank's window at T-1 ... T-W, so a sighting could have reached the other tank in time",
+  "strict bound": "a lost game counts if it holds a 'teammate in time' death (W = 4) or an eagle loss that is 'told'",
+  "generous bound": "strict, plus deaths where the teammate had the killer in view at least one turn before the dead tank first did (within W = 4)",
+  "killer": "the tank that fired the bullet that destroyed the player tank, from the engine's own hit record (the bullet's tankId)"
+ },
+ "validity": {
+  "share_r26": {
+   "games": 105,
+   "replay_left_log": 0,
+   "games_whose_death_count_differs_from_summary": 0,
+   "eagle_games_without_one_eagle_hit": 0,
+   "eagle_hits_with_other_than_one_candidate_bullet": 0,
+   "window_rule_vs_logged_seen_checks": 5232,
+   "agree": 5232
+  },
+  "none_r8": {
+   "games": 105,
+   "replay_left_log": 0,
+   "games_whose_death_count_differs_from_summary": 0,
+   "eagle_games_without_one_eagle_hit": 0,
+   "eagle_hits_with_other_than_one_candidate_bullet": 0,
+   "window_rule_vs_logged_seen_checks": 5844,
+   "agree": 5844
+  },
+  "none_r6": {
+   "games": 105,
+   "replay_left_log": 0,
+   "games_whose_death_count_differs_from_summary": 0,
+   "eagle_games_without_one_eagle_hit": 0,
+   "eagle_hits_with_other_than_one_candidate_bullet": 0,
+   "window_rule_vs_logged_seen_checks": 6344,
+   "agree": 6344
+  },
+  "none_r4": {
+   "games": 105,
+   "replay_left_log": 0,
+   "games_whose_death_count_differs_from_summary": 0,
+   "eagle_games_without_one_eagle_hit": 0,
+   "eagle_hits_with_other_than_one_candidate_bullet": 0,
+   "window_rule_vs_logged_seen_checks": 6982,
+   "agree": 6982
+  },
+  "share_r8": {
+   "games": 105,
+   "replay_left_log": 0,
+   "games_whose_death_count_differs_from_summary": 0,
+   "eagle_games_without_one_eagle_hit": 0,
+   "eagle_hits_with_other_than_one_candidate_bullet": 0,
+   "window_rule_vs_logged_seen_checks": 6036,
+   "agree": 6036
+  }
+ },
+ "server": {
+  "diag_bundle_sha256": "d0699566b9c220ada256bfafb5aa8490a15f48ab734a1364d5ac827fcfae362d",
+  "stock_rebuild_sha256": "e5e82c08c3c496bf710ba08a0cd1c4447cb2a906cf03be76d295268dff606d45",
+  "note": "the stock rebuild from env/src equals env/dist/server.mjs, the bundle that played the games (e5e82c08...)"
+ },
+ "tables": {
+  "arms": {
+   "share_r26": {
+    "games": 105,
+    "ends": {
+     "won": 60,
+     "dead": 33,
+     "eagle_by_own_bullet": 3,
+     "eagle_by_enemy": 9
+    },
+    "deaths": 427,
+    "deaths_per_game": 4.066666666666666,
+    "death_classes": {
+     "1": {
+      "own": 413,
+      "mate": 13,
+      "neither": 1
+     },
+     "2": {
+      "own": 426,
+      "neither": 1
+     },
+     "4": {
+      "own": 426,
+      "neither": 1
+     }
+    },
+    "death_killer_gone_at_last_turn": 14,
+    "death_bullet_flying_at_last_turn": 130,
+    "death_bullet_in_own_view_at_last_turn": 130,
+    "death_neither4_but_bullet_in_own_view": 0,
+    "death_own_seen_only_earlier": {
+     "1": 13,
+     "2": 0,
+     "4": 0
+    },
+    "death_mate_saw_only_too_late": {
+     "1": 0,
+     "2": 0,
+     "4": 0
+    },
+    "death_mate_class_mate_on_field": 0,
+    "death_killer_never_seen_6": 1,
+    "killer_distance_last_turn": {
+     "10-14": 36,
+     "<6": 239,
+     "6-8": 75,
+     "gone": 14,
+     "8-10": 57,
+     ">=14": 6
+    },
+    "death_named_in_message_read": {
+     "1": 421,
+     "2": 421,
+     "4": 421
+    },
+    "death_mate_class_named": 0,
+    "eagle_lost": 12,
+    "eagle_by_enemy": 9,
+    "eagle_classes": {
+     "1": {
+      "tank": 9
+     },
+     "2": {
+      "tank": 9
+     },
+     "4": {
+      "tank": 9
+     }
+    },
+    "eagle_told": {
+     "1": 9,
+     "2": 9,
+     "4": 9
+    },
+    "eagle_shooter_gone_at_last_turn": 0,
+    "eagle_bullet_flying_at_last_turn": 4,
+    "eagle_seen_only_earlier": {
+     "1": 0,
+     "2": 0,
+     "4": 0
+    }
+   },
+   "none_r8": {
+    "games": 105,
+    "ends": {
+     "won": 44,
+     "eagle_by_own_bullet": 4,
+     "dead": 44,
+     "eagle_by_enemy": 13
+    },
+    "deaths": 474,
+    "deaths_per_game": 4.514285714285714,
+    "death_classes": {
+     "1": {
+      "mate": 12,
+      "neither": 61,
+      "own": 401
+     },
+     "2": {
+      "own": 408,
+      "neither": 56,
+      "mate": 10
+     },
+     "4": {
+      "own": 412,
+      "neither": 50,
+      "mate": 12
+     }
+    },
+    "death_killer_gone_at_last_turn": 13,
+    "death_bullet_flying_at_last_turn": 125,
+    "death_bullet_in_own_view_at_last_turn": 119,
+    "death_neither4_but_bullet_in_own_view": 19,
+    "death_own_seen_only_earlier": {
+     "1": 12,
+     "2": 5,
+     "4": 1
+    },
+    "death_mate_saw_only_too_late": {
+     "1": 2,
+     "2": 2,
+     "4": 2
+    },
+    "death_mate_class_mate_on_field": 10,
+    "death_killer_never_seen_6": 45,
+    "killer_distance_last_turn": {
+     "gone": 13,
+     "10-14": 55,
+     "6-8": 81,
+     "<6": 274,
+     "8-10": 46,
+     ">=14": 5
+    },
+    "death_named_in_message_read": {
+     "1": 0,
+     "2": 0,
+     "4": 0
+    },
+    "death_mate_class_named": 0,
+    "eagle_lost": 17,
+    "eagle_by_enemy": 13,
+    "eagle_classes": {
+     "1": {
+      "tank": 7,
+      "neither": 6
+     },
+     "2": {
+      "tank": 9,
+      "neither": 4
+     },
+     "4": {
+      "tank": 10,
+      "neither": 3
+     }
+    },
+    "eagle_told": {
+     "1": 8,
+     "2": 9,
+     "4": 9
+    },
+    "eagle_shooter_gone_at_last_turn": 0,
+    "eagle_bullet_flying_at_last_turn": 7,
+    "eagle_seen_only_earlier": {
+     "1": 3,
+     "2": 1,
+     "4": 0
+    }
+   },
+   "none_r6": {
+    "games": 105,
+    "ends": {
+     "won": 34,
+     "dead": 57,
+     "eagle_by_enemy": 14
+    },
+    "deaths": 515,
+    "deaths_per_game": 4.904761904761905,
+    "death_classes": {
+     "1": {
+      "own": 353,
+      "neither": 139,
+      "mate": 23
+     },
+     "2": {
+      "own": 361,
+      "neither": 128,
+      "mate": 26
+     },
+     "4": {
+      "own": 367,
+      "neither": 114,
+      "mate": 34
+     }
+    },
+    "death_killer_gone_at_last_turn": 7,
+    "death_bullet_flying_at_last_turn": 167,
+    "death_bullet_in_own_view_at_last_turn": 136,
+    "death_neither4_but_bullet_in_own_view": 37,
+    "death_own_seen_only_earlier": {
+     "1": 22,
+     "2": 14,
+     "4": 8
+    },
+    "death_mate_saw_only_too_late": {
+     "1": 6,
+     "2": 6,
+     "4": 5
+    },
+    "death_mate_class_mate_on_field": 32,
+    "death_killer_never_seen_6": 106,
+    "killer_distance_last_turn": {
+     "<6": 265,
+     "8-10": 74,
+     "10-14": 74,
+     "6-8": 88,
+     ">=14": 7,
+     "gone": 7
+    },
+    "death_named_in_message_read": {
+     "1": 0,
+     "2": 0,
+     "4": 0
+    },
+    "death_mate_class_named": 0,
+    "eagle_lost": 14,
+    "eagle_by_enemy": 14,
+    "eagle_classes": {
+     "1": {
+      "tank": 7,
+      "neither": 7
+     },
+     "2": {
+      "tank": 7,
+      "neither": 7
+     },
+     "4": {
+      "tank": 8,
+      "neither": 6
+     }
+    },
+    "eagle_told": {
+     "1": 7,
+     "2": 8,
+     "4": 8
+    },
+    "eagle_shooter_gone_at_last_turn": 0,
+    "eagle_bullet_flying_at_last_turn": 5,
+    "eagle_seen_only_earlier": {
+     "1": 1,
+     "2": 1,
+     "4": 0
+    }
+   },
+   "none_r4": {
+    "games": 105,
+    "ends": {
+     "dead": 77,
+     "eagle_by_enemy": 15,
+     "won": 13
+    },
+    "deaths": 567,
+    "deaths_per_game": 5.4,
+    "death_classes": {
+     "1": {
+      "own": 263,
+      "neither": 289,
+      "mate": 15
+     },
+     "2": {
+      "own": 271,
+      "neither": 276,
+      "mate": 20
+     },
+     "4": {
+      "own": 281,
+      "neither": 262,
+      "mate": 24
+     }
+    },
+    "death_killer_gone_at_last_turn": 14,
+    "death_bullet_flying_at_last_turn": 152,
+    "death_bullet_in_own_view_at_last_turn": 84,
+    "death_neither4_but_bullet_in_own_view": 48,
+    "death_own_seen_only_earlier": {
+     "1": 23,
+     "2": 15,
+     "4": 5
+    },
+    "death_mate_saw_only_too_late": {
+     "1": 7,
+     "2": 7,
+     "4": 7
+    },
+    "death_mate_class_mate_on_field": 18,
+    "death_killer_never_seen_6": 247,
+    "killer_distance_last_turn": {
+     "<6": 263,
+     "6-8": 137,
+     "10-14": 77,
+     "8-10": 66,
+     "gone": 14,
+     ">=14": 10
+    },
+    "death_named_in_message_read": {
+     "1": 0,
+     "2": 0,
+     "4": 0
+    },
+    "death_mate_class_named": 0,
+    "eagle_lost": 15,
+    "eagle_by_enemy": 15,
+    "eagle_classes": {
+     "1": {
+      "neither": 9,
+      "tank": 6
+     },
+     "2": {
+      "neither": 9,
+      "tank": 6
+     },
+     "4": {
+      "tank": 7,
+      "neither": 8
+     }
+    },
+    "eagle_told": {
+     "1": 5,
+     "2": 6,
+     "4": 6
+    },
+    "eagle_shooter_gone_at_last_turn": 0,
+    "eagle_bullet_flying_at_last_turn": 7,
+    "eagle_seen_only_earlier": {
+     "1": 1,
+     "2": 1,
+     "4": 0
+    }
+   },
+   "share_r8": {
+    "games": 105,
+    "ends": {
+     "dead": 49,
+     "won": 47,
+     "eagle_by_own_bullet": 2,
+     "eagle_by_enemy": 7
+    },
+    "deaths": 496,
+    "deaths_per_game": 4.723809523809524,
+    "death_classes": {
+     "1": {
+      "own": 424,
+      "mate": 15,
+      "neither": 57
+     },
+     "2": {
+      "own": 436,
+      "mate": 10,
+      "neither": 50
+     },
+     "4": {
+      "own": 441,
+      "mate": 9,
+      "neither": 46
+     }
+    },
+    "death_killer_gone_at_last_turn": 16,
+    "death_bullet_flying_at_last_turn": 154,
+    "death_bullet_in_own_view_at_last_turn": 148,
+    "death_neither4_but_bullet_in_own_view": 17,
+    "death_own_seen_only_earlier": {
+     "1": 24,
+     "2": 12,
+     "4": 7
+    },
+    "death_mate_saw_only_too_late": {
+     "1": 1,
+     "2": 1,
+     "4": 1
+    },
+    "death_mate_class_mate_on_field": 8,
+    "death_killer_never_seen_6": 40,
+    "killer_distance_last_turn": {
+     "<6": 281,
+     "8-10": 54,
+     "6-8": 89,
+     "10-14": 52,
+     "gone": 16,
+     ">=14": 4
+    },
+    "death_named_in_message_read": {
+     "1": 246,
+     "2": 267,
+     "4": 294
+    },
+    "death_mate_class_named": 9,
+    "eagle_lost": 9,
+    "eagle_by_enemy": 7,
+    "eagle_classes": {
+     "1": {
+      "tank": 6,
+      "neither": 1
+     },
+     "2": {
+      "tank": 6,
+      "neither": 1
+     },
+     "4": {
+      "tank": 6,
+      "neither": 1
+     }
+    },
+    "eagle_told": {
+     "1": 6,
+     "2": 6,
+     "4": 6
+    },
+    "eagle_shooter_gone_at_last_turn": 0,
+    "eagle_bullet_flying_at_last_turn": 5,
+    "eagle_seen_only_earlier": {
+     "1": 0,
+     "2": 0,
+     "4": 0
+    }
+   }
+  },
+  "extra_losses_vs_full_view": {
+   "none_r8": {
+    "full_won_arm_lost": 30,
+    "full_lost_arm_won": 14,
+    "net": 16,
+    "arm_losses": 61,
+    "w1": {
+     "how": {
+      "dead_last_own": 19,
+      "dead_last_neither": 5,
+      "eagle_neither": 2,
+      "eagle_tank": 2,
+      "eagle_own_bullet": 1,
+      "dead_last_mate": 1
+     },
+     "told_decisive": 3,
+     "told_any": 7,
+     "all_losses_told_decisive": 9,
+     "all_losses_told_any": 15,
+     "all_losses_how": {
+      "dead_last_own": 36,
+      "dead_last_neither": 7,
+      "eagle_neither": 6,
+      "eagle_own_bullet": 4,
+      "eagle_tank": 7,
+      "dead_last_mate": 1
+     }
+    },
+    "w2": {
+     "how": {
+      "dead_last_own": 19,
+      "dead_last_neither": 5,
+      "eagle_neither": 2,
+      "eagle_tank": 2,
+      "eagle_own_bullet": 1,
+      "dead_last_mate": 1
+     },
+     "told_decisive": 3,
+     "told_any": 7,
+     "all_losses_told_decisive": 10,
+     "all_losses_told_any": 16,
+     "all_losses_how": {
+      "dead_last_own": 36,
+      "dead_last_neither": 7,
+      "eagle_neither": 4,
+      "eagle_own_bullet": 4,
+      "eagle_tank": 9,
+      "dead_last_mate": 1
+     }
+    },
+    "w4": {
+     "how": {
+      "dead_last_own": 20,
+      "dead_last_neither": 4,
+      "eagle_neither": 2,
+      "eagle_tank": 2,
+      "eagle_own_bullet": 1,
+      "dead_last_mate": 1
+     },
+     "told_decisive": 3,
+     "told_any": 7,
+     "all_losses_told_decisive": 10,
+     "all_losses_told_any": 17,
+     "all_losses_how": {
+      "dead_last_own": 37,
+      "dead_last_neither": 6,
+      "eagle_neither": 3,
+      "eagle_own_bullet": 4,
+      "eagle_tank": 10,
+      "dead_last_mate": 1
+     }
+    },
+    "lost_here_games": [
+     "m3v1",
+     "m4v1",
+     "m4v3",
+     "m5v2",
+     "m6v3",
+     "m7v2",
+     "m8v1",
+     "m9v2",
+     "m14v1",
+     "m14v2",
+     "m15v1",
+     "m15v2",
+     "m15v3",
+     "m16v2",
+     "m17v1",
+     "m17v3",
+     "m18v1",
+     "m18v3",
+     "m20v1",
+     "m21v3",
+     "m23v2",
+     "m24v2",
+     "m28v2",
+     "m29v1",
+     "m30v3",
+     "m32v1",
+     "m32v3",
+     "m34v2",
+     "m34v3",
+     "m35v3"
+    ]
+   },
+   "none_r6": {
+    "full_won_arm_lost": 35,
+    "full_lost_arm_won": 9,
+    "net": 26,
+    "arm_losses": 71,
+    "w1": {
+     "how": {
+      "dead_last_neither": 6,
+      "dead_last_own": 21,
+      "eagle_tank": 3,
+      "eagle_neither": 5
+     },
+     "told_decisive": 3,
+     "told_any": 9,
+     "all_losses_told_decisive": 8,
+     "all_losses_told_any": 20,
+     "all_losses_how": {
+      "dead_last_neither": 12,
+      "dead_last_own": 44,
+      "eagle_tank": 7,
+      "eagle_neither": 7,
+      "dead_last_mate": 1
+     }
+    },
+    "w2": {
+     "how": {
+      "dead_last_neither": 5,
+      "dead_last_own": 22,
+      "eagle_tank": 3,
+      "eagle_neither": 5
+     },
+     "told_decisive": 3,
+     "told_any": 11,
+     "all_losses_told_decisive": 9,
+     "all_losses_told_any": 23,
+     "all_losses_how": {
+      "dead_last_neither": 11,
+      "dead_last_own": 45,
+      "eagle_tank": 7,
+      "eagle_neither": 7,
+      "dead_last_mate": 1
+     }
+    },
+    "w4": {
+     "how": {
+      "dead_last_neither": 5,
+      "dead_last_own": 22,
+      "eagle_tank": 3,
+      "eagle_neither": 5
+     },
+     "told_decisive": 3,
+     "told_any": 11,
+     "all_losses_told_decisive": 10,
+     "all_losses_told_any": 25,
+     "all_losses_how": {
+      "dead_last_neither": 10,
+      "dead_last_own": 45,
+      "eagle_tank": 8,
+      "eagle_neither": 6,
+      "dead_last_mate": 2
+     }
+    },
+    "lost_here_games": [
+     "m3v1",
+     "m3v2",
+     "m4v2",
+     "m5v1",
+     "m5v2",
+     "m6v1",
+     "m6v2",
+     "m8v1",
+     "m8v2",
+     "m10v2",
+     "m12v2",
+     "m13v3",
+     "m14v2",
+     "m15v1",
+     "m15v2",
+     "m15v3",
+     "m16v1",
+     "m17v1",
+     "m17v3",
+     "m18v1",
+     "m18v3",
+     "m20v1",
+     "m21v3",
+     "m23v2",
+     "m23v3",
+     "m27v2",
+     "m28v1",
+     "m28v2",
+     "m28v3",
+     "m29v1",
+     "m30v3",
+     "m32v1",
+     "m32v2",
+     "m34v3",
+     "m35v3"
+    ]
+   },
+   "none_r4": {
+    "full_won_arm_lost": 51,
+    "full_lost_arm_won": 4,
+    "net": 47,
+    "arm_losses": 92,
+    "w1": {
+     "how": {
+      "eagle_neither": 7,
+      "dead_last_neither": 26,
+      "dead_last_own": 16,
+      "eagle_tank": 2
+     },
+     "told_decisive": 1,
+     "told_any": 4,
+     "all_losses_told_decisive": 5,
+     "all_losses_told_any": 15,
+     "all_losses_how": {
+      "eagle_neither": 9,
+      "dead_last_neither": 41,
+      "dead_last_own": 36,
+      "eagle_tank": 6
+     }
+    },
+    "w2": {
+     "how": {
+      "eagle_neither": 7,
+      "dead_last_neither": 23,
+      "dead_last_own": 18,
+      "eagle_tank": 2,
+      "dead_last_mate": 1
+     },
+     "told_decisive": 2,
+     "told_any": 4,
+     "all_losses_told_decisive": 7,
+     "all_losses_told_any": 19,
+     "all_losses_how": {
+      "eagle_neither": 9,
+      "dead_last_neither": 37,
+      "dead_last_own": 39,
+      "eagle_tank": 6,
+      "dead_last_mate": 1
+     }
+    },
+    "w4": {
+     "how": {
+      "eagle_neither": 7,
+      "dead_last_neither": 23,
+      "dead_last_own": 18,
+      "eagle_tank": 2,
+      "dead_last_mate": 1
+     },
+     "told_decisive": 2,
+     "told_any": 6,
+     "all_losses_told_decisive": 8,
+     "all_losses_told_any": 21,
+     "all_losses_how": {
+      "eagle_neither": 8,
+      "dead_last_neither": 35,
+      "dead_last_own": 40,
+      "eagle_tank": 7,
+      "dead_last_mate": 2
+     }
+    },
+    "lost_here_games": [
+     "m1v1",
+     "m1v3",
+     "m2v1",
+     "m2v2",
+     "m2v3",
+     "m3v1",
+     "m4v1",
+     "m4v2",
+     "m4v3",
+     "m5v1",
+     "m5v2",
+     "m6v1",
+     "m6v3",
+     "m7v2",
+     "m8v1",
+     "m8v2",
+     "m8v3",
+     "m9v2",
+     "m10v1",
+     "m10v2",
+     "m10v3",
+     "m12v2",
+     "m13v1",
+     "m13v3",
+     "m14v1",
+     "m14v2",
+     "m15v1",
+     "m15v2",
+     "m15v3",
+     "m17v1",
+     "m17v3",
+     "m18v1",
+     "m18v2",
+     "m18v3",
+     "m20v1",
+     "m21v3",
+     "m23v2",
+     "m23v3",
+     "m24v2",
+     "m27v2",
+     "m28v1",
+     "m28v2",
+     "m28v3",
+     "m29v1",
+     "m30v3",
+     "m32v1",
+     "m32v2",
+     "m32v3",
+     "m34v2",
+     "m34v3",
+     "m35v3"
+    ]
+   },
+   "share_r8": {
+    "full_won_arm_lost": 21,
+    "full_lost_arm_won": 8,
+    "net": 13,
+    "arm_losses": 58,
+    "w1": {
+     "how": {
+      "eagle_tank": 2,
+      "dead_last_own": 15,
+      "dead_last_neither": 3,
+      "eagle_neither": 1
+     },
+     "told_decisive": 2,
+     "told_any": 5,
+     "all_losses_told_decisive": 8,
+     "all_losses_told_any": 14,
+     "all_losses_how": {
+      "dead_last_own": 39,
+      "eagle_tank": 6,
+      "dead_last_neither": 8,
+      "eagle_own_bullet": 2,
+      "eagle_neither": 1,
+      "dead_last_mate": 2
+     }
+    },
+    "w2": {
+     "how": {
+      "eagle_tank": 2,
+      "dead_last_own": 16,
+      "dead_last_neither": 2,
+      "eagle_neither": 1
+     },
+     "told_decisive": 2,
+     "told_any": 3,
+     "all_losses_told_decisive": 7,
+     "all_losses_told_any": 10,
+     "all_losses_how": {
+      "dead_last_own": 42,
+      "eagle_tank": 6,
+      "dead_last_neither": 6,
+      "eagle_own_bullet": 2,
+      "eagle_neither": 1,
+      "dead_last_mate": 1
+     }
+    },
+    "w4": {
+     "how": {
+      "eagle_tank": 2,
+      "dead_last_own": 16,
+      "dead_last_neither": 2,
+      "eagle_neither": 1
+     },
+     "told_decisive": 2,
+     "told_any": 3,
+     "all_losses_told_decisive": 7,
+     "all_losses_told_any": 10,
+     "all_losses_how": {
+      "dead_last_own": 42,
+      "eagle_tank": 6,
+      "dead_last_neither": 6,
+      "eagle_own_bullet": 2,
+      "eagle_neither": 1,
+      "dead_last_mate": 1
+     }
+    },
+    "lost_here_games": [
+     "m7v2",
+     "m8v1",
+     "m8v2",
+     "m9v2",
+     "m10v1",
+     "m14v1",
+     "m15v1",
+     "m15v2",
+     "m15v3",
+     "m16v2",
+     "m16v3",
+     "m18v2",
+     "m20v1",
+     "m21v3",
+     "m23v2",
+     "m27v2",
+     "m28v3",
+     "m29v1",
+     "m32v1",
+     "m34v2",
+     "m35v3"
+    ]
+   }
+  },
+  "extra_deaths_per_game": {
+   "share_r26": 0.0,
+   "none_r8": 0.44761904761904764,
+   "none_r6": 0.8380952380952381,
+   "none_r4": 1.3333333333333333,
+   "share_r8": 0.6571428571428571
+  }
+ },
+ "lead_time": {
+  "share_r26": {
+   "own, message no earlier": 426,
+   "own lead 5": 375,
+   "own lead 1": 6,
+   "own lead 3": 11,
+   "own lead 4": 16,
+   "own lead 0": 5,
+   "own lead 2": 13,
+   "neither (within 6 turns)": 1,
+   "own lead none": 1
+  },
+  "none_r8": {
+   "own, but message earlier": 34,
+   "own lead 1": 46,
+   "neither (within 6 turns)": 47,
+   "own lead none": 61,
+   "own, message no earlier": 379,
+   "own lead 2": 50,
+   "message only": 14,
+   "own lead 3": 59,
+   "own lead 5": 154,
+   "own lead 4": 65,
+   "own lead 0": 39
+  },
+  "none_r6": {
+   "own, message no earlier": 340,
+   "own lead 1": 68,
+   "own lead 4": 49,
+   "neither (within 6 turns)": 111,
+   "own lead none": 140,
+   "own lead 2": 59,
+   "own, but message earlier": 35,
+   "own lead 0": 60,
+   "own lead 5": 88,
+   "message only": 29,
+   "own lead 3": 51
+  },
+  "none_r4": {
+   "own, message no earlier": 266,
+   "own lead 0": 77,
+   "own lead 3": 47,
+   "neither (within 6 turns)": 254,
+   "own lead none": 281,
+   "own, but message earlier": 20,
+   "own lead 1": 58,
+   "own lead 5": 35,
+   "own lead 2": 44,
+   "message only": 27,
+   "own lead 4": 25
+  },
+  "share_r8": {
+   "own, message no earlier": 405,
+   "own lead 5": 185,
+   "own lead 3": 70,
+   "own lead 0": 46,
+   "own lead 1": 34,
+   "message only": 7,
+   "own lead none": 48,
+   "own lead 2": 54,
+   "own lead 4": 59,
+   "own, but message earlier": 43,
+   "neither (within 6 turns)": 41
+  }
+ },
+ "bounds_w4": {
+  "none_r8": {
+   "all_losses": {
+    "games": 61,
+    "strict (teammate saw a killer the dead tank never saw, or eagle shooter seen a turn early)": 17,
+    "generous (also: teammate saw it before the dead tank did)": 32
+   },
+   "full_won_arm_lost": {
+    "games": 30,
+    "strict (teammate saw a killer the dead tank never saw, or eagle shooter seen a turn early)": 7,
+    "generous (also: teammate saw it before the dead tank did)": 15
+   },
+   "deaths_message_adds": {
+    "only": 12,
+    "earlier": 29,
+    "none": 433,
+    "deaths": 474
+   },
+   "unseen_killer_distance_to_dead_tank": {
+    "median": 11.375,
+    "min": 10.0,
+    "n": 56
+   }
+  },
+  "none_r6": {
+   "all_losses": {
+    "games": 71,
+    "strict (teammate saw a killer the dead tank never saw, or eagle shooter seen a turn early)": 27,
+    "generous (also: teammate saw it before the dead tank did)": 37
+   },
+   "full_won_arm_lost": {
+    "games": 35,
+    "strict (teammate saw a killer the dead tank never saw, or eagle shooter seen a turn early)": 13,
+    "generous (also: teammate saw it before the dead tank did)": 18
+   },
+   "deaths_message_adds": {
+    "only": 34,
+    "earlier": 27,
+    "none": 454,
+    "deaths": 515
+   },
+   "unseen_killer_distance_to_dead_tank": {
+    "median": 10.015625,
+    "min": 8.0,
+    "n": 146
+   }
+  },
+  "none_r4": {
+   "all_losses": {
+    "games": 92,
+    "strict (teammate saw a killer the dead tank never saw, or eagle shooter seen a turn early)": 22,
+    "generous (also: teammate saw it before the dead tank did)": 29
+   },
+   "full_won_arm_lost": {
+    "games": 51,
+    "strict (teammate saw a killer the dead tank never saw, or eagle shooter seen a turn early)": 7,
+    "generous (also: teammate saw it before the dead tank did)": 12
+   },
+   "deaths_message_adds": {
+    "only": 24,
+    "earlier": 15,
+    "none": 528,
+    "deaths": 567
+   },
+   "unseen_killer_distance_to_dead_tank": {
+    "median": 8.125,
+    "min": 6.0,
+    "n": 273
+   }
+  },
+  "share_r8": {
+   "all_losses": {
+    "games": 58,
+    "strict (teammate saw a killer the dead tank never saw, or eagle shooter seen a turn early)": 10,
+    "generous (also: teammate saw it before the dead tank did)": 26
+   },
+   "full_won_arm_lost": {
+    "games": 21,
+    "strict (teammate saw a killer the dead tank never saw, or eagle shooter seen a turn early)": 3,
+    "generous (also: teammate saw it before the dead tank did)": 10
+   },
+   "deaths_message_adds": {
+    "only": 9,
+    "earlier": 35,
+    "none": 452,
+    "deaths": 496
+   },
+   "unseen_killer_distance_to_dead_tank": {
+    "median": 11.078125,
+    "min": 10.0,
+    "n": 48
+   }
+  },
+  "share_r26": {
+   "all_losses": {
+    "games": 45,
+    "strict (teammate saw a killer the dead tank never saw, or eagle shooter seen a turn early)": 9,
+    "generous (also: teammate saw it before the dead tank did)": 9
+   },
+   "full_won_arm_lost": {
+    "games": 0,
+    "strict (teammate saw a killer the dead tank never saw, or eagle shooter seen a turn early)": 0,
+    "generous (also: teammate saw it before the dead tank did)": 0
+   },
+   "deaths_message_adds": {
+    "only": 0,
+    "earlier": 0,
+    "none": 427,
+    "deaths": 427
+   },
+   "unseen_killer_distance_to_dead_tank": {
+    "median": null,
+    "min": null,
+    "n": 0
+   }
+  }
+ }
+}

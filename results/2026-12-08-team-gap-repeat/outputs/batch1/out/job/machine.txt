@@ -1,0 +1,14 @@
+date_utc 2026-12-08T22:10:23Z
+host ip-172-31-83-240.ec2.internal
+cores 16
+Model name:                              Intel(R) Xeon(R) Platinum 8488C
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+Socket(s):                               1
+Mem:           31552         441       30156           0         955       30723
+PRETTY_NAME="Amazon Linux 2023.12.20261204"
+Linux 6.12.116-143.222.amzn2023.x86_64
+node v22.22.1 npm 10.9.4
+python Python 3.12.16
+commit 98f0fe1666aff1a708593c2ffaea2457092588cd (job/COMMIT.txt: 98f0fe1666aff1a708593c2ffaea2457092588cd)
+settings: arms [HEED SEP3 JNT3 SEP5 JNT5] maps [1-35] variations [17] workers 16 gate heed [1-35] gate search [SEP3:3,7 JNT3:3,7 SEP5:3,7 JNT5:3,7]

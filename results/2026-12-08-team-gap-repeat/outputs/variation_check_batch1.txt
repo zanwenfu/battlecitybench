@@ -1,0 +1,11 @@
+# A3b plan section 3: the check before the batch 1 launch (tools/variation_check.py), run on the laptop
+# on Tue 8 Dec 2026 at 5:06 pm ET (22:06 UTC). Copied word for word from the launch agent's record of the call;
+# only the repository path in the command is written here as <repo root>. The first output line is the laptop's
+# HEAD at the time (from git rev-parse HEAD); the check itself read commit 98f0fe1. This call printed no exit code.
+$ git rev-parse HEAD && python3 -I results/2026-12-08-team-gap-repeat/tools/variation_check.py <repo root> 98f0fe1
+7a1f8831f7ec1b6a8b8e73622773041fe70c5e93
+git 98f0fe1666af: 4143 paths by name; 144 data files added or changed since b992566 read
+runs/: 3282 files by name and first line
+partial-view folders: 2272 files
+A2's list: 10015 game logs (4251 on Duke); variations seen [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+NO GAME ON 17-19 (outside A3b's own folder)

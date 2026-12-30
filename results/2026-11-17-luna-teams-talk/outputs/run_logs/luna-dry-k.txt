@@ -1,0 +1,11 @@
+sweep luna-dry-k: 2 games, 2 at a time, code 
+Sweep luna-dry-k: global.openai.gpt-6-luna (medium effort), turn mode, code 
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  eagle          0     4    30.5     120       0.0  0.000
+      2    6  dead           0     6    44.6     176       0.0  0.000
+  wins 0/2 (0%, 95% CI 0%-66%); base lost 1
+  mean kills 0.00 (95% CI 0.00-0.00)
+  mean lives lost 5.00 (95% CI 4.00-6.00)
+  mean game seconds 37.55 (95% CI 30.50-44.60)
+  answers per game 148, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)

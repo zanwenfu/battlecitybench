@@ -1,0 +1,29 @@
+{
+ "label": "s-sonnet-nh",
+ "started": "20261108T225627Z",
+ "commit": "ce656c3",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "log": "20261108T225627Z_s-sonnet-nh_anthropic-claude-sonnet-5-5_turn_stage1_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.61,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2-nohints",
+  "team": "none",
+  "cache_rules": false,
+  "hard_max_cost": 2.3
+ }
+}

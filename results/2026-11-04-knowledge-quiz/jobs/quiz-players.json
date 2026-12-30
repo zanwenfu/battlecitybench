@@ -1,0 +1,8 @@
+[
+ {"name": "opus", "provider": "anthropic", "model": "claude-opus-5-5", "effort": "medium"},
+ {"name": "sonnet", "provider": "anthropic", "model": "claude-sonnet-5-5", "effort": "medium"},
+ {"name": "haiku", "provider": "anthropic", "model": "claude-haiku-5-5", "effort": "medium"},
+ {"name": "sol", "provider": "openai", "model": "global.openai.gpt-6.1-sol", "effort": "medium", "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1", "api_key_env": "AWS_BEARER_TOKEN_BEDROCK", "max_output_tokens": 4096},
+ {"name": "luna", "provider": "openai", "model": "global.openai.gpt-6-luna", "effort": "medium", "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1", "api_key_env": "AWS_BEARER_TOKEN_BEDROCK", "max_output_tokens": 4096},
+ {"name": "glm5", "provider": "openai", "model": "zai.glm-5", "effort": "default", "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1", "api_key_env": "AWS_BEARER_TOKEN_BEDROCK", "max_output_tokens": 4096}
+]

@@ -1,0 +1,74 @@
+10055 items for 24 codes in /opt/bcb/a2/plans/pass1-run2/plan.tsv
+1469 games with code git:3a2eb34c15f9+duke:code22 (/opt/bcb/a2/codes/3a2eb34c15f9/python)
+done 1469 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:09:19 run2 pass1-run2.jsonl git:3a2eb34c15f9+duke:code22: 1469 done (1469 of 10055); rows 1469, errors 0, with checkpoint problems 0
+1296 games with code git:43f12a46096b (/opt/bcb/a2/codes/43f12a46096b/python)
+done 1296 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:11:47 run2 pass1-run2.jsonl git:43f12a46096b: 1296 done (2765 of 10055); rows 2765, errors 0, with checkpoint problems 0
+1290 games with code duke:model-vs-script-2026-11-14 (/opt/bcb/a2/duke/model-vs-script-2026-11-14/python)
+done 1290 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:13:32 run2 pass1-run2.jsonl duke:model-vs-script-2026-11-14: 1290 done (4055 of 10055); rows 4055, errors 0, with checkpoint problems 0
+1159 games with code git:dd00558c8538 (/opt/bcb/a2/codes/dd00558c8538/python)
+done 1159 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:14:55 run2 pass1-run2.jsonl git:dd00558c8538: 1159 done (5214 of 10055); rows 5214, errors 0, with checkpoint problems 0
+943 games with code git:ce656c3253cc+duke:code35 (/opt/bcb/a2/codes/ce656c3253cc/python)
+done 943 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:15:55 run2 pass1-run2.jsonl git:ce656c3253cc+duke:code35: 943 done (6157 of 10055); rows 6157, errors 0, with checkpoint problems 0
+830 games with code duke:code42 (/opt/bcb/a2/duke/code42/python)
+done 830 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:16:17 run2 pass1-run2.jsonl duke:code42: 830 done (6987 of 10055); rows 6987, errors 0, with checkpoint problems 0
+625 games with code duke:moments-2026-11-11 (/opt/bcb/a2/duke/moments-2026-11-11/python)
+done 625 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:17:04 run2 pass1-run2.jsonl duke:moments-2026-11-11: 625 done (7612 of 10055); rows 7612, errors 0, with checkpoint problems 0
+557 games with code duke:code38 (/opt/bcb/a2/duke/code38/python)
+done 557 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:17:39 run2 pass1-run2.jsonl duke:code38: 557 done (8169 of 10055); rows 8169, errors 0, with checkpoint problems 0
+523 games with code duke:positive-control-2026-11-15 (/opt/bcb/a2/duke/positive-control-2026-11-15/python)
+done 523 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:18:34 run2 pass1-run2.jsonl duke:positive-control-2026-11-15: 523 done (8692 of 10055); rows 8692, errors 0, with checkpoint problems 0
+407 games with code git:f2e7f7558eed (/opt/bcb/a2/codes/f2e7f7558eed/python)
+done 407 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:19:17 run2 pass1-run2.jsonl git:f2e7f7558eed: 407 done (9099 of 10055); rows 9099, errors 0, with checkpoint problems 0
+250 games with code duke:code37 (/opt/bcb/a2/duke/code37/python)
+done 250 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:19:27 run2 pass1-run2.jsonl duke:code37: 250 done (9349 of 10055); rows 9349, errors 0, with checkpoint problems 0
+213 games with code duke:talk-2026-11-14 (/opt/bcb/a2/duke/talk-2026-11-14/python)
+done 213 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:19:48 run2 pass1-run2.jsonl duke:talk-2026-11-14: 213 done (9562 of 10055); rows 9562, errors 0, with checkpoint problems 0
+173 games with code duke:code36 (/opt/bcb/a2/duke/code36/python)
+done 173 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:19:57 run2 pass1-run2.jsonl duke:code36: 173 done (9735 of 10055); rows 9735, errors 0, with checkpoint problems 0
+167 games with code duke:luna-2026-11-17 (/opt/bcb/a2/duke/luna-2026-11-17/python)
+done 167 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:20:12 run2 pass1-run2.jsonl duke:luna-2026-11-17: 167 done (9902 of 10055); rows 9902, errors 0, with checkpoint problems 0
+105 games with code duke:joint-2026-11-17 (/opt/bcb/a2/duke/joint-2026-11-17/python)
+done 105 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:20:24 run2 pass1-run2.jsonl duke:joint-2026-11-17: 105 done (10007 of 10055); rows 10007, errors 0, with checkpoint problems 0
+24 games with code git:b52a08c4cdf0 (/opt/bcb/a2/codes/b52a08c4cdf0/python)
+done 24 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:20:26 run2 pass1-run2.jsonl git:b52a08c4cdf0: 24 done (10031 of 10055); rows 10031, errors 0, with checkpoint problems 0
+6 games with code git:a41d3d4961f2 (/opt/bcb/a2/codes/a41d3d4961f2/python)
+done 6 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:20:26 run2 pass1-run2.jsonl git:a41d3d4961f2: 6 done (10037 of 10055); rows 10037, errors 0, with checkpoint problems 0
+5 games with code git:33a8c9d8d85a (/opt/bcb/a2/codes/33a8c9d8d85a/python)
+done 5 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:20:27 run2 pass1-run2.jsonl git:33a8c9d8d85a: 5 done (10042 of 10055); rows 10042, errors 0, with checkpoint problems 0
+5 games with code git:511360a5a28e (/opt/bcb/a2/codes/511360a5a28e/python)
+done 5 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:20:27 run2 pass1-run2.jsonl git:511360a5a28e: 5 done (10047 of 10055); rows 10047, errors 0, with checkpoint problems 0
+2 games with code git:4af8ee74ebff (/opt/bcb/a2/codes/4af8ee74ebff/python)
+done 2 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:20:28 run2 pass1-run2.jsonl git:4af8ee74ebff: 2 done (10049 of 10055); rows 10049, errors 0, with checkpoint problems 0
+2 games with code git:96182d4fdef3 (/opt/bcb/a2/codes/96182d4fdef3/python)
+done 2 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:20:28 run2 pass1-run2.jsonl git:96182d4fdef3: 2 done (10051 of 10055); rows 10051, errors 0, with checkpoint problems 0
+2 games with code git:c2b88d7a66f7 (/opt/bcb/a2/codes/c2b88d7a66f7/python)
+done 2 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:20:29 run2 pass1-run2.jsonl git:c2b88d7a66f7: 2 done (10053 of 10055); rows 10053, errors 0, with checkpoint problems 0
+1 games with code git:5d4b5a90cd15 (/opt/bcb/a2/codes/5d4b5a90cd15/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:20:29 run2 pass1-run2.jsonl git:5d4b5a90cd15: 1 done (10054 of 10055); rows 10054, errors 0, with checkpoint problems 0
+1 games with code git:af102fb16dc1 (/opt/bcb/a2/codes/af102fb16dc1/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:20:29 run2 pass1-run2.jsonl git:af102fb16dc1: 1 done (10055 of 10055); rows 10055, errors 0, with checkpoint problems 0
+pass1-run2: 10055 rows of 10055; errors 0; with checkpoint differences 0; with a checkpoint not compared 0; bytes not as listed 0

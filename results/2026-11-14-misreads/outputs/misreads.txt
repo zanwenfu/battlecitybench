@@ -1,0 +1,24 @@
+Plan claims about enemies, checked against ENEMIES ON THE FIELD at the start of the same answer. Base games, 105 a model.
+
+model    answers  claims /1,000 answers        wrong share (95%)  wrong /1,000 answers   by kind: wrong of checked
+Opus       12739                    495        0.1% ( 0.1 to  0.2)                   0.7   letter 3/3208, type 0/2940, facing 6/152, position 0/4
+Sol        11458                     28        0.0% ( 0.0 to  0.0)                   0.0   letter 0/172, type 0/151, facing 0/0, position 0/0
+Sonnet     10071                    479        0.1% ( 0.0 to  0.2)                   0.4   letter 1/3267, type 0/1227, facing 3/214, position 0/118
+Haiku      11357                    938        0.0% ( 0.0 to  0.1)                   0.3   letter 2/7325, type 0/2815, facing 1/452, position 0/65
+Luna        9942                     13        0.0% ( 0.0 to  0.0)                   0.0   letter 0/74, type 0/32, facing 0/22, position 0/0
+GLM         9475                    876        0.4% ( 0.3 to  0.5)                   3.2   letter 22/7782, type 0/250, facing 7/219, position 1/47
+
+Top two pooled 0.1% of claims wrong; the four pooled 0.2%; ratio 1.1
+
+R3. Tank destroyed in that answer or the next, after an answer with a wrong claim / with checkable claims all right:
+  Opus     11.1% of     9   against   5.5% of  3167   (+5.6)
+  Sol       0.0% of     0   against   1.2% of   172   (-1.2)
+  Sonnet    0.0% of     4   against   6.0% of  3384   (-6.0)
+  Haiku     0.0% of     3   against   6.5% of  6943   (-6.5)
+  Luna      0.0% of     0   against   4.2% of    96   (-4.2)
+  GLM       3.3% of    30   against   5.9% of  7084   (-2.6)
+  averaged over the 4 models with both kinds of answer: -2.4 points (-6.2 to +4.0)
+
+Q1. GLM highest share wrong, Opus and Sol the two lowest: order Sol 0.0%, Luna 0.0%, Haiku 0.0%, Sonnet 0.1%, Opus 0.1%, GLM 0.4%. WRONG
+Q2. The four's share at least twice the top two's: 0.2% against 0.1%. WRONG
+Q3. Wrong claims go with more lost tanks within models (interval above zero): -6.2 to +4.0. WRONG

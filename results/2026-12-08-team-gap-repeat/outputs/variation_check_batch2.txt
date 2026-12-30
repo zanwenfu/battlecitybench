@@ -1,0 +1,14 @@
+# A3b plan section 3: the check before the batch 2 launch (tools/variation_check.py), run on the laptop
+# on Tue 8 Dec 2026 at 6:09-6:10 pm ET (23:09:49-23:10:03 UTC). Copied word for word from the launch agent's record of
+# the call; only the repository path in the command is written here as <repo root>. The first two output lines are
+# the pinned commit (git rev-parse 98f0fe1) and the laptop's HEAD at the time. Batch 1's games on variation 17 are in
+# A3b's own folder, which the check leaves out by design.
+$ git rev-parse 98f0fe1 && git log -1 --format=%H HEAD && nice -n 10 python3 -I results/2026-12-08-team-gap-repeat/tools/variation_check.py <repo root> 98f0fe1; echo "exit=$?"
+98f0fe1666aff1a708593c2ffaea2457092588cd
+3e991ffe32344c5387109f76fd7bf217340f282b
+git 98f0fe1666af: 4143 paths by name; 144 data files added or changed since b992566 read
+runs/: 3282 files by name and first line
+partial-view folders: 2272 files
+A2's list: 10015 game logs (4251 on Duke); variations seen [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+NO GAME ON 17-19 (outside A3b's own folder)
+exit=0

@@ -1,0 +1,37 @@
+BCB 01:51:54 arm-test-1 START instance=i-00c80ec278e29079f type=c7g.4xlarge az=us-east-1a hard stop in 30 min
+BCB 01:51:54 arm-test-1 step inputs
+BCB 01:51:55 arm-test-1 inputs ok: commit b992566ac56dff8ac8d3f732d656eb6afb7b6544
+BCB 01:51:55 arm-test-1 processor aarch64, launch asked for aarch64: Node package node-v22.22.1-linux-arm64.tar.xz, sha256 0f3550d58d45e5d3
+BCB 01:51:55 arm-test-1 step packages
+
+Installed:
+  git-2.50.1-1.amzn2023.0.2.aarch64                                             
+  git-core-2.50.1-1.amzn2023.0.2.aarch64                                        
+  git-core-doc-2.50.1-1.amzn2023.0.2.noarch                                     
+  mpdecimal-2.5.1-3.amzn2023.0.3.aarch64                                        
+  perl-Error-1:0.17030-2.amzn2023.0.1.noarch                                    
+  perl-File-Find-1.37-477.amzn2023.0.11.noarch                                  
+  perl-Git-2.50.1-1.amzn2023.0.2.noarch                                         
+  perl-TermReadKey-2.38-9.amzn2023.0.3.aarch64                                  
+  perl-lib-0.65-477.amzn2023.0.11.aarch64                                       
+  python3.12-3.12.16-2.amzn2023.0.1.aarch64                                     
+  python3.12-libs-3.12.16-2.amzn2023.0.1.aarch64                                
+  python3.12-pip-23.2.1-4.amzn2023.0.12.noarch                                  
+  python3.12-pip-wheel-23.2.1-4.amzn2023.0.12.noarch                            
+  python3.12-setuptools-68.2.2-4.amzn2023.0.3.noarch                            
+
+BCB 01:52:25 arm-test-1 step node
+BCB 01:52:27 arm-test-1 step venv
+BCB 01:52:39 arm-test-1 tools: node v22.22.1, Python 3.12.16
+BCB 01:52:39 arm-test-1 step job
+BCB 01:52:39 arm-test-1 job job_test_arm.sh starts, limit 12 min
+BCB 01:52:54 arm-test-1 alive 1 min, step job, load 1.90 0.49 0.16
+BCB 01:53:54 arm-test-1 alive 2 min, step job, load 2.77 1.02 0.37
+BCB 01:54:54 arm-test-1 alive 3 min, step job, load 2.95 1.39 0.54
+BCB 01:55:54 arm-test-1 alive 4 min, step job, load 2.54 1.58 0.66
+BCB 01:56:46 arm-test-1 job exit 0 (124 means it ran out of time)
+BCB 01:56:46 arm-test-1 step pack
+BCB 01:56:46 arm-test-1 READY-FOR-UPLOAD instance=i-00c80ec278e29079f setup=0 job=0 verdict=[PASS] out_bytes=149234 out_sha256=afb627459317e39668fe3287cc4cc59f4f27927712cca90f65dc4bce3fffb004 minutes=4
+BCB 01:56:46 arm-test-1 WAITING-FOR-UPLOAD-LINKS until 28 min after start
+BCB 02:16:09 arm-test-1 LINKS-READ: the link tags may be deleted now
+BCB 02:16:09 arm-test-1 uploaded out.tar.gz: HTTP 200

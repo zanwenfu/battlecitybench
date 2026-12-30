@@ -1,0 +1,34 @@
+# pc_power.py practice/rows.jsonl 2000, run in three parts (--part families, fixed, redraw), Sun 13 Dec 2026 about 2:58 am ET; run again Sun 13 Dec about 10:47 am ET with the same output, line for line
+# run again Sun 13 Dec about 4:50 pm ET (after the second independent check) with two additions: every candidate with the maps redrawn too, and C1 minus H (its practice estimate, and how often it is found in every row); every earlier figure is unchanged
+every candidate family, C1 alone (no Holm), fixed maps, at its own practice gain:
+  half: 105 games a pairing 2%, 210 1%
+  par: 105 games a pairing 56%, 210 83%
+  sh: 105 games a pairing 45%, 210 68%
+  sp: 105 games a pairing 92%, 210 99%
+  sdp: 105 games a pairing 40%, 210 64%
+the same, with the maps redrawn too (A3b's model):
+  half: 105 games a pairing 8%, 210 12%
+  par: 105 games a pairing 57%, 210 78%
+  sh: 105 games a pairing 48%, 210 59%
+  sp: 105 games a pairing 79%, 210 87%
+  sdp: 105 games a pairing 43%, 210 56%
+
+practice: strict letters, matched minus doubled +12.0 games of 105 (+11.4 points); soft halves +3.5 games (+3.3 points); ff minus heed -29 games
+practice, C1 minus H (strict letters' gain minus soft halves'): +8.5 games of 105 (+8.1 points; 95% interval -1.9 to +18.1; exact p 0.1583; exploratory: the strict letters were the best of five splits)
+2000 simulated counted runs each; 'found' = Holm-adjusted p below 0.05 with the predicted sign (R1, R2, H: unadjusted); 'H small' = H's interval's upper end below +12.38 points; 'dose' = C1 found and H small
+
+fixed maps (main):
+  105 games a pairing, true C1 gain 100% of practice: C1 91%, C2 100%, both 91%; C1 minus H found 7%; H found 1%, H small 56%, dose 51%; R1 64%, R2 23% (one run of 105 paired games); mean wins of 105: COORD 18.0, DOUBLED 4.7, INDEP 11.3
+  105 games a pairing, true C1 gain 75% of practice: C1 61%, C2 100%, both 61%; C1 minus H found 3%
+  105 games a pairing, true C1 gain 50% of practice: C1 29%, C2 100%, both 29%; C1 minus H found 0%
+  210 games a pairing, true C1 gain 100% of practice: C1 99%, C2 100%, both 99%; C1 minus H found 5%; H found 1%, H small 71%, dose 71%
+  210 games a pairing, true C1 gain 75% of practice: C1 89%, C2 100%, both 89%; C1 minus H found 1%
+  210 games a pairing, true C1 gain 50% of practice: C1 52%, C2 100%, both 52%; C1 minus H found 0%
+
+maps redrawn too (A3b's model):
+  105 games a pairing, true C1 gain 100% of practice: C1 79%, C2 97%, both 78%; C1 minus H found 21%; H found 8%, H small 54%, dose 44%; R1 65%, R2 35% (one run of 105 paired games); mean wins of 105: COORD 17.7, DOUBLED 4.6, INDEP 11.7
+  105 games a pairing, true C1 gain 75% of practice: C1 59%, C2 97%, both 58%; C1 minus H found 11%
+  105 games a pairing, true C1 gain 50% of practice: C1 31%, C2 97%, both 31%; C1 minus H found 5%
+  210 games a pairing, true C1 gain 100% of practice: C1 88%, C2 99%, both 88%; C1 minus H found 27%; H found 12%, H small 64%, dose 57%
+  210 games a pairing, true C1 gain 75% of practice: C1 79%, C2 99%, both 79%; C1 minus H found 14%
+  210 games a pairing, true C1 gain 50% of practice: C1 55%, C2 99%, both 55%; C1 minus H found 6%

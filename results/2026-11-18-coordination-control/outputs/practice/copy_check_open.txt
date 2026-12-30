@@ -1,0 +1,24 @@
+stage 12, seed 9, open top,left; gaps open at the start: true
+functions reached that are not class methods:
+straight: 43 steps, result eagle, gaps open at the end: true
+through a copy each step: 0 of 43 steps differ
+with side trips between steps: 0 of 43 steps differ apart from id numbers (43 differ in id numbers only)
+shovel started in a copy after 10 steps: 43 steps to its end (phase none, steel shown on the way: true); gaps open at every step: true; the copy plays as the game replayed to that point (id numbers aside, as a second game takes new ones) in 43 of 43 steps; the original untouched: true
+broken on purpose (the wrapper taken off a copy): gaps walled in, as they should be
+broken on purpose (no rule): 43 steps differ, as they should
+stage 2, seed 9, open top,left; gaps open at the start: true
+functions reached that are not class methods:
+straight: 133 steps, result won, gaps open at the end: true
+through a copy each step: 0 of 133 steps differ
+with side trips between steps: 0 of 133 steps differ apart from id numbers (133 differ in id numbers only)
+shovel started in a copy after 10 steps: 43 steps to its end (phase none, steel shown on the way: true); gaps open at every step: true; the copy plays as the game replayed to that point (id numbers aside, as a second game takes new ones) in 43 of 43 steps; the original untouched: true
+broken on purpose (the wrapper taken off a copy): gaps walled in, as they should be
+broken on purpose (no rule): 133 steps differ, as they should
+stage 21, seed 9, open top,left; gaps open at the start: true
+functions reached that are not class methods:
+straight: 43 steps, result eagle, gaps open at the end: true
+through a copy each step: 0 of 43 steps differ
+with side trips between steps: 0 of 43 steps differ apart from id numbers (38 differ in id numbers only)
+shovel started in a copy after 10 steps: 43 steps to its end (phase none, steel shown on the way: true); gaps open at every step: true; the copy plays as the game replayed to that point (id numbers aside, as a second game takes new ones) in 43 of 43 steps; the original untouched: true
+broken on purpose (the wrapper taken off a copy): gaps walled in, as they should be
+broken on purpose (no rule): 43 steps differ, as they should

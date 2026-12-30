@@ -1,0 +1,9 @@
+Exploratory, not in the plan (15 Nov). Joint minus separate.
+  variation 6: wins joint 17, separate 17 of 35
+  variation 7: wins joint 24, separate 16 of 35
+  variation 8: wins joint 16, separate 11 of 35
+  both won (36 pairs): joint faster in 21, separate faster in 14; mean 60.6 s against 61.8 s
+  neither won (40 pairs): joint more kills in 26, fewer in 11; mean 11.6 against 10.0
+  separate: won 44, base lost 32, both tanks out 29, timeout 0
+  joint: won 57, base lost 20, both tanks out 28, timeout 0
+  35 games (one a map, variation drawn at random), 400 draws: the wins difference is clear in 22% of draws

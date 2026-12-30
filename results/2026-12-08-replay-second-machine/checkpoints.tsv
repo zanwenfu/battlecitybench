@@ -1,0 +1,46 @@
+tier	folder	family	logs	no_turn	turns_no_checkpoint	some_turns_without	all_turns_with	unknown
+A	2026-11-08-final-runs	S1 hints off and T1 bullets, models (final list)	276	0	0	0	276	0
+A	2026-11-08-limited-bullets	T1 bullets, models (8 Nov evening)	48	0	0	0	48	0
+A	2026-11-08-new-rules-2	T1 new rules, scripts	1162	0	0	0	1162	0
+A	2026-11-08-new-rules-2	T1 standing-still rule, models	84	0	0	0	84	0
+A	2026-11-08-new-rules-2	T1 standing-still rule, count only, models	84	0	0	0	84	0
+A	2026-11-08-q1q2	S1 hints off and T1 bullets, models	278	0	0	0	278	0
+A	2026-11-09-appendix-topics	first single games before the freeze (1 Nov, models)	35	1	0	0	34	0
+A	2026-11-09-full-package	S3 duels, free-for-all, one against two, Opus bullets (models)	834	0	0	0	834	0
+A	2026-11-14-group-additions	S4 careful-script team	35	0	0	0	35	0
+A	2026-11-14-talk-test	S5 talk test, Haiku pairs	70	0	0	0	70	0
+A	2026-11-14-team-fixes	S4 heeding and split script teams	70	0	0	0	70	0
+A	2026-11-15-haiku-team-power	S4 Haiku pairs, variations 7-8	70	0	0	0	70	0
+A	2026-11-15-haiku-team-power	S4 heeding scripts, variations 7-8	70	0	0	0	70	0
+A	2026-11-15-positive-control	S4 search teams, weaker search	210	0	0	0	210	0
+A	2026-11-15-team-control	S4 guard and focus-fire script teams	70	0	0	0	70	0
+A	2026-11-16-strong-control	S4 search calibration (variation 1)	101	0	0	0	101	0
+A	2026-11-16-strong-control	S4 search teams, stronger search	210	0	0	0	210	0
+A	2026-11-17-holdfire-control	S4 hold-fire search teams	315	0	0	0	315	0
+A	2026-11-17-joint-control	S4 one Haiku for both tanks	105	0	0	0	105	0
+A	2026-11-17-luna-teams-talk	S5 Luna talk	35	0	0	0	35	0
+A	2026-11-17-luna-teams-talk	S4 Luna pairs	105	0	0	0	105	0
+A	2026-11-17-talk-replication	S5 talk replication, Haiku pairs	70	0	0	0	70	0
+A	2026-11-18-coordination-control	P-variant coordination reward, search teams	315	0	0	0	315	0
+A	2026-11-18-coordination-control	P-variant coordination reward, script teams	700	0	0	0	700	0
+A	2026-11-18-coordination-control	P-variant screen games	224	0	0	0	224	0
+R	2026-11-15-positive-control	S4 search teams, 2-map check	4	0	0	0	4	0
+R	2026-11-17-holdfire-control	S4 hold-fire first run (set aside)	91	0	0	0	91	0
+R	2026-11-17-holdfire-control	S4 hold-fire sample games	2	0	0	0	2	0
+R	2026-11-17-luna-teams-talk	Luna games lost to the key (partial)	24	0	0	0	24	0
+R	2026-11-18-coordination-control	P-variant screen test batches	59	0	0	0	59	0
+P	2026-11-17-talk-replication	talk replication dry run (stand-ins)	4	0	0	0	4	0
+P	2026-11-08-final-runs	final list practice (stand-ins)	284	0	0	0	0	284
+P	2026-11-17-joint-control	one-Haiku practice (stand-ins)	2	0	0	0	0	2
+P	2026-11-17-luna-teams-talk	Luna practice (stand-ins)	4	0	0	0	0	4
+A	2026-11-14-stronger-script	S1 stronger scripts (hunt ladder)	1050	0	0	0	0	1050
+A	2026-11-12-bullets-why	T1 bullet-aware scripts	420	0	0	0	0	420
+A	2026-11-12-bullets-why	T1 scripts on all 35 maps (scripts35 job)	207	0	0	0	0	207
+P	2026-11-08-q1q2	two questions practice (stand-ins)	620	0	0	0	0	620
+P	2026-11-08-new-rules-2	standing-still practice (stand-ins)	91	0	0	0	0	91
+P	2026-11-08-new-rules-2	standing-still count practice (stand-ins)	168	0	0	0	0	168
+P	2026-11-14-talk-test	talk practice (stand-ins)	4	0	0	0	0	4
+A	2026-11-04-duel-35-maps	S3 side-bias test, scripts (4 Nov; never hashed)	1470	0	0	0	0	1470
+R	2026-11-15-team-control	S4 focus-fire script team, 2-map check	1	0	0	0	0	1
+R	(runs/ only)	launcher starts with no turn (10 Nov; credit error)	2	2	0	0	0	0
+R	(runs/ only)	another person's games (10 Nov)	2	0	0	0	2	0

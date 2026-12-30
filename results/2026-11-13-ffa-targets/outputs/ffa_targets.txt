@@ -1,0 +1,14 @@
+Games read: 35 of 35. Moments with two or more targets offered and one of them chosen: 1215; with two or more offered but none chosen: 1324.
+
+C1. The nearest is chosen: 86.8% of 1215 moments; chance 44.9%; difference +41.9 points (+39.1 to +44.5)
+   by player: Sol 81% of 203 (chance 46%), Opus 84% of 289 (chance 45%), Luna 88% of 145 (chance 43%), Sonnet 93% of 232 (chance 44%), Haiku 84% of 183 (chance 46%), GLM 93% of 132 (chance 45%), Jev 87% of 31 (chance 47%)
+C2. The leader is chosen, where the leader is not the nearest: 10.1% of 397 moments; chance 44.4%; difference -34.3 points (-38.0 to -30.3)
+   by player: Sol 10% of 83 (chance 44%), Opus 17% of 81 (chance 46%), Luna 9% of 44 (chance 41%), Sonnet 4% of 71 (chance 43%), Haiku 13% of 69 (chance 46%), GLM 5% of 41 (chance 46%), Jev 0% of 8 (chance 46%)
+C3. The tank closest to elimination is chosen, where it is not the nearest: 8.5% of 282 moments; chance 47.6%; difference -39.1 points (-43.0 to -34.1)
+   by player: Sol 10% of 40 (chance 47%), Opus 11% of 70 (chance 49%), Luna 3% of 32 (chance 45%), Sonnet 4% of 52 (chance 47%), Haiku 11% of 54 (chance 49%), GLM 7% of 28 (chance 47%), Jev 17% of 6 (chance 47%)
+
+Plans that mention the score or the leader (lead, leader, leading, score, most kills, ahead): Sol 12.8%, Opus 23.2%, Luna 4.3%, Sonnet 13.3%, Haiku 4.1%, GLM 2.4%, Jev 0.0%
+
+N1. The nearest at least 20 points above chance: +41.9. RIGHT
+N2. The leader not above chance once proximity is set aside (interval includes 0): -38.0 to -30.3. WRONG
+N3. The same for the tank closest to elimination: -43.0 to -34.1. WRONG

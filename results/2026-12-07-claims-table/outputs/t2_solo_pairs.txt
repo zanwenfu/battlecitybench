@@ -1,0 +1,23 @@
+Kills a game: Opus 15.69, Sol 15.45, Sonnet 10.53, Haiku 10.43, Luna 10.24, GLM 8.67, Jev 4.67
+pair               diff    SE  detectable at 105  games needed if real
+Sonnet-Haiku      +0.10  0.47               1.31                16,483
+Haiku-Luna        +0.19  0.52               1.46                 6,183
+Opus-Sol          +0.24  0.68               1.89                 6,648
+Sonnet-Luna       +0.30  0.49               1.38                 2,287
+Luna-GLM          +1.57  0.57               1.59                   108
+Haiku-GLM         +1.76  0.67               1.88                   119
+Sonnet-GLM        +1.87  0.58               1.62                    79
+GLM-Jev           +4.00  0.52               1.47                    14
+Sol-Sonnet        +4.91  0.86               2.39                    25
+Sol-Haiku         +5.02  0.71               1.98                    16
+Opus-Sonnet       +5.15  0.62               1.75                    12
+Sol-Luna          +5.21  0.81               2.27                    20
+Opus-Haiku        +5.26  0.61               1.69                    11
+Opus-Luna         +5.45  0.63               1.76                    11
+Luna-Jev          +5.57  0.64               1.78                    11
+Haiku-Jev         +5.76  0.50               1.41                     6
+Sonnet-Jev        +5.87  0.58               1.63                     8
+Sol-GLM           +6.78  0.70               1.95                     9
+Opus-GLM          +7.02  0.59               1.67                     6
+Sol-Jev          +10.78  0.61               1.70                     3
+Opus-Jev         +11.02  0.61               1.71                     3

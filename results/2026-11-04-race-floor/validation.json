@@ -1,0 +1,460 @@
+{
+ "code": "e4f5950",
+ "games": [
+  {
+   "log": "race-floor_random_vs_random_stage12_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage12_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage15_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage15_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage1_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage1_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage22_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage22_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage34_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage34_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage3_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage3_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage4_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage4_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage8_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_random_stage8_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage12_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage12_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage15_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage15_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage1_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage1_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage22_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage22_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage34_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage34_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage3_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage3_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage4_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage4_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage8_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_random_vs_text_stage8_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage12_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage12_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage15_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage15_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage1_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage1_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage22_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage22_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage34_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage34_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage3_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage3_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage4_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage4_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage8_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_random_stage8_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage12_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage12_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage15_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage15_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage1_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage1_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage22_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage22_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage34_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage34_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage3_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage3_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage4_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage4_seed7.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage8_seed6.jsonl",
+   "problems": []
+  },
+  {
+   "log": "race-floor_text_vs_text_stage8_seed7.jsonl",
+   "problems": []
+  }
+ ],
+ "problems": 0,
+ "shooter": {
+  "code": "d098edd",
+  "games": [
+   {
+    "log": "race-floor_shooter_vs_shooter_stage12_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage12_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage15_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage15_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage1_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage1_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage22_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage22_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage34_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage34_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage3_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage3_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage4_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage4_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage8_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_shooter_stage8_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage12_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage12_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage15_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage15_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage1_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage1_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage22_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage22_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage34_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage34_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage3_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage3_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage4_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage4_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage8_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_shooter_vs_text_stage8_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage12_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage12_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage15_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage15_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage1_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage1_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage22_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage22_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage34_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage34_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage3_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage3_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage4_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage4_seed7.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage8_seed6.jsonl",
+    "problems": []
+   },
+   {
+    "log": "race-floor_text_vs_shooter_stage8_seed7.jsonl",
+    "problems": []
+   }
+  ],
+  "problems": 0
+ }
+}

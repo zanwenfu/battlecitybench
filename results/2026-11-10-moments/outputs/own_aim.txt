@@ -1,0 +1,13 @@
+Aim or volume: shots and kills beyond the text (own_aim.py). Per 1,000 answers unless said.
+player        answers  shots  open-line shots                   hit  brick shots    hit  own per 100 shots  maps ahead
+Opus            12739    492               58    31.5% (28.8-34.5)           53   9.1%                8.2    35 of 35
+Sol             11458    460               18    51.2% (45.6-57.1)            9  17.0%                9.3    34 of 35
+Sonnet          10072    403               24    10.2% ( 6.5-13.8)           91   3.4%                3.9            
+Haiku           11357    341                8     9.5% ( 4.0-16.5)           21   5.1%                3.3            
+Luna             9942    445               10     7.3% ( 1.2-13.0)           46   2.6%                3.3            
+GLM              9475    343               19     3.4% ( 1.1- 6.3)           34   5.3%                4.0            
+Jev              7524    121                1    16.7% ( 0.0-50.0)            3   4.5%                5.5     7 of 35
+search-fair     13419    784               56    26.9% (23.2-30.1)           34   9.9%                8.3    34 of 35
+turret          13406   1000              774     5.1% ( 4.5- 5.7)           92   3.9%                5.3    33 of 35
+hint-careful    11376    861              350     3.0% ( 2.3- 3.8)          123   2.1%                2.8    31 of 35
+hint-literal     9959    857              344     1.6% ( 1.0- 2.4)          111   1.7%                2.1    19 of 35

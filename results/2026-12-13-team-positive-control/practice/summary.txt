@@ -1,0 +1,61 @@
+practice rows: results/2026-12-13-team-positive-control/practice/rows.jsonl
+  ff        32 won of 105  (variations [26, 27, 28])
+  half-LL   35 won of 105  (variations [26, 27, 28])
+  half-LR   44 won of 105  (variations [26, 27, 28])
+  half-RL   29 won of 105  (variations [26, 27, 28])
+  half-RR   31 won of 105  (variations [26, 27, 28])
+  heed      61 won of 105  (variations [26, 27, 28])
+  par-AA    19 won of 105  (variations [26, 27, 28])
+  par-AB    26 won of 105  (variations [26, 27, 28])
+  par-BA    36 won of 105  (variations [26, 27, 28])
+  par-BB    23 won of 105  (variations [26, 27, 28])
+  sdp-AA    13 won of 105  (variations [26, 27, 28])
+  sdp-AB    24 won of 105  (variations [26, 27, 28])
+  sdp-BA    21 won of 105  (variations [26, 27, 28])
+  sdp-BB    15 won of 105  (variations [26, 27, 28])
+  sh-LL     21 won of 105  (variations [26, 27, 28])
+  sh-LR     38 won of 105  (variations [26, 27, 28])
+  sh-RL     11 won of 105  (variations [26, 27, 28])
+  sh-RR     12 won of 105  (variations [26, 27, 28])
+  sp-AA      5 won of 105  (variations [26, 27, 28])
+  sp-AB     21 won of 105  (variations [26, 27, 28])
+  sp-BA     12 won of 105  (variations [26, 27, 28])
+  sp-BB      4 won of 105  (variations [26, 27, 28])
+
+half: 105 games a pairing; wins {'LR': 44, 'RL': 29, 'LL': 35, 'RR': 31}; matched 73 of 210, doubled 66 of 210
+  built-in gain (matched minus doubled): +3.5 games of 105 = +3.3 points (interval -2.9 to +10.0; exact p 0.4106); expected COORD - INDEP is half of it
+  power of COORD - DOUBLED at 35 maps x 3 variations, realized draws: 6%
+  power of COORD - INDEP at 35 maps x 3 variations, realized draws: 4%
+  power of the 2 x 2 gain itself (all four pairings on every game): 11%
+par: 105 games a pairing; wins {'AB': 26, 'BA': 36, 'AA': 19, 'BB': 23}; matched 62 of 210, doubled 42 of 210
+  built-in gain (matched minus doubled): +10.0 games of 105 = +9.5 points (interval +4.8 to +14.3; exact p 0.0006); expected COORD - INDEP is half of it
+  power of COORD - DOUBLED at 35 maps x 3 variations, realized draws: 53%
+  power of COORD - INDEP at 35 maps x 3 variations, realized draws: 19%
+  power of the 2 x 2 gain itself (all four pairings on every game): 97%
+sh: 105 games a pairing; wins {'LR': 38, 'RL': 11, 'LL': 21, 'RR': 12}; matched 49 of 210, doubled 33 of 210
+  built-in gain (matched minus doubled): +8.0 games of 105 = +7.6 points (interval +2.4 to +12.9; exact p 0.0142); expected COORD - INDEP is half of it
+  power of COORD - DOUBLED at 35 maps x 3 variations, realized draws: 32%
+  power of COORD - INDEP at 35 maps x 3 variations, realized draws: 13%
+  power of the 2 x 2 gain itself (all four pairings on every game): 72%
+sp: 105 games a pairing; wins {'AB': 21, 'BA': 12, 'AA': 5, 'BB': 4}; matched 33 of 210, doubled 9 of 210
+  built-in gain (matched minus doubled): +12.0 games of 105 = +11.4 points (interval +4.8 to +18.6; exact p 0.0031); expected COORD - INDEP is half of it
+  power of COORD - DOUBLED at 35 maps x 3 variations, realized draws: 74%
+  power of COORD - INDEP at 35 maps x 3 variations, realized draws: 34%
+  power of the 2 x 2 gain itself (all four pairings on every game): 90%
+sdp: 105 games a pairing; wins {'AB': 24, 'BA': 21, 'AA': 13, 'BB': 15}; matched 45 of 210, doubled 28 of 210
+  built-in gain (matched minus doubled): +8.5 games of 105 = +8.1 points (interval +2.4 to +14.3; exact p 0.0192); expected COORD - INDEP is half of it
+  power of COORD - DOUBLED at 35 maps x 3 variations, realized draws: 37%
+  power of COORD - INDEP at 35 maps x 3 variations, realized draws: 13%
+  power of the 2 x 2 gain itself (all four pairings on every game): 71%
+
+the chosen design, sp (C1) with ff minus heed (C2), Holm over the two, at 35 maps x 3 variations:
+  practice variation 26: matched minus doubled +5.5 games of 35 = +15.7 points
+  practice variation 27: matched minus doubled +2.0 games of 35 = +5.7 points
+  practice variation 28: matched minus doubled +4.5 games of 35 = +12.9 points
+  true C1 gain 100% of the practice estimate: C1 found 90%, C2 found 100%, both 90%
+  true C1 gain 75% of the practice estimate: C1 found 69%, C2 found 100%, both 69%
+  true C1 gain 50% of the practice estimate: C1 found 32%, C2 found 100%, both 32%
+  true C1 gain 25% of the practice estimate: C1 found 9%, C2 found 100%, both 9%
+  true C1 gain 0% of the practice estimate: C1 found 2%, C2 found 100%, both 2%
+ff minus heed: -29 games of 105 = -27.6 points (interval -38.1 to -17.1; exact p 1.9e-05)
+  power at 35 maps x 3 variations: 100%

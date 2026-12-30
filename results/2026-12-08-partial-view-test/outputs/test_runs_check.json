@@ -1,0 +1,92 @@
+{
+ "archive": "${BCB_REPO}/results/2026-12-08-partial-view-test/outputs/test_runs.tar.xz",
+ "bytes": 25859296,
+ "sha256": "ac468c916a4d16c3b424e7c8f90814ebe95bcb05222b81cbf1341177f31c042a",
+ "logs_in_runs": 945,
+ "members": 945,
+ "members_differing": [],
+ "missing_from_archive": [],
+ "extra_in_archive": [],
+ "check_wall_s": 2.5,
+ "xz_pieces": [
+  {
+   "piece": 0,
+   "start": "2:37:43 am ET",
+   "wall_s": 3.5,
+   "load1_before": 5.88,
+   "memory_free_pct_before": 44
+  },
+  {
+   "piece": 1,
+   "start": "2:38:01 am ET",
+   "wall_s": 3.3,
+   "load1_before": 5.77,
+   "memory_free_pct_before": 49
+  },
+  {
+   "piece": 2,
+   "start": "2:38:19 am ET",
+   "wall_s": 3.8,
+   "load1_before": 5.88,
+   "memory_free_pct_before": 51
+  },
+  {
+   "piece": 3,
+   "start": "2:38:38 am ET",
+   "wall_s": 3.6,
+   "load1_before": 5.78,
+   "memory_free_pct_before": 53
+  },
+  {
+   "piece": 4,
+   "start": "2:38:57 am ET",
+   "wall_s": 3.5,
+   "load1_before": 5.25,
+   "memory_free_pct_before": 53
+  },
+  {
+   "piece": 5,
+   "start": "2:39:15 am ET",
+   "wall_s": 3.8,
+   "load1_before": 5.05,
+   "memory_free_pct_before": 55
+  },
+  {
+   "piece": 6,
+   "start": "2:39:34 am ET",
+   "wall_s": 3.7,
+   "load1_before": 5.11,
+   "memory_free_pct_before": 53
+  },
+  {
+   "piece": 7,
+   "start": "2:39:53 am ET",
+   "wall_s": 3.5,
+   "load1_before": 5.07,
+   "memory_free_pct_before": 51
+  },
+  {
+   "piece": 8,
+   "start": "2:40:11 am ET",
+   "wall_s": 3.8,
+   "load1_before": 5.26,
+   "memory_free_pct_before": 52
+  },
+  {
+   "piece": 9,
+   "start": "2:40:30 am ET",
+   "wall_s": 3.4,
+   "load1_before": 5.33,
+   "memory_free_pct_before": 51
+  },
+  {
+   "piece": 10,
+   "start": "2:40:49 am ET",
+   "wall_s": 1.9,
+   "load1_before": 8.06,
+   "memory_free_pct_before": 53
+  }
+ ],
+ "checked": "2:40:53 am ET",
+ "ok": true
+}

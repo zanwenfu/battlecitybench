@@ -1,0 +1,407 @@
+git d3d903b3c0ad: 6581 paths by name; 2018 data files added or changed since b992566 read
+runs/: 3282 files by name and first line
+partial-view folders: 2272 files
+A2's list: 10085 game logs (4321 on Duke); variations seen [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 1, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 2, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 3, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 4, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 5, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 6, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 7, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 8, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 9, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 10, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 11, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 12, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 13, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 14, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 15, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 16, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 17, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 18, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 19, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 20, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 21, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 22, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 23, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 24, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 25, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 26, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 27, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 28, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 29, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 30, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 31, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 32, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 33, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 34, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 35, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 1, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 2, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 3, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 4, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 5, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 6, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 7, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 8, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 9, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 10, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 11, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 12, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 13, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 14, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 15, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 16, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 17, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 18, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 19, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 20, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 21, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 22, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 23, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 24, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 25, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 26, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 27, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 28, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 29, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 30, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 31, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 32, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 33, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 34, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 35, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 1, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 2, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 3, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 4, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 5, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 6, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 7, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 8, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 9, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 10, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 11, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 12, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 13, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 14, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 15, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 16, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 17, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 18, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 19, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 20, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 21, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 22, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 23, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 24, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 25, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 26, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 27, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 28, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 29, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 30, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 31, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 32, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 33, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 34, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 35, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 1, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 2, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 3, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 4, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 5, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 6, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 7, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 8, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 9, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 10, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 11, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 12, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 13, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 14, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 15, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 16, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 17, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 18, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 19, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 20, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 21, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 22, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 23, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 24, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 25, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 26, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 27, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 28, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 29, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 30, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 31, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 32, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 33, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 34, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 35, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 1, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 2, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 3, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 4, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 5, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 6, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 7, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 8, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 9, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 10, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 11, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 12, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 13, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 14, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 15, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 16, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 17, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 18, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 19, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 20, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 21, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 22, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 23, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 24, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 25, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 26, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 27, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 28, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 29, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 30, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 31, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 32, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 33, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 34, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 35, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/._team-pr-BA_none_turn_stage16_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-pr-BA_none_turn_stage16_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-pr-BA_none_turn_stage16_seed43.jsonl, a row with map 16, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/._team-pr-BB_none_turn_stage31_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-pr-BB_none_turn_stage31_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-pr-BB_none_turn_stage31_seed43.jsonl, a row with map 31, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/._team-pr-BA_none_turn_stage11_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-pr-BA_none_turn_stage11_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-pr-BA_none_turn_stage11_seed43.jsonl, a row with map 11, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/._team-pr-BA_none_turn_stage5_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-pr-BA_none_turn_stage5_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-pr-BA_none_turn_stage5_seed43.jsonl, a row with map 5, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/._team-pr-BB_none_turn_stage24_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-pr-BB_none_turn_stage24_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-pr-BB_none_turn_stage24_seed43.jsonl, a row with map 24, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/._team-heed_none_turn_stage6_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-heed_none_turn_stage6_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-heed_none_turn_stage6_seed43.jsonl, a row with map 6, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/._team-pr-BA_none_turn_stage2_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-pr-BA_none_turn_stage2_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-pr-BA_none_turn_stage2_seed43.jsonl, a row with map 2, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/._team-pr-BB_none_turn_stage23_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-pr-BB_none_turn_stage23_seed43.jsonl
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/team-pr-BB_none_turn_stage23_seed43.jsonl, a row with map 23, variation 43
+FOUND git: results/2026-12-14-fair-team-control/counted/runs_counted.tar.xz: member runs/._team-pr-AB_none_turn_stage18_seed43.jsonl
+FOUND 700 records on variations 43-43: do not launch
+December folders in the working copy ${BCB_REPO}: 10749 files (left out: results/2026-12-13-team-positive-control/practice/)
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 1, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 2, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 3, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 4, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 5, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 6, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 7, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 8, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 9, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 10, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 11, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 12, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 13, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 14, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 15, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 16, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 17, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 18, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 19, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 20, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 21, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 22, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 23, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 24, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 25, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 26, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 27, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 28, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 29, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 30, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 31, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 32, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 33, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 34, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 35, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 1, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 2, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 3, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 4, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 5, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 6, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 7, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 8, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 9, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 10, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 11, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 12, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 13, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 14, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 15, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 16, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 17, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 18, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 19, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 20, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 21, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 22, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 23, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 24, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 25, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 26, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 27, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 28, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 29, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 30, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 31, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 32, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 33, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 34, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 35, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 1, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 2, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 3, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 4, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 5, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 6, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 7, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 8, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 9, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 10, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 11, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 12, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 13, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 14, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 15, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 16, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 17, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 18, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 19, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 20, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 21, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 22, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 23, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 24, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 25, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 26, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 27, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 28, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 29, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 30, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 31, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 32, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 33, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 34, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 35, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 1, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 2, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 3, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 4, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 5, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 6, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 7, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 8, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 9, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 10, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 11, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 12, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 13, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 14, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 15, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 16, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 17, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 18, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 19, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 20, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 21, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 22, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 23, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 24, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 25, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 26, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 27, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 28, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 29, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 30, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 31, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 32, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 33, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 34, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 35, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 1, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 2, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 3, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 4, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 5, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 6, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 7, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 8, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 9, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 10, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 11, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 12, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 13, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 14, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 15, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 16, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 17, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 18, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 19, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 20, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 21, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 22, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 23, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 24, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 25, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 26, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 27, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 28, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 29, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 30, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 31, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 32, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 33, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 34, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/rows.jsonl: a row with map 35, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage10_seed43.jsonl
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage10_seed43.jsonl: a row with map 10, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage10_seed43.jsonl: a row with map 10, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage11_seed43.jsonl
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage11_seed43.jsonl: a row with map 11, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage11_seed43.jsonl: a row with map 11, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage12_seed43.jsonl
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage12_seed43.jsonl: a row with map 12, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage12_seed43.jsonl: a row with map 12, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage13_seed43.jsonl
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage13_seed43.jsonl: a row with map 13, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage13_seed43.jsonl: a row with map 13, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage14_seed43.jsonl
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage14_seed43.jsonl: a row with map 14, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage14_seed43.jsonl: a row with map 14, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage15_seed43.jsonl
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage15_seed43.jsonl: a row with map 15, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage15_seed43.jsonl: a row with map 15, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage16_seed43.jsonl
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage16_seed43.jsonl: a row with map 16, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage16_seed43.jsonl: a row with map 16, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage17_seed43.jsonl
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage17_seed43.jsonl: a row with map 17, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage17_seed43.jsonl: a row with map 17, variation 43
+FOUND December folders: results/2026-12-14-fair-team-control/counted/runs/team-heed_none_turn_stage18_seed43.jsonl
+NOT CLEAR: records found on variations 43-43: do not launch

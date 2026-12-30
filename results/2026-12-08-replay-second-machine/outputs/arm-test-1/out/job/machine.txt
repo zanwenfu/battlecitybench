@@ -1,0 +1,12 @@
+date_utc 2026-12-09T01:52:39Z
+host ip-172-31-88-231.ec2.internal
+cores 16
+Thread(s) per core:                      1
+Core(s) per socket:                      16
+Socket(s):                               1
+Mem:           31492         504       30019           0         969       30652
+PRETTY_NAME="Amazon Linux 2023.12.20261204"
+Linux 6.12.116-143.222.amzn2023.aarch64 aarch64
+node v22.22.1 npm 10.9.4
+python Python 3.12.16
+commit b992566ac56dff8ac8d3f732d656eb6afb7b6544 (job/COMMIT.txt: b992566ac56dff8ac8d3f732d656eb6afb7b6544)

@@ -1,0 +1,16 @@
+Dry run of tools/pv_haiku.py (stand-in for the claude program; no model called), Mon 14 Dec 2026, 11:13 PM ET
+
+$ pv_haiku.py check
+159 moments on 32 maps, 477 texts to answer (3 versions); batches {'b1': 125, 'b2': 22, 'sample': 12}. Every text matches its hash, its rules and its one TEAM TALK line. Rules [18721, 18722] characters; turn texts 3545-4235 characters, mean 3814.
+
+$ pv_haiku.py drycheck (answers of: run sample, run b1, run b2; all 477 calls)
+dry run: 477 answers for 159 moments x 3 versions; differing from the planted answer: 0; planted: {('F', 'deaf'): 89, ('F', 'reader'): 70, ('N', 'deaf'): 159, ('T', 'deaf'): 88, ('T', 'reader'): 71}
+planted effect (computed here) against the report: H1 +19.50 / +19.50; H2 +27.67 / +27.67; H3 +37.42 / +37.42; reading: all three hold: the answer follows the stated position, true or false
+PASS
+
+$ pv_haiku.py stopcheck
+STOPPED at the first validity failure: m04-v1-t023-P1 N: answered by claude-sonnet-5-5, not claude-haiku-5-5
+  broken stand-in 'model': exit 1, 8 answers written of 375: PASS
+STOPPED at the first validity failure: m04-v1-t023-P1 N: error after 7 retries: the command line reported an error: planted failure
+  broken stand-in 'error': exit 1, 8 answers written of 375: PASS
+PASS

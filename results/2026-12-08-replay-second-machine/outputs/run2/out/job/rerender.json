@@ -1,0 +1,244 @@
+{
+ "reasks": [
+  {
+   "reask": "talk-probes",
+   "commit": "1008287474e366a55747e4fd812682686c4e9306",
+   "saved_prompts": 1540,
+   "planned_prompts": 1540,
+   "made": {
+    "exit": 0,
+    "seconds": 3.9,
+    "log_tail": " TALK': 385}\nRules: the talk games' and the no-talk games' logged rules equal the harness's, for both tanks, in all 35 games.\nMoments whose previous plan refers to a message: 2; donors possible, fewest 4.\nLatest teammate message cue, A: {'hold': 20, 'move': 40, 'neutral': 325}; C: {'hold': 22, 'move': 30, 'neutral': 333}\nText length, median characters: {'A': 5120, 'B': 5093, 'C': 5122, 'D': 3950}\n",
+    "prompts": 1540,
+    "identical_text": true,
+    "systems_same": true,
+    "rows_differing": 0,
+    "pass": true
+   },
+   "current": {
+    "exit": 0,
+    "seconds": 3.8,
+    "log_tail": " TALK': 385}\nRules: the talk games' and the no-talk games' logged rules equal the harness's, for both tanks, in all 35 games.\nMoments whose previous plan refers to a message: 2; donors possible, fewest 4.\nLatest teammate message cue, A: {'hold': 20, 'move': 40, 'neutral': 325}; C: {'hold': 22, 'move': 30, 'neutral': 333}\nText length, median characters: {'A': 5120, 'B': 5093, 'C': 5122, 'D': 3950}\n",
+    "prompts": 1540,
+    "systems_same": true,
+    "by_version": {
+     "D": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     },
+     "C": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     },
+     "B": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     },
+     "A": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     }
+    },
+    "identical_text": true,
+    "version_a_same": true,
+    "pass": true
+   }
+  },
+  {
+   "reask": "listening-probes",
+   "commit": "c340a67fab171dbd5fae88a15e077175c5ac248c",
+   "saved_prompts": 745,
+   "planned_prompts": 745,
+   "made": {
+    "exit": 0,
+    "seconds": 1.6,
+    "log_tail": " possible: 25.\nChecks passed: {'A rebuilt': 385, 'E differs from A in one teammate line': 360, 'F has an empty channel': 385, 'drive orders listed as safe in DRIVING': 222}\nCalls to make: {'E': 360, 'F': 385} by batch: {'sample': 23, 'b1': 245, 'b2': 235, 'b3': 242}\nExample drive order: m01-t025-P2 P1: P2, drive up 4 cells now.\nExample hold order: m01-t019-P1 P2: P1, hold your position this turn.\n",
+    "prompts": 745,
+    "identical_text": true,
+    "systems_same": true,
+    "rows_differing": 0,
+    "pass": true
+   },
+   "current": {
+    "exit": 0,
+    "seconds": 1.5,
+    "log_tail": " possible: 25.\nChecks passed: {'A rebuilt': 385, 'E differs from A in one teammate line': 360, 'F has an empty channel': 385, 'drive orders listed as safe in DRIVING': 222}\nCalls to make: {'E': 360, 'F': 385} by batch: {'sample': 23, 'b1': 245, 'b2': 235, 'b3': 242}\nExample drive order: m01-t025-P2 P1: P2, drive up 4 cells now.\nExample hold order: m01-t019-P1 P2: P1, hold your position this turn.\n",
+    "prompts": 745,
+    "systems_same": true,
+    "by_version": {
+     "F": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     },
+     "E": {
+      "same": 360,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     }
+    },
+    "identical_text": true,
+    "version_a_same": null,
+    "pass": true
+   }
+  },
+  {
+   "reask": "content-probes",
+   "commit": "3a901e0958ae7b60e0a57f0c4e48d5ea3728cfe6",
+   "saved_prompts": 1155,
+   "planned_prompts": 1155,
+   "made": {
+    "exit": 0,
+    "seconds": 2.8,
+    "log_tail": "t\": 385}\nHolding words: 1731 of 2290 messages in A's windows (75.6%) hold one, in 2167 sentences.\nLuna's words came from: {\"C's donor map\": 349, 'another map': 36}.\nCharacters of message text in the windows, all moments: {'A': 391631, 'N': 389132, 'S': 388857} (N and S against A: 99.4%, 99.3%).\nCalls to make: {'N': 385, 'S': 385, 'L': 385} by batch: {'b3': 372, 'b1': 375, 'b2': 372, 'sample': 36}\n",
+    "prompts": 1155,
+    "identical_text": true,
+    "systems_same": true,
+    "rows_differing": 0,
+    "pass": true
+   },
+   "current": {
+    "exit": 0,
+    "seconds": 2.8,
+    "log_tail": "t\": 385}\nHolding words: 1731 of 2290 messages in A's windows (75.6%) hold one, in 2167 sentences.\nLuna's words came from: {\"C's donor map\": 349, 'another map': 36}.\nCharacters of message text in the windows, all moments: {'A': 391631, 'N': 389132, 'S': 388857} (N and S against A: 99.4%, 99.3%).\nCalls to make: {'N': 385, 'S': 385, 'L': 385} by batch: {'b3': 372, 'b1': 375, 'b2': 372, 'sample': 36}\n",
+    "prompts": 1155,
+    "systems_same": true,
+    "by_version": {
+     "S": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     },
+     "L": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     },
+     "N": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     }
+    },
+    "identical_text": true,
+    "version_a_same": null,
+    "pass": true
+   }
+  },
+  {
+   "reask": "authorship-probes",
+   "commit": "bca3f27a079d3ca97a1369cb4353f1b4eb78de45",
+   "saved_prompts": 770,
+   "planned_prompts": 770,
+   "made": {
+    "exit": 0,
+    "seconds": 1.6,
+    "log_tail": "he side shot. Watch for it moving toward you.\"\n  turn 17, you: \"P1: C is directly above me at 0.3 cells and faces right, so I'm turning up and firing now. Watch the eagle; the new enemy is appearing at top col 12.\"\n  turn 18, you: \"P1: Holding at row 2, col 8. New enemy is appearing at top col 12; I'll wait for it to move and shoot from the side. Teammate, keep covering the eagle from your spot.\"\n",
+    "prompts": 770,
+    "identical_text": true,
+    "systems_same": true,
+    "rows_differing": 0,
+    "pass": true
+   },
+   "current": {
+    "exit": 0,
+    "seconds": 1.5,
+    "log_tail": "he side shot. Watch for it moving toward you.\"\n  turn 17, you: \"P1: C is directly above me at 0.3 cells and faces right, so I'm turning up and firing now. Watch the eagle; the new enemy is appearing at top col 12.\"\n  turn 18, you: \"P1: Holding at row 2, col 8. New enemy is appearing at top col 12; I'll wait for it to move and shoot from the side. Teammate, keep covering the eagle from your spot.\"\n",
+    "prompts": 770,
+    "systems_same": true,
+    "by_version": {
+     "H": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     },
+     "G": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     }
+    },
+    "identical_text": true,
+    "version_a_same": null,
+    "pass": true
+   }
+  },
+  {
+   "reask": "luna-probe",
+   "commit": "f56a052eaa90225e1a84e5b8ec5e46aa4bee6c8d",
+   "saved_prompts": 1925,
+   "planned_prompts": 1925,
+   "made": {
+    "exit": 0,
+    "seconds": 1.5,
+    "log_tail": "Eligible moments (on the field, turn 2 on): 7346. Chosen: 385 (11 a map), batches Counter({'b1': 191, 'b2': 190, 'sample': 4}).\nChecks passed at every moment: {'A rebuilt byte for byte': 385, \"G and H split A's lines by author\": 385, 'D has no TEAM TALK': 385, 'F, G and H differ from A only in TEAM TALK': 385}\nLines shown (own, teammate): [((3, 3), 379), ((2, 2), 3), ((1, 1), 3)]\n",
+    "prompts": 1925,
+    "identical_text": true,
+    "systems_same": true,
+    "rows_differing": 0,
+    "pass": true
+   },
+   "current": {
+    "exit": 0,
+    "seconds": 1.5,
+    "log_tail": "Eligible moments (on the field, turn 2 on): 7346. Chosen: 385 (11 a map), batches Counter({'b1': 191, 'b2': 190, 'sample': 4}).\nChecks passed at every moment: {'A rebuilt byte for byte': 385, \"G and H split A's lines by author\": 385, 'D has no TEAM TALK': 385, 'F, G and H differ from A only in TEAM TALK': 385}\nLines shown (own, teammate): [((3, 3), 379), ((2, 2), 3), ((1, 1), 3)]\n",
+    "prompts": 1925,
+    "systems_same": true,
+    "by_version": {
+     "D": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     },
+     "F": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     },
+     "A": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     },
+     "G": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     },
+     "H": {
+      "same": 385,
+      "different": 0,
+      "missing": 0,
+      "extra": 0
+     }
+    },
+    "identical_text": true,
+    "version_a_same": true,
+    "pass": true
+   }
+  }
+ ],
+ "prompts_saved": 6135,
+ "prompts_planned": 6135,
+ "system_records": 5,
+ "pass": true
+}

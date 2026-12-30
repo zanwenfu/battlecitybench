@@ -1,0 +1,21 @@
+B. Team games: on turns where both teammates go for a target, the share where it is the same enemy
+  Haiku x2    63.0% (51.0 to 73.4) of 300 turns
+  Jev x2      66.7% (50.0 to 81.4) of 63 turns
+  script x2   53.9% (47.2 to 61.6) of 670 turns
+  Haiku x2 minus the script pair: +9.1 points (-3.0 to +19.8)
+  Jev x2 minus the script pair: +12.8 points (-4.1 to +26.7)
+
+C(a). Firing in place without turning, by what LINES OF FIRE names first in the way the tank faces
+  Haiku x2   teammate first:   0.0% (0.0 to 0.0) of 376; enemy first:  56.0% (50.4 to 61.0) of 696; other first:   2.2% (1.5 to 2.9) of 6988
+  Jev x2     teammate first:   0.5% (0.0 to 1.8) of 201; enemy first:  20.3% (16.4 to 24.7) of 531; other first:   0.5% (0.2 to 0.8) of 4793
+  script x2  teammate first:  39.2% (25.5 to 50.7) of 296; enemy first:  78.7% (75.0 to 82.1) of 854; other first:  56.9% (51.3 to 62.0) of 6647
+  One against two, the two teammates (answers whose text has a teammate):
+    glm5    teammate first:   5.4% of 37; enemy first:  50.0% of 120; other first:   0.8% of 844
+    haiku   teammate first:   0.0% of 41; enemy first:  77.9% of 172; other first:   3.6% of 1067
+    jev     teammate first:   1.8% of 56; enemy first:  13.4% of 119; other first:   0.4% of 1050
+    luna    teammate first:   9.1% of 22; enemy first:  45.8% of 155; other first:   8.5% of 1180
+
+D. Free-for-all: 1215 moments with two or more targets offered and one chosen
+  where the nearest and the first differ (39 moments): nearest chosen 74.4% (60.7 to 87.5), first chosen 25.6% (12.5 to 39.3)
+  where the nearest and the faced differ (45 moments): nearest chosen 48.9% (38.1 to 62.2), faced chosen 51.1% (37.8 to 61.9)
+  the nearest is also the first listed in 1176 of 1215 moments (96.8%)

@@ -1,0 +1,5 @@
+12 talk games, 3108 messages.
+Delivery: 3084 checked (the last turn's messages have no next turn); missing on the next turn 0; in the teammate's prompt on the turn sent 1: map 4 turn 40: same opening sent before by the same tank: True
+At the 300-character cap (cut): 2: map 7 turn 66 P1: ..."col 14, so it's coming from the top right. Shoot from the si" | map 7 turn 77 P1: ...' side or rear. If a bullet comes at the eagle, block it with'
+Begin with the partner's name: 291 (9%).
+Mention the model, tools, the answer format or the instructions: 0.

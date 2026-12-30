@@ -1,0 +1,12 @@
+{
+ "checked": "2026-12-08 2:28:00 AM ET",
+ "note": "HEAD moved during the test games (another session's commits); prechecks.json was taken at f10b374 before the first game",
+ "head_now": "cf46ee93b6e244d4ce0b675cfa469f831c34f1df",
+ "commits_after_f10b374": [
+  "cf46ee9 A2 Amendment 1, before any run: the user chose pass 2 on Arm (c7g.4xlarge) after a 10-minute Arm test",
+  "2779d75 A2 and A3b pre-registered before any of their games: second-machine replay of every recent game, and the repeat of the 14.3-point gap and the 69-69 tie on variations 17-19"
+ ],
+ "files_changed_since_f10b374": 22,
+ "files_changed_that_games_tools_donors_or_gate_inputs_use": [],
+ "code_manifest_after_equals_before": true
+}

@@ -1,0 +1,17 @@
+BattleCityBench AWS 10-minute test, run aws-test-1 (8 Dec 2026). Free work: no model called, no key on the machine.
+Machine: i-09b752794df17a08d, c7i.4xlarge (16 vCPU, Intel Xeon Platinum 8488C, 31 GB), us-east-1a,
+  image al2023-ami-2023.12.20261204.0-kernel-6.12-x86_64, 16 GB gp3 disk deleted with it. Code commit b992566ac56d.
+Times (UTC / US Eastern):
+  launched            06:23:38Z  1:23:38 am ET
+  bootstrap START     06:23:50Z  1:23:50 am ET
+  job started         06:24:24Z  1:24:24 am ET (setup 34 s: packages 24 s, Node 3 s, venv 7 s)
+  READY-FOR-UPLOAD    06:27:17Z  1:27:17 am ET (job 173 s, VERDICT PASS)
+  links handed over   06:29:0xZ  1:29 am ET (watch cadence: about 2 min of waiting)
+  outputs uploaded    06:29:18Z  1:29:18 am ET (out.tar.gz 148886 bytes, sha256 69b39fa6...a4b1; log.txt 2268 bytes)
+  terminated          seen at the 06:30:12Z watch (state terminated, no volume left); shutdown began about 06:29:20Z
+Run time: about 6 minutes (bounds 5.7 to 6.6 min).
+Price: $0.714 an hour, on-demand Linux c7i.4xlarge in us-east-1, from AWS's public price list file
+  (b0.p.awsstatic.com, ec2-ondemand-without-sec-sel, published 2026-12-07T19:42:34Z); the account itself may not call
+  pricing:GetProducts (AccessDenied).
+Cost estimate: about $0.07 for the machine (bounds $0.068 to $0.079), plus under $0.001 for the public IPv4 address and
+  the disk. S3: a few MB for under an hour, under $0.001.

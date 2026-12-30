@@ -1,0 +1,44 @@
+sweep talkrep-b1: 34 games, 12 at a time, code 
+  OVER THE ESTIMATE: the spend $6.506 passed --estimate $6.50; every game still plays to its end (emergency stop at $13.00)
+Sweep talkrep-b1: claude-haiku-5-5 (medium effort), turn mode, code 
+  34 of 34 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      2    7  won           20     1    60.2     240       4.9  0.180
+      2    8  won           20     2    66.9     266       5.1  0.197
+      3    7  won           20     2    61.9     246       4.6  0.192
+      3    8  won           20     3    61.6     244       4.5  0.187
+      4    7  dead          18     6    88.3     352       4.5  0.260
+      4    8  won           20     1    62.5     248       4.8  0.191
+      5    7  won           20     0    69.6     278       4.8  0.212
+      5    8  won           18     2    70.5     280       5.0  0.212
+      6    7  won           19     1    62.4     248       6.3  0.215
+      6    8  dead          15     6    58.2     232       6.1  0.190
+      7    7  won           20     2    70.5     280       4.6  0.214
+      7    8  won           19     3    70.5     280       4.9  0.221
+      8    7  won           20     1    63.1     250       4.6  0.192
+      8    8  won           20     2    69.9     278       4.5  0.208
+      9    7  eagle          5     0    20.3      80       5.8  0.076
+      9    8  eagle         17     5    58.3     232       5.2  0.207
+     10    7  won           20     2    87.3     348       4.7  0.255
+     10    8  won           20     3    72.1     288       5.2  0.230
+     11    7  dead           6     6    36.5     144       4.6  0.119
+     11    8  won           19     4    57.4     228       5.0  0.183
+     12    7  won           20     3    66.4     264       5.3  0.215
+     12    8  won           20     3    70.8     282       5.0  0.230
+     13    7  won           20     3    68.9     274       4.6  0.213
+     13    8  eagle         18     3    69.7     278       5.1  0.226
+     14    7  won           20     2    74.8     298       4.6  0.224
+     14    8  won           20     3    76.5     304       4.8  0.233
+     15    7  eagle         19     5    89.1     354       4.7  0.284
+     15    8  eagle          4     1    28.2     112       5.1  0.089
+     16    7  won           20     2    60.8     242       6.0  0.211
+     16    8  won           19     5    59.4     236       4.8  0.206
+     17    7  eagle          5     6    42.1     166       4.7  0.137
+     17    8  dead           5     6    40.2     160       5.3  0.137
+     18    7  dead          11     6    51.1     202       4.8  0.148
+     18    8  eagle          8     3    41.4     164       4.9  0.134
+  wins 22/34 (65%, 95% CI 48%-79%); base lost 7
+  mean kills 16.62 (95% CI 14.79-18.35)
+  mean lives lost 3.03 (95% CI 2.41-3.62)
+  mean game seconds 61.98 (95% CI 56.81-66.91)
+  answers per game 246, 5.0 s per answer, unusable replies 0; cost $6.626 ($0.195 a game)

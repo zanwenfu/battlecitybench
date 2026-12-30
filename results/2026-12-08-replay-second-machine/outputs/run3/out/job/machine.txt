@@ -1,0 +1,15 @@
+run run3
+date_utc 2026-12-09T02:30:28Z
+host ip-172-31-16-41.ec2.internal
+cores 16
+Architecture:                            aarch64
+Vendor ID:                               ARM
+Thread(s) per core:                      1
+Core(s) per socket:                      16
+Socket(s):                               1
+Mem:           31492         571       27423           0        3497       30581
+PRETTY_NAME="Amazon Linux 2023.12.20261204"
+Linux 6.12.116-143.222.amzn2023.aarch64 aarch64
+node v22.22.1 npm 10.9.4
+python Python 3.12.16
+tools commit d8372a5f1e06afe9df045192b64ae4b1d2096803

@@ -1,0 +1,11 @@
+
+added 63 packages in 2s
+
+> battle-city-bench-env@0.1.0 build
+> esbuild src/server.ts --bundle --platform=node --format=esm --target=node18 --outfile=dist/server.mjs
+
+
+  dist/server.mjs  266.5kb
+
+⚡ Done in 10ms
+esbuild 0.25.12

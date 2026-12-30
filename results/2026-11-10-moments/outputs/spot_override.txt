@@ -1,0 +1,10 @@
+Going for an offered shooting spot that ends beside the enemy's lane: the distance driven (answers that drive the
+spot's way, then face its way). 'faced' = the text says the enemy faces that spot; 'free' = it does not.
+Player   spots offered beside the lane, answers that went for one, and their distance: offered / exact / other
+Opus     faced  1601, gone for  202 (13%): 50% / 20% / 31%    free  3224, gone for 1397 (43%): 83% / 2% / 15%
+Sol      faced  1206, gone for  169 (14%): 46% / 13% / 41%    free  2494, gone for  906 (36%): 65% / 2% / 33%
+Sonnet   faced  1191, gone for  252 (21%): 71% / 0% / 29%    free  2978, gone for  972 (33%): 90% / 0% / 10%
+Haiku    faced  1332, gone for  312 (23%): 72% / 0% / 28%    free  3132, gone for 1438 (46%): 89% / 0% / 10%
+Luna     faced  1135, gone for  320 (28%): 62% / 0% / 38%    free  2769, gone for  959 (35%): 87% / 1% / 12%
+GLM      faced  1251, gone for  272 (22%): 73% / 1% / 26%    free  3068, gone for  712 (23%): 85% / 1% / 14%
+Jev      faced   789, gone for  240 (30%): 61% / 0% / 39%    free  2041, gone for  499 (24%): 61% / 4% / 35%

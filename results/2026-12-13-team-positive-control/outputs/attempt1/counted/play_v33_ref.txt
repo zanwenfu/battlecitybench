@@ -1,0 +1,3 @@
+heed: 35 games, 17 won, 3 base lost, 15 both out, 0 time; team kills a game 16.17
+ff: 35 games, 9 won, 5 base lost, 21 both out, 0 time; team kills a game 13.29
+replay problems in 0 games

@@ -1,0 +1,30 @@
+Limited bullets: each player's own base game as the counterfactual (35 maps, variation 6; 245 base games)
+Checks passed: every base game replays to its logged kills; with the stock on, every turn before the 30th bullet
+matches the log; every replay with the stock on ends by the rule or with the base game.
+
+Kills a game. cf1: the base game with the stock of 30 (exact replay). cf2: the base game up to its 30th firing answer
++3 turns (as if one bullet an answer; an upper bound on unchanged play under the full rule). Gains: rule minus cf.
+
+Player   skill   base    cf1    cf2   rule  gain over cf1 (95%)      gain over cf2 (95%)      share won back (95%)   cut short
+Opus     15.69  15.71   6.80  10.03  10.66  +3.86 (+2.31 to +5.46)    +0.63 (-0.94 to +2.23)      43% (28% to 60%)     33 of 35
+Sol      15.45  15.57   7.03   9.83  11.57  +4.54 (+3.09 to +6.06)    +1.74 (+0.06 to +3.46)      53% (34% to 78%)     32 of 35
+Sonnet   10.53  10.34   5.54   7.51   7.20  +1.66 (+0.49 to +2.83)    -0.31 (-1.49 to +0.83)      35% (11% to 61%)     21 of 35
+Haiku    10.43  10.34   8.00   9.40   9.26  +1.26 (-0.11 to +2.69)    -0.14 (-1.43 to +1.17)      54% (-6% to 116%)    17 of 35
+Luna     10.24  11.74   5.54   8.26   8.00  +2.46 (+1.03 to +3.97)    -0.26 (-1.63 to +1.14)      40% (18% to 61%)     29 of 35
+GLM       8.67   8.31   5.26   6.94   5.49  +0.23 (-1.23 to +1.69)    -1.46 (-3.03 to +0.11)       7% (-48% to 54%)    17 of 35
+Jev       4.67   5.40   5.14   5.40   4.23  -0.91 (-1.97 to +0.11)    -1.17 (-2.34 to -0.03)    not defined (the stock costs under 1 kill) 2 of 35
+
+Do the six LLMs' gains over cf1 differ? Permutation within maps: p = 0.0001
+Do the six LLMs' gains over cf2 differ? Permutation within maps: p = 0.0528
+
+Play that does not adapt, under the stock alone and under the full rule (the scripts; 105 practice games each,
+results/2026-11-08-limited-bullets/per-game):
+  turret    (never moves, fires every answer): normal 10.24, stock alone 3.47, full rule 3.62; full minus stock alone +0.15
+  hint-safe (careful hint follower): normal 10.67, stock alone 3.55, full rule 4.19; full minus stock alone +0.64
+  thrifty   (fires only at targets): normal 10.54, stock alone 8.24, full rule 8.43; full minus stock alone +0.19
+The gain over cf1 less the largest of these (+0.64 kills a game), for each player:
+  Opus +3.22 (+1.68 to +4.82); Sol +3.90 (+2.45 to +5.42); Sonnet +1.02 (-0.15 to +2.19); Haiku +0.62 (-0.75 to +2.05); Luna +1.82 (+0.39 to +3.33); GLM -0.41 (-1.87 to +1.05); Jev -1.55 (-2.61 to -0.52)
+
+Base-game skill and gain over cf1: six LLMs rho = +0.77 (exact p = 0.103); with Jev rho = +0.86 (p = 0.024)
+Base-game skill and gain over cf2: six LLMs rho = +0.77 (exact p = 0.103); with Jev rho = +0.82 (p = 0.034)
+Base-game skill and share won back: six LLMs rho = +0.49 (exact p = 0.356); not defined for Jev

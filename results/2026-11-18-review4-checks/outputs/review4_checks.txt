@@ -1,0 +1,28 @@
+1. Hits on the teammate a game, search teams holding fire (105 games each; maps resampled):
+   separate, hold             1.36 a game (1.04 to 1.70)
+   joint, hold                0.98 a game (0.73 to 1.23)
+   stronger separate, hold    1.50 a game (1.18 to 1.81)
+
+2. Talk and outcomes over the 105 paired games (talk minus no talk; maps resampled):
+   wins             talk  53, no talk  59: -5.7 points (-14.3 to +2.9)
+   base lost        talk  25, no talk  15: +9.5 points (+1.0 to +19.0)
+   both tanks out   talk  27, no talk  31: -3.8 points (-14.3 to +5.7)
+   standing still: talk 62.7% of answers, no talk 45.3% (mean of games)
+
+   Across games, within map and arm: each outcome against the share of answers standing still (slope in points
+   of the outcome per 10 points of standing still; 210 games; maps resampled):
+   won              -0.1 points per 10 points of standing still (-9.8 to +9.8)
+   base lost        +6.0 points per 10 points of standing still (-0.8 to +14.1)
+   both tanks out   -5.9 points per 10 points of standing still (-14.4 to +1.7)
+
+3. Games each comparison of wins needs (80% power, two-sided 5%, normal approximation from the interval):
+   comparison                                       difference     SE  detects at 105  games to detect it
+   Joint - separate search                               +12.4   4.39            12.3                 103
+   Stronger separate - joint (equal computation)         +11.4   5.33            14.9                 180
+   Joint - separate, both holding fire                    +6.7   4.36            12.2                 349
+   Stronger separate - joint, both holding fire          +17.1   6.56            18.4                 121
+   Heeding scripts - separate search                     +14.3   6.33            17.7                 161
+   Haiku pair - heeding scripts                           +0.0   5.59            15.6                  --
+   One Haiku, both tanks - Haiku pair                     -1.0   5.33            14.9              23,401
+   Luna pair - heeding scripts                            +1.9   5.59            15.6               7,117
+   Talk - no talk, wins                                   -5.7   4.39            12.3                 488

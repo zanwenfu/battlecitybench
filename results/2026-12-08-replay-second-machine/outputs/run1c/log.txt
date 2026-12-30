@@ -1,0 +1,36 @@
+BCB 21:49:28 a2-run1c START instance=i-090ffe7d99e846679 type=c7i.4xlarge az=us-east-1a hard stop in 30 min
+BCB 21:49:28 a2-run1c step inputs
+BCB 21:49:31 a2-run1c inputs ok: commit d8372a5f1e06afe9df045192b64ae4b1d2096803
+BCB 21:49:31 a2-run1c Duke archive download started in the background
+BCB 21:49:31 a2-run1c processor x86_64, launch asked for x86_64: Node package node-v22.22.1-linux-x64.tar.xz, sha256 9a6bc82f9b491279
+BCB 21:49:31 a2-run1c step packages
+
+Installed:
+  git-2.50.1-1.amzn2023.0.2.x86_64                                              
+  git-core-2.50.1-1.amzn2023.0.2.x86_64                                         
+  git-core-doc-2.50.1-1.amzn2023.0.2.noarch                                     
+  mpdecimal-2.5.1-3.amzn2023.0.3.x86_64                                         
+  perl-Error-1:0.17030-2.amzn2023.0.1.noarch                                    
+  perl-File-Find-1.37-477.amzn2023.0.11.noarch                                  
+  perl-Git-2.50.1-1.amzn2023.0.2.noarch                                         
+  perl-TermReadKey-2.38-9.amzn2023.0.3.x86_64                                   
+  perl-lib-0.65-477.amzn2023.0.11.x86_64                                        
+  python3.12-3.12.16-2.amzn2023.0.1.x86_64                                      
+  python3.12-libs-3.12.16-2.amzn2023.0.1.x86_64                                 
+  python3.12-pip-23.2.1-4.amzn2023.0.12.noarch                                  
+  python3.12-pip-wheel-23.2.1-4.amzn2023.0.12.noarch                            
+  python3.12-setuptools-68.2.2-4.amzn2023.0.3.noarch                            
+
+BCB 21:50:16 a2-run1c step node
+BCB 21:50:18 a2-run1c step venv
+BCB 21:50:27 a2-run1c tools: node v22.22.1, Python 3.12.16
+BCB 21:50:27 a2-run1c step job
+BCB 21:50:27 a2-run1c job job_run1.sh starts, limit 12 min
+BCB 21:50:29 a2-run1c alive 1 min, step job, load 1.05 0.31 0.11
+BCB 21:51:29 a2-run1c alive 2 min, step job, load 1.61 0.58 0.21
+BCB 21:52:07 a2-run1c job exit 0 (124 means it ran out of time)
+BCB 21:52:07 a2-run1c step pack
+BCB 21:52:07 a2-run1c READY-FOR-UPLOAD instance=i-090ffe7d99e846679 setup=0 job=0 verdict=[PASS] out_bytes=752402 out_sha256=d322a4c53e5196a67485f012d519c12bd7a5c03258b99c368a5149ae6b9ecf3f minutes=2
+BCB 21:52:07 a2-run1c WAITING-FOR-UPLOAD-LINKS until 28 min after start
+BCB 21:54:23 a2-run1c LINKS-READ: the link tags may be deleted now
+BCB 21:54:23 a2-run1c uploaded out.tar.gz: HTTP 200

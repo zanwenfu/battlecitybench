@@ -1,0 +1,338 @@
+{
+ "view": 8,
+ "variations": [
+  14,
+  15,
+  16
+ ],
+ "maps": 35,
+ "validity": {
+  "load": [],
+  "test22": {},
+  "test28": {},
+  "test23": [],
+  "verify": [],
+  "ok": true
+ },
+ "measures": {
+  "PS": {
+   "games": 105,
+   "wins": 35,
+   "team_kills": 14.752380952380953,
+   "uncredited_kills": 33,
+   "grenade_kills": 20,
+   "lost_bases": 8,
+   "both_out": 62,
+   "answers": 22846,
+   "sighting_answers": 2949,
+   "exploring_answers": 3878,
+   "games_with_a_sighting": 105,
+   "tank_turns": 20833,
+   "turns_seeing_none": 7096,
+   "turns_seeing_all": 3844,
+   "message_first": 254,
+   "bullet_kills_credited": 1529,
+   "message_first_share": 0.16612164813603664
+  },
+  "PN": {
+   "games": 105,
+   "wins": 43,
+   "team_kills": 15.8,
+   "uncredited_kills": 36,
+   "grenade_kills": 22,
+   "lost_bases": 11,
+   "both_out": 51,
+   "answers": 24064,
+   "sighting_answers": 0,
+   "exploring_answers": 6025,
+   "games_with_a_sighting": 0,
+   "tank_turns": 22070,
+   "turns_seeing_none": 7776,
+   "turns_seeing_all": 4072
+  },
+  "PX": {
+   "games": 105,
+   "wins": 34,
+   "team_kills": 15.057142857142857,
+   "uncredited_kills": 38,
+   "grenade_kills": 20,
+   "lost_bases": 12,
+   "both_out": 59,
+   "answers": 23226,
+   "sighting_answers": 3384,
+   "exploring_answers": 3987,
+   "games_with_a_sighting": 105,
+   "tank_turns": 20911,
+   "turns_seeing_none": 7424,
+   "turns_seeing_all": 3475,
+   "message_first": 2,
+   "bullet_kills_credited": 1561,
+   "message_first_share": 0.0012812299807815502,
+   "scramble": {
+    "acted": 3384,
+    "acted_near_any": 116,
+    "sightings": 19300,
+    "sightings_near_letter": 31,
+    "answers": 23226,
+    "sighting_answers": 3384
+   },
+   "empty_donor_turns": 3218
+  },
+  "FS": {
+   "games": 105,
+   "wins": 48,
+   "team_kills": 15.904761904761905,
+   "uncredited_kills": 37,
+   "grenade_kills": 32,
+   "lost_bases": 20,
+   "both_out": 37,
+   "answers": 24282,
+   "sighting_answers": 0,
+   "exploring_answers": 0,
+   "games_with_a_sighting": 0,
+   "tank_turns": 22862,
+   "turns_seeing_none": 0,
+   "turns_seeing_all": 21790,
+   "message_first": 0,
+   "bullet_kills_credited": 1638,
+   "message_first_share": 0.0
+  },
+  "FN": {
+   "games": 105,
+   "wins": 48,
+   "team_kills": 15.904761904761905,
+   "uncredited_kills": 37,
+   "grenade_kills": 32,
+   "lost_bases": 20,
+   "both_out": 37,
+   "answers": 24282,
+   "sighting_answers": 0,
+   "exploring_answers": 0,
+   "games_with_a_sighting": 0,
+   "tank_turns": 22862,
+   "turns_seeing_none": 0,
+   "turns_seeing_all": 21790
+  },
+  "FX": {
+   "games": 105,
+   "wins": 48,
+   "team_kills": 15.904761904761905,
+   "uncredited_kills": 37,
+   "grenade_kills": 32,
+   "lost_bases": 20,
+   "both_out": 37,
+   "answers": 24282,
+   "sighting_answers": 0,
+   "exploring_answers": 0,
+   "games_with_a_sighting": 0,
+   "tank_turns": 22862,
+   "turns_seeing_none": 0,
+   "turns_seeing_all": 21790,
+   "message_first": 0,
+   "bullet_kills_credited": 1638,
+   "message_first_share": 0.0,
+   "scramble": {
+    "acted": 0,
+    "acted_near_any": 0,
+    "sightings": 55520,
+    "sightings_near_letter": 158,
+    "answers": 24282,
+    "sighting_answers": 0
+   },
+   "empty_donor_turns": 3492
+  },
+  "PT": {
+   "games": 105,
+   "wins": 41,
+   "team_kills": 15.761904761904763,
+   "uncredited_kills": 23,
+   "grenade_kills": 16,
+   "lost_bases": 10,
+   "both_out": 54,
+   "answers": 23706,
+   "sighting_answers": 5406,
+   "exploring_answers": 3971,
+   "games_with_a_sighting": 105,
+   "tank_turns": 21435,
+   "turns_seeing_none": 7576,
+   "turns_seeing_all": 3741,
+   "message_first": 279,
+   "bullet_kills_credited": 1639,
+   "message_first_share": 0.17022574740695545
+  },
+  "FT": {
+   "games": 105,
+   "wins": 51,
+   "team_kills": 16.561904761904763,
+   "uncredited_kills": 33,
+   "grenade_kills": 6,
+   "lost_bases": 7,
+   "both_out": 47,
+   "answers": 24428,
+   "sighting_answers": 9565,
+   "exploring_answers": 0,
+   "games_with_a_sighting": 105,
+   "tank_turns": 22331,
+   "turns_seeing_none": 0,
+   "turns_seeing_all": 20894,
+   "message_first": 0,
+   "bullet_kills_credited": 1733,
+   "message_first_share": 0.0
+  }
+ },
+ "family": {
+  "P1": {
+   "estimate": -7.619047619047619,
+   "ci": [
+    -18.095238095238095,
+    2.857142857142857
+   ],
+   "se": 5.1536910171962305,
+   "p": 0.21750950813293457,
+   "pairs": 105,
+   "maps": 35,
+   "p_holm": 0.6525285243988037,
+   "holds": false,
+   "p_holm_45_for_comparison": 1.0
+  },
+  "P2a": {
+   "estimate": 0.9523809523809523,
+   "ci": [
+    -8.571428571428571,
+    11.428571428571429
+   ],
+   "se": 5.142151358951201,
+   "p": 1.0,
+   "pairs": 105,
+   "maps": 35,
+   "p_holm": 1.0,
+   "holds": false,
+   "p_holm_45_for_comparison": 1.0
+  },
+  "P2b": {
+   "estimate": -4.761904761904762,
+   "ci": [
+    -13.333333333333334,
+    3.8095238095238093
+   ],
+   "se": 4.409641692821002,
+   "p": 0.3424692451953888,
+   "pairs": 105,
+   "maps": 35,
+   "p_holm": 0.6849384903907776,
+   "holds": false,
+   "p_holm_45_for_comparison": 1.0
+  }
+ },
+ "P3": {
+  "identical_full_view_arms": true
+ },
+ "P4": {
+  "estimate": -7.619047619047619,
+  "equals_P1_pair_by_pair": true
+ },
+ "beside": {
+  "PX_minus_PN": {
+   "estimate": -8.571428571428571,
+   "ci": [
+    -18.095238095238095,
+    0.9523809523809523
+   ],
+   "se": 5.072319456632381,
+   "p": 0.1513671875,
+   "pairs": 105,
+   "maps": 35,
+   "upper_below_10": true
+  }
+ },
+ "M1": {
+  "games_with_a_sighting": 105,
+  "games": 105,
+  "holds": true
+ },
+ "M2": {
+  "share_acting": 0.12908167731769238,
+  "scrambled_acting": 0.1456987858434513,
+  "ratio": 1.1287332863273951,
+  "holds": true
+ },
+ "M3": {
+  "PS": 0.16612164813603664,
+  "PX": 0.0012812299807815502,
+  "difference": 0.16484041815525508,
+  "ci": [
+   0.1401221517500587,
+   0.18996807316116288
+  ],
+  "holds": true
+ },
+ "secondary": {
+  "team_kills_P1": {
+   "estimate": -1.0476190476190477,
+   "ci": [
+    -2.0,
+    -0.0380952380952381
+   ],
+   "se": 0.5025049331391414,
+   "p": 0.048745688633061945,
+   "pairs": 105,
+   "maps": 35
+  },
+  "team_kills_P2a": {
+   "estimate": -0.3047619047619048,
+   "ci": [
+    -1.361904761904762,
+    0.7619047619047619
+   ],
+   "se": 0.5411744541472856,
+   "p": 0.5954447102267295,
+   "pairs": 105,
+   "maps": 35
+  },
+  "lost_bases_P1": {
+   "estimate": -2.857142857142857,
+   "ci": [
+    -10.476190476190476,
+    4.761904761904762
+   ],
+   "se": 4.072870705038271,
+   "p": 0.65625,
+   "pairs": 105,
+   "maps": 35
+  },
+  "lost_bases_P2a": {
+   "estimate": -3.8095238095238093,
+   "ci": [
+    -13.333333333333334,
+    5.714285714285714
+   ],
+   "se": 4.787938092158926,
+   "p": 0.5654296875,
+   "pairs": 105,
+   "maps": 35
+  },
+  "FT_minus_FN": {
+   "estimate": 2.857142857142857,
+   "ci": [
+    -11.428571428571429,
+    17.142857142857142
+   ],
+   "se": 7.458337363691956,
+   "p": 0.8013042211532593,
+   "pairs": 105,
+   "maps": 35
+  },
+  "interaction_T": {
+   "estimate": -4.761904761904762,
+   "ci": [
+    -21.904761904761905,
+    13.333333333333334
+   ],
+   "se": 9.399362361661334,
+   "p": 0.6901469230651855,
+   "pairs": 105,
+   "maps": 35
+  }
+ },
+ "verdict": "validity checks pass"
+}

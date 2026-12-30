@@ -1,0 +1,13 @@
+joint-sample: maps 1, variations 6-7, 2 at once, on node-35, started Tue Nov 17 02:50:29 PM EST 2026
+sweep exit 0 at Tue Nov 17 03:01:39 PM EST 2026
+sweep joint-sample: 2 games, 2 at a time, code 
+Sweep joint-sample: claude-haiku-5-5 (medium effort), turn mode, code 
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  won           20     1    61.8     123       5.4  0.123
+      1    7  won           20     0    57.3     114       4.7  0.101
+  wins 2/2 (100%, 95% CI 34%-100%); base lost 0
+  mean kills 20.00 (95% CI 20.00-20.00)
+  mean lives lost 0.50 (95% CI 0.00-1.00)
+  mean game seconds 59.55 (95% CI 57.30-61.80)
+  answers per game 118, 5.1 s per answer, unusable replies 0; cost $0.224 ($0.112 a game)

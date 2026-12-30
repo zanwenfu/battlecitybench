@@ -1,0 +1,49 @@
+High against medium effort (effort_report.py). Maps 1-4 x variations 6-13, 32 games a setting; per game.
+Sonnet-medium: 32 games; won 11; kills traced 501 of 501 logged; lives traced 72 (0 failed the replay check) of 72 lost; answers that returned reasoning text 8
+Sonnet-high: 32 games; won 18; kills traced 546 of 546 logged; lives traced 68 (0 failed the replay check) of 68 lost; answers that returned reasoning text 3796
+Haiku-medium: 32 games; won 17; kills traced 499 of 498 logged; lives traced 63 (0 failed the replay check) of 63 lost; answers that returned reasoning text 4293
+Haiku-high: 32 games; won 20; kills traced 528 of 526 logged; lives traced 60 (0 failed the replay check) of 60 lost; answers that returned reasoning text 4630
+
+Sonnet, 32 games paired:
+                               medium     high       high minus medium (95%)
+  kills                         15.66    17.06       +1.41 (-0.66 to +3.50)
+  hinted kills                  13.22    11.81       -1.41 (-3.38 to +0.62)
+  other kills                    2.19     5.06       +2.88 (+2.03 to +3.72)
+    own line                     1.16     1.84       +0.69 (+0.09 to +1.31)
+    led                          0.91     2.38       +1.47 (+0.81 to +2.19)
+    at a spawn                   0.12     0.84       +0.72 (+0.25 to +1.22)
+  lives lost                     2.25     2.12       -0.12 (-0.59 to +0.31)
+    warned                       1.38     0.72       -0.66 (-1.09 to -0.22)
+    foreseeable, not named       0.09     0.03       -0.06 (-0.19 to +0.06)
+    not foreseeable              0.78     1.38       +0.59 (+0.22 to +0.97)
+  answers                      118.62   123.59       +4.97 (-9.41 to +18.97)
+  answers that fire             49.81    56.94       +7.12 (-0.59 to +14.41)
+  shots at an empty line         1.66    10.78       +9.12 (+5.28 to +13.44)
+  shooting-ahead moments        13.75    14.19       +0.44 (-2.09 to +3.09)
+    fired ahead                  0.22     1.34       +1.12 (+0.72 to +1.53)
+  moments fired ahead, %          1.6      9.5        +7.9 (+5.0 to +11.1)
+  empty-line shots that hit, %     15.1     19.4        +4.3 (-6.0 to +15.5)
+  shown targets converted, %     36.0     36.6        +0.6 (-4.5 to +5.5)
+  other kills, % of kills        14.0     29.7       +15.7 (+10.7 to +20.6)
+
+Haiku, 32 games paired:
+                               medium     high       high minus medium (95%)
+  kills                         15.56    16.44       +0.88 (-1.19 to +2.94)
+  hinted kills                  13.81    14.34       +0.53 (-1.34 to +2.44)
+  other kills                    1.53     1.78       +0.25 (-0.31 to +0.84)
+    own line                     0.62     0.62       +0.00 (-0.41 to +0.38)
+    led                          0.81     0.81       +0.00 (-0.47 to +0.47)
+    at a spawn                   0.09     0.34       +0.25 (+0.03 to +0.50)
+  lives lost                     1.97     1.88       -0.09 (-0.47 to +0.28)
+    warned                       0.91     1.28       +0.38 (+0.00 to +0.78)
+    foreseeable, not named       0.09     0.03       -0.06 (-0.19 to +0.06)
+    not foreseeable              0.97     0.56       -0.41 (-0.75 to -0.06)
+  answers                      145.09   140.94       -4.16 (-25.38 to +16.53)
+  answers that fire             50.31    51.50       +1.19 (-6.19 to +8.62)
+  shots at an empty line         0.78     1.44       +0.66 (-0.12 to +1.56)
+  shooting-ahead moments        17.22    18.12       +0.91 (-1.38 to +3.22)
+    fired ahead                  0.09     0.41       +0.31 (+0.00 to +0.66)
+  moments fired ahead, %          0.5      2.2        +1.7 (-0.0 to +3.5)
+  empty-line shots that hit, %      0.0     19.6       +19.6 (+8.9 to +28.9)
+  shown targets converted, %     31.5     34.4        +2.9 (-1.4 to +7.2)
+  other kills, % of kills         9.8     10.8        +1.0 (-2.3 to +4.4)

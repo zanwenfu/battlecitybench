@@ -1,0 +1,145 @@
+{
+ "solo": {
+  "turn": 42,
+  "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage14_seed6.jsonl",
+  "tanks": [
+   {
+    "side": "player",
+    "player": 0,
+    "x": 124.25,
+    "y": 160,
+    "dir": "right"
+   },
+   {
+    "side": "bot",
+    "player": null,
+    "x": 144,
+    "y": 138.5,
+    "dir": "down"
+   },
+   {
+    "side": "bot",
+    "player": null,
+    "x": 36.5,
+    "y": 96,
+    "dir": "right"
+   },
+   {
+    "side": "bot",
+    "player": null,
+    "x": 64,
+    "y": 6.5,
+    "dir": "down"
+   }
+  ],
+  "eagle": {
+   "x": 96,
+   "y": 192,
+   "broken": false
+  },
+  "topEagle": null,
+  "players": [
+   "agent"
+  ],
+  "mirrored": false,
+  "models": [
+   "claude-opus-5-5",
+   null
+  ]
+ },
+ "team": {
+  "turn": 16,
+  "log": "20261102T235738Z_team-haiku_anthropic-claude-haiku-5-5_turn_stage14_seed6.jsonl",
+  "tanks": [
+   {
+    "side": "player",
+    "player": 0,
+    "x": 48,
+    "y": 160,
+    "dir": "up"
+   },
+   {
+    "side": "player",
+    "player": 1,
+    "x": 96,
+    "y": 168,
+    "dir": "right"
+   },
+   {
+    "side": "bot",
+    "player": null,
+    "x": 48,
+    "y": 124.5,
+    "dir": "down"
+   },
+   {
+    "side": "bot",
+    "player": null,
+    "x": 64,
+    "y": 0.5,
+    "dir": "down"
+   },
+   {
+    "side": "bot",
+    "player": null,
+    "x": 45.5,
+    "y": 0,
+    "dir": "right"
+   }
+  ],
+  "eagle": {
+   "x": 96,
+   "y": 192,
+   "broken": false
+  },
+  "topEagle": null,
+  "players": [
+   "agent",
+   "agent"
+  ],
+  "mirrored": false,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-haiku-5-5"
+  ]
+ },
+ "duel": {
+  "turn": 11,
+  "log": "20261104T061145Z_top-os_sol_vs_opus_stage14_seed6.jsonl",
+  "tanks": [
+   {
+    "side": "player",
+    "player": 0,
+    "x": 88,
+    "y": 32,
+    "dir": "up"
+   },
+   {
+    "side": "player",
+    "player": 1,
+    "x": 104,
+    "y": 160,
+    "dir": "down"
+   }
+  ],
+  "eagle": {
+   "x": 96,
+   "y": 192,
+   "broken": false
+  },
+  "topEagle": {
+   "x": 96,
+   "y": 0,
+   "broken": false
+  },
+  "players": [
+   "agent",
+   "agent"
+  ],
+  "mirrored": true,
+  "models": [
+   "global.openai.gpt-6.1-sol",
+   "claude-opus-5-5"
+  ]
+ }
+}

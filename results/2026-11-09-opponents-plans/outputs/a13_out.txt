@@ -1,0 +1,44 @@
+free-for-all games at 0.5 s: 12; maps [1, 10, 12, 13, 15, 17, 20, 25, 28, 29, 30, 34]
+
+Analysis 1: kills a game
+  sol     ffa 3.8333 (total 46)  solo 15.4476 (n=105)
+  opus    ffa 3.4167 (total 41)  solo 15.6857 (n=105)
+  sonnet  ffa 3.3333 (total 40)  solo 10.5333 (n=105)
+  luna    ffa 3.2500 (total 39)  solo 10.2381 (n=105)
+  glm5    ffa 2.4167 (total 29)  solo 8.6667 (n=105)
+  haiku   ffa 1.6667 (total 20)  solo 10.4286 (n=105)
+  jev     ffa 1.0833 (total 13)  solo 4.6667 (n=105)
+  Spearman rho = 0.8571; permutations 5040; one-sided p = 60/5040 = 0.0119; two-sided p = 120/5040 = 0.0238
+  Kendall tau = 0.7143; one-sided p = 0.0151; two-sided p = 0.0302
+  rank moves (1 = best):
+    sol     solo rank 2.0  ffa rank 1.0  move +1.0
+    opus    solo rank 1.0  ffa rank 2.0  move -1.0
+    sonnet  solo rank 3.0  ffa rank 3.0  move +0.0
+    luna    solo rank 5.0  ffa rank 4.0  move +1.0
+    glm5    solo rank 6.0  ffa rank 5.0  move +1.0
+    haiku   solo rank 4.0  ffa rank 6.0  move -2.0
+    jev     solo rank 7.0  ffa rank 7.0  move +0.0
+    without sol: rho 0.829
+    without opus: rho 0.829
+    without sonnet: rho 0.771
+    without luna: rho 0.886
+    without glm5: rho 0.886
+    without haiku: rho 0.943
+    without jev: rho 0.771
+
+Analysis 3: holding still (move stop, fire false) by life
+  sol     last: 0/228 = 0.0%  earlier: 3/300 = 1.0%   | no turn either: last 0/228 = 0.0% earlier 3/300 = 1.0%  | fires 480/528 = 90.9% errors 0
+           last-life answers by game (stop-nofire/answers): 1:0/7, 10:0/17, 12:0/14, 13:0/23, 15:0/5, 17:0/95, 25:0/17, 29:0/37, 30:0/5, 34:0/8
+  opus    last: 32/161 = 19.9%  earlier: 79/414 = 19.1%   | no turn either: last 32/161 = 19.9% earlier 79/414 = 19.1%  | fires 342/575 = 59.5% errors 0
+           last-life answers by game (stop-nofire/answers): 1:1/19, 10:0/7, 12:1/4, 13:7/15, 15:4/16, 17:0/5, 20:0/10, 28:3/14, 29:11/46, 30:0/6, 34:5/19
+  sonnet  last: 163/350 = 46.6%  earlier: 67/380 = 17.6%   | no turn either: last 163/350 = 46.6% earlier 67/380 = 17.6%  | fires 346/730 = 47.4% errors 0
+           last-life answers by game (stop-nofire/answers): 10:8/18, 12:0/8, 13:40/71, 15:60/81, 17:0/76, 20:3/11, 25:42/42, 28:0/9, 29:0/6, 30:3/4, 34:7/24
+  luna    last: 1/200 = 0.5%  earlier: 3/288 = 1.0%   | no turn either: last 1/200 = 0.5% earlier 3/288 = 1.0%  | fires 332/488 = 68.0% errors 0
+           last-life answers by game (stop-nofire/answers): 1:0/6, 10:1/24, 12:0/55, 13:0/14, 15:0/12, 17:0/23, 20:0/8, 25:0/9, 28:0/18, 29:0/15, 30:0/16
+  glm5    last: 10/165 = 6.1%  earlier: 11/294 = 3.7%   | no turn either: last 10/165 = 6.1% earlier 11/294 = 3.7%  | fires 142/459 = 30.9% errors 0
+           last-life answers by game (stop-nofire/answers): 1:2/18, 10:0/9, 12:2/23, 13:2/13, 17:0/9, 20:0/6, 25:1/42, 28:2/11, 29:0/6, 30:1/11, 34:0/17
+  haiku   last: 150/236 = 63.6%  earlier: 285/517 = 55.1%   | no turn either: last 150/236 = 63.6% earlier 285/517 = 55.1%  | fires 207/753 = 27.5% errors 0
+           last-life answers by game (stop-nofire/answers): 1:33/44, 10:7/16, 12:19/30, 13:16/16, 17:8/13, 20:2/6, 25:21/30, 28:3/9, 29:4/12, 30:2/11, 34:35/49
+  jev     last: 82/150 = 54.7%  earlier: 112/371 = 30.2%   | no turn either: last 82/150 = 54.7% earlier 112/371 = 30.2%  | fires 58/521 = 11.1% errors 0
+           last-life answers by game (stop-nofire/answers): 1:2/14, 10:0/9, 12:12/20, 13:4/6, 17:3/10, 20:1/11, 25:47/47, 28:2/11, 29:1/6, 30:5/8, 34:5/8
+unparsed prompts: {'opus': 28, 'jev': 31, 'luna': 28, 'glm5': 27, 'haiku': 28, 'sol': 29, 'sonnet': 27}

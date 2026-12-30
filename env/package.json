@@ -1,0 +1,25 @@
+{
+  "name": "battle-city-bench-env",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Headless Battle City environment for AI agents, built on the vendored battle-city engine",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "build": "esbuild src/server.ts --bundle --platform=node --format=esm --target=node18 --outfile=dist/server.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "viewer": "vite --config viewer/vite.config.ts"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.1",
+    "esbuild": "0.25.12",
+    "pixi.js": "8.19.0",
+    "typescript": "5.7.2",
+    "vite": "8.3.5",
+    "vitest": "4.1.12"
+  }
+}

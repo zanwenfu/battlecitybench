@@ -1,0 +1,20 @@
+key file read and removed
+rtlow-a2: code b52a08c on node-43, started 2026-11-06T02:04:37Z 
+== rtl-a2-haiku.txt
+  OVER THE ESTIMATE: the spend $0.032 passed --estimate $0.03; every game still plays to its end (emergency stop at $0.30)
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/2 (0%, 95% CI 0%-66%); base lost 1
+  mean kills 3.50 (95% CI 0.00-7.00)
+  answers per game 55, 1.1 s per answer, unusable replies 0; cost $0.036 ($0.018 a game), plus $0.001 for 2 answers that arrived after their game ended
+  real-time clock: 0 of 110 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.01 s; 0 answers delayed by a retried request
+== rtl-a2-opus.txt
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/2 (0%, 95% CI 0%-66%); base lost 1
+  mean kills 4.50 (95% CI 4.00-5.00)
+  answers per game 10, 2.8 s per answer, unusable replies 0; cost $0.249 ($0.124 a game), plus $0.030 for 2 answers that arrived after their game ended
+  real-time clock: 0 of 20 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 0 answers delayed by a retried request
+opus: 2 logs; replay problems 0; results {'dead': 1, 'eagle': 1}; rules same as Table 6 2/2; first turn same 2/2; effort low, cache_rules False, cap None
+haiku: 2 logs; replay problems 0; results {'dead': 1, 'eagle': 1}; rules same as Table 6 2/2; first turn same 2/2; effort low, cache_rules False, cap None
+finished 2026-11-06T02:05:52Z

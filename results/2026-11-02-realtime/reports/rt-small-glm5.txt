@@ -1,0 +1,11 @@
+Sweep rt-small-glm5: zai.glm-5 (default effort), realtime mode, code fb317c7
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  eagle          3     1    28.7      20       1.4  0.114
+     22    6  eagle          2     1    17.0       7       2.3  0.039
+  wins 0/2 (0%, 95% CI 0%-66%); base lost 2
+  mean kills 2.50 (95% CI 2.00-3.00)
+  mean lives lost 1.00 (95% CI 1.00-1.00)
+  mean game seconds 22.85 (95% CI 17.00-28.70)
+  answers per game 14, 1.9 s per answer, unusable replies 0; cost $0.153 ($0.077 a game)
+  real-time clock: 0 of 27 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.01 s; 0 answers delayed by a retried request

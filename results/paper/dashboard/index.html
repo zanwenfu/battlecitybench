@@ -1,0 +1,340 @@
+<meta name="dash-one-writer">
+<style>
+.bx { display: grid; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); max-width: 1240px; margin-inline: auto; }
+.bx-head { display: grid; gap: var(--cds-gap-sm); }
+.bx-head h1 { margin: 0; font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); text-wrap: balance; }
+.bx-take { margin: 0; font-size: var(--cds-font-size-body); color: var(--color-fg-muted); max-width: 78ch; line-height: 1.55; }
+.bx .bx-take b, .bx .bx-note b { font-weight: 600; color: var(--color-fg); font-variant-numeric: tabular-nums; }
+.bx-sec { display: grid; gap: var(--cds-gap-md); }
+.bx-sec > h2 { margin: 0; font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); }
+.bx-sec > .bx-note { margin-top: calc(-1 * var(--cds-gap-sm)); }
+.bx-grid { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr)); }
+.bx-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: grid; gap: var(--cds-gap-sm); align-content: start; min-width: 0; }
+.bx-card h3 { margin: 0; font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); }
+.bx-note { margin: 0; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); max-width: 86ch; line-height: 1.5; }
+.bx-scroll { overflow-x: auto; min-width: 0; }
+.bx table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.bx th, .bx td { text-align: right; padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); }
+.bx td { white-space: nowrap; }
+.bx th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); vertical-align: bottom; }
+.bx th:first-child, .bx td:first-child { text-align: left; white-space: normal; min-width: 11rem; }
+.bx-chart { position: relative; min-height: 340px; }
+.bx-chart-rt { min-height: 300px; }
+.bx-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); border-radius: var(--cds-radius); box-shadow: var(--cds-shadow-popover); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); line-height: 1.45; max-width: 18rem; }
+.bx-tip-head { color: var(--cds-text-secondary); }
+.bx-legend { margin: 0; display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.bx-legend span { display: inline-flex; align-items: center; gap: var(--cds-gap-xs); }
+.bx-sw { width: 0.7rem; height: 0.7rem; border-radius: 50%; display: inline-block; background: var(--cds-chart-muted); }
+.bx-list { margin: 0; padding-left: 1.2em; display: grid; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-body); max-width: 86ch; line-height: 1.5; }
+.bx-failed { display: flex; align-items: center; justify-content: center; gap: var(--cds-gap-xs); min-height: inherit; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.bx-failed::before { content: ""; width: 0.375rem; height: 0.375rem; border-radius: 50%; background: var(--color-bad); }
+.bx [data-dash-source-state=empty] { color: transparent; }
+.bx [data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+</style>
+
+<div class="bx">
+  <header class="bx-head" id="top">
+    <h1>Battle City Bench results</h1>
+    <p class="bx-take">In turn mode, where the game waits for each answer, Claude Opus 5.5 won <b data-draw="v" data-source="main" data-field="wins" data-where="player=Claude Opus 5.5">—</b> of <b data-draw="v" data-source="main" data-field="games" data-where="player=Claude Opus 5.5">—</b> games and gpt-6.1-sol <b data-draw="v" data-source="main" data-field="wins" data-where="player=gpt-6.1-sol">—</b>, against <b data-draw="v" data-source="main" data-field="wins" data-where="player=Built-in game AI">—</b> for the game's own AI. When the game keeps running while the model thinks, every model that writes text lost kills: Opus went from <b data-draw="v" data-source="realtime" data-field="kills_turn_mode" data-where="player=Claude Opus 5.5">—</b> to <b data-draw="v" data-source="realtime" data-field="kills_real_time" data-where="player=Claude Opus 5.5">—</b> a game, and <b data-draw="v" data-source="deaths_realtime" data-field="never_seen_pct" data-where="player=Claude Opus 5.5">—</b>% of its real-time deaths came from shots fired after the newest game state it had seen. Two Haiku tanks working as a team won <b data-draw="v" data-source="team" data-field="wins_team" data-where="team=Claude Haiku 5.5">—</b> of the games where one Haiku tank won <b data-draw="v" data-source="team" data-field="wins_alone" data-where="team=Claude Haiku 5.5">—</b>.</p>
+  </header>
+
+  <section class="bx-sec" id="turn-mode">
+    <h2>Turn mode: the same games for every player</h2>
+    <p class="bx-note">Every map with three variations each, prompt version 1.2 with the engine hints on, medium reasoning effort, one answer per half second of game time. Every game was replayed from its log and matched exactly.</p>
+    <div class="bx-grid">
+      <div class="bx-card">
+        <h3 id="win-rate-title">Win rate with its 95% interval</h3>
+        <p class="bx-note">The built-in game AI acts every frame and costs nothing. The two baselines call no model: one stands still, the other moves at random.</p>
+        <div class="bx-chart" id="win-rate-chart" data-draw="winchart" data-source="main">—</div>
+      </div>
+      <div class="bx-card">
+        <h3 id="main-table-title">Results per player</h3>
+        <p class="bx-note">Kills and lives lost are per game. Seconds per answer is the model's thinking time. Dollars are what the answers cost at list price.</p>
+        <div class="bx-scroll">
+          <table data-source="main" data-row-key="player" aria-labelledby="main-table-title">
+            <thead><tr><th data-field="player">Player</th><th data-field="wins">Wins</th><th data-field="games">Games</th><th data-field="win_rate_pct">Win rate %</th><th data-field="ci_low_pct">95% low</th><th data-field="ci_high_pct">95% high</th><th data-field="eagle_lost">Base lost</th><th data-field="out_of_lives">Out of lives</th><th data-field="kills_per_game">Kills</th><th data-field="lives_lost_per_game">Lives lost</th><th data-field="s_per_answer">Seconds per answer</th><th data-field="usd_per_game">$ per game</th><th data-field="usd_total">$ total</th></tr></thead>
+            <tbody data-draw="rows"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <div class="bx-card">
+      <h3 id="pairs-title">Head to head on the same games</h3>
+      <p class="bx-note">Row player minus column player, game by game, with a 95% bootstrap interval. An interval that doesn't cross zero is a difference beyond chance.</p>
+      <div class="bx-scroll">
+        <table data-source="pairs" data-row-key="comparison" aria-labelledby="pairs-title">
+          <thead><tr><th data-field="comparison">Comparison</th><th data-field="wins_diff_per_game">Wins per game</th><th data-field="ci_low">95% low</th><th data-field="ci_high">95% high</th><th data-field="better_games">Games better</th><th data-field="worse_games">Games worse</th><th data-field="kills_diff_per_game">Kills per game</th><th data-field="kills_ci_low">95% low</th><th data-field="kills_ci_high">95% high</th></tr></thead>
+          <tbody data-draw="rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="bx-sec" id="real-time">
+    <h2>Real time: the game doesn't wait</h2>
+    <p class="bx-note">Every map with one variation, at normal speed. The tank keeps its last order while the model thinks. Turn-mode figures are the same games. No answer took effect early and no request was retried, in any model's games.</p>
+    <div class="bx-grid">
+      <div class="bx-card">
+        <h3 id="kills-chart-title">Kills per game, turn mode and real time</h3>
+        <p class="bx-legend"><span><i class="bx-sw"></i>Turn mode</span><span><i class="bx-sw bx-sw-rt"></i>Real time</span></p>
+        <div class="bx-chart bx-chart-rt" id="kills-chart" data-draw="killchart" data-source="realtime">—</div>
+      </div>
+      <div class="bx-card">
+        <h3 id="rt-table-title">Results per model</h3>
+        <p class="bx-note">Kills change is real time minus turn mode on the same games, with its 95% interval.</p>
+        <div class="bx-scroll">
+          <table data-source="realtime" data-row-key="player" aria-labelledby="rt-table-title">
+            <thead><tr><th data-field="player">Model</th><th data-field="games">Games</th><th data-field="wins_real_time">Wins, real time</th><th data-field="wins_turn_mode">Wins, turn mode</th><th data-field="kills_real_time">Kills, real time</th><th data-field="kills_turn_mode">Kills, turn mode</th><th data-field="kills_diff">Kills change</th><th data-field="kills_ci_low">95% low</th><th data-field="kills_ci_high">95% high</th><th data-field="s_per_answer">Seconds per answer</th><th data-field="usd_total">$ total</th></tr></thead>
+            <tbody data-draw="rows"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bx-sec" id="team-mode">
+    <h2>Team mode: two copies of one player</h2>
+    <p class="bx-note">Turn mode, every map with one variation. Both models answer the same frozen moment at the same time and see only what's on the screen, never each other's plans or answers. With two players up to six enemies are on the field, and each player has its own lives. Kills and lives lost count both tanks. Alone means the same games with one player. The built-in AI pair is the game's own two-player AI.</p>
+    <div class="bx-card">
+      <h3 id="team-title">Teams against the same player alone</h3>
+      <p class="bx-note">Wins change is team minus alone per game, with its 95% interval.</p>
+      <div class="bx-scroll">
+        <table data-source="team" data-row-key="team" aria-labelledby="team-title">
+          <thead><tr><th data-field="team">Team</th><th data-field="games">Games</th><th data-field="wins_team">Wins as a team</th><th data-field="wins_alone">Wins alone</th><th data-field="wins_diff">Wins change</th><th data-field="ci_low">95% low</th><th data-field="ci_high">95% high</th><th data-field="kills_team">Kills, team</th><th data-field="kills_alone">Kills, alone</th><th data-field="lives_lost_team">Lives lost, team</th><th data-field="usd_total">$ total</th></tr></thead>
+          <tbody data-draw="rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="bx-sec" id="lives">
+    <h2>How lives are lost</h2>
+    <p class="bx-note">Every death was replayed frame by frame to find the killing bullet, when it was fired, and what the model had seen by then. All deaths in these games were found.</p>
+    <div class="bx-card">
+      <h3 id="rt-deaths-title">Real time: had the model seen the shot coming?</h3>
+      <p class="bx-note"><b>Never seen</b>: fired after the newest game state the model had, so no answer could have used it. <b>Seen, answer on its way</b>: in a newer state whose answer hadn't landed. <b>Seen at its order</b>: already visible in the state behind the order the tank was carrying out. <b>State age</b>: game seconds from the newest state the model had seen to the death. The last column is the share of the same model's turn-mode deaths whose threat was visible.</p>
+      <div class="bx-scroll">
+        <table data-source="deaths_realtime" data-row-key="player" aria-labelledby="rt-deaths-title">
+          <thead><tr><th data-field="player">Model</th><th data-field="deaths">Deaths</th><th data-field="never_seen_pct">Never seen %</th><th data-field="seen_answer_on_way_pct">Seen, answer on its way %</th><th data-field="seen_at_order_pct">Seen at its order %</th><th data-field="point_blank_pct">Point-blank %</th><th data-field="before_first_answer_pct">Before its first answer %</th><th data-field="state_age_s">State age, seconds</th><th data-field="turn_mode_visible_pct">Turn mode: visible %</th></tr></thead>
+          <tbody data-draw="rows"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="bx-grid">
+      <div class="bx-card">
+        <h3 id="lookahead-title">Real time: had the look-ahead hint named the killer?</h3>
+        <p class="bx-note">For the never-seen deaths: whether the hint that lists enemies that could line up soon had named the killer, in the prompt behind the tank's order or only in a newer one. Unknown: a newer prompt wasn't saved because its answer never arrived. The last column is how often the hint names any enemy at all.</p>
+        <div class="bx-scroll">
+          <table data-source="lookahead" data-row-key="player" aria-labelledby="lookahead-title">
+            <thead><tr><th data-field="player">Model</th><th data-field="never_seen_deaths">Never-seen deaths</th><th data-field="in_order_state_pct">At its order %</th><th data-field="only_later_pct">Only later %</th><th data-field="not_named_pct">Not named %</th><th data-field="unknown_pct">Unknown %</th><th data-field="killer_not_on_field_pct">Killer not yet on the field %</th><th data-field="prompts_naming_any_pct">Prompts naming any enemy %</th></tr></thead>
+            <tbody data-draw="rows"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="bx-card">
+        <h3 id="turn-deaths-title">Turn mode: was the threat visible when the model answered?</h3>
+        <p class="bx-note"><b>Visible</b>: the killing bullet was flying, or the enemy already faced the tank, when the answer was given. <b>Point-blank</b>: fired and hit within one frame. <b>During the turn</b>: the enemy turned or drove into line in the half second after the answer. <b>Named</b>: the prompt's urgent or danger section named the killer.</p>
+        <div class="bx-scroll">
+          <table data-source="deaths_turn" data-row-key="player" aria-labelledby="turn-deaths-title">
+            <thead><tr><th data-field="player">Player</th><th data-field="deaths">Deaths</th><th data-field="visible_pct">Visible %</th><th data-field="point_blank_pct">Point-blank %</th><th data-field="during_turn_pct">During the turn %</th><th data-field="named_in_prompt_pct">Named %</th></tr></thead>
+            <tbody data-draw="rows"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bx-sec" id="settings">
+    <h2>Reasoning effort and prompt versions</h2>
+    <div class="bx-grid">
+      <div class="bx-card">
+        <h3 id="effort-title">Reasoning effort</h3>
+        <p class="bx-note">Maps one to four with eight variations each, prompt version 1.2.</p>
+        <div class="bx-scroll">
+          <table data-source="effort" data-row-key="setting" aria-labelledby="effort-title">
+            <thead><tr><th data-field="setting">Player and effort</th><th data-field="wins">Wins</th><th data-field="games">Games</th><th data-field="win_rate_pct">Win rate %</th><th data-field="kills_per_game">Kills</th><th data-field="s_per_answer">Seconds per answer</th><th data-field="usd_per_game">$ per game</th></tr></thead>
+            <tbody data-draw="rows"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="bx-card">
+        <h3 id="prompts-title">Prompt versions</h3>
+        <p class="bx-note">Claude Haiku 5.5 on a sample of games. Wins against version 1.2 is the difference per game, paired, with its 95% interval. Version 1.2 stays the locked prompt for results.</p>
+        <div class="bx-scroll">
+          <table data-source="prompts" data-row-key="prompt" aria-labelledby="prompts-title">
+            <thead><tr><th data-field="prompt">Prompt</th><th data-field="wins">Wins</th><th data-field="games">Games</th><th data-field="eagle_lost">Base lost</th><th data-field="wins_vs_v12">Wins against 1.2</th><th data-field="ci_low">95% low</th><th data-field="ci_high">95% high</th></tr></thead>
+            <tbody data-draw="rows"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bx-sec" id="open-work">
+    <h2>What still needs work</h2>
+    <ul class="bx-list">
+      <li>Real time covers one variation per map; turn mode covers three. Adding the other two in real time would tighten its intervals.</li>
+      <li>TypeSafe Jev writes no text: it answers typed questions and keeps no written plan between turns, so the paper must say how it was asked.</li>
+      <li>The look-ahead check shows the hint was there for many real-time deaths, but not whether it singles out the right enemy, since it often names some enemy.</li>
+      <li>Team mode covers the two smaller models and the built-in AI. A pair of a stronger model would show whether the gain holds at the top, and a mixed pair whether partners of different strength help each other.</li>
+      <li>The release package (code, logs, licence, benchmark card) waits on your decision about open-sourcing.</li>
+    </ul>
+  </section>
+</div>
+
+<script>
+// Each value on its own: the element names its dataset, column and row.
+const pick = (el) => {
+  const d = dash.data(el.dataset.source);
+  if (d.status !== 'ok') return null;
+  const where = new URLSearchParams(el.dataset.where || '');
+  return d.data.find((r) => [...where].every(([k, v]) => String(r[k]) === v)) || null;
+};
+dash.draw('v', (el) => {
+  const row = pick(el);
+  const value = row ? row[el.dataset.field] : null;
+  el.textContent = value == null ? '—' : String(value);
+});
+
+// Tables: the columns are the headers' fields; every cell shows the data's value as it is.
+dash.draw('rows', (body) => {
+  const table = body.closest('table');
+  const d = dash.data(table.dataset.source);
+  const fields = [...table.querySelectorAll('th[data-field]')].map((th) => th.dataset.field);
+  body.replaceChildren();
+  if (d.status !== 'ok') return;
+  for (const r of d.data) {
+    const tr = document.createElement('tr');
+    for (const f of fields) {
+      const td = document.createElement('td');
+      td.textContent = r[f] == null ? '' : String(r[f]);
+      tr.append(td);
+    }
+    body.append(tr);
+  }
+});
+
+const failed = (el) => {
+  const line = document.createElement('div');
+  line.className = 'bx-failed';
+  line.textContent = 'Failed to load';
+  el.replaceChildren(line);
+};
+const tooltip = (el) => {
+  const tip = document.createElement('div');
+  tip.className = 'bx-tip';
+  tip.hidden = true;
+  el.append(tip);
+  return {
+    show(event, head, lines) {
+      tip.replaceChildren();
+      const h = document.createElement('div');
+      h.className = 'bx-tip-head';
+      h.textContent = head;
+      tip.append(h, ...lines.map((t) => { const x = document.createElement('div'); x.textContent = t; return x; }));
+      tip.hidden = false;
+      const box = el.getBoundingClientRect();
+      const x = event.clientX - box.left, y = event.clientY - box.top;
+      const w = tip.offsetWidth, hgt = tip.offsetHeight;
+      tip.style.left = `${Math.max(0, Math.min(box.width - w, x + 12))}px`;
+      tip.style.top = `${Math.max(0, Math.min(box.height - hgt, y - hgt - 8))}px`;
+    },
+    hide() { tip.hidden = true; },
+  };
+};
+// The widest of these labels, as drawn in the chart's own text style.
+const widest = (svg, labels) => {
+  const probe = svg.append('text').attr('font-size', 12);
+  const w = d3.max(labels, (s) => probe.text(s).node().getComputedTextLength()) || 0;
+  probe.remove();
+  return w;
+};
+
+// Win rate with its interval, one bar per player.
+dash.draw('winchart', (el) => {
+  const d = dash.data('main');
+  el.replaceChildren();
+  if (d.status === 'error') return failed(el);
+  if (d.status !== 'ok') { el.textContent = '—'; return; }
+  const rows = d.data, width = el.clientWidth, band = 30, top = 8, bottom = 28;
+  const height = top + rows.length * band + bottom;
+  const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${width} ${height}`)
+    .attr('role', 'img').attr('aria-labelledby', 'win-rate-title');
+  const left = widest(svg, rows.map((r) => r.player)) + 12;
+  const right = widest(svg, ['100%']) + 8;
+  const x = d3.scaleLinear([0, 100], [left, Math.max(left + 40, width - right)]);
+  const y = d3.scaleBand(rows.map((r) => r.player), [top, top + rows.length * band]).padding(0.35);
+  const color = (r) => r.player === 'Built-in game AI' ? dash.colors[1]
+    : r.s_per_answer == null ? 'var(--cds-chart-muted)' : dash.colors[0];
+  svg.append('g').selectAll('line').data(x.ticks(5)).join('line')
+    .attr('x1', (t) => x(t)).attr('x2', (t) => x(t)).attr('y1', top).attr('y2', height - bottom)
+    .attr('stroke', 'var(--cds-chart-grid)');
+  svg.append('g').attr('transform', `translate(0,${height - bottom})`)
+    .call(d3.axisBottom(x).ticks(5).tickFormat((t) => `${t}%`).tickSize(0).tickPadding(8))
+    .attr('font-size', null).attr('font-family', null)
+    .call((g) => g.select('.domain').attr('stroke', 'var(--cds-chart-axis)'))
+    .call((g) => g.selectAll('text').attr('fill', 'var(--color-fg-muted)').attr('font-size', 12));
+  svg.append('g').selectAll('text').data(rows).join('text')
+    .attr('x', left - 12).attr('y', (r) => y(r.player) + y.bandwidth() / 2).attr('dy', '0.35em')
+    .attr('text-anchor', 'end').attr('font-size', 12).attr('fill', 'var(--color-fg)').text((r) => r.player);
+  const tip = tooltip(el);
+  const g = svg.append('g').selectAll('g').data(rows).join('g');
+  g.append('rect').attr('x', x(0)).attr('y', (r) => y(r.player)).attr('height', y.bandwidth())
+    .attr('width', (r) => Math.max(0, x(r.win_rate_pct) - x(0))).attr('rx', 3).attr('fill', color);
+  g.append('line').attr('x1', (r) => x(r.ci_low_pct)).attr('x2', (r) => x(r.ci_high_pct))
+    .attr('y1', (r) => y(r.player) + y.bandwidth() / 2).attr('y2', (r) => y(r.player) + y.bandwidth() / 2)
+    .attr('stroke', 'var(--color-fg)').attr('stroke-width', 1.5);
+  for (const end of ['ci_low_pct', 'ci_high_pct']) {
+    g.append('line').attr('x1', (r) => x(r[end])).attr('x2', (r) => x(r[end]))
+      .attr('y1', (r) => y(r.player) + 4).attr('y2', (r) => y(r.player) + y.bandwidth() - 4)
+      .attr('stroke', 'var(--color-fg)').attr('stroke-width', 1.5);
+  }
+  g.append('rect').attr('x', 0).attr('width', width).attr('y', (r) => y(r.player) - 4).attr('height', y.bandwidth() + 8)
+    .attr('fill', 'transparent')
+    .on('mousemove', (event, r) => tip.show(event, r.player, [`${r.wins} of ${r.games} won (${r.win_rate_pct}%)`,
+      `95% interval ${r.ci_low_pct}% to ${r.ci_high_pct}%`, `${r.kills_per_game} kills a game`]))
+    .on('mouseleave', () => tip.hide());
+});
+
+// Kills per game in turn mode and in real time, one line per model.
+dash.draw('killchart', (el) => {
+  const d = dash.data('realtime');
+  el.replaceChildren();
+  if (d.status === 'error') return failed(el);
+  if (d.status !== 'ok') { el.textContent = '—'; return; }
+  const rows = d.data, width = el.clientWidth, band = 34, top = 8, bottom = 28;
+  const height = top + rows.length * band + bottom;
+  const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${width} ${height}`)
+    .attr('role', 'img').attr('aria-labelledby', 'kills-chart-title');
+  const left = widest(svg, rows.map((r) => r.player)) + 12;
+  const most = d3.max(rows, (r) => Math.max(r.kills_turn_mode, r.kills_real_time));
+  const x = d3.scaleLinear([0, Math.ceil(most / 5) * 5], [left, Math.max(left + 40, width - 16)]);
+  const y = d3.scaleBand(rows.map((r) => r.player), [top, top + rows.length * band]).padding(0.4);
+  const mid = (r) => y(r.player) + y.bandwidth() / 2;
+  svg.append('g').selectAll('line').data(x.ticks(5)).join('line')
+    .attr('x1', (t) => x(t)).attr('x2', (t) => x(t)).attr('y1', top).attr('y2', height - bottom)
+    .attr('stroke', 'var(--cds-chart-grid)');
+  svg.append('g').attr('transform', `translate(0,${height - bottom})`)
+    .call(d3.axisBottom(x).ticks(5).tickSize(0).tickPadding(8))
+    .attr('font-size', null).attr('font-family', null)
+    .call((g) => g.select('.domain').attr('stroke', 'var(--cds-chart-axis)'))
+    .call((g) => g.selectAll('text').attr('fill', 'var(--color-fg-muted)').attr('font-size', 12));
+  svg.append('g').selectAll('text').data(rows).join('text')
+    .attr('x', left - 12).attr('y', mid).attr('dy', '0.35em').attr('text-anchor', 'end').attr('font-size', 12)
+    .attr('fill', 'var(--color-fg)').text((r) => r.player);
+  const tip = tooltip(el);
+  const g = svg.append('g').selectAll('g').data(rows).join('g');
+  g.append('line').attr('x1', (r) => x(r.kills_turn_mode)).attr('x2', (r) => x(r.kills_real_time))
+    .attr('y1', mid).attr('y2', mid).attr('stroke', 'var(--cds-chart-reference)').attr('stroke-width', 2).attr('stroke-linecap', 'round');
+  g.append('circle').attr('cx', (r) => x(r.kills_turn_mode)).attr('cy', mid).attr('r', 6).attr('fill', 'var(--cds-chart-muted)');
+  g.append('circle').attr('cx', (r) => x(r.kills_real_time)).attr('cy', mid).attr('r', 6).attr('fill', dash.colors[0]);
+  g.append('rect').attr('x', 0).attr('width', width).attr('y', (r) => y(r.player) - 6).attr('height', y.bandwidth() + 12)
+    .attr('fill', 'transparent')
+    .on('mousemove', (event, r) => tip.show(event, r.player, [`Turn mode ${r.kills_turn_mode} kills a game`,
+      `Real time ${r.kills_real_time} kills a game`, `Change ${r.kills_diff} (95% ${r.kills_ci_low} to ${r.kills_ci_high})`]))
+    .on('mouseleave', () => tip.hide());
+});
+
+// The legend's real-time swatch takes the chart's own color.
+for (const sw of document.querySelectorAll('.bx-sw-rt')) sw.style.background = dash.colors[0];
+</script>

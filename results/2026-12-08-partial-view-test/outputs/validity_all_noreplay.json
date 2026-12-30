@@ -1,0 +1,46 @@
+{
+ "variations": [
+  14,
+  15,
+  16
+ ],
+ "games_per_arm": {
+  "PS": 105,
+  "PN": 105,
+  "PX": 105,
+  "FS": 105,
+  "FN": 105,
+  "FX": 105,
+  "PT": 105,
+  "FT": 105,
+  "HEED": 105
+ },
+ "games": 945,
+ "validity": {
+  "load": [],
+  "test22": {},
+  "test28": {},
+  "test23": [],
+  "verify": [],
+  "ok": true
+ },
+ "verified_by_replay": false,
+ "batches": {
+  "count": 28,
+  "games": 945,
+  "nonzero_exit": [],
+  "stderr": []
+ },
+ "rows": {
+  "count": 945,
+  "results": {
+   "dead": 421,
+   "eagle": 128,
+   "won": 396
+  },
+  "bad_results": []
+ },
+ "scrambled_donors_by_rule": true,
+ "pacing": [],
+ "ok": true
+}

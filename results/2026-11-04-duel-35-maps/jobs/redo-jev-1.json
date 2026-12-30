@@ -1,0 +1,39 @@
+[
+ {
+  "stage": 12,
+  "seed": 6,
+  "p1": {
+   "name": "opus",
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "p2": {
+   "name": "jev",
+   "provider": "typesafe",
+   "model": "jev-1.14.0"
+  },
+  "was": "20261104T060819Z_top-oj_opus_vs_jev_stage12_seed6.jsonl",
+  "label": "top-oj"
+ },
+ {
+  "stage": 10,
+  "seed": 6,
+  "p1": {
+   "name": "jev",
+   "provider": "typesafe",
+   "model": "jev-1.14.0"
+  },
+  "p2": {
+   "name": "sol",
+   "provider": "openai",
+   "model": "global.openai.gpt-6.1-sol",
+   "effort": "medium",
+   "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+   "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+   "max_output_tokens": 2048
+  },
+  "was": "20261104T061145Z_top-sj_jev_vs_sol_stage10_seed6.jsonl",
+  "label": "top-sj"
+ }
+]

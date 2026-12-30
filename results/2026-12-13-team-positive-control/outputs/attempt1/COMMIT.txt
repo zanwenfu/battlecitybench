@@ -1,0 +1,3 @@
+862045446b766cae2c893b0ca53b143f6f5f59ac e5e82c08c3c496bf710ba08a0cd1c4447cb2a906cf03be76d295268dff606d45 counted
+check passed: 2026-12-13T22:20:39Z; no game on variations 29-34 outside ${BCB_REPO}/results/2026-12-13-team-positive-control/practice; draw table 5320f14ca1c3f23552f77c946a4a36e055246fc2c181cf32f0db8d7dd89d1e33; tests Ran 27 tests in 5.730s OK 
+code: /Users/anonymous/a10-counted/code-862045446b766cae2c893b0ca53b143f6f5f59ac

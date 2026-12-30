@@ -1,0 +1,153 @@
+Shown shots not taken, replayed with the shot taken. The 35 maps, variation 6. Over 1 s (two answers); 95% intervals, the
+maps resampled. 'Logged' = the logged answer, then stay; 'shot taken' = turn to the target and fire, then stay.
+
+=== Opus, classic: 68 moments (1.9 a game); 0 failed the check; 0 with the target not found, left out
+  the logged answer: drove, fired 54%, drove, no fire 44%, stayed, no fire 1%
+  target destroyed: shot taken 7%, logged 3% (as played with its own next answer 7%): +4.4 points (+0.0 to +9.7)
+  tank destroyed:   shot taken 40%, logged 16% (as played with its own next answer 13%): +23.5 points (+5.9 to +38.4)
+     armor target (35): target destroyed 3% against 0%; tank destroyed 51% against 20%
+     other targets (33): target destroyed 12% against 6%; tank destroyed 27% against 12%
+     the target faces the tank (in DANGER) (40): target destroyed 0% against 2%; tank destroyed 58% against 18%
+     it does not (28): target destroyed 18% against 4%; tank destroyed 14% against 14%
+     logged: drove, no fire (30): target destroyed 0% against 0%; tank destroyed 60% against 17%
+     logged: drove, fired (37): target destroyed 11% against 5%; tank destroyed 24% against 16%
+  for each game: 1.9 such moments; with every shot taken +0.09 targets destroyed and +0.46 tanks lost within the second
+
+=== Opus, rule: 154 moments (4.4 a game); 0 failed the check; 0 with the target not found, left out
+  the logged answer: drove, no fire 55%, drove, fired 23%, stayed, no fire 22%
+  target destroyed: shot taken 10%, logged 1% (as played with its own next answer 6%): +8.4 points (+4.2 to +13.7)
+  tank destroyed:   shot taken 26%, logged 18% (as played with its own next answer 12%): +8.4 points (+0.6 to +15.8)
+     armor target (82): target destroyed 0% against 0%; tank destroyed 33% against 20%
+     other targets (72): target destroyed 21% against 3%; tank destroyed 18% against 15%
+     the target faces the tank (in DANGER) (66): target destroyed 3% against 2%; tank destroyed 45% against 18%
+     it does not (88): target destroyed 15% against 1%; tank destroyed 11% against 17%
+     logged: stayed, no fire (34): target destroyed 15% against 0%; tank destroyed 15% against 21%
+     logged: drove, no fire (85): target destroyed 8% against 0%; tank destroyed 35% against 14%
+     logged: drove, fired (35): target destroyed 9% against 6%; tank destroyed 14% against 23%
+  for each game: 4.4 such moments; with every shot taken +0.37 targets destroyed and +0.37 tanks lost within the second
+
+=== Sol, classic: 125 moments (3.6 a game); 0 failed the check; 0 with the target not found, left out
+  the logged answer: drove, fired 62%, drove, no fire 37%, stayed, fired 1%
+  target destroyed: shot taken 18%, logged 15% (as played with its own next answer 20%): +3.2 points (-3.3 to +10.7)
+  tank destroyed:   shot taken 23%, logged 16% (as played with its own next answer 8%): +7.2 points (-0.8 to +15.6)
+     armor target (60): target destroyed 2% against 2%; tank destroyed 25% against 25%
+     other targets (65): target destroyed 34% against 28%; tank destroyed 22% against 8%
+     the target faces the tank (in DANGER) (40): target destroyed 10% against 10%; tank destroyed 42% against 10%
+     it does not (85): target destroyed 22% against 18%; tank destroyed 14% against 19%
+     logged: drove, no fire (46): target destroyed 13% against 0%; tank destroyed 30% against 17%
+     logged: drove, fired (78): target destroyed 22% against 24%; tank destroyed 19% against 15%
+  for each game: 3.6 such moments; with every shot taken +0.11 targets destroyed and +0.26 tanks lost within the second
+
+=== Sol, rule: 326 moments (9.3 a game); 0 failed the check; 0 with the target not found, left out
+  the logged answer: drove, no fire 69%, drove, fired 29%, stayed, no fire 2%
+  target destroyed: shot taken 10%, logged 4% (as played with its own next answer 9%): +6.1 points (+2.7 to +10.3)
+  tank destroyed:   shot taken 21%, logged 21% (as played with its own next answer 16%): +0.0 points (-4.5 to +4.3)
+     armor target (193): target destroyed 0% against 1%; tank destroyed 24% against 20%
+     other targets (133): target destroyed 26% against 10%; tank destroyed 15% against 21%
+     the target faces the tank (in DANGER) (92): target destroyed 9% against 1%; tank destroyed 39% against 25%
+     it does not (234): target destroyed 11% against 6%; tank destroyed 13% against 19%
+     logged: drove, no fire (225): target destroyed 9% against 0%; tank destroyed 22% against 23%
+     logged: drove, fired (95): target destroyed 14% against 15%; tank destroyed 17% against 14%
+  for each game: 9.3 such moments; with every shot taken +0.57 targets destroyed and +0.00 tanks lost within the second
+
+=== Sonnet, classic: 108 moments (3.1 a game); 0 failed the check; 0 with the target not found, left out
+  the logged answer: drove, no fire 75%, drove, fired 23%, stayed, no fire 2%
+  target destroyed: shot taken 10%, logged 5% (as played with its own next answer 13%): +5.6 points (-1.0 to +12.8)
+  tank destroyed:   shot taken 38%, logged 19% (as played with its own next answer 20%): +18.5 points (+8.7 to +27.4)
+     armor target (38): target destroyed 0% against 0%; tank destroyed 53% against 18%
+     other targets (70): target destroyed 16% against 7%; tank destroyed 30% against 20%
+     the target faces the tank (in DANGER) (75): target destroyed 5% against 0%; tank destroyed 49% against 24%
+     it does not (33): target destroyed 21% against 15%; tank destroyed 12% against 9%
+     logged: drove, no fire (81): target destroyed 7% against 0%; tank destroyed 46% against 22%
+     logged: drove, fired (25): target destroyed 20% against 20%; tank destroyed 16% against 12%
+  for each game: 3.1 such moments; with every shot taken +0.17 targets destroyed and +0.57 tanks lost within the second
+
+=== Sonnet, rule: 117 moments (3.3 a game); 0 failed the check; 0 with the target not found, left out
+  the logged answer: drove, no fire 57%, stayed, no fire 25%, drove, fired 18%
+  target destroyed: shot taken 7%, logged 2% (as played with its own next answer 3%): +5.1 points (+0.8 to +10.4)
+  tank destroyed:   shot taken 35%, logged 26% (as played with its own next answer 22%): +8.5 points (-2.7 to +21.5)
+     armor target (56): target destroyed 0% against 0%; tank destroyed 29% against 23%
+     other targets (61): target destroyed 13% against 3%; tank destroyed 41% against 30%
+     the target faces the tank (in DANGER) (66): target destroyed 5% against 2%; tank destroyed 48% against 30%
+     it does not (51): target destroyed 10% against 2%; tank destroyed 18% against 22%
+     logged: stayed, no fire (29): target destroyed 7% against 0%; tank destroyed 17% against 24%
+     logged: drove, no fire (67): target destroyed 6% against 0%; tank destroyed 46% against 30%
+     logged: drove, fired (21): target destroyed 10% against 10%; tank destroyed 24% against 19%
+  for each game: 3.3 such moments; with every shot taken +0.17 targets destroyed and +0.29 tanks lost within the second
+
+=== Haiku, classic: 144 moments (4.1 a game); 0 failed the check; 0 with the target not found, left out
+  the logged answer: drove, no fire 56%, drove, fired 38%, stayed, no fire 6%
+  target destroyed: shot taken 6%, logged 6% (as played with its own next answer 10%): +0.0 points (-6.0 to +5.8)
+  tank destroyed:   shot taken 35%, logged 13% (as played with its own next answer 15%): +21.5 points (+12.8 to +30.4)
+     armor target (65): target destroyed 0% against 0%; tank destroyed 49% against 18%
+     other targets (79): target destroyed 11% against 11%; tank destroyed 23% against 9%
+     the target faces the tank (in DANGER) (73): target destroyed 3% against 1%; tank destroyed 51% against 10%
+     it does not (71): target destroyed 10% against 11%; tank destroyed 18% against 17%
+     logged: drove, no fire (81): target destroyed 5% against 0%; tank destroyed 51% against 12%
+     logged: drove, fired (55): target destroyed 9% against 16%; tank destroyed 7% against 13%
+  for each game: 4.1 such moments; with every shot taken +0.00 targets destroyed and +0.89 tanks lost within the second
+
+=== Haiku, rule: 169 moments (4.8 a game); 0 failed the check; 0 with the target not found, left out
+  the logged answer: drove, no fire 52%, drove, fired 34%, stayed, no fire 14%
+  target destroyed: shot taken 6%, logged 4% (as played with its own next answer 5%): +1.8 points (-1.9 to +6.0)
+  tank destroyed:   shot taken 38%, logged 23% (as played with its own next answer 18%): +14.8 points (+8.0 to +22.2)
+     armor target (90): target destroyed 0% against 0%; tank destroyed 47% against 29%
+     other targets (79): target destroyed 13% against 9%; tank destroyed 28% against 16%
+     the target faces the tank (in DANGER) (79): target destroyed 4% against 1%; tank destroyed 56% against 23%
+     it does not (90): target destroyed 8% against 7%; tank destroyed 22% against 23%
+     logged: stayed, no fire (24): target destroyed 0% against 0%; tank destroyed 21% against 25%
+     logged: drove, no fire (88): target destroyed 1% against 0%; tank destroyed 52% against 20%
+     logged: drove, fired (57): target destroyed 16% against 12%; tank destroyed 23% against 26%
+  for each game: 4.8 such moments; with every shot taken +0.09 targets destroyed and +0.71 tanks lost within the second
+
+=== Luna, classic: 131 moments (3.7 a game); 0 failed the check; 0 with the target not found, left out
+  the logged answer: drove, fired 61%, drove, no fire 29%, stayed, fired 10%
+  target destroyed: shot taken 13%, logged 8% (as played with its own next answer 11%): +5.3 points (-1.5 to +11.6)
+  tank destroyed:   shot taken 27%, logged 15% (as played with its own next answer 11%): +12.2 points (+2.2 to +24.0)
+     armor target (42): target destroyed 0% against 2%; tank destroyed 45% against 19%
+     other targets (89): target destroyed 19% against 10%; tank destroyed 18% against 12%
+     the target faces the tank (in DANGER) (57): target destroyed 0% against 0%; tank destroyed 46% against 19%
+     it does not (74): target destroyed 23% against 14%; tank destroyed 12% against 11%
+     logged: drove, no fire (38): target destroyed 5% against 0%; tank destroyed 45% against 13%
+     logged: drove, fired (80): target destroyed 11% against 12%; tank destroyed 20% against 14%
+  for each game: 3.7 such moments; with every shot taken +0.20 targets destroyed and +0.46 tanks lost within the second
+
+=== Luna, rule: 143 moments (4.1 a game); 0 failed the check; 0 with the target not found, left out
+  the logged answer: drove, fired 48%, drove, no fire 38%, stayed, fired 13%, stayed, no fire 1%
+  target destroyed: shot taken 4%, logged 3% (as played with its own next answer 5%): +1.4 points (-2.0 to +4.7)
+  tank destroyed:   shot taken 25%, logged 17% (as played with its own next answer 16%): +7.7 points (-0.8 to +16.4)
+     armor target (54): target destroyed 0% against 0%; tank destroyed 39% against 20%
+     other targets (89): target destroyed 7% against 4%; tank destroyed 17% against 16%
+     the target faces the tank (in DANGER) (54): target destroyed 0% against 2%; tank destroyed 41% against 17%
+     it does not (89): target destroyed 7% against 3%; tank destroyed 16% against 18%
+     logged: drove, no fire (54): target destroyed 2% against 0%; tank destroyed 35% against 13%
+     logged: drove, fired (69): target destroyed 4% against 6%; tank destroyed 19% against 17%
+  for each game: 4.1 such moments; with every shot taken +0.06 targets destroyed and +0.31 tanks lost within the second
+
+=== GLM, classic: 145 moments (4.1 a game); 0 failed the check; 0 with the target not found, left out
+  the logged answer: drove, fired 51%, drove, no fire 45%, stayed, fired 4%
+  target destroyed: shot taken 17%, logged 8% (as played with its own next answer 10%): +9.0 points (+4.2 to +13.7)
+  tank destroyed:   shot taken 23%, logged 14% (as played with its own next answer 11%): +9.0 points (+2.4 to +16.3)
+     armor target (49): target destroyed 4% against 2%; tank destroyed 41% against 18%
+     other targets (96): target destroyed 23% against 10%; tank destroyed 14% against 11%
+     the target faces the tank (in DANGER) (51): target destroyed 14% against 4%; tank destroyed 39% against 16%
+     it does not (94): target destroyed 18% against 10%; tank destroyed 14% against 13%
+     logged: drove, no fire (65): target destroyed 12% against 0%; tank destroyed 34% against 17%
+     logged: drove, fired (74): target destroyed 20% against 15%; tank destroyed 15% against 12%
+  for each game: 4.1 such moments; with every shot taken +0.37 targets destroyed and +0.37 tanks lost within the second
+
+=== GLM, rule: 171 moments (4.9 a game); 0 failed the check; 0 with the target not found, left out
+  the logged answer: drove, no fire 51%, drove, fired 46%, stayed, fired 4%
+  target destroyed: shot taken 13%, logged 6% (as played with its own next answer 9%): +6.4 points (+2.2 to +11.5)
+  tank destroyed:   shot taken 25%, logged 19% (as played with its own next answer 22%): +5.3 points (-0.7 to +11.4)
+     armor target (58): target destroyed 2% against 0%; tank destroyed 41% against 19%
+     other targets (113): target destroyed 19% against 10%; tank destroyed 16% against 19%
+     the target faces the tank (in DANGER) (47): target destroyed 11% against 4%; tank destroyed 43% against 21%
+     it does not (124): target destroyed 14% against 7%; tank destroyed 18% against 19%
+     logged: drove, no fire (87): target destroyed 11% against 0%; tank destroyed 24% against 17%
+     logged: drove, fired (78): target destroyed 14% against 14%; tank destroyed 26% against 22%
+  for each game: 4.9 such moments; with every shot taken +0.31 targets destroyed and +0.26 tanks lost within the second
+
+K1. Under the rule the shot destroys the target at least 20 points more often, interval above zero, both: Opus +8.4 (+4.2 to +13.7), Sol +6.1 (+2.7 to +10.3). WRONG
+K2. Under the rule the shot loses the tank less often for Sol (interval below zero), not clear for Opus: Sol +0.0 (-4.5 to +4.3), Opus +8.4 (+0.6 to +15.8). WRONG
+K3. The passed-up shots, taken, destroy the target less often than the model's own kills a bullet: Opus 0.10 against 0.44, Sol 0.10 against 0.48. RIGHT

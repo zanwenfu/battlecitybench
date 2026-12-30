@@ -1,0 +1,78 @@
+Can the team score see coordination? Maps 1-35, variation 6; one game a map and team.
+
+Kills counted from the turn outcomes match each game's summary in every game: yes
+
+A2-A3. Each team's outcomes (35 games):
+  team                           kills  won eagle lost both out lives lost s to clear* kills by 30 s  by 45 s at 19-20 kills won at 19-20
+  Haiku x2                       16.17   19          3       13       4.57       118.8          7.46    11.66            57%         100%
+  Haiku x2, talk test, no talk   16.40   19          5       11       4.37       117.3          7.77    12.20            57%         100%
+  Haiku x2, talk test, talk      16.00   16          7       12       4.11       127.5          6.83    11.43            49%         100%
+  Jev x2                          8.80    3          5       27       5.40       170.0          5.09     7.43             6%          67%
+  game AI x2                     18.86   28          2        5       3.09        84.7             -        -            83%         100%
+  careful scripts                16.71   17          6       12       4.11       124.2          7.46    12.14            46%          94%
+  heeding scripts                16.80   18          9        8       3.83       120.9          7.31    11.94            51%          94%
+  splitting scripts              16.11   15          7       13       4.14       132.3          7.17    11.74            49%         100%
+  guard and hunt                 16.60   15          4       16       4.34       131.4          6.97    11.80            49%         100%
+  focus fire                     14.97   15          8       12       4.26       132.3          7.29    11.49            46%         100%
+  * seconds to clear: the game's seconds if won, else 180 (the limit); lower is better.
+
+Same target: on turns where both teammates go for an enemy, the share where it is the same one, against chance (each picking at random among the enemies its own text offers); above chance with its 95% interval:
+  Haiku x2                       same  63.0%  chance  56.5%  above chance  +6.5 (+2.8 to +10.3)  turns 300
+  Haiku x2, talk test, no talk   same  56.2%  chance  53.6%  above chance  +2.6 (-1.2 to +6.7)  turns 338
+  Haiku x2, talk test, talk      same  49.6%  chance  49.3%  above chance  +0.3 (-4.0 to +4.6)  turns 262
+  Jev x2                         same  66.7%  chance  51.2%  above chance +15.5 (+6.4 to +25.6)  turns 63
+  careful scripts                same  53.9%  chance  52.4%  above chance  +1.5 (-1.7 to +5.2)  turns 670
+  heeding scripts                same  55.2%  chance  52.7%  above chance  +2.5 (-1.7 to +7.1)  turns 678
+  splitting scripts              same  23.4%  chance  31.1%  above chance  -7.8 (-12.2 to -2.4)  turns 278
+  guard and hunt                 same  46.1%  chance  42.2%  above chance  +3.9 (-0.9 to +8.7)  turns 308
+  focus fire                     same  59.2%  chance  50.0%  above chance  +9.1 (+5.2 to +13.2)  turns 600
+
+A1. The second teammate's gain (team kills minus the same player alone on the map), Haiku x2 minus each reference, paired by map (95%; the upper end is the largest advantage over the reference not ruled out):
+  minus careful scripts      +0.60 (-2.23 to +3.46) kills a game; detectable with 35 maps: 4.06
+  minus heeding scripts      +0.51 (-2.34 to +3.40) kills a game; detectable with 35 maps: 4.09
+  minus splitting scripts    +1.20 (-1.49 to +3.91) kills a game; detectable with 35 maps: 3.83
+  minus game AI x2           +2.09 (-0.51 to +4.54) kills a game; detectable with 35 maps: 3.68
+
+B and A4. Paired by map against the heeding scripts (the same base script), and Haiku x2 against them; 95% intervals; the smallest difference 35 maps can detect:
+  guard and hunt minus heeding scripts:
+    team kills             -0.20  (-1.83 to +1.46); detectable: 2.39
+    wins (share)           -0.09  (-0.29 to +0.11); detectable: 0.29
+    seconds to clear      +10.54  (-12.45 to +33.77); detectable: 33.36
+    kills by 45 s          -0.14  (-1.20 to +0.97); detectable: 1.59
+    eagle lost (share)     -0.14  (-0.31 to +0.03); detectable: 0.23
+    lives lost             +0.51  (-0.11 to +1.14); detectable: 0.92
+  focus fire minus heeding scripts:
+    team kills             -1.83  (-3.43 to -0.31); detectable: 2.28  CLEAR
+    wins (share)           -0.09  (-0.26 to +0.09); detectable: 0.27
+    seconds to clear      +11.46  (-9.01 to +32.06); detectable: 29.93
+    kills by 45 s          -0.46  (-1.29 to +0.34); detectable: 1.19
+    eagle lost (share)     -0.03  (-0.20 to +0.14); detectable: 0.24
+    lives lost             +0.43  (-0.14 to +1.00); detectable: 0.84
+  splitting scripts minus heeding scripts:
+    team kills             -0.69  (-2.06 to +0.63); detectable: 1.97
+    wins (share)           -0.09  (-0.26 to +0.09); detectable: 0.27
+    seconds to clear      +11.42  (-8.48 to +31.86); detectable: 29.11
+    kills by 45 s          -0.20  (-1.06 to +0.69); detectable: 1.24
+    eagle lost (share)     -0.06  (-0.23 to +0.11); detectable: 0.23
+    lives lost             +0.31  (-0.31 to +0.97); detectable: 0.91
+  careful scripts minus heeding scripts:
+    team kills             -0.09  (-0.91 to +0.69); detectable: 1.17
+    wins (share)           -0.03  (-0.23 to +0.17); detectable: 0.29
+    seconds to clear       +3.35  (-20.14 to +27.13); detectable: 34.15
+    kills by 45 s          +0.20  (-0.17 to +0.66); detectable: 0.59
+    eagle lost (share)     -0.09  (-0.26 to +0.09); detectable: 0.24
+    lives lost             +0.29  (-0.14 to +0.74); detectable: 0.62
+  Haiku x2 minus heeding scripts:
+    team kills             -0.63  (-2.14 to +0.80); detectable: 2.14
+    wins (share)           +0.03  (-0.17 to +0.23); detectable: 0.29
+    seconds to clear       -2.09  (-25.41 to +21.14); detectable: 33.85
+    kills by 45 s          -0.29  (-1.37 to +0.80); detectable: 1.57
+    eagle lost (share)     -0.17  (-0.31 to -0.06); detectable: 0.18  CLEAR
+    lives lost             +0.74  (+0.23 to +1.29); detectable: 0.76  CLEAR
+  Haiku x2, talk test, talk minus heeding scripts:
+    team kills             -0.80  (-2.06 to +0.37); detectable: 1.78
+    wins (share)           -0.06  (-0.26 to +0.14); detectable: 0.30
+    seconds to clear       +6.67  (-16.85 to +30.49); detectable: 34.94
+    kills by 45 s          -0.51  (-1.51 to +0.37); detectable: 1.35
+    eagle lost (share)     -0.06  (-0.23 to +0.11); detectable: 0.26
+    lives lost             +0.29  (-0.54 to +1.11); detectable: 1.20

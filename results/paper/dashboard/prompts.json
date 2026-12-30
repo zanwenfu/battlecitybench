@@ -1,0 +1,38 @@
+[
+ {
+  "prompt": "v1.2 (locked)",
+  "wins": 9,
+  "games": 24,
+  "eagle_lost": 1,
+  "wins_vs_v12": null,
+  "ci_low": null,
+  "ci_high": null
+ },
+ {
+  "prompt": "v1.3a: + own-tank look-ahead",
+  "wins": 11,
+  "games": 24,
+  "eagle_lost": 2,
+  "wins_vs_v12": 0.083,
+  "ci_low": -0.167,
+  "ci_high": 0.333
+ },
+ {
+  "prompt": "v1.3: v1.3a + too close, ice, guard post, don't fire",
+  "wins": 4,
+  "games": 24,
+  "eagle_lost": 9,
+  "wins_vs_v12": -0.208,
+  "ci_low": -0.417,
+  "ci_high": 0.0
+ },
+ {
+  "prompt": "v1.3b: v1.3a + too close, ice",
+  "wins": 9,
+  "games": 24,
+  "eagle_lost": 5,
+  "wins_vs_v12": 0.0,
+  "ci_low": -0.208,
+  "ci_high": 0.208
+ }
+]

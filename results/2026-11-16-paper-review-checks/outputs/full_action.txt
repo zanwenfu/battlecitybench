@@ -1,0 +1,20 @@
+moments with four error-free answers: 373 on 35 maps (of 385 drawn)
+game answers read from the logs: 8418
+  A vs the game's own answer (noise ceiling), move and fire       85.0% (81.2 to 88.7), n=373
+  A vs the game's own answer (noise ceiling), full action         78.3% (73.3 to 82.9), n=373
+  A vs B (real words vs silence), move and fire                   83.4% (79.2 to 87.4), n=373
+  A vs B (real words vs silence), full action                     78.8% (73.4 to 84.0), n=373
+  A vs C (real words vs another game's), move and fire            80.4% (75.8 to 85.1), n=373
+  A vs C (real words vs another game's), full action              75.1% (69.9 to 80.2), n=373
+  B vs C (silence vs another game's), move and fire               79.9% (75.3 to 84.2), n=373
+  B vs C (silence vs another game's), full action                 74.8% (69.6 to 79.8), n=373
+  A vs D (channel vs none), move and fire                         75.9% (71.4 to 80.2), n=373
+  A vs D (channel vs none), full action                           70.0% (65.4 to 74.5), n=373
+Differences from the noise ceiling (full action), points:
+  (A vs B) - (A vs game): +0.5 (-3.5 to +4.8)
+  (A vs C) - (A vs game): -3.2 (-7.2 to +0.5)
+  (A vs D) - (A vs game): -8.3 (-12.4 to -4.3)
+Differences from the noise ceiling (move and fire), points:
+  (A vs B) - (A vs game): -1.6 (-5.9 to +2.7)
+  (A vs C) - (A vs game): -4.6 (-8.8 to +0.0)
+  (A vs D) - (A vs game): -9.1 (-13.4 to -4.8)

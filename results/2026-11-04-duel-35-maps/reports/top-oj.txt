@@ -1,0 +1,82 @@
+sweep top-oj: 68 games, 20 at a time, code 3a2eb34
+  stage 12 seed 6: exited 1: turn 20: t=11s score=0/0 kills=0 tokens in/out=148073/14086
+turn 40: t=21s score=0/0 kills=0 tokens in/out=298255/32668
+turn 60: t=31s score=500/0 kills=0 tokens in/out=457084/48930
+log: ${BCB_WORK}/repo/runs/20261104T060819Z_top-oj_opus_vs_jev_stage12_seed6.jsonl
+Duels top-oj: opus, jev, code 3a2eb34
+  67 of 68 games played to the end (1 stopped or failed)
+  stage seed  P1           P2           result   how          game s answers   cost
+      2    6  jev          opus         p2       eagle           5.5      20  0.120
+      2    6  opus         jev          p1       eagle           5.5      20  0.153
+      3    6  jev          opus         p2       eagle           7.2      28  0.181
+      3    6  opus         jev          p1       eagle           7.5      28  0.178
+      4    6  jev          opus         p2       eagle          10.6      40  0.218
+      4    6  opus         jev          p1       eagle          10.7      42  0.223
+      5    6  jev          opus         p2       eagle           6.1      24  0.131
+      5    6  opus         jev          p1       eagle           6.1      24  0.136
+      6    6  jev          opus         p2       eagle           6.7      26  0.193
+      6    6  opus         jev          p1       eagle           5.8      22  0.179
+      7    6  jev          opus         p2       eagle           9.1      34  0.272
+      7    6  opus         jev          p1       eagle           6.7      26  0.225
+      8    6  jev          opus         p2       eagle           8.8      34  0.207
+      8    6  opus         jev          p1       eagle           9.2      36  0.214
+      9    6  jev          opus         p2       eagle           4.3      16  0.158
+      9    6  opus         jev          p1       eagle           5.6      20  0.212
+     10    6  jev          opus         p2       eagle           8.8      34  0.227
+     10    6  opus         jev          p1       eagle           9.1      34  0.230
+     11    6  jev          opus         p2       eagle           5.2      20  0.154
+     11    6  opus         jev          p1       eagle           6.7      26  0.197
+     12    6  jev          opus         p2       eagle          10.6      40  0.266
+     12    6  opus         jev          error                   40.1     158  1.426
+     13    6  jev          opus         p2       eagle           7.1      26  0.150
+     13    6  opus         jev          p1       eagle           7.1      26  0.149
+     14    6  jev          opus         p2       eagle           7.3      28  0.229
+     14    6  opus         jev          p1       eagle           6.3      24  0.150
+     15    6  jev          opus         p2       eagle           7.2      28  0.174
+     15    6  opus         jev          p1       eagle           6.4      24  0.143
+     16    6  jev          opus         p2       eagle          11.9      46  0.514
+     16    6  opus         jev          p1       eagle           9.1      34  0.377
+     17    6  jev          opus         p2       eagle           5.4      20  0.142
+     17    6  opus         jev          p1       eagle           5.2      20  0.151
+     18    6  jev          opus         p2       eagle          13.9      54  0.428
+     18    6  opus         jev          p2       lives          14.3      56  0.501
+     19    6  jev          opus         p2       eagle           6.7      26  0.194
+     19    6  opus         jev          p1       eagle           6.7      26  0.195
+     20    6  jev          opus         p2       eagle           5.5      20  0.139
+     20    6  opus         jev          p1       eagle           5.5      20  0.162
+     21    6  jev          opus         p2       eagle          10.8      42  0.230
+     21    6  opus         jev          p1       eagle          11.9      46  0.260
+     22    6  jev          opus         p2       eagle           6.2      24  0.156
+     22    6  opus         jev          p1       eagle          11.1      44  0.374
+     23    6  jev          opus         p2       eagle          13.7      54  0.459
+     23    6  opus         jev          p1       eagle          16.2      64  0.568
+     24    6  jev          opus         p2       eagle           6.1      22  0.218
+     24    6  opus         jev          p1       eagle           8.4      32  0.345
+     25    6  jev          opus         p2       eagle           5.5      20  0.099
+     25    6  opus         jev          p1       eagle           5.5      20  0.097
+     26    6  jev          opus         p2       eagle           6.6      24  0.136
+     26    6  opus         jev          p1       eagle           6.6      24  0.130
+     27    6  jev          opus         p2       eagle           8.1      30  0.265
+     27    6  opus         jev          p1       eagle           8.3      32  0.280
+     28    6  jev          opus         p2       eagle           9.3      36  0.375
+     28    6  opus         jev          p1       eagle           6.5      24  0.221
+     29    6  jev          opus         p2       eagle           5.8      22  0.138
+     29    6  opus         jev          p1       eagle           5.8      22  0.129
+     30    6  jev          opus         p2       eagle           7.1      26  0.205
+     30    6  opus         jev          p1       eagle           6.3      24  0.189
+     31    6  jev          opus         p2       eagle           8.3      32  0.198
+     31    6  opus         jev          p1       eagle           8.3      32  0.201
+     32    6  jev          opus         p2       eagle          10.6      40  0.350
+     32    6  opus         jev          p1       eagle           7.2      28  0.228
+     33    6  jev          opus         p2       eagle           9.9      38  0.317
+     33    6  opus         jev          p2       eagle          12.3      48  0.500
+     34    6  jev          opus         p2       eagle           9.7      38  0.208
+     34    6  opus         jev          p1       eagle           9.7      38  0.202
+     35    6  jev          opus         p2       eagle          11.2      44  0.286
+     35    6  opus         jev          p1       eagle          11.3      44  0.354
+  per model:
+    opus         65 won, 0 drawn, 2 lost of 67; points 97% (95% CI 93%-100%); cost $16.740
+    jev          2 won, 0 drawn, 65 lost of 67; points 3% (95% CI 0%-7%); cost $0.273
+  per pairing (the first model's results):
+    opus vs jev: 65 won, 0 drawn, 2 lost of 67; points 97% (95% CI 93%-100%)
+  sides: P1 won 31, P2 won 36, drawn 0, timed out 0

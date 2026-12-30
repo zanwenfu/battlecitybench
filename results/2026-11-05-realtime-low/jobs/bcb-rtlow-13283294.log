@@ -1,0 +1,34 @@
+rtlow-z: code b52a08c on node-41, started 2026-11-06T01:39:31Z dry
+== rtl-z-haiku.txt
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/2 (0%, 95% CI 0%-66%); base lost 1
+  mean kills 0.00 (95% CI 0.00-0.00)
+  answers per game 50, 1.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game), plus $0.000 for 2 answers that arrived after their game ended
+  real-time clock: 0 of 100 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.00 s; 0 answers delayed by a retried request
+== rtl-z-luna.txt
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/2 (0%, 95% CI 0%-66%); base lost 1
+  mean kills 0.00 (95% CI 0.00-0.00)
+  answers per game 50, 1.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game), plus $0.000 for 2 answers that arrived after their game ended
+  real-time clock: 0 of 100 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.00 s; 0 answers delayed by a retried request
+== rtl-z-opus.txt
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/2 (0%, 95% CI 0%-66%); base lost 1
+  mean kills 0.00 (95% CI 0.00-0.00)
+  answers per game 50, 1.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game), plus $0.000 for 2 answers that arrived after their game ended
+  real-time clock: 0 of 100 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.00 s; 0 answers delayed by a retried request
+== rtl-z-sol.txt
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/2 (0%, 95% CI 0%-66%); base lost 1
+  mean kills 0.00 (95% CI 0.00-0.00)
+  answers per game 50, 1.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game), plus $0.000 for 2 answers that arrived after their game ended
+  real-time clock: 0 of 100 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.00 s; 0 answers delayed by a retried request
+opus: 2 logs; replay problems 0; results {'dead': 1, 'eagle': 1}; rules same as Table 6 2/2; first turn same 2/2; effort low, cache_rules False, cap None
+sol: 2 logs; replay problems 0; results {'dead': 1, 'eagle': 1}; rules same as Table 6 2/2; first turn same 2/2; effort low, cache_rules True, cap 2048
+haiku: 2 logs; replay problems 0; results {'dead': 1, 'eagle': 1}; rules same as Table 6 2/2; first turn same 2/2; effort low, cache_rules False, cap None
+luna: 2 logs; replay problems 0; results {'dead': 1, 'eagle': 1}; rules same as Table 6 2/2; first turn same 1/1; effort low, cache_rules True, cap 4096
+finished 2026-11-06T01:40:40Z

@@ -1,0 +1,66 @@
+#!/usr/bin/env bash
+# Start the Battle City AI Arena: sets up whatever is missing, then opens the launcher in your
+# browser, where you pick the map, the players and the models and press Play.
+#
+#   ./play          run it from the project folder; press Ctrl+C here to quit
+#   ./play --no-open    the same, without opening a browser tab (open http://localhost:5174 yourself)
+#
+# First run: installs the game environment (env/node_modules), builds it (env/dist), and creates a
+# Python environment with the model clients (.venv). All of these are git-ignored. Later runs only
+# rebuild what changed. API keys go in .env (see .env.example); this script never reads them.
+set -euo pipefail
+cd "$(dirname "$0")"
+ROOT="$PWD"
+
+say() { printf '\033[1m%s\033[0m\n' "$*"; }
+fail() { printf '\033[31m%s\033[0m\n' "$*" >&2; exit 1; }
+
+# 1. Node.js 20.19+ or 22.12+ (the game environment and the launcher page)
+command -v node >/dev/null 2>&1 || fail "Node.js is not installed. Get version 22 or newer from https://nodejs.org, then run ./play again."
+node -e 'const [a, b] = process.versions.node.split(".").map(Number); process.exit(a > 22 || (a === 22 && b >= 12) || (a === 20 && b >= 19) ? 0 : 1)' \
+  || fail "Node.js $(node --version) is too old: version 20.19+ or 22.12+ is needed."
+
+# 2. Python 3.10+ (the runner that calls the models)
+PY=""
+for candidate in python3 python; do
+  if command -v "$candidate" >/dev/null 2>&1 && "$candidate" -c 'import sys; sys.exit(sys.version_info < (3, 10))' 2>/dev/null; then
+    PY="$candidate"
+    break
+  fi
+done
+[ -n "$PY" ] || fail "Python 3.10 or newer is not installed. Get it from https://www.python.org, then run ./play again."
+
+# 3. The game environment: install and build when missing or out of date
+if [ ! -d env/node_modules ] || [ env/package.json -nt env/node_modules ] || [ env/package-lock.json -nt env/node_modules ]; then
+  say "Installing the game environment (first run only, about a minute)..."
+  (cd env && npm install --no-audit --no-fund)
+  touch env/node_modules
+fi
+if [ ! -f env/dist/server.mjs ] || [ -n "$(find env/src -newer env/dist/server.mjs -print -quit)" ]; then
+  say "Building the game environment..."
+  (cd env && npm run build --silent)
+fi
+
+# 4. The Python environment with the model clients (.venv)
+VENV_PY="$ROOT/.venv/bin/python"
+if [ ! -x "$VENV_PY" ]; then
+  say "Creating the Python environment (first run only)..."
+  "$PY" -m venv .venv
+fi
+if ! (cd python && "$VENV_PY" -c 'import sys
+from battle_city_bench.llm.setup_info import setup_info
+sys.exit(0 if all(p["ok"] for p in setup_info()["packages"].values()) else 1)' >/dev/null 2>&1); then
+  say "Installing the AI model clients (first run only)..."
+  "$VENV_PY" -m pip install --quiet --upgrade pip
+  "$VENV_PY" -m pip install --quiet -e "python[llm]"
+fi
+
+# 5. The launcher: a local page, opened in your browser
+export BATTLE_CITY_PYTHON="$VENV_PY"
+cd env
+if [ "${1:-}" = "--no-open" ]; then
+  say "The launcher is starting at the address below. Press Ctrl+C here to quit."
+  exec npx vite --config viewer/vite.config.ts
+fi
+say "Opening the launcher in your browser. Press Ctrl+C here to quit."
+exec npx vite --config viewer/vite.config.ts --open

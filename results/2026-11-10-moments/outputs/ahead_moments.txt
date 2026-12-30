@@ -1,0 +1,12 @@
+Shooting ahead. A moment: gun ready, no enemy in any line of fire now, and for some direction an enemy appearing on
+that line ahead or driving across it within 6 cells. What the answer did there, and how often it fired ahead
+(stayed or turned in place, fired, facing such a direction). Base games, every answer with the tank on the field.
+
+player    answers  moments  fired ahead  other fire  no fire   drove  ahead/1000 answers
+Opus        12739     1629          18%         32%      50%     31%                23.2
+Sol         11458     1468           9%         41%      51%     50%                10.9
+Sonnet      10072     1029           2%         31%      67%     49%                 2.2
+Haiku       11357     1293           0%         35%      65%     34%                 0.5
+Luna         9942      915           0%         37%      63%     63%                 0.4
+GLM          9475     1049           2%         38%      60%     59%                 2.0
+Jev          7524      958           0%          4%      96%     78%                 0.3

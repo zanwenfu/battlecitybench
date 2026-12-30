@@ -1,0 +1,14 @@
+Thu Nov 12 07:01:42 PM EST 2026
+thrifty ammo30once: 35 games, won 1, kills a game 9.23, results [('ammo', 11), ('dead', 15), ('eagle', 8), ('won', 1)]
+thrifty 30-once exit 0
+thrifty free: 35 games, won 6, kills a game 10.63, results [('dead', 19), ('eagle', 10), ('won', 6)]
+thrifty none exit 0
+hint-safe ammo30once: 35 games, won 0, kills a game 3.83, results [('ammo', 32), ('dead', 3)]
+hint-safe 30-once exit 0
+hint-safe free: 35 games, won 4, kills a game 11.49, results [('dead', 24), ('eagle', 7), ('won', 4)]
+hint-safe none exit 0
+turret ammo30once: 35 games, won 0, kills a game 3.51, results [('ammo', 33), ('eagle', 2)]
+turret 30-once exit 0
+turret free: 35 games, won 1, kills a game 9.49, results [('dead', 9), ('eagle', 25), ('won', 1)]
+turret none exit 0
+Thu Nov 12 07:02:03 PM EST 2026

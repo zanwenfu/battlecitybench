@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-08 2:08:28 AM ET",
+ "head": "f10b3747d73b6e757d901c1b11be5a9652885828",
+ "head_is_f10b374": true,
+ "commits_after_f10b374": [],
+ "code_files_checked": 33,
+ "code_files_same_as_practice": 32,
+ "code_files_changed": [
+  "python/battle_city_bench/llm/prompt.py"
+ ],
+ "prompt_py_diff_against_b992566": {
+  "added_lines": [
+   "+# 2), set by the dated amendment that freezes it: 8, by Amendment 2 of 8 Dec 2026 (the user's yes, about 1:25 am ET).",
+   "+VIEW_CELLS: int | None = 8"
+  ],
+  "removed_lines": [
+   "-# 2), set by the dated amendment that freezes it; None until then.",
+   "-VIEW_CELLS: int | None = None"
+  ],
+  "only_VIEW_CELLS_and_its_comment": true
+ },
+ "prompt_py_practice_sha256_equals_b992566": true,
+ "VIEW_CELLS": 8,
+ "VIEW_CELLS_is_8": true,
+ "VIEW_CELLS_CANDIDATES": [
+  4,
+  6,
+  8,
+  10
+ ],
+ "FULL_VIEW_CELLS": 26,
+ "engine_bundle_sha256": "e5e82c08c3c496bf710ba08a0cd1c4447cb2a906cf03be76d295268dff606d45",
+ "engine_bundle_equals_practice": true,
+ "engine_sources_newer_than_bundle": [],
+ "git_status_of_game_code": [],
+ "variations_14_16": {
+  "disk_scan": {
+   "jsonl_files": 8036,
+   "config_logs": 5794,
+   "row_files_scanned": 2029,
+   "archives": 284,
+   "archive_members": 29764
+  },
+  "disk_scan_hits": [],
+  "disk_scan_scope": "every .jsonl under the repo (runs/ and the practice folder included) and the scratchpad: config line seed, file name, and rows' seed/variation fields; member names of every archive in the scratchpad and of repo archives made since 7 Dec 6 pm ET (older repo archives are in the A2 list)",
+  "a2_list": "<temporary folder>",
+  "a2_rows": 10015,
+  "a2_has_variation_column": true,
+  "a2_seeds_present": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "a2_rows_with_14_15_16": 0,
+  "test_runs_folder_empty_before": true
+ },
+ "donors": {
+  "count": 210,
+  "missing": []
+ },
+ "all_pass": true
+}

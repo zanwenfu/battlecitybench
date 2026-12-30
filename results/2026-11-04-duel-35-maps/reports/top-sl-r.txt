@@ -1,0 +1,4 @@
+top-sl-r map 24 seed 6: luna vs sol -> p2 (4.7 s) spent $0.10
+turn 20: t=11s score=0/0 kills=0 tokens in/out=176222/13245
+top-sl-r map 23 seed 6: luna vs sol -> p2 (11.6 s) spent $0.34
+top-sl-r: 2 games, $0.34

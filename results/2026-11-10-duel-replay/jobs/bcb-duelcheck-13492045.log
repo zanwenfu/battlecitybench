@@ -1,0 +1,16 @@
+v22.22.1
+Python 3.14.4
+selected 1470 finished duels between different players
+broken on purpose: a changed answer is seen in 3 of 3 games
+control: the scripted self-play on map 15 differs under fair pickups from turn 159
+control: the scripted self-play on map 11 differs under fair pickups from turn 159
+The eagle duels replayed with the engine's original power-up order and with fair pickups (1470 games).
+Replays as played that match every logged checkpoint: 1470 of 1470; replays whose result equals the logged result: 1470 of 1470.
+Games in which fair pickups change anything at all: 0 of 1470.
+total 180
+drwxr-xr-x 2 user oitusers   4096 Nov 10 00:54 .
+drwxr-xr-x 4 user oitusers   4096 Nov 10 00:54 ..
+-rw-r--r-- 1 user oitusers 164528 Nov 10 00:54 duel_fair_check.csv
+-rw-r--r-- 1 user oitusers     57 Nov 10 00:54 duel_fair_check.json
+-rw-r--r-- 1 user oitusers    295 Nov 10 00:54 duel_fair_check.txt
+finished

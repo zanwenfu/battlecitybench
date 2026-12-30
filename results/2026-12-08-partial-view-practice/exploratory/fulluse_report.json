@@ -1,0 +1,341 @@
+{
+ "sizes": {
+  "4": {
+   "none_equals_registered_none": true,
+   "none_pairs_compared": 105,
+   "differing": {},
+   "rule_a_sees_all": 122,
+   "rule_a_turns": 13410,
+   "rule_a_share": 0.009097688292319165,
+   "rule_a_holds": true,
+   "share_wins": 11,
+   "none_wins": 13,
+   "scrambled_wins": 18,
+   "rule_b_holds": true,
+   "share_minus_none": {
+    "estimate": -1.9047619047619047,
+    "ci": [
+     -10.476190476190476,
+     7.619047619047619
+    ],
+    "se": 4.5050706736736394,
+    "p": 0.841796875,
+    "pairs": 105,
+    "maps": 35
+   },
+   "share_reader_steps": {
+    "reported_shot": 70,
+    "avoid": 31,
+    "sighting": 2261,
+    "exploring": 8742
+   },
+   "share_team_kills_minus_none": {
+    "estimate": -0.42857142857142855,
+    "ci": [
+     -1.5047619047619047,
+     0.7619047619047619
+    ],
+    "se": 0.5821888384565309,
+    "p": 0.4846951342187822,
+    "pairs": 105,
+    "maps": 35
+   },
+   "scrambled_minus_none": {
+    "estimate": 4.761904761904762,
+    "ci": [
+     -3.8095238095238093,
+     13.333333333333334
+    ],
+    "se": 4.527516742585375,
+    "p": 0.411865234375,
+    "pairs": 105,
+    "maps": 35
+   },
+   "share_minus_scrambled": {
+    "estimate": -6.666666666666667,
+    "ci": [
+     -14.285714285714286,
+     0.0
+    ],
+    "se": 3.503013322734995,
+    "p": 0.12109375,
+    "pairs": 105,
+    "maps": 35
+   },
+   "eligible": true,
+   "thresholds": {
+    "SE_S": 4.5050706736736394,
+    "SE_H": 4.403362023428326,
+    "k": 3.34,
+    "MDE_105": 21.040743190490964,
+    "MDE_210": 14.878052191200833,
+    "doubling_ratio_used": 1.4142135623730951
+   },
+   "power": {
+    "practice": {
+     "P1": -1.9047619047619047,
+     "P2a": -6.666666666666667,
+     "P2b": 5.714285714285714
+    },
+    "se": {
+     "P1": 4.5050706736736394,
+     "P2a": 3.503013322734995,
+     "P2b": 3.363159177488676
+    },
+    "expected_test": {
+     "P1": -6.4098325784355445,
+     "P2a": -11.171737340340307,
+     "P2b": 7.966821051122534
+    },
+    "detectable_single": 12.621339405918295,
+    "detectable_holm_strictest": 14.576611327239817,
+    "chance": {
+     "P1": 0.0002,
+     "P1_and_P2a": 0.0,
+     "gate_105": 0.0,
+     "gate_210_only": 0.0
+    }
+   }
+  },
+  "6": {
+   "none_equals_registered_none": true,
+   "none_pairs_compared": 105,
+   "differing": {},
+   "rule_a_sees_all": 490,
+   "rule_a_turns": 13856,
+   "rule_a_share": 0.03536374133949192,
+   "rule_a_holds": true,
+   "share_wins": 32,
+   "none_wins": 34,
+   "scrambled_wins": 38,
+   "rule_b_holds": true,
+   "share_minus_none": {
+    "estimate": -1.9047619047619047,
+    "ci": [
+     -14.285714285714286,
+     9.523809523809524
+    ],
+    "se": 6.033945775455491,
+    "p": 0.87841796875,
+    "pairs": 105,
+    "maps": 35
+   },
+   "share_reader_steps": {
+    "reported_shot": 91,
+    "avoid": 74,
+    "sighting": 2937,
+    "exploring": 6104
+   },
+   "share_team_kills_minus_none": {
+    "estimate": -0.8095238095238095,
+    "ci": [
+     -2.066666666666667,
+     0.4095238095238095
+    ],
+    "se": 0.6300309802552458,
+    "p": 0.2207904228125699,
+    "pairs": 105,
+    "maps": 35
+   },
+   "scrambled_minus_none": {
+    "estimate": 3.8095238095238093,
+    "ci": [
+     -7.619047619047619,
+     15.238095238095237
+    ],
+    "se": 5.865114342569096,
+    "p": 0.6341495513916016,
+    "pairs": 105,
+    "maps": 35
+   },
+   "share_minus_scrambled": {
+    "estimate": -5.714285714285714,
+    "ci": [
+     -17.142857142857142,
+     5.714285714285714
+    ],
+    "se": 5.709132005243219,
+    "p": 0.4095573425292969,
+    "pairs": 105,
+    "maps": 35
+   },
+   "eligible": true,
+   "thresholds": {
+    "SE_S": 6.033945775455491,
+    "SE_H": 4.403362023428326,
+    "k": 3.34,
+    "MDE_105": 24.949173737782473,
+    "MDE_210": 17.641729934987307,
+    "doubling_ratio_used": 1.4142135623730951
+   },
+   "power": {
+    "practice": {
+     "P1": -1.9047619047619047,
+     "P2a": -5.714285714285714,
+     "P2b": 4.761904761904762
+    },
+    "se": {
+     "P1": 6.033945775455491,
+     "P2a": 5.709132005243219,
+     "P2b": 4.939104356770243
+    },
+    "expected_test": {
+     "P1": -7.938707680217396,
+     "P2a": -11.748231489741205,
+     "P2b": 7.778877649632507
+    },
+    "detectable_single": 16.904613291411287,
+    "detectable_holm_strictest": 19.523441186491592,
+    "chance": {
+     "P1": 0.0001,
+     "P1_and_P2a": 0.0,
+     "gate_105": 0.0,
+     "gate_210_only": 0.0
+    }
+   }
+  },
+  "8": {
+   "none_equals_registered_none": true,
+   "none_pairs_compared": 105,
+   "differing": {},
+   "rule_a_sees_all": 1457,
+   "rule_a_turns": 13699,
+   "rule_a_share": 0.10635812833053508,
+   "rule_a_holds": true,
+   "share_wins": 44,
+   "none_wins": 44,
+   "scrambled_wins": 39,
+   "rule_b_holds": true,
+   "share_minus_none": {
+    "estimate": 0.0,
+    "ci": [
+     -9.523809523809524,
+     9.523809523809524
+    ],
+    "se": 4.752978321652393,
+    "p": 1.0,
+    "pairs": 105,
+    "maps": 35
+   },
+   "share_reader_steps": {
+    "reported_shot": 90,
+    "avoid": 96,
+    "sighting": 3038,
+    "exploring": 4026
+   },
+   "share_team_kills_minus_none": {
+    "estimate": 0.19047619047619047,
+    "ci": [
+     -0.5428571428571428,
+     0.9904761904761905
+    ],
+    "se": 0.39335168878075416,
+    "p": 0.6499007800593972,
+    "pairs": 105,
+    "maps": 35
+   },
+   "scrambled_minus_none": {
+    "estimate": -4.761904761904762,
+    "ci": [
+     -16.19047619047619,
+     7.619047619047619
+    ],
+    "se": 5.913472186142589,
+    "p": 0.5305633544921875,
+    "pairs": 105,
+    "maps": 35
+   },
+   "share_minus_scrambled": {
+    "estimate": 4.761904761904762,
+    "ci": [
+     -6.666666666666667,
+     16.19047619047619
+    ],
+    "se": 5.810573664310338,
+    "p": 0.5172119140625,
+    "pairs": 105,
+    "maps": 35
+   },
+   "eligible": true,
+   "thresholds": {
+    "SE_S": 4.752978321652393,
+    "SE_H": 4.403362023428326,
+    "k": 3.34,
+    "MDE_105": 21.64062269519228,
+    "MDE_210": 15.302231056869962,
+    "doubling_ratio_used": 1.4142135623730951
+   },
+   "power": {
+    "practice": {
+     "P1": 0.0,
+     "P2a": 4.761904761904762,
+     "P2b": -4.761904761904762
+    },
+    "se": {
+     "P1": 4.752978321652393,
+     "P2a": 5.810573664310339,
+     "P2b": 5.358941973076872
+    },
+    "expected_test": {
+     "P1": -4.752978321652393,
+     "P2a": 0.00892644025236855,
+     "P2b": -2.385415601078565
+    },
+    "detectable_single": 13.315873807952725,
+    "detectable_holm_strictest": 15.378741569225511,
+    "chance": {
+     "P1": 0.00035,
+     "P1_and_P2a": 0.00015,
+     "gate_105": 0.0,
+     "gate_210_only": 0.0
+    }
+   },
+   "scramble": {
+    "problems": [],
+    "scrambled": {
+     "acted": 3322,
+     "acted_near_any": 115,
+     "i": 0.03461770018061409,
+     "sightings": 18628,
+     "sightings_near_letter": 50,
+     "ii": 0.002684131415074082,
+     "answers": 23808,
+     "sighting_answers": 3322,
+     "acting_share": 0.13953293010752688
+    },
+    "share": {
+     "acted": 3038,
+     "acted_near_any": 3038,
+     "i": 1.0,
+     "sightings": 20672,
+     "sightings_near_letter": 20672,
+     "ii": 1.0,
+     "answers": 23722,
+     "sighting_answers": 3038,
+     "acting_share": 0.12806677345923614
+    },
+    "acting_ratio": 1.0895326425315184,
+    "checks": {
+     "i": true,
+     "ii": true,
+     "iii": true
+    },
+    "px_minus_pn": {
+     "estimate": -4.761904761904762,
+     "ci": [
+      -16.19047619047619,
+      7.619047619047619
+     ],
+     "se": 5.913472186142589,
+     "p": 0.5305633544921875,
+     "pairs": 105,
+     "maps": 35
+    },
+    "verdict": "the rule (10, 1) passes all three checks"
+   }
+  }
+ },
+ "problems": [],
+ "choice": 8,
+ "best_difference": 0.0
+}

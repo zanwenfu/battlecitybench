@@ -1,0 +1,5 @@
+v1.2 against v1.1, paired on 12 games (same stage and seed):
+  wins: 0 -> 6; mean change per game +0.50 (95% CI +0.25 to +0.75); up in 6, down in 0, same in 6
+  kills: 135 -> 195; mean change per game +5.00 (95% CI +1.75 to +8.50); up in 8, down in 2, same in 2
+  lives lost: 36 -> 25; mean change per game -0.92 (95% CI -1.58 to -0.25); up in 2, down in 8, same in 2
+  base lost: 3 -> 1; mean change per game -0.17 (95% CI -0.50 to +0.17); up in 1, down in 3, same in 8

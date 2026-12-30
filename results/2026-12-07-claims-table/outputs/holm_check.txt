@@ -1,0 +1,2 @@
+42 rows parsed
+Holm < 0.05: 13 ; rows differing by >0.02: 0

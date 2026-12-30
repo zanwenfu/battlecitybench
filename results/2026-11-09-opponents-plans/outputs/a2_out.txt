@@ -1,0 +1,25 @@
+logs named in manifests: 769
+found: 769 missing: 0 in >1 archive: 6
+games: 700 skipped: {'unfinished': 69}
+
+Row vs column: won-lost-undecided; share of decided games won by row
+sol                         47-21- 2 (69.1%)  65- 5- 0 (92.9%)  66- 4- 0 (94.3%)  70- 0- 0 (100.0%)
+opus   21-47- 2 (30.9%)                       48-13- 9 (78.7%)  56- 4-10 (93.3%)  68- 2- 0 (97.1%)
+luna    5-65- 0 (7.1%)  13-48- 9 (21.3%)                       41-24- 5 (63.1%)  65- 5- 0 (92.9%)
+haiku   4-66- 0 (5.7%)   4-56-10 (6.7%)  24-41- 5 (36.9%)                       61- 9- 0 (87.1%)
+jev     0-70- 0 (0.0%)   2-68- 0 (2.9%)   5-65- 0 (7.1%)   9-61- 0 (12.9%)                     
+
+Pairs (decided games): winner share, exact two-sided binomial p
+  sol vs opus: 47-21 of 68, sol 69.1%, p 0.0022
+  sol vs luna: 65-5 of 70, sol 92.9%, p 2.2e-14
+  sol vs haiku: 66-4 of 70, sol 94.3%, p 1.7e-15
+  sol vs jev: 70-0 of 70, sol 100.0%, p 1.7e-21
+  opus vs luna: 48-13 of 61, opus 78.7%, p 7.7e-06
+  opus vs haiku: 56-4 of 60, opus 93.3%, p 9.1e-13
+  opus vs jev: 68-2 of 70, opus 97.1%, p 4.2e-18
+  luna vs haiku: 41-24 of 65, luna 63.1%, p 0.046
+  luna vs jev: 65-5 of 70, luna 92.9%, p 2.2e-14
+  haiku vs jev: 61-9 of 70, haiku 87.1%, p 1.3e-10
+
+3-cycles in pairwise majorities: none
+per map (2 games a pair, both sides): fully decided triads 205, cyclic 0; maps with any cycle 0 of 35

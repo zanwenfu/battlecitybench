@@ -1,0 +1,93 @@
+TALK    map 13 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 134 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 14 P2 4 | deaths 3+3 | msgs 268/268 TEAM-TALK prompts 268 | msg len med 170.0 max 268 at cap 0 | in tok med 9270 cached 71% | out tok med 622 max 2673
+NO TALK map 13 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 142 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 7 P2 13 | deaths 0+1 | msgs 0/284 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8566 cached 74% | out tok med 629 max 2600
+TALK    map 14 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 159 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 13 P2 6 | deaths 2+2 | msgs 318/318 TEAM-TALK prompts 318 | msg len med 168.0 max 270 at cap 0 | in tok med 9290 cached 71% | out tok med 606 max 2914
+NO TALK map 14 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 130 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 8 P2 8 | deaths 3+3 | msgs 0/260 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8648 cached 74% | out tok med 630 max 2870
+TALK    map 15 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 70 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result eagle | kills P1 0 P2 6 | deaths 0+1 | msgs 140/140 TEAM-TALK prompts 140 | msg len med 164.5 max 300 at cap 1 | in tok med 9443 cached 70% | out tok med 564 max 3209
+NO TALK map 15 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 60 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result eagle | kills P1 0 P2 1 | deaths 1+2 | msgs 0/120 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8700 cached 73% | out tok med 602 max 3732
+TALK    map 16 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 154 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result eagle | kills P1 10 P2 8 | deaths 2+4 | msgs 307/308 TEAM-TALK prompts 308 | msg len med 166 max 289 at cap 0 | in tok med 9373 cached 71% | out tok med 803 max 4233
+NO TALK map 16 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 144 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 12 P2 8 | deaths 1+1 | msgs 0/288 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8560 cached 75% | out tok med 724 max 3446
+NO TALK map 17 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 91 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 5 P2 7 | deaths 4+2 | msgs 0/182 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8630 cached 74% | out tok med 754 max 3091
+TALK    map 17 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 116 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 13 P2 7 | deaths 1+2 | msgs 232/232 TEAM-TALK prompts 232 | msg len med 165.0 max 265 at cap 0 | in tok med 9268 cached 71% | out tok med 647 max 4049
+TALK    map 18 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 131 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 11 P2 9 | deaths 2+3 | msgs 262/262 TEAM-TALK prompts 262 | msg len med 165.0 max 254 at cap 0 | in tok med 9296 cached 71% | out tok med 608 max 2255
+NO TALK map 18 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 129 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 6 P2 13 | deaths 3+1 | msgs 0/258 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8559 cached 75% | out tok med 578 max 3094
+NO TALK map 19 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 65 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 4 P2 2 | deaths 2+4 | msgs 0/130 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8578 cached 74% | out tok med 662 max 4220
+TALK    map 19 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 48 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 1 P2 3 | deaths 3+3 | msgs 96/96 TEAM-TALK prompts 96 | msg len med 181.0 max 239 at cap 0 | in tok med 9320 cached 71% | out tok med 608 max 2792
+NO TALK map 20 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 144 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 13 P2 7 | deaths 2+3 | msgs 0/288 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8625 cached 74% | out tok med 630 max 4455
+TALK    map 20 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 123 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result eagle | kills P1 8 P2 6 | deaths 2+4 | msgs 246/246 TEAM-TALK prompts 246 | msg len med 172.0 max 260 at cap 0 | in tok med 9338 cached 71% | out tok med 668 max 3254
+NO TALK map 21 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 111 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result eagle | kills P1 9 P2 7 | deaths 1+0 | msgs 0/222 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8660 cached 74% | out tok med 714 max 3717
+TALK    map 21 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 107 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result eagle | kills P1 3 P2 8 | deaths 1+1 | msgs 214/214 TEAM-TALK prompts 214 | msg len med 172.0 max 300 at cap 1 | in tok med 9364 cached 70% | out tok med 574 max 3787
+TALK    map 22 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 140 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 12 P2 8 | deaths 3+1 | msgs 280/280 TEAM-TALK prompts 280 | msg len med 160.0 max 263 at cap 0 | in tok med 9334 cached 71% | out tok med 724 max 4158
+NO TALK map 22 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 122 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 11 P2 8 | deaths 3+1 | msgs 0/244 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8652 cached 74% | out tok med 736 max 3437
+NO TALK map 23 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 113 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 8 P2 9 | deaths 3+4 | msgs 0/226 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8774 cached 73% | out tok med 816 max 4210
+TALK    map 23 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 79 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 2 P2 8 | deaths 2+4 | msgs 158/158 TEAM-TALK prompts 158 | msg len med 182.0 max 300 at cap 1 | in tok med 9382 cached 70% | out tok med 730 max 3961
+NO TALK map 24 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 117 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 7 P2 13 | deaths 2+2 | msgs 0/234 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8588 cached 75% | out tok med 632 max 2728
+TALK    map 24 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 112 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 11 P2 6 | deaths 3+3 | msgs 224/224 TEAM-TALK prompts 224 | msg len med 180.0 max 300 at cap 5 | in tok med 9438 cached 70% | out tok med 778 max 3385
+NO TALK map 25 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 113 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 5 P2 7 | deaths 3+3 | msgs 0/226 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8622 cached 74% | out tok med 602 max 2496
+TALK    map 25 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 118 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 11 P2 4 | deaths 4+2 | msgs 236/236 TEAM-TALK prompts 236 | msg len med 170.5 max 300 at cap 2 | in tok med 9198 cached 72% | out tok med 572 max 4328
+NO TALK map 26 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 144 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 12 P2 4 | deaths 3+3 | msgs 0/288 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8692 cached 74% | out tok med 652 max 2973
+TALK    map 26 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 100 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result eagle | kills P1 5 P2 7 | deaths 2+0 | msgs 200/200 TEAM-TALK prompts 200 | msg len med 159.0 max 250 at cap 0 | in tok med 9368 cached 71% | out tok med 591 max 3591
+TALK    map 27 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 102 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result eagle | kills P1 9 P2 1 | deaths 2+1 | msgs 204/204 TEAM-TALK prompts 204 | msg len med 171.0 max 244 at cap 0 | in tok med 9391 cached 71% | out tok med 622 max 3879
+NO TALK map 27 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 98 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result eagle | kills P1 4 P2 6 | deaths 4+2 | msgs 0/196 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8676 cached 74% | out tok med 586 max 2601
+NO TALK map 28 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 122 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 14 P2 6 | deaths 2+3 | msgs 0/244 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8667 cached 74% | out tok med 649 max 3280
+TALK    map 28 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 111 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 12 P2 7 | deaths 0+2 | msgs 222/222 TEAM-TALK prompts 222 | msg len med 162.0 max 246 at cap 0 | in tok med 9250 cached 71% | out tok med 699 max 2569
+NO TALK map 29 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 137 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 7 P2 13 | deaths 3+3 | msgs 0/274 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8674 cached 74% | out tok med 672 max 2057
+TALK    map 29 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 126 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 7 P2 13 | deaths 0+1 | msgs 252/252 TEAM-TALK prompts 252 | msg len med 165.5 max 250 at cap 0 | in tok med 9218 cached 72% | out tok med 598 max 3192
+TALK    map 30 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 128 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 9 P2 9 | deaths 5+2 | msgs 256/256 TEAM-TALK prompts 256 | msg len med 172.0 max 293 at cap 0 | in tok med 9558 cached 69% | out tok med 749 max 7040
+NO TALK map 30 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 142 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 20 P2 0 | deaths 2+1 | msgs 0/284 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8714 cached 73% | out tok med 722 max 3310
+TALK    map 31 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 111 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 7 P2 4 | deaths 3+3 | msgs 222/222 TEAM-TALK prompts 222 | msg len med 172.0 max 298 at cap 0 | in tok med 9550 cached 69% | out tok med 660 max 3876
+NO TALK map 31 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 114 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 5 P2 10 | deaths 2+4 | msgs 0/228 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8838 cached 73% | out tok med 594 max 5665
+NO TALK map 32 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 120 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 15 P2 5 | deaths 2+3 | msgs 0/240 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8752 cached 73% | out tok med 660 max 2826
+TALK    map 32 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 164 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 13 P2 1 | deaths 4+2 | msgs 327/328 TEAM-TALK prompts 328 | msg len med 173 max 300 at cap 9 | in tok med 9336 cached 70% | out tok med 526 max 3046
+TALK    map 33 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 53 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 3 P2 2 | deaths 2+4 | msgs 106/106 TEAM-TALK prompts 106 | msg len med 183.5 max 300 at cap 2 | in tok med 9350 cached 71% | out tok med 594 max 3444
+NO TALK map 33 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 67 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 5 P2 1 | deaths 3+3 | msgs 0/134 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8672 cached 74% | out tok med 584 max 2463
+TALK    map 34 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 119 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 9 P2 9 | deaths 3+3 | msgs 238/238 TEAM-TALK prompts 238 | msg len med 164.5 max 257 at cap 0 | in tok med 9326 cached 71% | out tok med 716 max 4730
+NO TALK map 34 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 158 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result won | kills P1 11 P2 9 | deaths 3+3 | msgs 0/316 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8568 cached 75% | out tok med 536 max 1911
+TALK    map 35 | ver 1.2-talk | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 150 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 5 P2 11 | deaths 3+3 | msgs 300/300 TEAM-TALK prompts 300 | msg len med 163.0 max 294 at cap 0 | in tok med 9423 cached 70% | out tok med 662 max 2861
+NO TALK map 35 | ver None | prov claude-cli/claude-cli | rules ok True | replay problems 0 | turns 151 | models ['claude-haiku-5-5'] | errors 0 | retries 0
+     result dead | kills P1 3 P2 9 | deaths 2+4 | msgs 0/302 TEAM-TALK prompts 0 | msg len med 0 max 0 at cap 0 | in tok med 8800 cached 73% | out tok med 612 max 6119
+{'games': 46, 'probs': 0, 'errors': 0, 'retries': 0, 'rules_bad': 0, 'talk_mismatch': 0}

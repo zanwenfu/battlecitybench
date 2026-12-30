@@ -1,0 +1,26 @@
+Real-time games replayed: 245; with any checkpoint differing: 0; traced kills equal to the logged count in 173 of 245.
+
+S1-S3, per model. Real time: answers that fire in place; delay = seconds from the frame the model was asked about to
+the frame its answer took effect. Turn mode: the classic games on the same 35 maps (an answer takes effect at once).
+
+model   median delay | shown shots  target still in line  target destroyed  turn mode |  empty-line shots  a kill that way  turn mode
+Opus            5.3s |          28                   11%                0%        35% |                45              13%        32%
+Sol             3.3s |          18                   22%               11%        58% |                 9              33%        54%
+Sonnet          1.6s |         113                   19%                6%        47% |               177              15%         9%
+Haiku           3.1s |          30                   20%                7%        42% |                21              19%        20%
+Luna           16.4s |           6                    0%                0%        42% |                 2               0%         4%
+GLM             1.3s |          36                   19%                6%        61% |                23              17%         2%
+Jev             0.1s |         250                   78%               14%        85% |                24              21%        25%
+
+Empty-line shots, top two minus the four, real time: 17% against 15%, +1.4 points (-8.7 to +12.4)
+Empty-line shots, top two minus the four, turn mode: 36% against 8%, +28.3 points (+22.2 to +35.4)
+
+S4. All models' shown shots in real time, by delay:
+  under 1 s   261 shots: target still in line 76%, destroyed 14%
+  1-3 s       162 shots: target still in line 20%, destroyed 7%
+  3-6 s        44 shots: target still in line 11%, destroyed 2%
+  over 6 s     14 shots: target still in line 0%, destroyed 0%
+
+T1. Target still in line at least 20 points lower over 6 s than under 1 s: 76% against 0%. RIGHT
+T2. In real time the top two's empty-line shots within 10 points of the four's: +1.4 (-8.7 to +12.4). RIGHT
+T3. Every model's shown shots destroy their target less often in real time: lower for Opus, Sol, Sonnet, Haiku, Luna, GLM (6 of 6). RIGHT

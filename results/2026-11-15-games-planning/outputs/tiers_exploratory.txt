@@ -1,0 +1,12 @@
+Exploratory: tiers from solo play, two arenas on different maps (17 maps each), 2000 draws.
+Each arena's screen (17 maps x 3 solo games a player): close pairs 5.2 on average (range 2-7); exactly the 4 close pairs of the full data in 31.3% of arenas; true close pairs missed 0.09 an arena; clear pairs whose solo leader is not the full-data head-to-head leader: 269 of 63181 (0.43%).
+
+  k maps   Tiers: duels an arena   two arenas agree   arena's order = full-data order   |   Even: duels an arena   agree (pairs won)   agree (Bradley-Terry)   right (pairs won)   right (Bradley-Terry)
+      2              21             1.6%              8.0%                    |           84             0.3%                5.6%                 3.1%             15.9%
+      3              31             3.1%             12.8%                    |          126             1.2%               10.4%                 7.8%             24.3%
+      5              52             7.5%             23.4%                    |          210             6.1%               19.8%                20.5%             37.9%
+      8              83            13.4%             36.6%                    |          336            14.3%               30.9%                37.5%             51.0%
+     12             125            25.6%             52.0%                    |          504            29.1%               42.0%                54.5%             65.1%
+     17             177            47.0%             69.5%                    |          714            53.9%               59.5%                73.5%             77.1%
+
+  Tiers also uses each arena's solo games: 7 players x 17 maps x 3 variations = 357 a arena; a solo game has one model answering, a duel two.

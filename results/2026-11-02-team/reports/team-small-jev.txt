@@ -1,0 +1,10 @@
+Sweep team-small-jev: jev-1.14.0 (default effort), turn mode, code d78f2e5
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  dead          11     6    42.0     166       0.2  0.043
+     22    6  dead           6     6    31.5     124       0.2  0.033
+  wins 0/2 (0%, 95% CI 0%-66%); base lost 0
+  mean kills 8.50 (95% CI 6.00-11.00)
+  mean lives lost 6.00 (95% CI 6.00-6.00)
+  mean game seconds 36.75 (95% CI 31.50-42.00)
+  answers per game 145, 0.2 s per answer, unusable replies 0; cost $0.076 ($0.038 a game)

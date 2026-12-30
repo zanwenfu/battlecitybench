@@ -1,0 +1,80 @@
+# A2 run 3 (a2-run3, i-004d7d94446fd7e3e, c7g.4xlarge, us-east-1b): what the laptop saw. BCB lines are as the machine's serial
+# console showed them in each watch (times in the lines are UTC; ET = UTC-5); laptop times are ET. No link or tag value appears here.
+# The full list of the machine's BCB lines up to the upload is in log.txt; the job's lines are in out/job.log.
+# a2-run3 watch log (laptop record; BCB lines as the console showed them, UTC in the line)
+watch 1, about 9:29:55 pm ET: state running, console 02:30:01 UTC, link tags 0, volume vol-0c37a83bce80df00b in-use
+BCB 02:29:26 a2-run3 START instance=i-004d7d94446fd7e3e type=c7g.4xlarge az=us-east-1b hard stop in 90 min
+BCB 02:29:26 a2-run3 step inputs
+BCB 02:29:29 a2-run3 inputs ok: commit d8372a5f1e06afe9df045192b64ae4b1d2096803
+BCB 02:29:29 a2-run3 Duke archive download started in the background
+BCB 02:29:29 a2-run3 processor aarch64, launch asked for aarch64: Node package node-v22.22.1-linux-arm64.tar.xz, sha256 0f3550d58d45e5d3
+BCB 02:29:29 a2-run3 step packages
+watch 2, about 9:32:10 pm ET: state running, console 02:32:08 UTC, link tags 0
+BCB 02:30:14 a2-run3 step node
+BCB 02:30:16 a2-run3 step venv
+BCB 02:30:26 a2-run3 alive 1 min, step venv, load 1.34 0.37 0.13
+BCB 02:30:28 a2-run3 tools: node v22.22.1, Python 3.12.16
+BCB 02:30:28 a2-run3 step job
+BCB 02:30:28 a2-run3 job job_run3.sh starts, limit 72 min
+BCB-JOB 02:30:28 run3 A2 run3 start: tools commit d8372a5f1e06afe9df045192b64ae4b1d2096803, 16 processors, dry=0
+BCB-JOB 02:30:28 run3 facts: start
+BCB-JOB 02:30:28 run3 facts: exit 0, 0 s:
+BCB-JOB 02:30:28 run3 inputs: start
+BCB-JOB 02:30:29 run3 inputs: exit 0, 1 s: inputs: 140 files, SHA-256 OK
+BCB-JOB 02:30:29 run3 codes: start
+BCB-JOB 02:30:32 run3 codes: exit 0, 3 s: codes: 18 unpacked, bundles built
+BCB-JOB 02:30:32 run3 duke: start
+watch 3, about 9:34:20 pm ET: state running, console 02:34:15 UTC, link tags 0
+BCB-JOB 02:31:26 run3 duke: exit 0, 54 s: Duke archive: size and MD5 OK; 11327 listed paths present; 1 links, 0 pointed from a Duke path to the unpacked copy, 0 resolve to nothing
+BCB-JOB 02:31:26 run3 gitlogs: start
+BCB 02:31:26 a2-run3 alive 2 min, step job, load 1.35 0.54 0.20
+BCB-JOB 02:31:42 run3 gitlogs: exit 0, 16 s: git archives unpacked: 33; loose git logs: 48
+BCB-JOB 02:31:42 run3 code_check: start
+BCB-JOB 02:31:42 run3 code_check: exit 0, 0 s: code check: 28 codes, PASS
+BCB-JOB 02:31:42 run3 duke_counts: start
+BCB-JOB 02:31:50 run3 duke_counts: exit 0, 8 s: Duke logs read: 4321; without a checkpoint on every turn: 0; problems: 0
+BCB-JOB 02:31:50 run3 pass2: start
+BCB 02:32:26 a2-run3 alive 3 min, step job, load 17.09 4.58 1.58
+BCB-JOB 02:32:48 run3 pass2.jsonl git:3a2eb34c15f9+duke:code22: 1470 done (1470 of 10116); rows 1470, errors 0, with checkpoint problems 0
+BCB 02:33:27 a2-run3 alive 4 min, step job, load 32.96 11.28 4.06
+watch 4, about 9:36:35 pm ET: state running, console 02:36:30 UTC, link tags 0
+BCB 02:34:27 a2-run3 alive 5 min, step job, load 41.21 17.56 6.68
+BCB-JOB 02:34:45 run3 pass2.jsonl git:43f12a46096b: 1298 done (2768 of 10116); rows 2768, errors 0, with checkpoint problems 0
+BCB 02:35:27 a2-run3 alive 6 min, step job, load 43.81 22.62 9.10
+watch 5, about 9:38:40 pm ET: state running, console 02:38:36 UTC, link tags 0
+BCB-JOB 02:36:09 run3 pass2.jsonl duke:model-vs-script-2026-11-14: 1296 done (4064 of 10116); rows 4064, errors 0, with checkpoint problems 0
+BCB 02:36:27 a2-run3 alive 7 min, step job, load 44.13 26.43 11.25
+BCB-JOB 02:37:16 run3 pass2.jsonl git:dd00558c8538: 1162 done (5226 of 10116); rows 5226, errors 0, with checkpoint problems 0
+BCB 02:37:27 a2-run3 alive 8 min, step job, load 41.81 29.04 13.10
+watch 6, about 9:40:45 pm ET: state running, console 02:40:41 UTC, link tags 0
+BCB-JOB 02:38:04 run3 pass2.jsonl git:ce656c3253cc+duke:code35: 946 done (6172 of 10116); rows 6172, errors 0, with checkpoint problems 0
+BCB-JOB 02:38:22 run3 pass2.jsonl duke:code42: 834 done (7006 of 10116); rows 7006, errors 0, with checkpoint problems 0
+BCB 02:38:27 a2-run3 alive 9 min, step job, load 39.78 30.74 14.68
+BCB-JOB 02:39:00 run3 pass2.jsonl duke:moments-2026-11-11: 627 done (7633 of 10116); rows 7633, errors 0, with checkpoint problems 0
+BCB 02:39:27 a2-run3 alive 10 min, step job, load 41.41 32.95 16.45
+BCB-JOB 02:39:28 run3 pass2.jsonl duke:code38: 560 done (8193 of 10116); rows 8193, errors 0, with checkpoint problems 0
+watch 7, about 9:42:00 pm ET: state running, console 02:41:56 UTC, link tags 0
+BCB-JOB 02:40:12 run3 pass2.jsonl duke:positive-control-2026-11-15: 525 done (8718 of 10116); rows 8718, errors 0, with checkpoint problems 0
+BCB 02:40:27 a2-run3 alive 11 min, step job, load 40.59 34.25 17.94
+BCB-JOB 02:40:46 run3 pass2.jsonl git:f2e7f7558eed: 408 done (9126 of 10116); rows 9126, errors 0, with checkpoint problems 0
+BCB-JOB 02:40:54 run3 pass2.jsonl duke:code37: 252 done (9378 of 10116); rows 9378, errors 0, with checkpoint problems 0
+watch 8, about 9:43:10 pm ET: state running, console 02:43:08 UTC, link tags 0 (READY-FOR-UPLOAD seen; last lines of the console)
+BCB-JOB 02:41:45 run3 pass2.jsonl git:4af8ee74ebff: 3 done (10103 of 10116); rows 10103, errors 0, with checkpoint problems 0
+BCB-JOB 02:41:46 run3 pass2.jsonl git:96182d4fdef3: 3 done (10106 of 10116); rows 10106, errors 0, with checkpoint problems 0
+BCB-JOB 02:41:46 run3 pass2.jsonl git:c2b88d7a66f7: 3 done (10109 of 10116); rows 10109, errors 0, with checkpoint problems 0
+BCB-JOB 02:41:46 run3 pass2.jsonl git:5d4b5a90cd15: 2 done (10111 of 10116); rows 10111, errors 0, with checkpoint problems 0
+BCB-JOB 02:41:47 run3 pass2.jsonl git:af102fb16dc1: 2 done (10113 of 10116); rows 10113, errors 0, with checkpoint problems 0
+BCB-JOB 02:41:47 run3 pass2.jsonl git:77796931a9e5: 1 done (10114 of 10116); rows 10114, errors 0, with checkpoint problems 0
+BCB-JOB 02:41:48 run3 pass2.jsonl git:7e4642761c9f: 1 done (10115 of 10116); rows 10115, errors 0, with checkpoint problems 0
+BCB-JOB 02:41:48 run3 pass2.jsonl git:aaafa6fc7a83: 1 done (10116 of 10116); rows 10116, errors 0, with checkpoint problems 0
+BCB-JOB 02:41:48 run3 pass2: exit 0, 598 s: pass2: 10116 rows of 10116; errors 0; with checkpoint differences 0; with a checkpoint not compared 0; bytes not as listed 0
+BCB-JOB 02:41:50 run3 VERDICT PASS
+BCB 02:41:50 a2-run3 job exit 0 (124 means it ran out of time)
+BCB 02:41:50 a2-run3 step pack
+BCB 02:41:50 a2-run3 READY-FOR-UPLOAD instance=i-004d7d94446fd7e3e setup=0 job=0 verdict=[PASS] out_bytes=1075031 out_sha256=37a8b0499b0ebbf0aafa28751492a1218f530cd697759cc6a52cdd7040a45c12 minutes=12
+BCB 02:41:50 a2-run3 WAITING-FOR-UPLOAD-LINKS until 88 min after start
+relay, 9:43:20-9:44:35 pm ET: two upload links made at 9:43:23 pm ET (02:43:23 UTC), each tested with a 49-byte placeholder (HTTP 200 each); relay code ran about 9:44:05-9:44:25 pm ET: 13 tags set, out.tar.gz seen in S3 at the READY size (1,075,031 bytes; 49 bytes before) after 12 s, all tags deleted, none left; local link files deleted
+BCB 02:44:21 a2-run3 LINKS-READ: the link tags may be deleted now
+BCB 02:44:21 a2-run3 uploaded out.tar.gz: HTTP 200
+fetch, about 9:45:00 pm ET: out.tar.gz 1,075,031 bytes, SHA-256 37a8b0499b0ebbf0aafa28751492a1218f530cd697759cc6a52cdd7040a45c12 (equal to the READY line); log.txt 3,096 bytes
+clean-up watch, about 9:45:25 pm ET: state terminated (reason "User initiated"), link tags 0; no project volume, key pair, security group or bcb* tag key anywhere; no project machine alive

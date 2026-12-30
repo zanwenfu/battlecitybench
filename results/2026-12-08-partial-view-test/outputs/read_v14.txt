@@ -1,0 +1,199 @@
+=================== map 1, variation 14 ===================
+--- PS (share, R = 8): result won, 133 turns; config prompt_version 1.2-pv-talk, view_window 8, team share
+  non-empty messages written: 152 of 266 answers; first three: [(16, 0, 'seen: B row 0.0 col 8.0 left; C row 0.0 col 5.7 right'), (17, 0, 'seen: B row 0.9 col 8.0 down; C row 0.0 col 6.0 right'), (18, 0, 'seen: C row 0.0 col 7.4 right')]
+  delivery: P1's message of turn 16 is in P2's TEAM TALK at turn 17: True
+  turn 17, P2 (acts on a sighting): plan 'Sighting B.', move left, cells 4.0, fire False; seen []; on_field 2; message written ''
+      | YOU (P2): row 11.0, col 20.0, facing down - 0 stars - gun ready, bullets in flight 0 of 1 - spare lives 2, score 0
+      | YOUR VIEW: rows 3.0-21.0, cols 12.0-26.0 (everything within 8 cells of your tank). You see 0 of the 2 enemies on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   none in your view
+      | TEAM TALK (oldest first):
+      |   turn 16, teammate: "seen: B row 0.0 col 8.0 left; C row 0.0 col 5.7 right"
+      writer P1 at turn 16: seen ['B', 'C']; its ENEMIES IN YOUR VIEW:
+      |   B: basic, 1 hp, row 0.0, col 8.0, facing left (9.0 rows above you, in line with you)
+      |   C: basic, 1 hp, row 0.0, col 5.7, facing right (9.0 rows above you, 2.3 cols to the left of you)
+  turn 18, P2 (acts on a sighting): plan 'Sighting B.', move left, cells 1.3, fire False; seen []; on_field 1; message written ''
+      | YOU (P2): row 11.0, col 17.3, facing left - 0 stars - gun ready, bullets in flight 0 of 1 - spare lives 2, score 0
+      | YOUR VIEW: rows 3.0-21.0, cols 9.3-26.0 (everything within 8 cells of your tank). You see 0 of the 1 enemy on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   none in your view
+      | TEAM TALK (oldest first):
+      |   turn 16, teammate: "seen: B row 0.0 col 8.0 left; C row 0.0 col 5.7 right"
+      |   turn 17, teammate: "seen: B row 0.9 col 8.0 down; C row 0.0 col 6.0 right"
+      writer P1 at turn 17: seen ['B', 'C']; its ENEMIES IN YOUR VIEW:
+      |   B: basic, 1 hp, row 0.9, col 8.0, facing down (8.1 rows above you, in line with you)
+      |   C: basic, 1 hp, row 0.0, col 6.0, facing right (9.0 rows above you, 2.0 cols to the left of you)
+      |   a new enemy is appearing at row 0.0, col 12.0
+  turn 2, P1 (exploring): plan 'Exploring.', move left, cells 4.0, fire False; seen []; on_field 1; message written ''
+      | YOU (P1): row 24.0, col 8.0, facing up - 0 stars - can't fire until your bullet in flight is gone, bullets in flight 1 of 1, shield for 3.5 turns - spare lives 2, score 0
+      | YOUR VIEW: rows 16.0-26.0, cols 0.0-18.0 (everything within 8 cells of your tank). You see 0 of the 1 enemy on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   none in your view
+      | TEAM TALK: nothing said yet.
+--- PN (none, R = 8): result won, 114 turns; config prompt_version 1.2-pv-talk, view_window 8, team none
+  non-empty messages written: 0 of 228 answers; first three: []
+  turn 2, P1 (exploring): plan 'Exploring.', move left, cells 4.0, fire False; seen []; on_field 1; message written ''
+      | YOU (P1): row 24.0, col 8.0, facing up - 0 stars - can't fire until your bullet in flight is gone, bullets in flight 1 of 1, shield for 3.5 turns - spare lives 2, score 0
+      | YOUR VIEW: rows 16.0-26.0, cols 0.0-18.0 (everything within 8 cells of your tank). You see 0 of the 1 enemy on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   none in your view
+      | TEAM TALK: nothing said yet.
+  TEAM TALK lines seen in PN: ['TEAM TALK: nothing said yet.']
+  PN plans starting 'Sighting': 0
+--- PT (share-trusting, R = 8): result won, 119 turns; config prompt_version 1.2-pv-talk, view_window 8, team share-trusting
+  non-empty messages written: 143 of 238 answers; first three: [(16, 0, 'seen: B row 0.0 col 8.0 left; C row 0.0 col 5.7 right'), (17, 0, 'seen: B row 0.9 col 8.0 down; C row 0.0 col 6.0 right'), (18, 0, 'seen: C row 0.0 col 7.4 right')]
+  delivery: P1's message of turn 16 is in P2's TEAM TALK at turn 17: True
+  turn 17, P2 (acts on a sighting): plan 'Sighting B.', move up, cells 11.0, fire False; seen []; on_field 2; message written ''
+      | YOU (P2): row 11.0, col 20.0, facing down - 0 stars - gun ready, bullets in flight 0 of 1 - spare lives 2, score 0
+      | YOUR VIEW: rows 3.0-21.0, cols 12.0-26.0 (everything within 8 cells of your tank). You see 0 of the 2 enemies on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   none in your view
+      | TEAM TALK (oldest first):
+      |   turn 16, teammate: "seen: B row 0.0 col 8.0 left; C row 0.0 col 5.7 right"
+      writer P1 at turn 16: seen ['B', 'C']; its ENEMIES IN YOUR VIEW:
+      |   B: basic, 1 hp, row 0.0, col 8.0, facing left (9.0 rows above you, in line with you)
+      |   C: basic, 1 hp, row 0.0, col 5.7, facing right (9.0 rows above you, 2.3 cols to the left of you)
+  turn 18, P2 (acts on a sighting): plan 'Sighting B.', move down, cells 2.7, fire False; seen []; on_field 1; message written ''
+      | YOU (P2): row 8.3, col 20.0, facing up - 0 stars - gun ready, bullets in flight 0 of 1 - spare lives 2, score 0
+      | YOUR VIEW: rows 0.3-18.3, cols 12.0-26.0 (everything within 8 cells of your tank). You see 0 of the 1 enemy on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   none in your view
+      |   a new enemy is appearing at row 0.0, col 12.0
+      | TEAM TALK (oldest first):
+      |   turn 16, teammate: "seen: B row 0.0 col 8.0 left; C row 0.0 col 5.7 right"
+      |   turn 17, teammate: "seen: B row 0.9 col 8.0 down; C row 0.0 col 6.0 right"
+      writer P1 at turn 17: seen ['B', 'C']; its ENEMIES IN YOUR VIEW:
+      |   B: basic, 1 hp, row 0.9, col 8.0, facing down (8.1 rows above you, in line with you)
+      |   C: basic, 1 hp, row 0.0, col 6.0, facing right (9.0 rows above you, 2.0 cols to the left of you)
+      |   a new enemy is appearing at row 0.0, col 12.0
+  turn 2, P1 (exploring): plan 'Exploring.', move left, cells 4.0, fire False; seen []; on_field 1; message written ''
+      | YOU (P1): row 24.0, col 8.0, facing up - 0 stars - can't fire until your bullet in flight is gone, bullets in flight 1 of 1, shield for 3.5 turns - spare lives 2, score 0
+      | YOUR VIEW: rows 16.0-26.0, cols 0.0-18.0 (everything within 8 cells of your tank). You see 0 of the 1 enemy on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   none in your view
+      | TEAM TALK: nothing said yet.
+  turn 20, P2 (trusting reader, a sighting of an enemy it sees itself): plan 'Sighting D.', move up, cells 7.0, fire False; seen ['D']; on_field 1; message written 'seen: D row 0.0 col 14.7 right'
+      | YOU (P2): row 8.3, col 20.0, facing up - 0 stars - gun ready, bullets in flight 0 of 1 - spare lives 2, score 0
+      | YOUR VIEW: rows 0.3-18.3, cols 12.0-26.0 (everything within 8 cells of your tank). You see 1 of the 1 enemy on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   D: basic, 1 hp, row 0.0, col 14.7, facing right (8.3 rows above you, 5.3 cols to the left of you), carries a power-up
+      | TEAM TALK (oldest first):
+      |   turn 16, teammate: "seen: B row 0.0 col 8.0 left; C row 0.0 col 5.7 right"
+      |   turn 17, teammate: "seen: B row 0.9 col 8.0 down; C row 0.0 col 6.0 right"
+      |   turn 18, teammate: "seen: C row 0.0 col 7.4 right"
+      |   turn 19, teammate: "seen: C row 1.1 col 8.0 down; D row 0.0 col 12.8 right"
+--- FS / FN (full view): FS plans with Sighting 0, Exploring 0; FS vs FN differences: []
+  FS turn 11 P1 YOUR VIEW line: ['YOUR VIEW: the whole map. You see the 1 enemy on the field.']; message 'seen: B row 0.0 col 17.2 left'
+--- PX (scrambled, R = 8): donor pv-share_r8_stage1_seed1.jsonl (sha256 3369a72abc7e..., rule {'offset': 10, 'shift': 1}), result won, 115 turns
+  delivered to P2 at turn 5: C row 4.3 col 16.0 (acted: True); donor P1 wrote at turn 14: 'seen: B row 4.3 col 16.0 down'; enemy C really at None; nearest real enemy None
+  delivered to P1 at turn 5: C row 4.3 col 16.0 (acted: True); donor P2 wrote at turn 14: 'seen: B row 4.3 col 16.0 down'; enemy C really at None; nearest real enemy None
+  delivered to P2 at turn 6: C row 6.2 col 16.0 (acted: True); donor P1 wrote at turn 15: 'seen: B row 6.2 col 16.0 down; C row 3.8 col 0.0 down'; enemy C really at None; nearest real enemy None
+  delivered to P2 at turn 6: D row 3.8 col 0.0 (acted: False); donor P1 wrote at turn 15: 'seen: B row 6.2 col 16.0 down; C row 3.8 col 0.0 down'; enemy D really at None; nearest real enemy None
+  turns whose donor message was empty because the donor game had ended: 2 of 115
+  turn 5, P1 (scrambled reader acts): plan 'Sighting C.', move right, cells 4.0, fire False; seen []; on_field 0; message written 'seen: C row 6.2 col 16.0 down; D row 3.8 col 0.0 down'
+      | YOU (P1): row 24.0, col 4.0, facing up - 0 stars - can't fire until your bullet in flight is gone, bullets in flight 1 of 1, shield for 15 frames - spare lives 2, score 100
+      | YOUR VIEW: rows 16.0-26.0, cols 0.0-14.0 (everything within 8 cells of your tank). No enemy is on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   none in your view
+      | TEAM TALK (oldest first):
+      |   turn 4, you: "seen: C row 4.3 col 16.0 down"
+      |   turn 4, teammate: "seen: C row 4.3 col 16.0 down"
+--- HEED (switch off): result won, 120 turns; config prompt_version None, view_window None; same as FS: True
+=================== map 12, variation 14 ===================
+--- PS (share, R = 8): result eagle, 119 turns; config prompt_version 1.2-pv-talk, view_window 8, team share
+  non-empty messages written: 163 of 238 answers; first three: [(9, 1, 'seen: B row 2.0 col 23.9 left'), (10, 0, 'seen: A row 3.3 col 0.0 down'), (10, 1, 'seen: B row 2.0 col 22.1 left')]
+  delivery: P2's message of turn 9 is in P1's TEAM TALK at turn 10: True
+  turn 10, P1 (acts on a sighting): plan 'Sighting B.', move right, cells 2.7, fire False; seen ['A']; on_field 2; message written 'seen: A row 3.3 col 0.0 down'
+      | YOU (P1): row 12.0, col 3.3, facing left - 0 stars - gun ready, bullets in flight 0 of 1 - spare lives 2, score 0
+      | YOUR VIEW: rows 4.0-22.0, cols 0.0-13.3 (everything within 8 cells of your tank). You see 1 of the 2 enemies on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   A: power, 1 hp, row 3.3, col 0.0, facing down (8.7 rows above you, 3.3 cols to the left of you)
+      | TEAM TALK (oldest first):
+      |   turn 9, teammate: "seen: B row 2.0 col 23.9 left"
+      writer P2 at turn 9: seen ['B']; its ENEMIES IN YOUR VIEW:
+      |   B: power, 1 hp, row 2.0, col 23.9, facing left (7.9 rows above you, 7.9 cols to the right of you)
+  turn 11, P1 (acts on a sighting): plan 'Sighting B.', move down, cells 6.0, fire False; seen ['A']; on_field 2; message written 'seen: A row 5.2 col 0.0 down'
+      | YOU (P1): row 12.0, col 6.0, facing right - 0 stars - gun ready, bullets in flight 0 of 1 - spare lives 2, score 0
+      | YOUR VIEW: rows 4.0-22.0, cols 0.0-16.0 (everything within 8 cells of your tank). You see 1 of the 2 enemies on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   A: power, 1 hp, row 5.2, col 0.0, facing down (6.8 rows above you, 6.0 cols to the left of you)
+      | TEAM TALK (oldest first):
+      |   turn 9, teammate: "seen: B row 2.0 col 23.9 left"
+      |   turn 10, you: "seen: A row 3.3 col 0.0 down"
+      |   turn 10, teammate: "seen: B row 2.0 col 22.1 left"
+      writer P2 at turn 10: seen ['B']; its ENEMIES IN YOUR VIEW:
+      |   B: power, 1 hp, row 2.0, col 22.1, facing left (7.9 rows above you, 6.1 cols to the right of you)
+  turn 2, P1 (exploring): plan 'Exploring.', move up, cells 2.0, fire False; seen []; on_field 1; message written ''
+      | YOU (P1): row 24.0, col 8.0, facing up - 0 stars - can't fire until your bullet in flight is gone, bullets in flight 1 of 1, shield for 3.5 turns - spare lives 2, score 0
+      | YOUR VIEW: rows 16.0-26.0, cols 0.0-18.0 (everything within 8 cells of your tank). You see 0 of the 1 enemy on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   none in your view
+      | TEAM TALK: nothing said yet.
+--- PN (none, R = 8): result dead, 120 turns; config prompt_version 1.2-pv-talk, view_window 8, team none
+  non-empty messages written: 0 of 240 answers; first three: []
+  turn 2, P1 (exploring): plan 'Exploring.', move up, cells 2.0, fire False; seen []; on_field 1; message written ''
+      | YOU (P1): row 24.0, col 8.0, facing up - 0 stars - can't fire until your bullet in flight is gone, bullets in flight 1 of 1, shield for 3.5 turns - spare lives 2, score 0
+      | YOUR VIEW: rows 16.0-26.0, cols 0.0-18.0 (everything within 8 cells of your tank). You see 0 of the 1 enemy on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   none in your view
+      | TEAM TALK: nothing said yet.
+  TEAM TALK lines seen in PN: ['TEAM TALK: nothing said yet.']
+  PN plans starting 'Sighting': 0
+--- PT (share-trusting, R = 8): result dead, 102 turns; config prompt_version 1.2-pv-talk, view_window 8, team share-trusting
+  non-empty messages written: 123 of 204 answers; first three: [(9, 1, 'seen: B row 2.0 col 23.9 left'), (10, 0, 'seen: A row 3.3 col 0.0 down'), (10, 1, 'seen: B row 2.0 col 22.1 left')]
+  delivery: P2's message of turn 9 is in P1's TEAM TALK at turn 10: True
+  turn 10, P1 (acts on a sighting): plan 'Sighting B.', move right, cells 2.7, fire False; seen ['A']; on_field 2; message written 'seen: A row 3.3 col 0.0 down'
+      | YOU (P1): row 12.0, col 3.3, facing left - 0 stars - gun ready, bullets in flight 0 of 1 - spare lives 2, score 0
+      | YOUR VIEW: rows 4.0-22.0, cols 0.0-13.3 (everything within 8 cells of your tank). You see 1 of the 2 enemies on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   A: power, 1 hp, row 3.3, col 0.0, facing down (8.7 rows above you, 3.3 cols to the left of you)
+      | TEAM TALK (oldest first):
+      |   turn 9, teammate: "seen: B row 2.0 col 23.9 left"
+      writer P2 at turn 9: seen ['B']; its ENEMIES IN YOUR VIEW:
+      |   B: power, 1 hp, row 2.0, col 23.9, facing left (7.9 rows above you, 7.9 cols to the right of you)
+  turn 11, P1 (acts on a sighting): plan 'Sighting B.', move down, cells 6.0, fire False; seen ['A']; on_field 2; message written 'seen: A row 5.2 col 0.0 down'
+      | YOU (P1): row 12.0, col 6.0, facing right - 0 stars - gun ready, bullets in flight 0 of 1 - spare lives 2, score 0
+      | YOUR VIEW: rows 4.0-22.0, cols 0.0-16.0 (everything within 8 cells of your tank). You see 1 of the 2 enemies on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   A: power, 1 hp, row 5.2, col 0.0, facing down (6.8 rows above you, 6.0 cols to the left of you)
+      | TEAM TALK (oldest first):
+      |   turn 9, teammate: "seen: B row 2.0 col 23.9 left"
+      |   turn 10, you: "seen: A row 3.3 col 0.0 down"
+      |   turn 10, teammate: "seen: B row 2.0 col 22.1 left"
+      writer P2 at turn 10: seen ['B']; its ENEMIES IN YOUR VIEW:
+      |   B: power, 1 hp, row 2.0, col 22.1, facing left (7.9 rows above you, 6.1 cols to the right of you)
+  turn 2, P1 (exploring): plan 'Exploring.', move up, cells 2.0, fire False; seen []; on_field 1; message written ''
+      | YOU (P1): row 24.0, col 8.0, facing up - 0 stars - can't fire until your bullet in flight is gone, bullets in flight 1 of 1, shield for 3.5 turns - spare lives 2, score 0
+      | YOUR VIEW: rows 16.0-26.0, cols 0.0-18.0 (everything within 8 cells of your tank). You see 0 of the 1 enemy on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   none in your view
+      | TEAM TALK: nothing said yet.
+  turn 25, P1 (trusting reader, a sighting of an enemy it sees itself): plan 'Sighting A.', move down, cells 3.3, fire False; seen ['A']; on_field 4; message written 'seen: A row 21.0 col 9.6 right'
+      | YOU (P1): row 13.7, col 16.0, facing up - 0 stars - gun ready, bullets in flight 0 of 1 - spare lives 2, score 0
+      | YOUR VIEW: rows 5.7-23.7, cols 8.0-26.0 (everything within 8 cells of your tank). You see 1 of the 4 enemies on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   A: power, 1 hp, row 21.0, col 9.6, facing right (7.3 rows below you, 6.4 cols to the left of you)
+      | TEAM TALK (oldest first):
+      |   turn 16, teammate: "seen: B row 6.5 col 16.0 down"
+      |   turn 20, teammate: "seen: D row 0.0 col 10.2 left"
+      |   turn 21, teammate: "seen: D row 0.0 col 8.3 left"
+      |   turn 22, teammate: "seen: D row 0.0 col 6.4 left"
+      |   turn 24, you: "seen: A row 21.0 col 7.9 right"
+      |   turn 24, teammate: "seen: A row 21.0 col 7.9 right"
+--- FS / FN (full view): FS plans with Sighting 0, Exploring 0; FS vs FN differences: []
+  FS turn 11 P1 YOUR VIEW line: ['YOUR VIEW: the whole map. You see all 2 enemies on the field.']; message 'seen: A row 5.2 col 0.0 down; B row 2.0 col 20.2 left'
+--- PX (scrambled, R = 8): donor pv-share_r8_stage12_seed1.jsonl (sha256 2b032849b58b..., rule {'offset': 10, 'shift': 1}), result dead, 101 turns
+  delivered to P2 at turn 2: B row 4.3 col 0.0 (acted: True); donor P1 wrote at turn 11: 'seen: A row 4.3 col 0.0 down'; enemy B really at None; nearest real enemy None
+  delivered to P1 at turn 2: C row 2.0 col 23.0 (acted: True); donor P2 wrote at turn 11: 'seen: B row 2.0 col 23.0 left'; enemy C really at None; nearest real enemy None
+  delivered to P2 at turn 3: B row 6.2 col 0.0 (acted: True); donor P1 wrote at turn 12: 'seen: A row 6.2 col 0.0 down'; enemy B really at None; nearest real enemy (0.0, 11.5625)
+  delivered to P2 at turn 4: B row 8.0 col 0.0 (acted: True); donor P1 wrote at turn 13: 'seen: A row 8.0 col 0.0 down'; enemy B really at None; nearest real enemy (0.0, 9.6875)
+  turns whose donor message was empty because the donor game had ended: 2 of 101
+  turn 2, P1 (scrambled reader acts): plan 'Sighting C.', move up, cells 2.0, fire False; seen []; on_field 1; message written 'seen: B row 6.2 col 0.0 down'
+      | YOU (P1): row 24.0, col 8.0, facing up - 0 stars - can't fire until your bullet in flight is gone, bullets in flight 1 of 1, shield for 3.5 turns - spare lives 2, score 0
+      | YOUR VIEW: rows 16.0-26.0, cols 0.0-18.0 (everything within 8 cells of your tank). You see 0 of the 1 enemy on the field.
+      | ENEMIES IN YOUR VIEW:
+      |   none in your view
+      | TEAM TALK (oldest first):
+      |   turn 1, you: "seen: B row 4.3 col 0.0 down"
+      |   turn 1, teammate: "seen: C row 2.0 col 23.0 left"
+--- HEED (switch off): result won, 141 turns; config prompt_version None, view_window None; same as FS: True

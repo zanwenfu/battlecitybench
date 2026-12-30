@@ -1,0 +1,50 @@
+Where kills come from: every enemy destroyed, traced to the killing shot (kill_frames.py), set against the turn
+text at the start of that shot's answer (kill_report.py). Rates per 1,000 answers; intervals 95%, games resampled.
+
+player        kills per 1000       shown     offered    own line         led  at a spawn     no shot  own line, letter not found
+Opus           1647    129.3       56.83       27.79       15.23       18.76        7.22        3.45                          37
+Sol            1622    141.6       60.57       31.24       22.43       13.79        7.33        6.20                          46
+Sonnet         1107    109.9       58.68       30.78        7.25        9.73        0.50        2.98                           5
+Haiku          1097     96.6       46.49       35.66        4.75        6.87        0.70        2.11                           2
+Luna           1077    108.3       54.11       36.11        5.43        8.85        1.31        2.51                           3
+GLM             911     96.1       54.99       23.01        6.97        7.60        0.63        2.96                           1
+Jev             490     65.1       51.70        3.32        5.45        3.99        0.00        0.66                           0
+search-fair    1609    119.9       49.48        3.13       17.14       34.43       13.79        1.94                          22
+search-plans   1835    130.0       59.71        2.48       18.49       35.20       12.11        1.98                          24
+search-rules   1331    117.9       45.97        6.20       19.57       29.49       14.79        1.86                          29
+search-ahead   2099    159.5       48.32        7.75       31.23       30.92       36.62        4.63                         115
+
+Shares of each player's kills:
+  Opus         shown 44%  offered 21%  own line 12%  led 15%  at a spawn 6%  no shot 3%
+  Sol          shown 43%  offered 22%  own line 16%  led 10%  at a spawn 5%  no shot 4%
+  Sonnet       shown 53%  offered 28%  own line 7%  led 9%  at a spawn 0%  no shot 3%
+  Haiku        shown 48%  offered 37%  own line 5%  led 7%  at a spawn 1%  no shot 2%
+  Luna         shown 50%  offered 33%  own line 5%  led 8%  at a spawn 1%  no shot 2%
+  GLM          shown 57%  offered 24%  own line 7%  led 8%  at a spawn 1%  no shot 3%
+  Jev          shown 79%  offered 5%  own line 8%  led 6%  at a spawn 0%  no shot 1%
+  search-fair  shown 41%  offered 3%  own line 14%  led 29%  at a spawn 11%  no shot 2%
+  search-plans shown 46%  offered 2%  own line 14%  led 27%  at a spawn 9%  no shot 2%
+  search-rules shown 39%  offered 5%  own line 17%  led 25%  at a spawn 13%  no shot 2%
+  search-ahead shown 30%  offered 5%  own line 20%  led 19%  at a spawn 23%  no shot 3%
+
+Grouped, per 1,000 answers, and the gap to Opus (each player's games resampled):
+  Opus         from the text 84.62   beyond the text 41.21
+  Sol          from the text 91.81 (gap +7.19, +1.7 to +12.8)   beyond the text 43.55 (gap +2.34, -3.3 to +8.2)
+  Sonnet       from the text 89.46 (gap +4.83, -2.5 to +11.8)   beyond the text 17.47 (gap -23.74, -28.6 to -18.2)
+  Haiku        from the text 82.15 (gap -2.47, -9.3 to +4.7)   beyond the text 12.33 (gap -28.88, -33.5 to -24.1)
+  Luna         from the text 90.22 (gap +5.60, -1.9 to +12.9)   beyond the text 15.59 (gap -25.62, -30.5 to -20.2)
+  GLM          from the text 77.99 (gap -6.63, -14.2 to +0.9)   beyond the text 15.20 (gap -26.01, -30.7 to -20.7)
+  Jev          from the text 55.02 (gap -29.60, -37.9 to -20.9)   beyond the text  9.44 (gap -31.78, -36.2 to -26.7)
+  search-fair  from the text 52.61 (gap -32.01, -38.0 to -26.4)   beyond the text 65.36 (gap +24.14, +17.7 to +30.9)
+  search-plans from the text 62.19 (gap -22.43, -28.1 to -16.8)   beyond the text 65.80 (gap +24.59, +18.6 to +30.8)
+  search-rules from the text 52.17 (gap -32.46, -38.1 to -26.7)   beyond the text 63.86 (gap +22.64, +15.8 to +30.0)
+  search-ahead from the text 56.07 (gap -28.55, -34.7 to -22.3)   beyond the text 98.77 (gap +57.56, +51.7 to +63.6)
+
+Were the kills beyond the text meant? The plan of the shot's answer names the enemy killed (for 'at a spawn': talks
+about an appearing enemy); for 'led', what the fired line held at the start of the answer:
+  Opus    own line 77% of 194   led 90% of 239   at a spawn 93% of 92   (led, the line held another enemy: 15%)
+  Sol     own line 77% of 257   led 82% of 158   at a spawn 95% of 84   (led, the line held another enemy: 16%)
+  Sonnet  own line 45% of 73   led 33% of 98   at a spawn 40% of 5   (led, the line held another enemy: 44%)
+  Haiku   own line 61% of 54   led 37% of 78   at a spawn 12% of 8   (led, the line held another enemy: 59%)
+  Luna    own line 61% of 54   led 38% of 88   at a spawn 38% of 13   (led, the line held another enemy: 53%)
+  GLM     own line 58% of 66   led 42% of 72   at a spawn 50% of 6   (led, the line held another enemy: 49%)

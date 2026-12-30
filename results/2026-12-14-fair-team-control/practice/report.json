@@ -1,0 +1,84 @@
+{
+ "heed_pct": 53.3,
+ "candidates": {
+  "pr": {
+   "wins": {
+    "AB": 55,
+    "BA": 62,
+    "AA": 59,
+    "BB": 50
+   },
+   "matched_pct": 55.7,
+   "doubled_pct": 51.9,
+   "gain": {
+    "points": 3.8,
+    "p": 0.374755859375,
+    "inverted_95": [
+     -3.5,
+     11.1
+    ],
+    "resampled_95": [
+     -2.9,
+     11.0
+    ]
+   },
+   "near_half": true,
+   "not_weakened": true,
+   "gain_found": false,
+   "eligible": false
+  },
+  "pf": {
+   "wins": {
+    "AB": 56,
+    "BA": 49,
+    "AA": 55,
+    "BB": 57
+   },
+   "matched_pct": 50.0,
+   "doubled_pct": 53.3,
+   "gain": {
+    "points": -3.3,
+    "p": 0.5079847872257233,
+    "inverted_95": [
+     -11.9,
+     5.2
+    ],
+    "resampled_95": [
+     -11.4,
+     5.2
+    ]
+   },
+   "near_half": true,
+   "not_weakened": true,
+   "gain_found": false,
+   "eligible": false
+  },
+  "pfs": {
+   "wins": {
+    "AB": 41,
+    "BA": 46,
+    "AA": 42,
+    "BB": 35
+   },
+   "matched_pct": 41.4,
+   "doubled_pct": 36.7,
+   "gain": {
+    "points": 4.8,
+    "p": 0.22368568181991577,
+    "inverted_95": [
+     -2.2,
+     11.7
+    ],
+    "resampled_95": [
+     -1.9,
+     11.4
+    ]
+   },
+   "near_half": true,
+   "not_weakened": false,
+   "gain_found": false,
+   "eligible": false
+  }
+ },
+ "chosen": null
+}

@@ -1,0 +1,13 @@
+tier	folder	family	logs	no_turn	turns_no_checkpoint	some_turns_without	all_turns_with	kinds
+P	2026-11-08-final-runs	final list practice (stand-ins)	284	0	0	0	284	turn/script/solo/1.2-ammo2/ammo+fire_once=144;turn/script/solo/1.2-nohints/no-hints=140
+P	2026-11-17-joint-control	one-Haiku practice (stand-ins)	2	0	0	0	2	turn/script/team-joint/1.2-joint=2
+P	2026-11-17-luna-teams-talk	Luna practice (stand-ins)	4	0	0	0	4	turn/script/team-talk/1.2-talk=2;turn/script/team/1.2=2
+R	2026-11-15-team-control	S4 focus-fire script team, 2-map check	1	0	0	0	1	turn/script/team/1.2=1
+A	2026-11-14-stronger-script	S1 stronger scripts (hunt ladder)	1050	0	0	0	1050	turn/script/solo/1.2=1050
+A	2026-11-12-bullets-why	T1 bullet-aware scripts	420	0	0	0	420	turn/script/solo/1.2-ammo2/ammo+fire_once=420
+A	2026-11-12-bullets-why	T1 scripts on all 35 maps (scripts35 job)	207	0	0	0	207	turn/script/solo/1.2=105;turn/script/solo/1.2-ammo2/ammo+fire_once=102
+P	2026-11-08-q1q2	two questions practice (stand-ins)	620	0	0	0	620	turn/script/solo/1.2-ammo2/ammo+fire_once=96;turn/script/solo/1.2-nohints/no-hints=524
+A	2026-11-04-duel-35-maps	S3 side-bias test, scripts (4 Nov; never hashed)	1470	0	0	0	1470	turn/script/duel/versus-4=1470
+P	2026-11-08-new-rules-2	standing-still practice (stand-ins)	91	0	0	0	91	turn/script/solo/1.2-still/still_limit=91
+P	2026-11-08-new-rules-2	standing-still count practice (stand-ins)	168	0	0	0	168	turn/script/solo/1.2-still2/still_limit=168
+P	2026-11-14-talk-test	talk practice (stand-ins)	4	0	0	0	4	turn/script/team-talk/1.2-talk=2;turn/script/team/1.2=2

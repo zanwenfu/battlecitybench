@@ -1,0 +1,32 @@
+{
+  "note": "Every game log not covered by the whole-state passes of 5-6 Nov (4,664 + 9,237 games). Paths are relative to ROOT: the repository on the laptop, $D/replay-newer/inputs on the cluster (a copy of the same files, same paths). laptop: hashed on the laptop too (model and person games).",
+  "sets": [
+    {"set": "search-7nov", "expect": 1015, "laptop": false, "what": "Search players added 7 Nov: the plan-knowing search at every real-time delay, and the free search's 2-16 s delays on variations 7-8",
+     "sources": ["results/2026-11-06-search-players/logs/rt-plans-15.tar.xz", "results/2026-11-06-search-players/logs/rt-plans-30.tar.xz",
+                 "results/2026-11-06-search-players/logs/rt-plans-60.tar.xz", "results/2026-11-06-search-players/logs/rt-plans-120.tar.xz",
+                 "results/2026-11-06-search-players/logs/rt-plans-240.tar.xz", "results/2026-11-06-search-players/logs/rt-plans-480.tar.xz",
+                 "results/2026-11-06-search-players/logs/rt-plans-960.tar.xz",
+                 "results/2026-11-06-search-players/logs/search-fair-delay-120-v78.tar.xz", "results/2026-11-06-search-players/logs/search-fair-delay-240-v78.tar.xz",
+                 "results/2026-11-06-search-players/logs/search-fair-delay-480-v78.tar.xz", "results/2026-11-06-search-players/logs/search-fair-delay-960-v78.tar.xz"]},
+    {"set": "rules", "expect": 50, "laptop": true, "what": "Rule 1 (one against two) and Rule 2 (free-for-all), every paid game, 7-8 Nov",
+     "sources": ["results/2026-11-06-new-rules/logs-paid-sample"]},
+    {"set": "human", "expect": 23, "laptop": true, "what": "The author's own games on the play-it-yourself page, real time, 7 Nov (22 finished, 1 started and left: config only)",
+     "sources": ["results/2026-11-07-human/logs"]},
+    {"set": "bullets-paid-v1", "expect": 8, "laptop": true, "what": "Limited bullets, version 1 trial games (Haiku, Luna; 30 bullets), 8 Nov",
+     "sources": ["results/2026-11-08-limited-bullets/logs-paid"]},
+    {"set": "bullets-paid-v2", "expect": 36, "laptop": true, "what": "Limited bullets, version 2 (one bullet an answer; Haiku, Luna, Sol), 8 Nov",
+     "sources": ["results/2026-11-08-limited-bullets/logs-paid-once"]},
+    {"set": "bullets-scripts-v1", "expect": 1575, "laptop": false, "what": "Limited bullets, version 1, three scripts, every map x variations 1-3, normal game and 20-60 bullets, 8 Nov (cluster $D/ammo/runs, packed as ammo-script-runs.tar.gz)",
+     "sources": ["cluster/ammo-script-runs.tar.gz"]},
+    {"set": "bullets-scripts-v2", "expect": 1260, "laptop": false, "what": "Limited bullets, version 2, three scripts, every map x variations 1-3, 20-60 bullets, 8 Nov (cluster $D/ammo/runs2, packed as ammo2-script-runs.tar.gz)",
+     "sources": ["cluster/ammo2-script-runs.tar.gz"]},
+    {"set": "bullets-scripts-v6", "expect": 72, "laptop": false, "what": "Limited bullets, the three scripts on the models' 12 test maps, variation 6, normal game and version 2, 8 Nov",
+     "sources": ["results/2026-11-08-limited-bullets/logs-scripts-v6.tar.xz"]},
+    {"set": "duel-habit", "expect": 2100, "laptop": false, "what": "Duel habit games (scripts), 5-6 Nov: not in the 13,901",
+     "sources": ["results/2026-11-05-duel-habit/logs/habit.tar.xz"]},
+    {"set": "hunter", "expect": 630, "laptop": false, "what": "The hunter scripts of the why-top-models study, 5 Nov: not in the 13,901 (the archive also holds 4 per-game summary files, not games)",
+     "sources": ["results/2026-11-05-why-top-models/logs/hunter.tar.xz"]},
+    {"set": "advice", "expect": 140, "laptop": true, "what": "The real-time advice test (Haiku, Luna; paid), 6 Nov: not in the 13,901",
+     "sources": ["results/2026-11-06-advice-test/logs/adv-s1.tar.xz", "results/2026-11-06-advice-test/logs/adv-b2.tar.xz"]}
+  ]
+}

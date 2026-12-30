@@ -1,0 +1,19 @@
+hf-s map  3 seed 6: sol vs hint -> p1 (7.2 s) spent $0.00
+hf-s map  1 seed 6: hint vs sol -> p2 (6.1 s) spent $0.00
+hf-s map  1 seed 6: sol vs hint -> p1 (6.1 s) spent $0.00
+hf-s map  3 seed 6: hint vs sol -> p2 (7.1 s) spent $0.00
+hf-s map  4 seed 6: sol vs hint -> p1 (10.0 s) spent $0.00
+hf-s map  4 seed 6: hint vs sol -> p2 (10.0 s) spent $0.00
+hf-s map  8 seed 6: hint vs sol -> p2 (6.8 s) spent $0.00
+hf-s map 12 seed 6: hint vs sol -> p2 (9.9 s) spent $0.00
+hf-s map  8 seed 6: sol vs hint -> p1 (7.2 s) spent $0.00
+hf-s map 15 seed 6: hint vs sol -> p2 (6.3 s) spent $0.00
+hf-s map 12 seed 6: sol vs hint -> p1 (10.1 s) spent $0.00
+hf-s map 22 seed 6: hint vs sol -> p2 (5.0 s) spent $0.00
+hf-s map 15 seed 6: sol vs hint -> p1 (6.3 s) spent $0.00
+hf-s map 22 seed 6: sol vs hint -> p1 (5.0 s) spent $0.00
+turn 20: t=10s score=0/0 kills=0 tokens in/out=97047/1287
+hf-s map 34 seed 6: hint vs sol -> p2 (10.2 s) spent $0.00
+turn 20: t=10s score=0/0 kills=0 tokens in/out=76653/1348
+hf-s map 34 seed 6: sol vs hint -> p1 (10.3 s) spent $0.00
+hf-s: 16 games, $0.00

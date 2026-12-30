@@ -1,0 +1,12 @@
+sweep f-samples-sonnet-haiku: 2 games, 2 at a time, code 
+Duels f-samples-sonnet-haiku: sonnet, haiku, code 
+  2 of 2 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      2    6  haiku        sonnet       draw     eagle           5.5      20  0.058
+      2    6  sonnet       haiku        p1       eagle           5.5      20  0.071
+  per model:
+    sonnet       1 won, 1 drawn, 0 lost of 2; points 75% (95% CI 50%-100%); cost $0.117
+    haiku        0 won, 1 drawn, 1 lost of 2; points 25% (95% CI 0%-50%); cost $0.012
+  per pairing (the first model's results):
+    sonnet vs haiku: 1 won, 1 drawn, 0 lost of 2; points 75% (95% CI 50%-100%)
+  sides: P1 won 1, P2 won 0, drawn 1, timed out 0

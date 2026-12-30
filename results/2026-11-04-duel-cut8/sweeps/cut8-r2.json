@@ -1,0 +1,106 @@
+{
+ "label": "cut8-r2",
+ "started": "20261105T003028Z",
+ "games": [
+  {
+   "stage": 8,
+   "seed": 6,
+   "p1": {
+    "name": "opus"
+   },
+   "p2": {
+    "name": "sol"
+   },
+   "log": "20261105T003028Z_cut8-r2_opus_vs_sol_stage8_seed6.jsonl",
+   "was": "top-os_opus_vs_sol_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "p1": {
+    "name": "sol"
+   },
+   "p2": {
+    "name": "opus"
+   },
+   "log": "20261105T003028Z_cut8-r2_sol_vs_opus_stage8_seed6.jsonl",
+   "was": "top-os_sol_vs_opus_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 6,
+   "p1": {
+    "name": "opus"
+   },
+   "p2": {
+    "name": "sol"
+   },
+   "log": "20261105T003028Z_cut8-r2_opus_vs_sol_stage35_seed6.jsonl",
+   "was": "top-os_opus_vs_sol_stage35_seed6.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 6,
+   "p1": {
+    "name": "sol"
+   },
+   "p2": {
+    "name": "opus"
+   },
+   "log": "20261105T003028Z_cut8-r2_sol_vs_opus_stage35_seed6.jsonl",
+   "was": "top-os_sol_vs_opus_stage35_seed6.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 6,
+   "p1": {
+    "name": "sol"
+   },
+   "p2": {
+    "name": "opus"
+   },
+   "log": "20261105T003028Z_cut8-r2_sol_vs_opus_stage31_seed6.jsonl",
+   "was": "top-os_sol_vs_opus_stage31_seed6.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 6,
+   "p1": {
+    "name": "sol"
+   },
+   "p2": {
+    "name": "opus"
+   },
+   "log": "20261105T003028Z_cut8-r2_sol_vs_opus_stage33_seed6.jsonl",
+   "was": "top-os_sol_vs_opus_stage33_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "game": "duel",
+  "versus_prompt": "versus-4",
+  "mirrored": true,
+  "fair_pickups": false,
+  "decision_ticks": 30,
+  "max_seconds": 180,
+  "estimate": 29.0,
+  "hard_max_cost": 70.0,
+  "dry_run": false,
+  "versus": [
+   {
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "effort": "medium",
+    "max_output_tokens": 2048,
+    "model": "global.openai.gpt-6.1-sol",
+    "name": "sol",
+    "provider": "openai"
+   },
+   {
+    "effort": "medium",
+    "model": "claude-opus-5-5",
+    "name": "opus",
+    "provider": "anthropic"
+   }
+  ]
+ }
+}

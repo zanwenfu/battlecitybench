@@ -1,0 +1,44 @@
+Sweep rt35-glm5: zai.glm-5 (default effort), realtime mode, code fb317c7
+  35 of 35 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  dead           5     3    36.3      24       1.4  0.139
+      2    6  dead           4     3    40.3      21       1.7  0.120
+      3    6  eagle          2     2    25.1      15       1.6  0.084
+      4    6  eagle          0     1    16.1       9       1.6  0.049
+      5    6  dead           2     3    39.1      28       1.3  0.158
+      6    6  dead           5     3    32.7      22       1.4  0.129
+      7    6  dead           1     3    23.3      14       1.3  0.078
+      8    6  eagle          2     2    36.2      18       1.9  0.102
+      9    6  dead           3     3    37.2      20       1.8  0.114
+     10    6  eagle          0     0    13.7      10       1.3  0.054
+     11    6  dead           1     3    22.9      12       1.8  0.067
+     12    6  eagle          2     2    31.8      21       1.4  0.118
+     13    6  eagle          0     1    23.2      11       2.0  0.062
+     14    6  dead           3     3    33.6      21       1.5  0.119
+     15    6  dead           3     3    30.6      20       1.4  0.112
+     16    6  dead           3     3    27.8      16       1.6  0.094
+     17    6  dead           3     3    32.4      18       1.7  0.102
+     18    6  dead           2     3    31.8      18       1.7  0.102
+     19    6  dead           0     3    21.6      13       1.6  0.074
+     20    6  eagle          2     2    16.9      11       1.4  0.062
+     21    6  eagle          2     1    72.5      52       1.3  0.289
+     22    6  dead           1     3    23.4      10       1.9  0.058
+     23    6  eagle          0     2    28.2      18       1.4  0.099
+     24    6  dead           0     3    31.4      19       1.6  0.109
+     25    6  dead           7     3    54.5      37       1.4  0.209
+     26    6  eagle          2     2    37.0      20       1.8  0.115
+     27    6  eagle          1     1    23.4       7       3.1  0.038
+     28    6  dead           1     3    24.6      11       2.1  0.062
+     29    6  dead           5     3    54.8      27       2.0  0.151
+     30    6  dead           2     3    33.9      18       1.8  0.103
+     31    6  eagle          4     1    36.0      17       2.1  0.096
+     32    6  dead           1     3    33.6      17       1.9  0.099
+     33    6  dead           3     3    25.3      17       1.4  0.095
+     34    6  eagle          0     0     3.0       1       1.6  0.005
+     35    6  dead           7     3    74.7      60       1.2  0.337
+  wins 0/35 (0%, 95% CI 0%-10%); base lost 13
+  mean kills 2.26 (95% CI 1.66-2.89)
+  mean lives lost 2.37 (95% CI 2.06-2.66)
+  mean game seconds 32.25 (95% CI 27.87-37.23)
+  answers per game 19, 1.7 s per answer, unusable replies 0; cost $3.803 ($0.109 a game)
+  real-time clock: 0 of 673 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 0 answers delayed by a retried request

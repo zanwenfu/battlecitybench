@@ -1,0 +1,325 @@
+{
+ "machine": [
+  "date_utc 2026-12-08T06:24:24Z",
+  "host ip-172-31-87-120.ec2.internal",
+  "cores 16",
+  "Model name:                              Intel(R) Xeon(R) Platinum 8488C",
+  "Thread(s) per core:                      2",
+  "Core(s) per socket:                      8",
+  "Socket(s):                               1",
+  "Mem:           31552         427       30215           0         910       30738",
+  "PRETTY_NAME=\"Amazon Linux 2023.12.20261204\"",
+  "Linux 6.12.116-143.222.amzn2023.x86_64",
+  "node v22.22.1 npm 10.9.4",
+  "python Python 3.12.16",
+  "commit b992566ac56dff8ac8d3f732d656eb6afb7b6544 (job/COMMIT.txt: b992566ac56dff8ac8d3f732d656eb6afb7b6544)"
+ ],
+ "timings": [
+  {
+   "step": "machine_facts",
+   "seconds": "0",
+   "exit": "0",
+   "note": "cores 16 Model name:                              Intel(R) Xeon(R) Platinum 8488C "
+  },
+  {
+   "step": "env_build",
+   "seconds": "1.9",
+   "exit": "0",
+   "note": "esbuild 0.25.12"
+  },
+  {
+   "step": "server_bundle_same_as_laptop",
+   "seconds": "0",
+   "exit": "0",
+   "note": "e5e82c08c3c496bf710ba08a0cd1c4447cb2a906cf03be76d295268dff606d45"
+  },
+  {
+   "step": "search_build",
+   "seconds": "0.1",
+   "exit": "0",
+   "note": ""
+  },
+  {
+   "step": "search_bundle_same_as_laptop",
+   "seconds": "0",
+   "exit": "0",
+   "note": "b433c413c8a6f549f38f0a957ce465b8e38c8329be69407bde58cb77fe36d679"
+  },
+  {
+   "step": "test_partial_view",
+   "seconds": "6.7",
+   "exit": "0",
+   "note": "Ran 23 tests in 6.586s OK "
+  },
+  {
+   "step": "test_logs",
+   "seconds": "9.4",
+   "exit": "0",
+   "note": "Ran 8 tests in 9.298s OK "
+  },
+  {
+   "step": "replay_20_fixture_logs",
+   "seconds": "4.0",
+   "exit": "0",
+   "note": "20 replayed, 0 failed"
+  },
+  {
+   "step": "search_game_repro-joint",
+   "seconds": "135.3",
+   "exit": "0",
+   "note": "result won turns 108 kills [10, 10] tool wall_s 135 settings k 5"
+  },
+  {
+   "step": "search_game_test-joint",
+   "seconds": "170.0",
+   "exit": "0",
+   "note": "result won turns 108 kills [4, 16] tool wall_s 170 settings k 5"
+  },
+  {
+   "step": "search_game_test-separate",
+   "seconds": "118.3",
+   "exit": "0",
+   "note": "result won turns 110 kills [8, 12] tool wall_s 118 settings k 5"
+  },
+  {
+   "step": "plans_to_logs",
+   "seconds": "1.1",
+   "exit": "0",
+   "note": "joint: 2 games; as predicted 2; replay problems 0; errors 0; won 2; team kills a game 20.00 separate: 1 games; as predicted 1; replay problems 0; errors 0; won 1; team kills a game 20.00 "
+  },
+  {
+   "step": "games_as_predicted_and_replayed",
+   "seconds": "0",
+   "exit": "0",
+   "note": "3 games, 0 not as predicted or with replay problems []"
+  },
+  {
+   "step": "repro_saved_game_answer_for_answer",
+   "seconds": "0",
+   "exit": "0",
+   "note": "wall time: this machine 135 s, saved run 275 s SAME answer for answer (player, arm, settings, stage, seed, result, kills, destroyed, lives_lost, turns, joint_differs, answers) "
+  }
+ ],
+ "search_plans": {
+  "repro-joint": {
+   "arm": "joint",
+   "stage": 1,
+   "seed": 6,
+   "result": "won",
+   "turns": 108,
+   "kills": [
+    10,
+    10
+   ],
+   "wall_s": 135,
+   "k": 5,
+   "seconds_a_turn": 1.25
+  },
+  "test-joint": {
+   "arm": "joint",
+   "stage": 1,
+   "seed": 1,
+   "result": "won",
+   "turns": 108,
+   "kills": [
+    4,
+    16
+   ],
+   "wall_s": 170,
+   "k": 5,
+   "seconds_a_turn": 1.574
+  },
+  "test-separate": {
+   "arm": "separate",
+   "stage": 1,
+   "seed": 1,
+   "result": "won",
+   "turns": 110,
+   "kills": [
+    8,
+    12
+   ],
+   "wall_s": 118,
+   "k": 5,
+   "seconds_a_turn": 1.073
+  }
+ },
+ "harness_games": [
+  {
+   "log": "search-team-joint_none_turn_stage1_seed6.jsonl",
+   "arm": "joint",
+   "stage": 1,
+   "seed": 6,
+   "result": "won",
+   "turns": 108,
+   "as_predicted": true,
+   "problems": 0,
+   "error": null
+  },
+  {
+   "log": "search-team-joint_none_turn_stage1_seed1.jsonl",
+   "arm": "joint",
+   "stage": 1,
+   "seed": 1,
+   "result": "won",
+   "turns": 108,
+   "as_predicted": true,
+   "problems": 0,
+   "error": null
+  },
+  {
+   "log": "search-team-separate_none_turn_stage1_seed1.jsonl",
+   "arm": "separate",
+   "stage": 1,
+   "seed": 1,
+   "result": "won",
+   "turns": 110,
+   "as_predicted": true,
+   "problems": 0,
+   "error": null
+  }
+ ],
+ "replays": [
+  {
+   "log": "v4_turn_collect.jsonl",
+   "bytes": "439281",
+   "seconds": "0.8",
+   "exit": "0",
+   "output": "v4_turn_collect.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_versus_fair_pickups.jsonl",
+   "bytes": "220661",
+   "seconds": "0.4",
+   "exit": "0",
+   "output": "v4_turn_versus_fair_pickups.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_versus_mirrored.jsonl",
+   "bytes": "172550",
+   "seconds": "0.2",
+   "exit": "0",
+   "output": "v4_turn_versus_mirrored.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_versus.jsonl",
+   "bytes": "168379",
+   "seconds": "0.2",
+   "exit": "0",
+   "output": "v4_turn_versus.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_partial_view_talk.jsonl",
+   "bytes": "155078",
+   "seconds": "0.1",
+   "exit": "0",
+   "output": "v4_turn_partial_view_talk.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_partial_view_r6.jsonl",
+   "bytes": "142035",
+   "seconds": "0.1",
+   "exit": "0",
+   "output": "v4_turn_partial_view_r6.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_joint.jsonl",
+   "bytes": "124391",
+   "seconds": "0.1",
+   "exit": "0",
+   "output": "v4_turn_joint.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_talk.jsonl",
+   "bytes": "122421",
+   "seconds": "0.1",
+   "exit": "0",
+   "output": "v4_turn_talk.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_arena_free_for_all.jsonl",
+   "bytes": "94050",
+   "seconds": "0.2",
+   "exit": "0",
+   "output": "v4_turn_arena_free_for_all.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_ammo2.jsonl",
+   "bytes": "80637",
+   "seconds": "0.2",
+   "exit": "0",
+   "output": "v4_turn_ammo2.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_partial_view.jsonl",
+   "bytes": "78095",
+   "seconds": "0.1",
+   "exit": "0",
+   "output": "v4_turn_partial_view.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_realtime_arena_one_against_two.jsonl",
+   "bytes": "72930",
+   "seconds": "0.1",
+   "exit": "0",
+   "output": "v4_realtime_arena_one_against_two.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_still.jsonl",
+   "bytes": "69066",
+   "seconds": "0.2",
+   "exit": "0",
+   "output": "v4_turn_still.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_armor_pair.jsonl",
+   "bytes": "67937",
+   "seconds": "0.2",
+   "exit": "0",
+   "output": "v4_turn_armor_pair.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_ammo.jsonl",
+   "bytes": "61134",
+   "seconds": "0.1",
+   "exit": "0",
+   "output": "v4_turn_ammo.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_v13.jsonl",
+   "bytes": "59461",
+   "seconds": "0.1",
+   "exit": "0",
+   "output": "v4_turn_v13.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_lookahead.jsonl",
+   "bytes": "59321",
+   "seconds": "0.1",
+   "exit": "0",
+   "output": "v4_turn_lookahead.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_realtime_then_face.jsonl",
+   "bytes": "55164",
+   "seconds": "0.1",
+   "exit": "0",
+   "output": "v4_realtime_then_face.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_hurt.jsonl",
+   "bytes": "47120",
+   "seconds": "0.2",
+   "exit": "0",
+   "output": "v4_turn_hurt.jsonl: reproduced exactly"
+  },
+  {
+   "log": "v4_turn_then_face.jsonl",
+   "bytes": "38647",
+   "seconds": "0.1",
+   "exit": "0",
+   "output": "v4_turn_then_face.jsonl: reproduced exactly"
+  }
+ ],
+ "failed_steps": []
+}

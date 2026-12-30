@@ -1,0 +1,11 @@
+key file read and removed
+rtlow-bl: code b52a08c on node-38, started 2026-11-06T02:11:38Z 
+== rtl-bl-luna.txt
+  33 of 33 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/33 (0%, 95% CI 0%-10%); base lost 15
+  mean kills 2.67 (95% CI 1.79-3.67)
+  answers per game 9, 3.5 s per answer, unusable replies 0; cost $0.117 ($0.004 a game), plus $0.015 for 33 answers that arrived after their game ended
+  real-time clock: 0 of 310 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 0 answers delayed by a retried request
+luna: 33 logs; replay problems 0; results {'dead': 18, 'eagle': 15}; rules same as Table 6 33/33; first turn same 31/31; effort low, cache_rules True, cap 4096
+finished 2026-11-06T02:13:00Z

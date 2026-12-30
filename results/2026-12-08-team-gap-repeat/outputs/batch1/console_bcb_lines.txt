@@ -1,0 +1,108 @@
+# A3b batch 1 (a3b-batch1, i-07ce260bf4d91ac6d): BCB console lines as each watch saw them (times in the lines are UTC)
+## watch 1, 5:10:42 pm ET (console timestamp 22:10:42Z), state running, 0 link tags
+BCB 22:09:47 a3b-batch1 START instance=i-07ce260bf4d91ac6d type=c7i.4xlarge az=us-east-1a hard stop in 90 min
+BCB 22:09:47 a3b-batch1 step inputs
+BCB 22:09:47 a3b-batch1 inputs ok: commit 98f0fe1666aff1a708593c2ffaea2457092588cd
+BCB 22:09:47 a3b-batch1 processor x86_64, launch asked for x86_64: Node package node-v22.22.1-linux-x64.tar.xz, sha256 9a6bc82f9b491279
+BCB 22:09:47 a3b-batch1 step packages
+## watch 2, 5:13:26 pm ET (console timestamp 22:13:26Z), state running, 0 link tags
+BCB 22:10:12 a3b-batch1 step node
+BCB 22:10:14 a3b-batch1 step venv
+BCB 22:10:23 a3b-batch1 tools: node v22.22.1, Python 3.12.16
+BCB 22:10:23 a3b-batch1 step job
+BCB 22:10:23 a3b-batch1 job job_a3b.sh starts, limit 70 min
+BCB-JOB 22:10:23 A3b job start: commit 98f0fe1666aff1a708593c2ffaea2457092588cd, dry=0, arms [HEED SEP3 JNT3 SEP5 JNT5], maps [1-35], variations [17], workers 16
+BCB-JOB 22:10:24 machine_facts: exit 0, 0 s cores 16 Model name:                              Intel(R) Xeon(R) Platinum 8488C
+BCB-JOB 22:10:26 env_build: exit 0, 2.1 s
+BCB-JOB 22:10:26 server_bundle_same_as_laptop: exit 0, 0 s e5e82c08c3c496bf710ba08a0cd1c4447cb2a906cf03be76d295268dff606d45
+BCB-JOB 22:10:26 search_build: exit 0, 0.1 s
+BCB-JOB 22:10:26 search_bundle_same_as_laptop: exit 0, 0 s b433c413c8a6f549f38f0a957ce465b8e38c8329be69407bde58cb77fe36d679
+BCB-JOB 22:10:26 settings_check: exit 0, 0 s
+BCB-JOB 22:10:32 gate_heed: exit 0, 6.3 s 35 of 35 logs the same
+BCB 22:10:49 a3b-batch1 alive 1 min, step job, load 6.16 1.56 0.52
+BCB 22:11:49 a3b-batch1 alive 2 min, step job, load 6.65 2.60 0.95
+## watch 3, 5:15:41 pm ET (console timestamp 22:15:41Z), state running, 0 link tags
+BCB 22:12:49 a3b-batch1 alive 3 min, step job, load 4.44 2.72 1.10
+BCB-JOB 22:13:43 gate_search_play: exit 0, 190.6 s 8 games
+BCB 22:13:49 a3b-batch1 alive 4 min, step job, load 3.01 2.61 1.16
+BCB-JOB 22:13:52 gate_search_compare: exit 0, 9.2 s 16 plans and logs the same, 0 other lines
+BCB-JOB 22:13:56 gate_complete_and_replayed: exit 0, 4.2 s 5 of 5 arms OK
+BCB-JOB 22:13:56 gate_analysis_tool: exit 0, 0.1 s maps 3,7: PRACTICE REPORT OK (not a result): G: not found; T: (b); E: not found
+BCB-JOB 22:13:57 gate_broken_on_purpose_caught: exit 0, 0.4 s 2 of 2 reported different
+BCB-JOB 22:13:57 identity gate passed
+BCB-JOB 22:13:57 counted games start: 140 search games, 35 heeding games
+BCB 22:14:49 a3b-batch1 alive 5 min, step job, load 13.74 6.04 2.45
+## watch 4, 5:18:50 pm ET (console timestamp 22:18:50Z), state running, 0 link tags
+BCB 22:15:49 a3b-batch1 alive 6 min, step job, load 15.68 7.99 3.35
+BCB-JOB 22:15:57 progress: search games 0 of 140, heeding games 0 of 35, load 15.78 8.14 3.42
+BCB 22:16:49 a3b-batch1 alive 7 min, step job, load 16.29 9.57 4.19
+BCB 22:17:49 a3b-batch1 alive 8 min, step job, load 16.41 10.82 4.96
+BCB-JOB 22:17:57 progress: search games 0 of 140, heeding games 0 of 35, load 16.38 10.91 5.02
+## watch 5, 5:22:04 pm ET (console timestamp 22:22:04Z), state running, 0 link tags
+BCB 22:18:49 a3b-batch1 alive 9 min, step job, load 16.57 11.88 5.69
+BCB 22:19:49 a3b-batch1 alive 10 min, step job, load 16.84 12.81 6.40
+BCB-JOB 22:19:57 progress: search games 1 of 140, heeding games 0 of 35, load 16.85 12.88 6.45
+BCB 22:20:49 a3b-batch1 alive 11 min, step job, load 17.70 13.77 7.13
+## watch 6, 5:26:13 pm ET (console timestamp 22:26:13Z), state running, 0 link tags
+BCB 22:21:49 a3b-batch1 alive 12 min, step job, load 17.66 14.49 7.79
+BCB-JOB 22:21:57 progress: search games 12 of 140, heeding games 0 of 35, load 17.77 14.57 7.85
+BCB 22:22:49 a3b-batch1 alive 13 min, step job, load 16.88 14.86 8.34
+BCB 22:23:49 a3b-batch1 alive 14 min, step job, load 16.85 15.20 8.84
+BCB-JOB 22:23:57 progress: search games 15 of 140, heeding games 0 of 35, load 16.88 15.26 8.93
+BCB 22:24:49 a3b-batch1 alive 15 min, step job, load 16.97 15.53 9.35
+## watch 7, 5:31:01 pm ET (console timestamp 22:31:01Z), state running, 0 link tags
+BCB-JOB 22:25:57 progress: search games 18 of 140, heeding games 0 of 35, load 17.08 15.87 9.92
+BCB 22:26:49 a3b-batch1 alive 17 min, step job, load 17.27 16.14 10.33
+BCB 22:27:49 a3b-batch1 alive 18 min, step job, load 17.09 16.30 10.75
+BCB-JOB 22:27:57 progress: search games 25 of 140, heeding games 0 of 35, load 16.92 16.29 10.81
+BCB 22:28:49 a3b-batch1 alive 19 min, step job, load 16.88 16.38 11.13
+BCB 22:29:50 a3b-batch1 alive 20 min, step job, load 16.74 16.46 11.49
+BCB-JOB 22:29:57 progress: search games 31 of 140, heeding games 0 of 35, load 16.85 16.49 11.55
+## watch 8, 5:36:08 pm ET (console timestamp 22:36:08Z), state running, 0 link tags
+BCB 22:30:50 a3b-batch1 alive 21 min, step job, load 16.70 16.52 11.82
+BCB 22:31:50 a3b-batch1 alive 22 min, step job, load 17.13 16.65 12.16
+BCB-JOB 22:31:57 progress: search games 36 of 140, heeding games 0 of 35, load 17.11 16.66 12.21
+BCB 22:32:50 a3b-batch1 alive 23 min, step job, load 17.94 16.98 12.56
+BCB 22:33:50 a3b-batch1 alive 24 min, step job, load 17.41 17.00 12.85
+BCB-JOB 22:33:57 progress: search games 44 of 140, heeding games 0 of 35, load 17.51 17.04 12.90
+BCB 22:34:50 a3b-batch1 alive 25 min, step job, load 16.95 16.95 13.09
+## watch 9, 5:41:24 pm ET (console timestamp 22:41:24Z), state running, 0 link tags
+BCB-JOB 22:35:57 progress: search games 48 of 140, heeding games 0 of 35, load 17.06 17.00 13.40
+BCB 22:36:50 a3b-batch1 alive 27 min, step job, load 17.05 17.01 13.59
+BCB 22:37:50 a3b-batch1 alive 28 min, step job, load 17.33 17.11 13.84
+BCB-JOB 22:37:57 progress: search games 60 of 140, heeding games 0 of 35, load 17.52 17.16 13.89
+BCB 22:38:50 a3b-batch1 alive 29 min, step job, load 17.19 17.13 14.06
+BCB 22:39:50 a3b-batch1 alive 30 min, step job, load 17.33 17.21 14.28
+BCB-JOB 22:39:57 progress: search games 63 of 140, heeding games 0 of 35, load 17.20 17.18 14.31
+## watch 10, 5:46:32 pm ET (console timestamp 22:46:32Z), state running, 0 link tags
+BCB-JOB 22:41:57 progress: search games 72 of 140, heeding games 0 of 35, load 16.93 17.10 14.63
+BCB 22:42:50 a3b-batch1 alive 33 min, step job, load 17.04 17.09 14.76
+BCB 22:43:50 a3b-batch1 alive 34 min, step job, load 16.65 16.98 14.87
+BCB-JOB 22:43:58 progress: search games 83 of 140, heeding games 0 of 35, load 17.47 17.14 14.95
+BCB 22:44:50 a3b-batch1 alive 35 min, step job, load 17.93 17.32 15.13
+BCB 22:45:50 a3b-batch1 alive 36 min, step job, load 17.28 17.23 15.24
+BCB-JOB 22:45:58 progress: search games 93 of 140, heeding games 0 of 35, load 17.31 17.24 15.26
+## watch 11, 5:51:40 pm ET (console timestamp 22:51:40Z), state running, 0 link tags
+BCB 22:46:50 a3b-batch1 alive 37 min, step job, load 17.30 17.26 15.38
+BCB 22:47:50 a3b-batch1 alive 38 min, step job, load 16.87 17.15 15.46
+BCB-JOB 22:47:58 progress: search games 99 of 140, heeding games 0 of 35, load 16.81 17.13 15.47
+BCB 22:48:50 a3b-batch1 alive 39 min, step job, load 16.90 17.09 15.55
+BCB 22:49:50 a3b-batch1 alive 40 min, step job, load 17.64 17.34 15.74
+BCB-JOB 22:49:58 progress: search games 110 of 140, heeding games 0 of 35, load 17.39 17.30 15.74
+BCB 22:50:51 a3b-batch1 alive 41 min, step job, load 17.67 17.37 15.85
+## watch 12, 5:55:58 pm ET (console timestamp 22:55:58Z), state running, 0 link tags
+BCB-JOB 22:54:19 counted_search_play: exit 0, 2422.0 s 140 of 140 plans
+BCB-JOB 22:54:24 counted_heed_play: exit 0, 5.0 s 35 of 35 games
+BCB 22:54:51 a3b-batch1 alive 45 min, step job, load 18.95 16.27 15.70
+BCB-JOB 22:54:58 counted_harness: exit 0, 34.5 s  game 15.29 joint: 35 games; as predicted 35; replay problems 0; errors 0; won 21; team kills a game 16.91 separate: 35 games; as predicted 35; replay problems 0; errors 0; won 26; team kills a game 17.83 joint: 35 games; as predicted 35; replay problems 0; errors 0; won 25; team kills a game 18.00
+BCB-JOB 22:55:02 counted_complete_and_replayed: exit 0, 3.9 s OK: 175 games in 5 arms, 0 problems
+BCB-JOB 22:55:02 VERDICT PASS
+BCB 22:55:02 a3b-batch1 job exit 0 (124 means it ran out of time)
+BCB 22:55:02 a3b-batch1 step pack
+BCB 22:55:04 a3b-batch1 READY-FOR-UPLOAD instance=i-07ce260bf4d91ac6d setup=0 job=0 verdict=[PASS] out_bytes=12112508 out_sha256=58fc7b5b20b91f222fce1a5ffa8d982e1b0a9082053fc7660782d27dc2acad51 minutes=45
+BCB 22:55:04 a3b-batch1 WAITING-FOR-UPLOAD-LINKS until 88 min after start
+## relay, about 5:56:50-5:57:05 pm ET: 13 link tags written; out.tar.gz seen in S3 at the READY size (12,112,508 bytes) after 12 s; all 13 tags deleted, none left
+## from the machine's log.txt (the console was not read again before power-off)
+BCB 22:57:10 a3b-batch1 LINKS-READ: the link tags may be deleted now
+BCB 22:57:10 a3b-batch1 uploaded out.tar.gz: HTTP 200
+## watch 13, 5:58:20 pm ET: state terminated (Client.InstanceInitiatedShutdown), 0 link tags, no project disk

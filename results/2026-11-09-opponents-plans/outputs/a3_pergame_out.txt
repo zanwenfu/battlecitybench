@@ -1,0 +1,15 @@
+sol     games with both: 10; last>earlier in 0, lower in 1, equal 9; mean per-game diff -0.7%; two-sided sign p 1.000
+sonnet  games with both: 11; last>earlier in 7, lower in 3, equal 1; mean per-game diff +27.2%; two-sided sign p 0.344
+opus    games with both: 11; last>earlier in 6, lower in 3, equal 2; mean per-game diff +8.9%; two-sided sign p 0.508
+glm5    games with both: 11; last>earlier in 5, lower in 4, equal 2; mean per-game diff +0.7%; two-sided sign p 1.000
+luna    games with both: 11; last>earlier in 1, lower in 2, equal 8; mean per-game diff -0.4%; two-sided sign p 1.000
+haiku   games with both: 11; last>earlier in 7, lower in 4, equal 0; mean per-game diff +13.8%; two-sided sign p 0.549
+jev     games with both: 11; last>earlier in 9, lower in 2, equal 0; mean per-game diff +25.7%; two-sided sign p 0.065
+first 7 games, by deaths so far (0,1,2):
+   sol d0: 0/103=0%; d1: 1/74=1%; d2: 0/161=0%
+   sonnet d0: 9/128=7%; d1: 25/112=22%; d2: 111/265=42%
+   opus d0: 7/86=8%; d1: 7/117=6%; d2: 13/76=17%
+   glm5 d0: 2/83=2%; d1: 4/145=3%; d2: 6/78=8%
+   luna d0: 1/49=2%; d1: 1/79=1%; d2: 1/142=1%
+   haiku d0: 70/112=62%; d1: 119/194=61%; d2: 85/125=68%
+   jev d0: 24/75=32%; d1: 66/164=40%; d2: 22/70=31%

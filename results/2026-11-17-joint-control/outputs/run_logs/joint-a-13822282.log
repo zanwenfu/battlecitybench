@@ -1,0 +1,22 @@
+joint-a: maps 2-35, variations 6, 24 at once, on node-35, started Tue Nov 17 03:06:31 PM EST 2026
+sweep exit 0 at Tue Nov 17 03:31:41 PM EST 2026
+     21    6  eagle         16     2    64.7     129       5.8  0.138
+     22    6  eagle         15     5    65.9     131       6.7  0.157
+     23    6  dead           6     6    60.1     120       6.1  0.132
+     24    6  won           19     5    63.8     127       7.2  0.153
+     25    6  dead          16     6    55.0     109       4.8  0.102
+     26    6  dead          15     6    65.8     131       5.2  0.132
+     27    6  dead           7     6    53.2     106       5.0  0.105
+     28    6  won           17     4    57.6     114       6.6  0.133
+     29    6  dead           7     6    36.3      72       5.2  0.072
+     30    6  won           20     2    63.6     126       6.8  0.152
+     31    6  dead          15     7    60.2     120       6.2  0.142
+     32    6  won           19     5    67.4     134       5.5  0.143
+     33    6  dead          13     6    62.5     124       6.1  0.139
+     34    6  eagle         17     5    80.9     161       4.8  0.153
+     35    6  eagle         16     2    80.8     161       5.2  0.168
+  wins 16/34 (47%, 95% CI 31%-63%); base lost 7
+  mean kills 15.15 (95% CI 13.29-16.85)
+  mean lives lost 4.15 (95% CI 3.56-4.71)
+  mean game seconds 61.40 (95% CI 56.90-65.66)
+  answers per game 122, 5.7 s per answer, unusable replies 0; cost $4.362 ($0.128 a game)

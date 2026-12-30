@@ -1,0 +1,11 @@
+sweep ammo30once-sol-a: 2 games, 2 at a time, code ce656c3
+Sweep ammo30once-sol-a: global.openai.gpt-6.1-sol (medium effort), turn mode, code ce656c3
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  won           20     0    63.0     125       2.8  0.463
+     10    6  dead          14     3    60.2     120       5.0  0.556
+  wins 1/2 (50%, 95% CI 9%-91%); base lost 0
+  mean kills 17.00 (95% CI 14.00-20.00)
+  mean lives lost 1.50 (95% CI 0.00-3.00)
+  mean game seconds 61.60 (95% CI 60.20-63.00)
+  answers per game 122, 3.9 s per answer, unusable replies 0; cost $1.019 ($0.510 a game)

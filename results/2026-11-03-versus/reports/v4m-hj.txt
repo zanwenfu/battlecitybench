@@ -1,0 +1,26 @@
+sweep v4m-hj: 16 games, 16 at a time, code 3a2eb34
+Duels v4m-hj: haiku, jev, code 3a2eb34
+  16 of 16 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  haiku        jev          p1       eagle           5.4      20  0.009
+      1    6  jev          haiku        p2       eagle          11.9      46  0.022
+      3    6  haiku        jev          p1       eagle           7.2      28  0.012
+      3    6  jev          haiku        p2       eagle           7.7      30  0.012
+      4    6  haiku        jev          p1       eagle          10.7      42  0.016
+      4    6  jev          haiku        p2       eagle          12.3      48  0.019
+      8    6  haiku        jev          p1       eagle           9.5      36  0.014
+      8    6  jev          haiku        p2       eagle          10.4      40  0.014
+     12    6  haiku        jev          p1       eagle          23.1      92  0.036
+     12    6  jev          haiku        p1       eagle          17.2      68  0.029
+     15    6  haiku        jev          p1       eagle           7.5      28  0.010
+     15    6  jev          haiku        p2       eagle           6.7      26  0.010
+     22    6  haiku        jev          p1       eagle           7.5      28  0.013
+     22    6  jev          haiku        p2       eagle           7.5      28  0.011
+     34    6  haiku        jev          p1       eagle          12.1      46  0.017
+     34    6  jev          haiku        p2       eagle          11.6      44  0.016
+  per model:
+    haiku        15 won, 0 drawn, 1 lost of 16; points 94% (95% CI 81%-100%); cost $0.181
+    jev          1 won, 0 drawn, 15 lost of 16; points 6% (95% CI 0%-19%); cost $0.079
+  per pairing (the first model's results):
+    haiku vs jev: 15 won, 0 drawn, 1 lost of 16; points 94% (95% CI 81%-100%)
+  sides: P1 won 9, P2 won 7, drawn 0, timed out 0

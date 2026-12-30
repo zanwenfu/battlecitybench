@@ -1,0 +1,80 @@
+sweep top-sl: 68 games, 6 at a time, code 3a2eb34
+  stage 24 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sl_luna_vs_sol_stage24_seed6.jsonl
+  stage 23 seed 6: exited 1: log: ${BCB_WORK}/repo/runs/20261104T061145Z_top-sl_luna_vs_sol_stage23_seed6.jsonl
+Duels top-sl: sol, luna, code 3a2eb34
+  66 of 68 games played to the end (2 stopped or failed)
+  stage seed  P1           P2           result   how          game s answers   cost
+      2    6  luna         sol          p2       eagle           5.4      20  0.106
+      2    6  sol          luna         p1       eagle           5.4      20  0.107
+      3    6  luna         sol          p2       eagle           7.1      26  0.140
+      3    6  sol          luna         p1       eagle           7.2      28  0.162
+      4    6  luna         sol          p2       eagle          10.0      38  0.187
+      4    6  sol          luna         p1       eagle          10.0      38  0.215
+      5    6  luna         sol          p2       eagle           6.0      22  0.109
+      5    6  sol          luna         p1       eagle           6.0      22  0.109
+      6    6  luna         sol          p2       eagle           4.9      18  0.098
+      6    6  sol          luna         p1       eagle           6.0      22  0.124
+      7    6  luna         sol          p2       lives          16.1      62  0.330
+      7    6  sol          luna         p2       lives          19.1      74  0.426
+      8    6  luna         sol          p2       eagle           9.2      36  0.207
+      8    6  sol          luna         p1       eagle           8.6      32  0.191
+      9    6  luna         sol          p2       eagle           4.1      16  0.090
+      9    6  sol          luna         p1       eagle           4.1      16  0.081
+     10    6  luna         sol          p2       eagle           8.8      34  0.185
+     10    6  sol          luna         p1       eagle           8.8      34  0.184
+     11    6  luna         sol          p2       eagle          10.6      40  0.226
+     11    6  sol          luna         p1       eagle          11.2      44  0.248
+     12    6  luna         sol          p2       eagle          21.6      84  0.499
+     12    6  sol          luna         p1       eagle          10.3      40  0.228
+     13    6  luna         sol          p2       eagle          21.2      84  0.492
+     13    6  sol          luna         p1       eagle           7.1      26  0.131
+     14    6  luna         sol          p2       eagle           6.2      24  0.129
+     14    6  sol          luna         p1       eagle           6.3      24  0.130
+     15    6  luna         sol          p2       eagle           6.2      24  0.132
+     15    6  sol          luna         p2       eagle          17.8      70  0.445
+     16    6  luna         sol          p2       eagle           4.8      18  0.097
+     16    6  sol          luna         p1       eagle           4.1      16  0.090
+     17    6  luna         sol          p1       eagle          10.3      40  0.252
+     17    6  sol          luna         p1       eagle           6.7      26  0.152
+     18    6  luna         sol          p2       eagle           6.3      24  0.111
+     18    6  sol          luna         p1       eagle           6.2      24  0.130
+     19    6  luna         sol          p2       eagle           4.8      18  0.102
+     19    6  sol          luna         p1       lives          19.0      74  0.464
+     20    6  luna         sol          p2       eagle           5.5      20  0.109
+     20    6  sol          luna         p1       eagle           5.5      20  0.097
+     21    6  luna         sol          p2       eagle          11.2      44  0.238
+     21    6  sol          luna         p2       eagle          14.2      56  0.314
+     22    6  luna         sol          p2       eagle           5.0      18  0.068
+     22    6  sol          luna         p1       lives          17.0      66  0.398
+     23    6  luna         sol          error                    0.6       0  0.000
+     23    6  sol          luna         p1       eagle          14.8      58  0.313
+     24    6  luna         sol          error                    0.6       0  0.000
+     24    6  sol          luna         p1       eagle           5.4      20  0.120
+     25    6  luna         sol          p2       eagle           5.4      20  0.107
+     25    6  sol          luna         p1       eagle           5.4      20  0.087
+     26    6  luna         sol          p2       eagle           6.5      24  0.114
+     26    6  sol          luna         p1       eagle           6.5      24  0.131
+     27    6  luna         sol          p2       eagle           5.8      22  0.098
+     27    6  sol          luna         p1       eagle           6.0      22  0.110
+     28    6  luna         sol          p2       eagle           4.1      16  0.090
+     28    6  sol          luna         p1       eagle           4.1      16  0.093
+     29    6  luna         sol          p2       eagle           6.2      24  0.128
+     29    6  sol          luna         p1       eagle           6.2      24  0.133
+     30    6  luna         sol          p2       eagle          10.4      40  0.223
+     30    6  sol          luna         p1       eagle           6.4      24  0.123
+     31    6  luna         sol          p2       eagle          13.5      52  0.320
+     31    6  sol          luna         p1       eagle          11.4      44  0.274
+     32    6  luna         sol          p1       lives          14.3      56  0.332
+     32    6  sol          luna         p1       eagle           5.4      20  0.097
+     33    6  luna         sol          p2       eagle          12.6      48  0.245
+     33    6  sol          luna         p1       eagle          20.6      80  0.509
+     34    6  luna         sol          p2       eagle          10.2      40  0.222
+     34    6  sol          luna         p1       eagle          10.4      40  0.221
+     35    6  luna         sol          p2       eagle          11.4      44  0.274
+     35    6  sol          luna         p1       eagle          10.9      42  0.252
+  per model:
+    sol          61 won, 0 drawn, 5 lost of 66; points 92% (95% CI 85%-98%); cost $12.025
+    luna         5 won, 0 drawn, 61 lost of 66; points 8% (95% CI 2%-15%); cost $0.923
+  per pairing (the first model's results):
+    sol vs luna: 61 won, 0 drawn, 5 lost of 66; points 92% (95% CI 85%-98%)
+  sides: P1 won 33, P2 won 33, drawn 0, timed out 0

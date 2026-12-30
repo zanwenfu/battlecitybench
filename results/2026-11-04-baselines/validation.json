@@ -1,0 +1,4224 @@
+{
+ "commit": "0647631",
+ "sets": {
+  "guard": {
+   "games": 105,
+   "replayed_exactly": 105
+  },
+  "hint": {
+   "games": 105,
+   "replayed_exactly": 105
+  },
+  "hint-safe": {
+   "games": 105,
+   "replayed_exactly": 105
+  },
+  "turret": {
+   "games": 105,
+   "replayed_exactly": 105
+  }
+ },
+ "games": [
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage10_seed6.jsonl",
+   "stage": 10,
+   "seed": 6,
+   "result": "dead",
+   "turns": 189,
+   "sha256": "bd2aa6b83d5fe2790484260900ad67238e377227d20dedbfbd816b2b4b4d9260",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage10_seed7.jsonl",
+   "stage": 10,
+   "seed": 7,
+   "result": "dead",
+   "turns": 180,
+   "sha256": "1772b62ac445f06a656ccc51eee338eedf9365796572ebebf5440a86b2c6bd2e",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage10_seed8.jsonl",
+   "stage": 10,
+   "seed": 8,
+   "result": "dead",
+   "turns": 154,
+   "sha256": "8d3bdcc7b63477fe914e6d81a46e758fbfb39d42c8c56e9d367e2ec1e3a2a148",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage11_seed6.jsonl",
+   "stage": 11,
+   "seed": 6,
+   "result": "dead",
+   "turns": 85,
+   "sha256": "80247a0f66ec831ae00b388d472a9f589e1564695dbe5995ccf3bc060bd29e3c",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage11_seed7.jsonl",
+   "stage": 11,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 89,
+   "sha256": "0cfa93412160318af1adbeb32523d8d172b2e3fa79e7eb1458799a00e104cc0b",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage11_seed8.jsonl",
+   "stage": 11,
+   "seed": 8,
+   "result": "dead",
+   "turns": 161,
+   "sha256": "faeb5f9890b1b30bab6e47cc5887ee1f232cce937d93209723323213945764cf",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage12_seed6.jsonl",
+   "stage": 12,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 227,
+   "sha256": "a7e6807a75b90fb2ca1050e0f8224d3a109528bda18a99723c04d5d325f28411",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage12_seed7.jsonl",
+   "stage": 12,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 130,
+   "sha256": "16775a7bcb7144a61ff969ffdbd0cb276c9b61c1382bc26ebd1553fae07dc01a",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage12_seed8.jsonl",
+   "stage": 12,
+   "seed": 8,
+   "result": "dead",
+   "turns": 141,
+   "sha256": "1e4d5371de1d11e18555e201679f72dd3663719044a6b9fc118132fffc91fa3f",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage13_seed6.jsonl",
+   "stage": 13,
+   "seed": 6,
+   "result": "dead",
+   "turns": 124,
+   "sha256": "8d410594b3ec185839ca5e6cb24eb9af12632a8b2e437265c1c95614f5906cf9",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage13_seed7.jsonl",
+   "stage": 13,
+   "seed": 7,
+   "result": "dead",
+   "turns": 104,
+   "sha256": "529aeb3ecce1ad86b571987584133ea1ed0f2d82a192030dbdfaffedb6b3bfb6",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage13_seed8.jsonl",
+   "stage": 13,
+   "seed": 8,
+   "result": "dead",
+   "turns": 114,
+   "sha256": "38a336cb93fab302f5da449d83b228beb51cd94c9f95f849f9f30dcc08cd1a57",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage14_seed6.jsonl",
+   "stage": 14,
+   "seed": 6,
+   "result": "dead",
+   "turns": 142,
+   "sha256": "c1292a16415490761194c60e25bfd7fc1f74368319d3086d8d1b81757bca1f97",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage14_seed7.jsonl",
+   "stage": 14,
+   "seed": 7,
+   "result": "dead",
+   "turns": 145,
+   "sha256": "bd3d51c2fa47e1bc0141e4b7c3ee9d69f40b8db551a968b09b5d8f01fa3f7d5b",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage14_seed8.jsonl",
+   "stage": 14,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 164,
+   "sha256": "008d2fda0b390064b98169fd729b2163bdfc3d2df8de9eae2559a3aa0ee839eb",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage15_seed6.jsonl",
+   "stage": 15,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 64,
+   "sha256": "e8173d4419f65df5d27a449b0aba850b48d65dc8b08e849889a2d56871cf8e90",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage15_seed7.jsonl",
+   "stage": 15,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 63,
+   "sha256": "5be7851df09e008e5fb8c6e14eb5e6293fb8af32fe7aa3fa2eee699bb1b4841b",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage15_seed8.jsonl",
+   "stage": 15,
+   "seed": 8,
+   "result": "dead",
+   "turns": 117,
+   "sha256": "8035598a5954ed052f60408a15b744f3db2556aee7186a20120fcd8b27d68a02",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage16_seed6.jsonl",
+   "stage": 16,
+   "seed": 6,
+   "result": "dead",
+   "turns": 173,
+   "sha256": "95f778a166b89be08b9b84a7da0506022afcea1e0bb8f74146eb344120c6c48c",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage16_seed7.jsonl",
+   "stage": 16,
+   "seed": 7,
+   "result": "won",
+   "turns": 161,
+   "sha256": "492c69415bdb95c7827131b7e27c0ccd85efe938a71ea60e4b7e9f12449870dc",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage16_seed8.jsonl",
+   "stage": 16,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 134,
+   "sha256": "7898933108b09aa0b1bdc69868bfd3b2d391aedebbb2873e6ef9e2ebaf059aaa",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage17_seed6.jsonl",
+   "stage": 17,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 89,
+   "sha256": "d557f0f5611df20320480aadaae7ebc518a4e264992f58bc47f61aa0caa89158",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage17_seed7.jsonl",
+   "stage": 17,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 139,
+   "sha256": "0ec3c18e3ae830c9e6fa1fd7a46d1c1e3e7334ce6010e520e814303d91960348",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage17_seed8.jsonl",
+   "stage": 17,
+   "seed": 8,
+   "result": "dead",
+   "turns": 67,
+   "sha256": "c8468d10be1736d8eed372674a14f9231e331ad4847879d473059f914f58c9b5",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage18_seed6.jsonl",
+   "stage": 18,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 170,
+   "sha256": "51d89af3f5b9b75da3edf996b16776dd2ec3f157d9b5b6a16eaec45c652be3f1",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage18_seed7.jsonl",
+   "stage": 18,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 155,
+   "sha256": "c3241c7e0cb8c115e7f2efff8a5f511f7b6fd19ced0469d41fceec12ae37e59b",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage18_seed8.jsonl",
+   "stage": 18,
+   "seed": 8,
+   "result": "dead",
+   "turns": 193,
+   "sha256": "6fe8a02f006c474b28567afcdfa4dbf70440f47bc6df9165dde03b9291400250",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage19_seed6.jsonl",
+   "stage": 19,
+   "seed": 6,
+   "result": "dead",
+   "turns": 76,
+   "sha256": "706d1eb6b7ff62da861783499151acc09ab1eb310709596d2e8b2ef96c231376",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage19_seed7.jsonl",
+   "stage": 19,
+   "seed": 7,
+   "result": "dead",
+   "turns": 50,
+   "sha256": "eb64c3bfbfdef50c53b8340292cf08ff62800c93bf4e796a168958375342474d",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage19_seed8.jsonl",
+   "stage": 19,
+   "seed": 8,
+   "result": "dead",
+   "turns": 73,
+   "sha256": "6934b67b66064d0635c98f2e4237823017c7c2d284b8f925c74f06bb551ac0b2",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage1_seed6.jsonl",
+   "stage": 1,
+   "seed": 6,
+   "result": "dead",
+   "turns": 105,
+   "sha256": "f09a655fbbef2fb6895d92189dc914b0db306ced98e03f68a0804c44c593bbd2",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage1_seed7.jsonl",
+   "stage": 1,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 127,
+   "sha256": "a465b171dc06e25f7bc977bbb3c0c3986a5469f0ff723c984a14330ae3e1c943",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage1_seed8.jsonl",
+   "stage": 1,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 121,
+   "sha256": "c814e5c76a91fcdc9260e3d6cbdc7ee1ce0b9d458a3dd1add96bd10d15ce3292",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage20_seed6.jsonl",
+   "stage": 20,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 69,
+   "sha256": "12646da012c4ab5b6b6f2e1024e97cb5ae1e7e9c67d151c3d14329af408da2d2",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage20_seed7.jsonl",
+   "stage": 20,
+   "seed": 7,
+   "result": "dead",
+   "turns": 123,
+   "sha256": "f1b986452272be53eb2eca5d5d84b0cb4d1ccbd19dc6e82f953c65baaa48ddb3",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage20_seed8.jsonl",
+   "stage": 20,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 70,
+   "sha256": "82dee7d32dd736dd4ced4198869fecb9a2f819dfd175f27533ea5ee5b26704af",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage21_seed6.jsonl",
+   "stage": 21,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 123,
+   "sha256": "4436a361835d5ab2a53b8ac823f2da0c7516e49931109cf1dc01e77307166de6",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage21_seed7.jsonl",
+   "stage": 21,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 93,
+   "sha256": "3585362021bd4c8cedae4b9bad2a7f6c4f25d6486a8f257716aca5d4b8185246",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage21_seed8.jsonl",
+   "stage": 21,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 113,
+   "sha256": "93fd8db6cbb8533239fe9c85dd2061bb8ed5987429b638b210b999f9560b8197",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage22_seed6.jsonl",
+   "stage": 22,
+   "seed": 6,
+   "result": "dead",
+   "turns": 114,
+   "sha256": "c506d735276a18976934c780d60157d990f7b48d13f37ab8b6ffabdc370ad04c",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage22_seed7.jsonl",
+   "stage": 22,
+   "seed": 7,
+   "result": "dead",
+   "turns": 90,
+   "sha256": "d71cf4bdbb48e48ba4adb6fe3592304f2628289ea1c8abb97bbff70bc4de7cb8",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage22_seed8.jsonl",
+   "stage": 22,
+   "seed": 8,
+   "result": "dead",
+   "turns": 112,
+   "sha256": "67f5a19da27d90c8f9419cb92f570038a9e7233ae7e43aebbf7cc9891d6e7953",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage23_seed6.jsonl",
+   "stage": 23,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 62,
+   "sha256": "b6ab4b31445f1341b39b4725aac00303741a29cd21931bd30352eff644bbe8e9",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage23_seed7.jsonl",
+   "stage": 23,
+   "seed": 7,
+   "result": "dead",
+   "turns": 126,
+   "sha256": "f6b5c4948364efd6df9e841ebd928cdceb102e5617a9bf0ccc1f952fc167192e",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage23_seed8.jsonl",
+   "stage": 23,
+   "seed": 8,
+   "result": "dead",
+   "turns": 146,
+   "sha256": "a28ade5bc4ccfeaf0b7b930c1942ed9a356ea8533490ad4824055ac6843aa3ce",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage24_seed6.jsonl",
+   "stage": 24,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 96,
+   "sha256": "ca12f96e5dd87932fba217ae155c431fee0fab73d3ee63455bfeca5f934bc709",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage24_seed7.jsonl",
+   "stage": 24,
+   "seed": 7,
+   "result": "won",
+   "turns": 142,
+   "sha256": "263dc475bf204c4854f8308ade41470dccaf5cf400328879397d55696ceaff03",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage24_seed8.jsonl",
+   "stage": 24,
+   "seed": 8,
+   "result": "dead",
+   "turns": 124,
+   "sha256": "ce45345f64e654abdb6b786a3251336f13d036014c902da194d9d4f45915b588",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage25_seed6.jsonl",
+   "stage": 25,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 97,
+   "sha256": "96c1a23c37b04fa669182cfce242d31a1cba0b881babc8fa675452746d8642d5",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage25_seed7.jsonl",
+   "stage": 25,
+   "seed": 7,
+   "result": "dead",
+   "turns": 133,
+   "sha256": "80edc98b2fbfbcd419f3e0be4e8eefd4027048652cec48d404f4c285b231735b",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage25_seed8.jsonl",
+   "stage": 25,
+   "seed": 8,
+   "result": "dead",
+   "turns": 186,
+   "sha256": "801877111093b0380c0cd8f099b8f7eb481901fef2c15dad0667d459199150e5",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage26_seed6.jsonl",
+   "stage": 26,
+   "seed": 6,
+   "result": "dead",
+   "turns": 100,
+   "sha256": "f62d931359e28b77a9c450f63b37cb6805f3ad1a27ce32fedee013422cff0074",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage26_seed7.jsonl",
+   "stage": 26,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 110,
+   "sha256": "4821be4da8c2fe556cb8888adb575c58e3bd3df8753fbee3218de4bd976d9087",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage26_seed8.jsonl",
+   "stage": 26,
+   "seed": 8,
+   "result": "dead",
+   "turns": 130,
+   "sha256": "412c5bf8c5035ee4f4fe0fca24197bf320a0dd87b35910a1aa299b9f4e2c5597",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage27_seed6.jsonl",
+   "stage": 27,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 156,
+   "sha256": "6ea7b4044666a6feb0bd4fa49bde0e6ed52550218e5d53eb54ffcffa3a7c1a10",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage27_seed7.jsonl",
+   "stage": 27,
+   "seed": 7,
+   "result": "dead",
+   "turns": 122,
+   "sha256": "35e51a76bf89d94d4e5391a49d6fb12299a77451a36992532a72890718ad8fae",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage27_seed8.jsonl",
+   "stage": 27,
+   "seed": 8,
+   "result": "dead",
+   "turns": 128,
+   "sha256": "0a9fac80ea3e3580fe538acfc635cdff2f4415c5f8ecaf8b969e5150dc208c05",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage28_seed6.jsonl",
+   "stage": 28,
+   "seed": 6,
+   "result": "dead",
+   "turns": 72,
+   "sha256": "94c20850302da16ebbbd905cff7a419cc39d36bf1777cbf419cb0beec038fc30",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage28_seed7.jsonl",
+   "stage": 28,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 139,
+   "sha256": "e8f2ef429ba61f14f97b53d1a537043f05a07afed9b07c206a8554c4c5c9b37c",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage28_seed8.jsonl",
+   "stage": 28,
+   "seed": 8,
+   "result": "dead",
+   "turns": 82,
+   "sha256": "3fcf8ea32d8cf5873cc5483de96be8ee22b94016682130fb7444aa362fe1345d",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage29_seed6.jsonl",
+   "stage": 29,
+   "seed": 6,
+   "result": "dead",
+   "turns": 117,
+   "sha256": "3d0ea309908ead28f2962c5fcb92677b123b04b0264cd0d3ba73497447bcc04f",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage29_seed7.jsonl",
+   "stage": 29,
+   "seed": 7,
+   "result": "dead",
+   "turns": 114,
+   "sha256": "bb59845d21dfafcc3424237cd968fb7e10b9a1b33adadef88189e3780d6b43bd",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage29_seed8.jsonl",
+   "stage": 29,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 143,
+   "sha256": "d10eee20dbfe89b27a059b8f981ffcec0f69c1dc39d6744867d8fb0412340bb8",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage2_seed6.jsonl",
+   "stage": 2,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 161,
+   "sha256": "e55e732ccc4a98032605a33f280573979c4d4badc51fb96eb3eb9081e3085b30",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage2_seed7.jsonl",
+   "stage": 2,
+   "seed": 7,
+   "result": "won",
+   "turns": 275,
+   "sha256": "c2e85fa5599e41472f52c24d73e73aa5326ada61e24fc14990816878b60a1551",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage2_seed8.jsonl",
+   "stage": 2,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 124,
+   "sha256": "5ec807d4766b0817397c7bbe5ff21dad7af3dd03625f1fae625e2f66f3068b46",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage30_seed6.jsonl",
+   "stage": 30,
+   "seed": 6,
+   "result": "dead",
+   "turns": 99,
+   "sha256": "36fc240d0dbca2d70f840c475e3e629172a61a24737c2b6a5cb37ac291bf257d",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage30_seed7.jsonl",
+   "stage": 30,
+   "seed": 7,
+   "result": "dead",
+   "turns": 100,
+   "sha256": "f659e271deeecc42500c9f34307f1425b205ab3586a3ca56a1c563f8b693c426",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage30_seed8.jsonl",
+   "stage": 30,
+   "seed": 8,
+   "result": "dead",
+   "turns": 132,
+   "sha256": "71acfce68645df6b9dd5a3ab37e185df93875f948afdcf74b45b74a36706aea6",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage31_seed6.jsonl",
+   "stage": 31,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 69,
+   "sha256": "e6cbf9dbbfd8217df9086445784c410e10eec3150a5be3a4a6aa4f125f12f93d",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage31_seed7.jsonl",
+   "stage": 31,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 72,
+   "sha256": "1549dfcca8fe24e533929791ac88e1f585ac604f7e8b3cb2be136aeec50fc66d",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage31_seed8.jsonl",
+   "stage": 31,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 96,
+   "sha256": "ddf73126da1904c88f0bca761b48e522c6465e8ae20c4b2f3a2ea9accc7bd0f3",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage32_seed6.jsonl",
+   "stage": 32,
+   "seed": 6,
+   "result": "dead",
+   "turns": 217,
+   "sha256": "7f6a46e419f9e38a2c5a8284ececc7be22a60568ef2b2c00b0e3a22b528c1f19",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage32_seed7.jsonl",
+   "stage": 32,
+   "seed": 7,
+   "result": "dead",
+   "turns": 252,
+   "sha256": "19cbd0c1d3accd3c12e09fea59ffef3b5a0e74b0405113504aa3a85a5cabee5c",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage32_seed8.jsonl",
+   "stage": 32,
+   "seed": 8,
+   "result": "dead",
+   "turns": 247,
+   "sha256": "a8c9fc0fb120debb13015bad27d385bc00cf10b83b5dd991d8c27b8a5ae65cf2",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage33_seed6.jsonl",
+   "stage": 33,
+   "seed": 6,
+   "result": "dead",
+   "turns": 89,
+   "sha256": "f5f6e71974ff849d0da6565505feecb057b62399f9411a8cedad8cc7e5d01a27",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage33_seed7.jsonl",
+   "stage": 33,
+   "seed": 7,
+   "result": "dead",
+   "turns": 85,
+   "sha256": "d1f1c16b43b0fabd2ca7dd24a0fe386a6a37714a4c5ba062999e2d0a62461ddc",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage33_seed8.jsonl",
+   "stage": 33,
+   "seed": 8,
+   "result": "dead",
+   "turns": 134,
+   "sha256": "63151526cfaa5dd32de9eeab0212940979c0a8b8935ade029d1fe0a8b401f1f9",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage34_seed6.jsonl",
+   "stage": 34,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 115,
+   "sha256": "9353f66b2823cdc2ec497e43e231c9c88a8bc432a4956c2c997c3d05e99fa2db",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage34_seed7.jsonl",
+   "stage": 34,
+   "seed": 7,
+   "result": "dead",
+   "turns": 155,
+   "sha256": "aae24a7a3486db75f57783fffae60b95092d1a7506a7a4549287731fe41f2d8a",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage34_seed8.jsonl",
+   "stage": 34,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 98,
+   "sha256": "533a41b0bc6479cdc755bad989c3ed9fc6d6dc68ecef1fbd5c52057ee77994e0",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage35_seed6.jsonl",
+   "stage": 35,
+   "seed": 6,
+   "result": "dead",
+   "turns": 181,
+   "sha256": "571b6d55f4d45eb7c1fc7e5a2f64854c967155e9ae6f9587eee4e25e9326af89",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage35_seed7.jsonl",
+   "stage": 35,
+   "seed": 7,
+   "result": "dead",
+   "turns": 121,
+   "sha256": "120ddc2ba7c0bd8fb4534dde20ae70bf1f8550cad7c39c7adbf0f8166a6def47",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage35_seed8.jsonl",
+   "stage": 35,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 169,
+   "sha256": "6b6822e15abbeff2aeeaa0209c9a939f3ed8097ea7a393f65d1240b13d75d576",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage3_seed6.jsonl",
+   "stage": 3,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 149,
+   "sha256": "f082b3e9133aeff766df067df9109b6f0d561c6bc9d56033df3405485cd91e3a",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage3_seed7.jsonl",
+   "stage": 3,
+   "seed": 7,
+   "result": "dead",
+   "turns": 93,
+   "sha256": "8d9d1668fb06ed1789bc478cbea3a77d7fad85f57b00412f93c47861c8138c33",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage3_seed8.jsonl",
+   "stage": 3,
+   "seed": 8,
+   "result": "dead",
+   "turns": 157,
+   "sha256": "24676149e9101efead99a5cc3f034a72c131368bfe40b4deff1661e11b2beddb",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage4_seed6.jsonl",
+   "stage": 4,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 73,
+   "sha256": "67c5739fec1fe16f540d90677b4d117fe3930672af7ad431ec83f2f74836d35e",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage4_seed7.jsonl",
+   "stage": 4,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 174,
+   "sha256": "472660e407c265dbbd1d3c8fb1611fb40e06104b08ac8c4b9e51b47d9279fbfc",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage4_seed8.jsonl",
+   "stage": 4,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 245,
+   "sha256": "14f4fe92a84e27dd620ab743198435939aff6072ec700e184dff1c087ea3e0a9",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage5_seed6.jsonl",
+   "stage": 5,
+   "seed": 6,
+   "result": "dead",
+   "turns": 85,
+   "sha256": "cbaf75d6ebe9ebbea791e9263829c7f9f737c209d1aa0b05cf900138bf48989a",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage5_seed7.jsonl",
+   "stage": 5,
+   "seed": 7,
+   "result": "dead",
+   "turns": 203,
+   "sha256": "42e6d59d0ff2f5954c94a4a2908089979e9bc7102116ffe7f4c25824bf8213b2",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage5_seed8.jsonl",
+   "stage": 5,
+   "seed": 8,
+   "result": "dead",
+   "turns": 103,
+   "sha256": "dae288408c210410f047f9b66aadab6bb677f132c38a0aa9f31cba4821f2b46d",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage6_seed6.jsonl",
+   "stage": 6,
+   "seed": 6,
+   "result": "dead",
+   "turns": 57,
+   "sha256": "e42e30b217932ea8c60eaf0e1234e99527e1a2c6d01286b93a68ad8447de33e5",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage6_seed7.jsonl",
+   "stage": 6,
+   "seed": 7,
+   "result": "dead",
+   "turns": 88,
+   "sha256": "eb3d369a13c75adb1b014e2dfbd1d5b33253a67ccd22efda28027e678154db27",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage6_seed8.jsonl",
+   "stage": 6,
+   "seed": 8,
+   "result": "dead",
+   "turns": 78,
+   "sha256": "fb4d9258f471a596b339ac3482f360d1a36bb936e41ce892108fd8452c75b42e",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage7_seed6.jsonl",
+   "stage": 7,
+   "seed": 6,
+   "result": "dead",
+   "turns": 122,
+   "sha256": "21500ceca946910f45bfa7e58914283e149f853b4ec4d4e9987b5e86883abb83",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage7_seed7.jsonl",
+   "stage": 7,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 98,
+   "sha256": "27cf6e068c1762d98cf31af0b51fae39e16b32986ee474d894d747ad3fde5298",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage7_seed8.jsonl",
+   "stage": 7,
+   "seed": 8,
+   "result": "dead",
+   "turns": 131,
+   "sha256": "e310bca131a680f2c731cad4243dc0853afaee7bd367c8af0c18bb194a5f8fc7",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage8_seed6.jsonl",
+   "stage": 8,
+   "seed": 6,
+   "result": "dead",
+   "turns": 137,
+   "sha256": "cbd42958dcc4286b92933d489c929450ebccbfb75720947b78eb5f7865840751",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage8_seed7.jsonl",
+   "stage": 8,
+   "seed": 7,
+   "result": "dead",
+   "turns": 115,
+   "sha256": "0fb0fffd229f6df34e0fe8383bf1323436d1712c0d2d34b4788d02f3b128db9a",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage8_seed8.jsonl",
+   "stage": 8,
+   "seed": 8,
+   "result": "dead",
+   "turns": 99,
+   "sha256": "d8bcc6ec0e0ed06632391eff686a0fd278b231dc08e013abd378b0efa16e28d5",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage9_seed6.jsonl",
+   "stage": 9,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 71,
+   "sha256": "3f15513f7b34b3099d412e9c1211fd64feab2e04e872418a2ed3e17c958205e6",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage9_seed7.jsonl",
+   "stage": 9,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 30,
+   "sha256": "a0084c60005a2caea6f852157b7b13f99c010ec4bfe0172796861e47f1562283",
+   "problems": []
+  },
+  {
+   "label": "baseline-guard",
+   "log": "baseline-guard_none-guard_turn_stage9_seed8.jsonl",
+   "stage": 9,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 42,
+   "sha256": "cbc1b9a4ef077a9b30ad1fef7aa7ad34ba4e5ad61099758c387b67443d0bc4da",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage10_seed6.jsonl",
+   "stage": 10,
+   "seed": 6,
+   "result": "dead",
+   "turns": 85,
+   "sha256": "d5b9b611eead5edc180aa38dc5ccf705826d19c078face1622067ad4eff198ae",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage10_seed7.jsonl",
+   "stage": 10,
+   "seed": 7,
+   "result": "dead",
+   "turns": 166,
+   "sha256": "4c12d4d3a054ab2692bc540735a77df4647f4f91971818a8f00e1585c4b2cd56",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage10_seed8.jsonl",
+   "stage": 10,
+   "seed": 8,
+   "result": "dead",
+   "turns": 194,
+   "sha256": "557a4bb4cd79af10728cc229cc50e8b3e08e0b36904a8b7010b185079aae625e",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage11_seed6.jsonl",
+   "stage": 11,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 76,
+   "sha256": "499adce351ff149177970536466157b1a368fd721d302f26327d6d8238ed24e7",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage11_seed7.jsonl",
+   "stage": 11,
+   "seed": 7,
+   "result": "dead",
+   "turns": 106,
+   "sha256": "71e0d59131ca18b7a7e742f058f6f99c1d1c239d5a6c2ce3855943cc02f88218",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage11_seed8.jsonl",
+   "stage": 11,
+   "seed": 8,
+   "result": "dead",
+   "turns": 75,
+   "sha256": "6a085bda07ca7f7924f592a0bb5474331b390f65431ccbec166f6a03c3eabf7d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage12_seed6.jsonl",
+   "stage": 12,
+   "seed": 6,
+   "result": "dead",
+   "turns": 86,
+   "sha256": "852849e10a6e6538457930affdf108573bbba805eb51d684d529b21289883b1a",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage12_seed7.jsonl",
+   "stage": 12,
+   "seed": 7,
+   "result": "dead",
+   "turns": 76,
+   "sha256": "0494d3dab8ff674ae3384602dbd18c2c17ebddddcb3895455e194632b11a1a6d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage12_seed8.jsonl",
+   "stage": 12,
+   "seed": 8,
+   "result": "dead",
+   "turns": 131,
+   "sha256": "47c25b24b209009bfd51e7497b955e10a189ff20fbf8de224af82aa8422b2c01",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage13_seed6.jsonl",
+   "stage": 13,
+   "seed": 6,
+   "result": "dead",
+   "turns": 97,
+   "sha256": "81c81aaf7294ada335d2429c9461d45287f73fd158915c61001377ac32ad0fec",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage13_seed7.jsonl",
+   "stage": 13,
+   "seed": 7,
+   "result": "dead",
+   "turns": 78,
+   "sha256": "c08aefedfb5ac9d2031b12f60cab34f7b46454412cd925f343803301ee5deb3d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage13_seed8.jsonl",
+   "stage": 13,
+   "seed": 8,
+   "result": "dead",
+   "turns": 119,
+   "sha256": "32392a6413fb5d146a4e8c48b19a0a6a8d9f9dcc928b551cf9a15b0eab83cfb9",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage14_seed6.jsonl",
+   "stage": 14,
+   "seed": 6,
+   "result": "dead",
+   "turns": 87,
+   "sha256": "0f4efd9555cdfdcac38d0698982703ed993877424d4df8dbe0479e5136bbcdc9",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage14_seed7.jsonl",
+   "stage": 14,
+   "seed": 7,
+   "result": "dead",
+   "turns": 47,
+   "sha256": "4ed06f8198737d780942c85676e7787f10d29895e176b8e0a557fe7d3358da93",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage14_seed8.jsonl",
+   "stage": 14,
+   "seed": 8,
+   "result": "dead",
+   "turns": 96,
+   "sha256": "028f79f023304c33bfe01830a101c1fdb58029e83bc9e5bf3d269afb94d1ffa9",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage15_seed6.jsonl",
+   "stage": 15,
+   "seed": 6,
+   "result": "dead",
+   "turns": 85,
+   "sha256": "7dc89fc382b1142f1b4468de1d0b4d09b93807dafd26a56fa4e363e80d0394ff",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage15_seed7.jsonl",
+   "stage": 15,
+   "seed": 7,
+   "result": "dead",
+   "turns": 62,
+   "sha256": "d2fa5a37ad77517cf988d26fcc5fa71a2a369b6b0770301c14c32718fb3b3498",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage15_seed8.jsonl",
+   "stage": 15,
+   "seed": 8,
+   "result": "dead",
+   "turns": 84,
+   "sha256": "4bcb95e3058f415224d3aef0d26433266f648968ce8e323eb6d3ed121ee48ae3",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage16_seed6.jsonl",
+   "stage": 16,
+   "seed": 6,
+   "result": "dead",
+   "turns": 63,
+   "sha256": "e8ce93ed50e9a658fdf25168a207106b35362c11b680e613640e26ba6f551b35",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage16_seed7.jsonl",
+   "stage": 16,
+   "seed": 7,
+   "result": "dead",
+   "turns": 53,
+   "sha256": "785e42c2742fcdc337d32dc900bcfb6cd27e428422e639fe425253a7c77e7b6a",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage16_seed8.jsonl",
+   "stage": 16,
+   "seed": 8,
+   "result": "dead",
+   "turns": 85,
+   "sha256": "f3edd4cefb7e4366b4afa88abc2be705a0fdaeb2338429ca70c32e0009d6405a",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage17_seed6.jsonl",
+   "stage": 17,
+   "seed": 6,
+   "result": "dead",
+   "turns": 53,
+   "sha256": "825f7848794c17aeae6f163a39f6cd5bb07bc2d82a465e744dac524d2ef393ca",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage17_seed7.jsonl",
+   "stage": 17,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 35,
+   "sha256": "3c4339d293f4ec5aac1718f934598e6cc90da8a87cc1dd43da54e556914f782d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage17_seed8.jsonl",
+   "stage": 17,
+   "seed": 8,
+   "result": "dead",
+   "turns": 51,
+   "sha256": "aa5023153e7b3d166772e5739dea92d17bab1e0bbca4536854a462d48560595a",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage18_seed6.jsonl",
+   "stage": 18,
+   "seed": 6,
+   "result": "dead",
+   "turns": 83,
+   "sha256": "fd80508f578ffa899e4db28a1359778c61faa4d35d2bb6cbe3b15fc34c9d8441",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage18_seed7.jsonl",
+   "stage": 18,
+   "seed": 7,
+   "result": "dead",
+   "turns": 95,
+   "sha256": "10d24ca4daf53e00e3476d36f50ae7883ec0a3e2cef61c46e1685b2f2029bf19",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage18_seed8.jsonl",
+   "stage": 18,
+   "seed": 8,
+   "result": "dead",
+   "turns": 116,
+   "sha256": "577687d57821b9446b51ab01fc3d368c8ff6458e63909683a43b27540ea1f141",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage19_seed6.jsonl",
+   "stage": 19,
+   "seed": 6,
+   "result": "dead",
+   "turns": 61,
+   "sha256": "8c9266fb20bf89330d3425569d1f193ce46d12a938f9f4d5a4d03d405df789a8",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage19_seed7.jsonl",
+   "stage": 19,
+   "seed": 7,
+   "result": "dead",
+   "turns": 45,
+   "sha256": "597288115aab88f57a37a3a041e65a62862dd594a98e520244dc60d4e03449ef",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage19_seed8.jsonl",
+   "stage": 19,
+   "seed": 8,
+   "result": "dead",
+   "turns": 35,
+   "sha256": "6d88bb8c119b00f5207e5d3db3aa76718d2d1405dd39810907d0f3fe70318b03",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage1_seed6.jsonl",
+   "stage": 1,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 129,
+   "sha256": "675a337ba4fd46f2048340d5a6e91eac090ef8eb1cced8cdd25ae533c12b2be1",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage1_seed7.jsonl",
+   "stage": 1,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 130,
+   "sha256": "0196fdc172c84c6e3f3c73d15731407e235de31b03316a287dcb5a8eb2f89be6",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage1_seed8.jsonl",
+   "stage": 1,
+   "seed": 8,
+   "result": "won",
+   "turns": 129,
+   "sha256": "7cd0b2ae665ffabcf89cb2d70aac00bbab1a4fe713652f1be4ff5e77e9c86232",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage20_seed6.jsonl",
+   "stage": 20,
+   "seed": 6,
+   "result": "dead",
+   "turns": 120,
+   "sha256": "4cc095224bd9c3c64a56a27dd1532230f7ef727faa65c33291d19a545f73908d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage20_seed7.jsonl",
+   "stage": 20,
+   "seed": 7,
+   "result": "dead",
+   "turns": 119,
+   "sha256": "4b6f3bf0784f747b12fbb72a7b93222ec89197fdff87be69d09f156d782bb9b8",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage20_seed8.jsonl",
+   "stage": 20,
+   "seed": 8,
+   "result": "dead",
+   "turns": 124,
+   "sha256": "92f4c206a130272059f3059924ae870180802d0e7dda03a1986625bc67fafc14",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage21_seed6.jsonl",
+   "stage": 21,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 143,
+   "sha256": "6d2cce4517caec6a6aae13fd9ce340dc488de7b25dd93f2dd5821f46a80802cd",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage21_seed7.jsonl",
+   "stage": 21,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 93,
+   "sha256": "6a12ffb8fc63182ac31f259147c43fdfd26b908361e5ac8f7fdc91dcd2645b4b",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage21_seed8.jsonl",
+   "stage": 21,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 113,
+   "sha256": "e7cd48a516e3740e69a76c21a9c5a422643cce9a2f6b23faa8bcbdf164c4ce13",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage22_seed6.jsonl",
+   "stage": 22,
+   "seed": 6,
+   "result": "dead",
+   "turns": 139,
+   "sha256": "41022687c401b5584830fd9bb338e8784fd876f39219e85344735c693433b7b6",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage22_seed7.jsonl",
+   "stage": 22,
+   "seed": 7,
+   "result": "dead",
+   "turns": 42,
+   "sha256": "565ca5db50ed5a78b17327fc78e4814c503940f39bdfe88344c1739bc7398276",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage22_seed8.jsonl",
+   "stage": 22,
+   "seed": 8,
+   "result": "dead",
+   "turns": 40,
+   "sha256": "bb21bf4586ba79c275f017417d35949f310cf2965cc1620041dad6101d525696",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage23_seed6.jsonl",
+   "stage": 23,
+   "seed": 6,
+   "result": "dead",
+   "turns": 92,
+   "sha256": "6343f6f071b1e38c86f03d6f6c2b64790af854bdc3e7ed3344edb662d48d2d55",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage23_seed7.jsonl",
+   "stage": 23,
+   "seed": 7,
+   "result": "dead",
+   "turns": 125,
+   "sha256": "fc0bd79c66cf5af1f310f51fea7c04df50ae3127a9a8f1dd69132c16d6d377eb",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage23_seed8.jsonl",
+   "stage": 23,
+   "seed": 8,
+   "result": "dead",
+   "turns": 118,
+   "sha256": "58157b0281456eec013c830b879f3de94dfd6ceac4f5c65697b4df08f767b463",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage24_seed6.jsonl",
+   "stage": 24,
+   "seed": 6,
+   "result": "dead",
+   "turns": 64,
+   "sha256": "8f97e5be0a100bcdc81306262a1a457dbfa528e8ec551d96b8714d544f484f20",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage24_seed7.jsonl",
+   "stage": 24,
+   "seed": 7,
+   "result": "dead",
+   "turns": 63,
+   "sha256": "09160d97556ce34800775819814e2ce1c45f2b4a8ef2a9459159fe38bf8d5cfc",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage24_seed8.jsonl",
+   "stage": 24,
+   "seed": 8,
+   "result": "dead",
+   "turns": 78,
+   "sha256": "2cfb2438cb490b776acfbbaf920f4c005033ad903613049b00d5ac5495395940",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage25_seed6.jsonl",
+   "stage": 25,
+   "seed": 6,
+   "result": "dead",
+   "turns": 48,
+   "sha256": "4807a4f7b412d59c9b685c4e5f2fbd643223cae8c8a38a9af4be0457cc6617b5",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage25_seed7.jsonl",
+   "stage": 25,
+   "seed": 7,
+   "result": "dead",
+   "turns": 57,
+   "sha256": "97d61ee9b15ab1665d9400ae3b187a14b0e0e636ecc8ea830d7404bb2cc40aa3",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage25_seed8.jsonl",
+   "stage": 25,
+   "seed": 8,
+   "result": "dead",
+   "turns": 86,
+   "sha256": "a3f4363943ac48e0ce55da65fcb246e1b473ba4b2ebfc1ad6a52e9b4db4bff13",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage26_seed6.jsonl",
+   "stage": 26,
+   "seed": 6,
+   "result": "dead",
+   "turns": 38,
+   "sha256": "6acacd8873a523ac733a5905c6583fd5e2b3a1c5e4ad1d94c6ffd7ff2f9e7e16",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage26_seed7.jsonl",
+   "stage": 26,
+   "seed": 7,
+   "result": "dead",
+   "turns": 62,
+   "sha256": "8e2d0ac808b19ccc817ec4f9383614bbb467cdf66298517bc6ac17e6a38f2925",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage26_seed8.jsonl",
+   "stage": 26,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 173,
+   "sha256": "fd547f74041cd1dfb26eb38fe29dd14263e81acccc4cf7e2ec8d6a820624a756",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage27_seed6.jsonl",
+   "stage": 27,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 92,
+   "sha256": "b9cb2ecba4ab0aa5e58fc3a5bf0373984562e27f1cb128a09eb598565ee31c6e",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage27_seed7.jsonl",
+   "stage": 27,
+   "seed": 7,
+   "result": "dead",
+   "turns": 108,
+   "sha256": "25843893c66cadfd6b9224ed82bf511b140eebf04d98ec1443513694e8ed88d3",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage27_seed8.jsonl",
+   "stage": 27,
+   "seed": 8,
+   "result": "dead",
+   "turns": 125,
+   "sha256": "26b5a60216482d3dd4302308225a73349a31702603f770de288a366ef4a22211",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage28_seed6.jsonl",
+   "stage": 28,
+   "seed": 6,
+   "result": "dead",
+   "turns": 56,
+   "sha256": "3a0ad1329d7f79d0a906617c446c33e6c6d7201a2de3baab8b7ac0562eabc386",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage28_seed7.jsonl",
+   "stage": 28,
+   "seed": 7,
+   "result": "dead",
+   "turns": 86,
+   "sha256": "52a41c92f89f7b87c7996ca36511be20f0f27c9f155415cccc7dc71a5720b8e9",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage28_seed8.jsonl",
+   "stage": 28,
+   "seed": 8,
+   "result": "dead",
+   "turns": 89,
+   "sha256": "dd2612af8bc86b6927ddb836313562f89f37832384dde8b26603fb569eab2743",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage29_seed6.jsonl",
+   "stage": 29,
+   "seed": 6,
+   "result": "dead",
+   "turns": 59,
+   "sha256": "fca40cb8e1387abd4e18a16dd9554d1a305773624cfec8355d6c8c48275e5dfe",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage29_seed7.jsonl",
+   "stage": 29,
+   "seed": 7,
+   "result": "dead",
+   "turns": 133,
+   "sha256": "63572c9a52b09fabe93edd9883ebb1963f0c75caea82b478005fbb86e158809d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage29_seed8.jsonl",
+   "stage": 29,
+   "seed": 8,
+   "result": "dead",
+   "turns": 176,
+   "sha256": "908e0663b11b550ed1a749c350f589297a0714c3606eb572d560194512cb9ac9",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage2_seed6.jsonl",
+   "stage": 2,
+   "seed": 6,
+   "result": "won",
+   "turns": 169,
+   "sha256": "7887ae6eda9543dfbb8e45cfb544952d7cd2205711cc42beb8df4b5004542503",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage2_seed7.jsonl",
+   "stage": 2,
+   "seed": 7,
+   "result": "dead",
+   "turns": 60,
+   "sha256": "61b9d463ef3c958118c81e4d9e9cb17cf159b9fa247e8442d654804784882348",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage2_seed8.jsonl",
+   "stage": 2,
+   "seed": 8,
+   "result": "timeout",
+   "turns": 359,
+   "sha256": "8355143e25aac54d070d294fe3e45537582fae48405781426e8fc5c5cc7c7db4",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage30_seed6.jsonl",
+   "stage": 30,
+   "seed": 6,
+   "result": "dead",
+   "turns": 112,
+   "sha256": "e6c7c498425798ee1a1beec3da92903dfa3ee35d3ace2b405f46edc02a0699b8",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage30_seed7.jsonl",
+   "stage": 30,
+   "seed": 7,
+   "result": "dead",
+   "turns": 127,
+   "sha256": "6265e34cbcbfc74dc37ee811655d9b5b10c34e823811292be8c3b212bb8c9562",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage30_seed8.jsonl",
+   "stage": 30,
+   "seed": 8,
+   "result": "dead",
+   "turns": 155,
+   "sha256": "2056a536056b799de6d1940c0902a6eeb2a8a3aa006fd7dc64475455ce67497a",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage31_seed6.jsonl",
+   "stage": 31,
+   "seed": 6,
+   "result": "dead",
+   "turns": 133,
+   "sha256": "f3d584e04f1521dc607eb02538da52384380aa2d16f71657d8613142c9d6b0bc",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage31_seed7.jsonl",
+   "stage": 31,
+   "seed": 7,
+   "result": "dead",
+   "turns": 108,
+   "sha256": "37772ab2c695b3de68a12528cda2190fe95e8ded9b83eca5180ed4bc92769f11",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage31_seed8.jsonl",
+   "stage": 31,
+   "seed": 8,
+   "result": "dead",
+   "turns": 100,
+   "sha256": "f9bdb4ebb78240707461f170df992e67e861df80988dd1dac6afed085a4bb072",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage32_seed6.jsonl",
+   "stage": 32,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 140,
+   "sha256": "a2a1386b4498dd76f94df5f21f8909588101d4b405c0dec16584e6669c46219c",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage32_seed7.jsonl",
+   "stage": 32,
+   "seed": 7,
+   "result": "dead",
+   "turns": 57,
+   "sha256": "f6023b973858f76e60ee582b2bca31a21278f0a504baec21b37f7a1c8b686d8e",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage32_seed8.jsonl",
+   "stage": 32,
+   "seed": 8,
+   "result": "dead",
+   "turns": 71,
+   "sha256": "bc319b3e27d82c5a5f2b6fba72beaa2d1035fe442c5ea77246b95a7eb59c009e",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage33_seed6.jsonl",
+   "stage": 33,
+   "seed": 6,
+   "result": "dead",
+   "turns": 52,
+   "sha256": "45e4c5fa4f8563fdeca4ccd0bea46c5e2c25f3afef5e97121c5cae2e7e761b2b",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage33_seed7.jsonl",
+   "stage": 33,
+   "seed": 7,
+   "result": "dead",
+   "turns": 85,
+   "sha256": "2b839e97eca52812b3e29dac08abc026d61e8d8ec40d36aad3432b4619202c34",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage33_seed8.jsonl",
+   "stage": 33,
+   "seed": 8,
+   "result": "dead",
+   "turns": 71,
+   "sha256": "f4c406df32716fc9373af6bc27d3dfcf8859309af038e8aa3555ca10ada8427c",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage34_seed6.jsonl",
+   "stage": 34,
+   "seed": 6,
+   "result": "dead",
+   "turns": 148,
+   "sha256": "1c8e91d8aad55db8bb48e2faf699a1da907517678edc01dfaf60472a9ddf658a",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage34_seed7.jsonl",
+   "stage": 34,
+   "seed": 7,
+   "result": "dead",
+   "turns": 95,
+   "sha256": "615a63b8c771059cd4bbcae8ef207063b776b8cc95cc39f04b6081718be60e12",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage34_seed8.jsonl",
+   "stage": 34,
+   "seed": 8,
+   "result": "dead",
+   "turns": 110,
+   "sha256": "509e61a09e8780c24f54531764229459e8a831a4fc3e9957fa98164b1fd7eb7a",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage35_seed6.jsonl",
+   "stage": 35,
+   "seed": 6,
+   "result": "dead",
+   "turns": 110,
+   "sha256": "aa26883f3b443c0d4efd19412ce191c77194dc3ae8537b70b94751992d0590df",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage35_seed7.jsonl",
+   "stage": 35,
+   "seed": 7,
+   "result": "dead",
+   "turns": 122,
+   "sha256": "b025bb2d8d6453f4877edbfa46617f01d2a356f32a5a85510c0b9106f1016955",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage35_seed8.jsonl",
+   "stage": 35,
+   "seed": 8,
+   "result": "dead",
+   "turns": 110,
+   "sha256": "1ddff08fcf5e4fcaeea59ce5d2de77232a0038588d35b726bf767ea943c56638",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage3_seed6.jsonl",
+   "stage": 3,
+   "seed": 6,
+   "result": "dead",
+   "turns": 43,
+   "sha256": "4794cfbf1c3211a35eedb2cac59c6632308422c3fb039719ef0b0cbc6339cd7d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage3_seed7.jsonl",
+   "stage": 3,
+   "seed": 7,
+   "result": "dead",
+   "turns": 167,
+   "sha256": "aa65ffc143dec674306ace7b902f35427821a6b353c14e33e80e85a2be159066",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage3_seed8.jsonl",
+   "stage": 3,
+   "seed": 8,
+   "result": "dead",
+   "turns": 139,
+   "sha256": "9f51a0ab4693483e58d5988f4724673c2169456a7c33445da3a6452c71d96a2e",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage4_seed6.jsonl",
+   "stage": 4,
+   "seed": 6,
+   "result": "dead",
+   "turns": 154,
+   "sha256": "b463556504b2d8ec0b74fa5a20ed296d020d1c470d89d0e2cdf90e0eefcaaaff",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage4_seed7.jsonl",
+   "stage": 4,
+   "seed": 7,
+   "result": "dead",
+   "turns": 116,
+   "sha256": "2f3acca4107a2a2e462a33e7fdf3a1874740f0e724990c80f9abe90f4d45d12f",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage4_seed8.jsonl",
+   "stage": 4,
+   "seed": 8,
+   "result": "dead",
+   "turns": 178,
+   "sha256": "d652fc046e334f91f1f38e9265a9228f4af6b6d28d4993d71dc8c036bb990216",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage5_seed6.jsonl",
+   "stage": 5,
+   "seed": 6,
+   "result": "dead",
+   "turns": 101,
+   "sha256": "d1d05994c6b6878d824b145dd6c43ba14f779491fa7dba0861f098597280a33b",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage5_seed7.jsonl",
+   "stage": 5,
+   "seed": 7,
+   "result": "dead",
+   "turns": 64,
+   "sha256": "bfa897003e26dff686dfbaca20882adc141ea690da0ab543887cccc9be68bc20",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage5_seed8.jsonl",
+   "stage": 5,
+   "seed": 8,
+   "result": "won",
+   "turns": 148,
+   "sha256": "07f540ea5985f47d5214f2cafc9995adf84aa532a319f498144694f1d11643d3",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage6_seed6.jsonl",
+   "stage": 6,
+   "seed": 6,
+   "result": "dead",
+   "turns": 74,
+   "sha256": "3c93c01a7707ddd0646ba84e363f33ddf4a5f7163c8721442e4b6bc27ba2c25f",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage6_seed7.jsonl",
+   "stage": 6,
+   "seed": 7,
+   "result": "dead",
+   "turns": 95,
+   "sha256": "6205f01c14c8cf1f46fb013562b2f0e7dab5234b81513cac06df89afe81bcd76",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage6_seed8.jsonl",
+   "stage": 6,
+   "seed": 8,
+   "result": "dead",
+   "turns": 134,
+   "sha256": "f60ae341c4edb9305be847ba32b5f14453ad6a9b6fbb4b967465eec3cb986d41",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage7_seed6.jsonl",
+   "stage": 7,
+   "seed": 6,
+   "result": "dead",
+   "turns": 156,
+   "sha256": "0fd9a8466aba5dd1bab4d1a7d46774cdb3af11c34160dcf0db56c050b844c713",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage7_seed7.jsonl",
+   "stage": 7,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 74,
+   "sha256": "758389a471bd4fec94240ab6bda1e504997c97b706341f78caee983f304fa2a9",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage7_seed8.jsonl",
+   "stage": 7,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 145,
+   "sha256": "618bf0bf879717107e7280fa456ce7957c9c364c67aa19eb6dff77febb7c9b55",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage8_seed6.jsonl",
+   "stage": 8,
+   "seed": 6,
+   "result": "won",
+   "turns": 181,
+   "sha256": "361f787fef2a7980d4e29cb1a0ef4efc9153a70d5d07b59a09364ed3e98ceae5",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage8_seed7.jsonl",
+   "stage": 8,
+   "seed": 7,
+   "result": "dead",
+   "turns": 88,
+   "sha256": "9ec7e779165bd16b959af67ea9790fde2961193a4903892b985be892e7ade41c",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage8_seed8.jsonl",
+   "stage": 8,
+   "seed": 8,
+   "result": "dead",
+   "turns": 93,
+   "sha256": "06a9459ad8c488e7aebad5ae118124d7ffc4997d7e8008adbc26eb3f90861d72",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage9_seed6.jsonl",
+   "stage": 9,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 63,
+   "sha256": "9e7afbbe4da4001270402fff9c2cb5ccb7aedf057236db3fcb840c53242ef3bf",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage9_seed7.jsonl",
+   "stage": 9,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 34,
+   "sha256": "bd0eae5e24e96097fe6d5ed19b41705264de7928997304c7d6d9d55c6d15d9dc",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint",
+   "log": "baseline-hint_none-hint_turn_stage9_seed8.jsonl",
+   "stage": 9,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 50,
+   "sha256": "37e9cb70879179be1f540835d731d22c8813de57a9f9d231fb5f04b619b4496d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage10_seed6.jsonl",
+   "stage": 10,
+   "seed": 6,
+   "result": "won",
+   "turns": 187,
+   "sha256": "84308b45b1d842a78b4e0f6be8cce8cf0013c90dc1133a1c77bf2621afbd6669",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage10_seed7.jsonl",
+   "stage": 10,
+   "seed": 7,
+   "result": "dead",
+   "turns": 141,
+   "sha256": "4b0276119a31d2ae4f8e55e3c6dc5c8d68004724f9e60d47a2557222863ef080",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage10_seed8.jsonl",
+   "stage": 10,
+   "seed": 8,
+   "result": "won",
+   "turns": 201,
+   "sha256": "e67799c889e296a8597f6e3242b947f331992febe3dfbd147b9e65ad39dff29c",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage11_seed6.jsonl",
+   "stage": 11,
+   "seed": 6,
+   "result": "dead",
+   "turns": 73,
+   "sha256": "a8996f8a34c0994f0f4d9b24c89dac9de8851bf272ff7e1602fb04404daa798e",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage11_seed7.jsonl",
+   "stage": 11,
+   "seed": 7,
+   "result": "dead",
+   "turns": 51,
+   "sha256": "f8632c4ecd079eae10db3339b2a2cb4fcc3e81edf96c2e947682d4faa05c8dfb",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage11_seed8.jsonl",
+   "stage": 11,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 49,
+   "sha256": "f850aa8ce2e2aec5ca4981ffb4af877537ea01b3bc90c3015549b4fe3d9a998b",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage12_seed6.jsonl",
+   "stage": 12,
+   "seed": 6,
+   "result": "dead",
+   "turns": 92,
+   "sha256": "96333b306922247c10f8eaa8d8e681f9c1111434c351ed282524100dfae72b2f",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage12_seed7.jsonl",
+   "stage": 12,
+   "seed": 7,
+   "result": "dead",
+   "turns": 157,
+   "sha256": "52cc4a2e7a919455443140d49200319c2c7edae1962bb4500b09967b1560c4fd",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage12_seed8.jsonl",
+   "stage": 12,
+   "seed": 8,
+   "result": "dead",
+   "turns": 135,
+   "sha256": "e5bfcc3b9a59672e8104791e6d3c5313a4299a094be733c9656e6db63d58c005",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage13_seed6.jsonl",
+   "stage": 13,
+   "seed": 6,
+   "result": "dead",
+   "turns": 128,
+   "sha256": "da537c0652f0e08b35f3b46ce4d51712794fb9e87536dbd36695c4e293e02901",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage13_seed7.jsonl",
+   "stage": 13,
+   "seed": 7,
+   "result": "dead",
+   "turns": 105,
+   "sha256": "b157f2a522f4eff7253c3f55c9c4e5802106a2264464cc1d050d40cc7495b0e4",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage13_seed8.jsonl",
+   "stage": 13,
+   "seed": 8,
+   "result": "dead",
+   "turns": 116,
+   "sha256": "5e6b4fb48950a8c5a01de20131c0c99810ece8218fa458770a18ba1429ebaab8",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage14_seed6.jsonl",
+   "stage": 14,
+   "seed": 6,
+   "result": "dead",
+   "turns": 116,
+   "sha256": "394945e9f7cb8d9bd670a6d06879e448080ad9c91ad0c0e7826a4631a88d1213",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage14_seed7.jsonl",
+   "stage": 14,
+   "seed": 7,
+   "result": "dead",
+   "turns": 84,
+   "sha256": "54f2e87d2985ed5248da23d12100e038df0d37e35aff8d5670358d0df916cc3a",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage14_seed8.jsonl",
+   "stage": 14,
+   "seed": 8,
+   "result": "won",
+   "turns": 184,
+   "sha256": "b8ff7dbe2844e4d6269cf11c48eab966011839209bc131b1222b641d1154070f",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage15_seed6.jsonl",
+   "stage": 15,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 133,
+   "sha256": "e97f16f7f8dd4295a4f62ae806e8cdebdf7d23e7fca6d22cb4c5ee2d3d412837",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage15_seed7.jsonl",
+   "stage": 15,
+   "seed": 7,
+   "result": "dead",
+   "turns": 81,
+   "sha256": "8f633ba6a144f9014006d7beaa547652c9df839b35e72836539a9be33af79814",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage15_seed8.jsonl",
+   "stage": 15,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 67,
+   "sha256": "f6db1a6eb1a19da4a1cb09e0193e9d0e4295ed6d2509f514945f4f4760f72d3d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage16_seed6.jsonl",
+   "stage": 16,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 135,
+   "sha256": "56c17578c37cb3eeb0a1426a8d1e547b72477e0dfa84199fc929ff89db5cdace",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage16_seed7.jsonl",
+   "stage": 16,
+   "seed": 7,
+   "result": "dead",
+   "turns": 114,
+   "sha256": "110b9822d0ae1c91e93769614e6d94f238889a65a52fb24a275fb108ac637b4b",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage16_seed8.jsonl",
+   "stage": 16,
+   "seed": 8,
+   "result": "dead",
+   "turns": 139,
+   "sha256": "b0b3e1da5bb44b7683f474d6275cd07db4be50d6c22f20c49839e116e4423708",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage17_seed6.jsonl",
+   "stage": 17,
+   "seed": 6,
+   "result": "dead",
+   "turns": 49,
+   "sha256": "5d6efa50b046de795b9115a927429b16192999de89c5cddae08ed3ee2b4cf001",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage17_seed7.jsonl",
+   "stage": 17,
+   "seed": 7,
+   "result": "dead",
+   "turns": 61,
+   "sha256": "c46c051830a55d8f2fd02a9200b6b6e82388851cffc28fd292246fde9f32696c",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage17_seed8.jsonl",
+   "stage": 17,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 138,
+   "sha256": "5762084cb925d723e379fca4f9650d5e92125300530ab7fb43aaa0ea0bf4dc77",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage18_seed6.jsonl",
+   "stage": 18,
+   "seed": 6,
+   "result": "dead",
+   "turns": 74,
+   "sha256": "a56044885e5909c00d648f3f0d8c1602f4060144aaabda388da718c762f4b9a5",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage18_seed7.jsonl",
+   "stage": 18,
+   "seed": 7,
+   "result": "dead",
+   "turns": 63,
+   "sha256": "b9cf452f26664553e8701e009e84356ba0b92470957e940630433be7640c7c60",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage18_seed8.jsonl",
+   "stage": 18,
+   "seed": 8,
+   "result": "dead",
+   "turns": 140,
+   "sha256": "55063149dc9a0da0c523ed0e0ece6deaf37d7f2d934f2d5e0cdfc160fbc03030",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage19_seed6.jsonl",
+   "stage": 19,
+   "seed": 6,
+   "result": "dead",
+   "turns": 50,
+   "sha256": "91919032a55fd0c0c418f2c1f74b765b257f933293e9fed064562971df98f416",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage19_seed7.jsonl",
+   "stage": 19,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 69,
+   "sha256": "8a406020dc7150fba76a98f7130183815c64a5a64a45e371f4cd5b83890c46e8",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage19_seed8.jsonl",
+   "stage": 19,
+   "seed": 8,
+   "result": "dead",
+   "turns": 49,
+   "sha256": "f6541227df9b14703a0afcd3d500dd281fc796053c6cb6f8532a12672dcc191f",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage1_seed6.jsonl",
+   "stage": 1,
+   "seed": 6,
+   "result": "dead",
+   "turns": 121,
+   "sha256": "d8f9ac2f68491c85a86edeec9389b7e6d002db6f766e69f642d2fa62f78369fe",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage1_seed7.jsonl",
+   "stage": 1,
+   "seed": 7,
+   "result": "won",
+   "turns": 160,
+   "sha256": "0192d426689066ecdedfabff0cfb29d9d836926d6ec50952bf9d570a68c7d10d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage1_seed8.jsonl",
+   "stage": 1,
+   "seed": 8,
+   "result": "won",
+   "turns": 138,
+   "sha256": "98754b59c67e00b675949e9112531310aa78cc1d3c6a0f12fac7c1d4393a98ed",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage20_seed6.jsonl",
+   "stage": 20,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 92,
+   "sha256": "5bf4d17685d7cabaf11180ba9b0db5b09971c1f0ad7f9fe928f6a567c0588114",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage20_seed7.jsonl",
+   "stage": 20,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 87,
+   "sha256": "bb42c8c746372a235486820f2a9a256e0672879b64dcc59c0a418c8ba960f255",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage20_seed8.jsonl",
+   "stage": 20,
+   "seed": 8,
+   "result": "dead",
+   "turns": 179,
+   "sha256": "da2cb754cb032cbffb87943e6ca996a5a32e4c912bac765809b7bbd792927feb",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage21_seed6.jsonl",
+   "stage": 21,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 109,
+   "sha256": "e9f44b9fee4385e951d739fd80346ed0fbd259603bc598f245a0dc7139da2685",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage21_seed7.jsonl",
+   "stage": 21,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 93,
+   "sha256": "59688ad92cfa76cbf04eb5836b1bac05ebca962026d1e1335b80c68fe9b95ba6",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage21_seed8.jsonl",
+   "stage": 21,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 113,
+   "sha256": "36a26c4bc8b9404522eac0964e33c2516db655e26f6c14e58b539c35fc6b95f3",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage22_seed6.jsonl",
+   "stage": 22,
+   "seed": 6,
+   "result": "dead",
+   "turns": 85,
+   "sha256": "3b429bd2af45a710a2335394c614541e5c8209a07d8c3748b5a6ed8693fe537d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage22_seed7.jsonl",
+   "stage": 22,
+   "seed": 7,
+   "result": "dead",
+   "turns": 57,
+   "sha256": "0aa8702367b818ef05355ebe0901253f5b4cc32bba6ebb1a850798b074a1ec55",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage22_seed8.jsonl",
+   "stage": 22,
+   "seed": 8,
+   "result": "won",
+   "turns": 159,
+   "sha256": "a672cc6a67665dd22efbc58de100dc1963dacb32ba24f7f366a423f5586d00cc",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage23_seed6.jsonl",
+   "stage": 23,
+   "seed": 6,
+   "result": "dead",
+   "turns": 92,
+   "sha256": "98910650615575a9164a554e4da08ee8744bf5775aeb662b031a1056ed0825cb",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage23_seed7.jsonl",
+   "stage": 23,
+   "seed": 7,
+   "result": "dead",
+   "turns": 133,
+   "sha256": "4d164907e3f5fe44f1548a21a02a9d951fc6a6890f506e550b23e5fecefc5bb9",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage23_seed8.jsonl",
+   "stage": 23,
+   "seed": 8,
+   "result": "dead",
+   "turns": 63,
+   "sha256": "1f676dde82710349b530a5e527c42baee7e5508f0f23f5d3a78beecdc046f487",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage24_seed6.jsonl",
+   "stage": 24,
+   "seed": 6,
+   "result": "dead",
+   "turns": 94,
+   "sha256": "6208b6e3408fba2e9478f68e5bfbc2a58b1199d956dc2f9da47283967167b930",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage24_seed7.jsonl",
+   "stage": 24,
+   "seed": 7,
+   "result": "won",
+   "turns": 134,
+   "sha256": "07c0a98167b777bef82b7128e43e990fba4e9d6e554db736d40c58774fccb5de",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage24_seed8.jsonl",
+   "stage": 24,
+   "seed": 8,
+   "result": "won",
+   "turns": 128,
+   "sha256": "165f5a61fad4d53b787529334c33463564623026ebc121ceac1afea10c273355",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage25_seed6.jsonl",
+   "stage": 25,
+   "seed": 6,
+   "result": "dead",
+   "turns": 100,
+   "sha256": "e302f2b802f5cace6a2d8712e12b1a9380d507d64604976a2de36c909cbe6144",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage25_seed7.jsonl",
+   "stage": 25,
+   "seed": 7,
+   "result": "dead",
+   "turns": 102,
+   "sha256": "45dacd801fd5fdcfdbde65c8dedce395181991920042a6d12ef16417529cdd41",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage25_seed8.jsonl",
+   "stage": 25,
+   "seed": 8,
+   "result": "dead",
+   "turns": 162,
+   "sha256": "e51cd8664ed5a951162a5798461a38087a4d4bed84598e92c427d43874346186",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage26_seed6.jsonl",
+   "stage": 26,
+   "seed": 6,
+   "result": "dead",
+   "turns": 38,
+   "sha256": "b9a5b96287995863d010144187ae70996f48b73a18e52e49906a7b5554d13bf1",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage26_seed7.jsonl",
+   "stage": 26,
+   "seed": 7,
+   "result": "dead",
+   "turns": 101,
+   "sha256": "71ee431f7ce59bf7256d84fc8c9d326e0ade0c821d5f7108d3e82051aa530049",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage26_seed8.jsonl",
+   "stage": 26,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 127,
+   "sha256": "1ea9a931f2de222eb29fc0fc301e169297ee9f8efeb21a4ab6bef0d4fbe46ad2",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage27_seed6.jsonl",
+   "stage": 27,
+   "seed": 6,
+   "result": "dead",
+   "turns": 106,
+   "sha256": "0f1eaf1226512c9b5d43831bdc1a86d2909afad090b3d8d14235a43afaf271f0",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage27_seed7.jsonl",
+   "stage": 27,
+   "seed": 7,
+   "result": "dead",
+   "turns": 104,
+   "sha256": "220c6b13f4b1ecd4b79a314a064bb885a5ed700bc03f2093db7c3b49ff88c94c",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage27_seed8.jsonl",
+   "stage": 27,
+   "seed": 8,
+   "result": "dead",
+   "turns": 147,
+   "sha256": "6094f0e95c3afa075a7199628b4b8db35a25eb3257f7aa657579449d105d09c5",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage28_seed6.jsonl",
+   "stage": 28,
+   "seed": 6,
+   "result": "dead",
+   "turns": 126,
+   "sha256": "c460d53a055c1843ba256188fcf86308607cbeacf2c8d39058d4823cb4a2c9a5",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage28_seed7.jsonl",
+   "stage": 28,
+   "seed": 7,
+   "result": "dead",
+   "turns": 66,
+   "sha256": "b242c3cb7c5e8dde153976bb8b1c76f32022dd7661dadde8ec3a1f40b37ff10c",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage28_seed8.jsonl",
+   "stage": 28,
+   "seed": 8,
+   "result": "dead",
+   "turns": 96,
+   "sha256": "f50ab5ceb385c513affbb5b1e2889ca263ef4cca28f860dde73bd82c4da09d45",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage29_seed6.jsonl",
+   "stage": 29,
+   "seed": 6,
+   "result": "dead",
+   "turns": 110,
+   "sha256": "8d5375a060e56fdd618b61acbdd219d070785284d4ddd93750ac8a7e7f163471",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage29_seed7.jsonl",
+   "stage": 29,
+   "seed": 7,
+   "result": "dead",
+   "turns": 126,
+   "sha256": "aaf36585c63462dd18f43a1951668c28758cc7401fd85a09246f34fc1306f068",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage29_seed8.jsonl",
+   "stage": 29,
+   "seed": 8,
+   "result": "dead",
+   "turns": 106,
+   "sha256": "1e9db8f68ee39a703e88167008d9e7f2cccbe099277d71afb90c7323ea21fd8f",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage2_seed6.jsonl",
+   "stage": 2,
+   "seed": 6,
+   "result": "won",
+   "turns": 167,
+   "sha256": "f7d9e1a3091a2472ed3c2914b3185e8c79ad01f68ca01080a7fa61fd018085c7",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage2_seed7.jsonl",
+   "stage": 2,
+   "seed": 7,
+   "result": "dead",
+   "turns": 40,
+   "sha256": "bb9ef4a83c05b85fea724d2140dbcdbbbdd425e8f178c0645cc507579ff55bb4",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage2_seed8.jsonl",
+   "stage": 2,
+   "seed": 8,
+   "result": "dead",
+   "turns": 82,
+   "sha256": "8298266c3c029c2fdc4988ad96c6d90c86248a7b86287943a82468bb2a76cbe5",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage30_seed6.jsonl",
+   "stage": 30,
+   "seed": 6,
+   "result": "dead",
+   "turns": 142,
+   "sha256": "b44a12bfcad59a965b8e71436ae7652b68d77b996f95ac086cb9fb63aa5df250",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage30_seed7.jsonl",
+   "stage": 30,
+   "seed": 7,
+   "result": "dead",
+   "turns": 91,
+   "sha256": "e69a0c8916fa3a6f2a47f8d64954643dd522540b59fc854bcbeda1bb81aafff3",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage30_seed8.jsonl",
+   "stage": 30,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 155,
+   "sha256": "4751a458033766178384f2a46b68e966417556a530bbfa17ff94c1d1e8552bc0",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage31_seed6.jsonl",
+   "stage": 31,
+   "seed": 6,
+   "result": "dead",
+   "turns": 133,
+   "sha256": "7c53482cb91dad67f1f57018da890dc00c9b34e9fa52e40a4008d6835ac7a4a3",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage31_seed7.jsonl",
+   "stage": 31,
+   "seed": 7,
+   "result": "dead",
+   "turns": 76,
+   "sha256": "8f80014674ca0570b6f0f59875c277bf87db52d566187911b8349703db7d209d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage31_seed8.jsonl",
+   "stage": 31,
+   "seed": 8,
+   "result": "dead",
+   "turns": 154,
+   "sha256": "b54b60b15814ae0bac599734a4bf7b9b85ab29285103e0567639b181ad55de8b",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage32_seed6.jsonl",
+   "stage": 32,
+   "seed": 6,
+   "result": "won",
+   "turns": 206,
+   "sha256": "7932d02f5fb78901265b472da7c59bb6dc0d14c033c84aab0a7e13f62df19efc",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage32_seed7.jsonl",
+   "stage": 32,
+   "seed": 7,
+   "result": "dead",
+   "turns": 119,
+   "sha256": "ea892f7e589bfe76c118d2bf8794f3f7a0a872d4072b2bddc4cbb8b38e0057ef",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage32_seed8.jsonl",
+   "stage": 32,
+   "seed": 8,
+   "result": "dead",
+   "turns": 109,
+   "sha256": "295dbe71f41ddf2d864106852a229ab65fe7854c40e77658845d98aaa5c2500c",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage33_seed6.jsonl",
+   "stage": 33,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 70,
+   "sha256": "b98d506fd0774ff2df3781a66fec4fcd549d468c033694a0a1491064b8b0030d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage33_seed7.jsonl",
+   "stage": 33,
+   "seed": 7,
+   "result": "dead",
+   "turns": 70,
+   "sha256": "aa1d890440bae7e0889c0bb17e6c3fd435925c9e7869867d03e33ca7ecd331fe",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage33_seed8.jsonl",
+   "stage": 33,
+   "seed": 8,
+   "result": "dead",
+   "turns": 102,
+   "sha256": "4421fd51d8275e80592a4224cb6706880e64ff1b189b9b8014911cab91c8c4a6",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage34_seed6.jsonl",
+   "stage": 34,
+   "seed": 6,
+   "result": "dead",
+   "turns": 159,
+   "sha256": "f03158c681bef12d31a7bc6ef58ac875a838de8c8d3188c9ff8cc60078b36442",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage34_seed7.jsonl",
+   "stage": 34,
+   "seed": 7,
+   "result": "dead",
+   "turns": 117,
+   "sha256": "66e663f3017d76580c0b591b0e5383f4cf339bf34f04f84410b265d38f8f395f",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage34_seed8.jsonl",
+   "stage": 34,
+   "seed": 8,
+   "result": "dead",
+   "turns": 130,
+   "sha256": "d2a809d068003fe9a00157313af9c83ca0bd18f70da39733859e78085b9ebb55",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage35_seed6.jsonl",
+   "stage": 35,
+   "seed": 6,
+   "result": "dead",
+   "turns": 200,
+   "sha256": "15f0a9bb510d2bc81215f3d1488763b591bda92f9256a4b51b900ec53cfed509",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage35_seed7.jsonl",
+   "stage": 35,
+   "seed": 7,
+   "result": "dead",
+   "turns": 120,
+   "sha256": "64e9fe1ec625170aeffb26c62a756b5e3d072deb622d86eadf88335d97066c96",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage35_seed8.jsonl",
+   "stage": 35,
+   "seed": 8,
+   "result": "dead",
+   "turns": 147,
+   "sha256": "668b154a7e0cb58898ee886754ac8d4e960c89de057cbab4e91c4cd45f926ece",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage3_seed6.jsonl",
+   "stage": 3,
+   "seed": 6,
+   "result": "won",
+   "turns": 188,
+   "sha256": "d58768e04b05727f5e6cd8f8849b44b69c27704e3f84e16f96ccc42bbf4f5233",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage3_seed7.jsonl",
+   "stage": 3,
+   "seed": 7,
+   "result": "dead",
+   "turns": 75,
+   "sha256": "0a4527c22316007e265de91f9b39fb9f2bda2eb5bbac2b013aaac281cf90585d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage3_seed8.jsonl",
+   "stage": 3,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 137,
+   "sha256": "ec237dd972a651dc7d93a2eaf8c4990b651e52603cde29221c4e8081cb1ab06c",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage4_seed6.jsonl",
+   "stage": 4,
+   "seed": 6,
+   "result": "dead",
+   "turns": 152,
+   "sha256": "ade3c4cbd7663f5e16b7d5e4b4eabc49986aa24969966bc4cb0fb9882001b35f",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage4_seed7.jsonl",
+   "stage": 4,
+   "seed": 7,
+   "result": "dead",
+   "turns": 165,
+   "sha256": "cd96f152df04090aa8e987dfb3e2c6be837cf61c3a1b85bf332c125fe5fe9dcb",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage4_seed8.jsonl",
+   "stage": 4,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 191,
+   "sha256": "98bdd660f80fa9425aff60a81dcb82537d251bc788c2d4a5e8588d69d42cb954",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage5_seed6.jsonl",
+   "stage": 5,
+   "seed": 6,
+   "result": "dead",
+   "turns": 82,
+   "sha256": "f6c959d7fce5a3c11a1a140965981a991b061a12672e520ce4290a340aa52b7d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage5_seed7.jsonl",
+   "stage": 5,
+   "seed": 7,
+   "result": "won",
+   "turns": 148,
+   "sha256": "5ca92feb2b9d9181fc9ce5ac567a9e8aa682f99fb63e3903013a27f7f05784b4",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage5_seed8.jsonl",
+   "stage": 5,
+   "seed": 8,
+   "result": "dead",
+   "turns": 119,
+   "sha256": "9a8e2727570db0f9c738c286bb8e1260b3107849d57090123690acfa2c08f99d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage6_seed6.jsonl",
+   "stage": 6,
+   "seed": 6,
+   "result": "dead",
+   "turns": 76,
+   "sha256": "df323ae98154ed1fc803238dd6aa4d6ca6ab0f0f5b9ff5e0773210a37ef2ca01",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage6_seed7.jsonl",
+   "stage": 6,
+   "seed": 7,
+   "result": "dead",
+   "turns": 154,
+   "sha256": "0674af3ba1676ad294a74c273b0c8e664869fccfeee243e855209d97742d369f",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage6_seed8.jsonl",
+   "stage": 6,
+   "seed": 8,
+   "result": "dead",
+   "turns": 58,
+   "sha256": "061c94fa64006cd397cda8cc8a8ae86587268f988dd12bf497936bf78e83edee",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage7_seed6.jsonl",
+   "stage": 7,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 138,
+   "sha256": "c51b8bcd836c5946cfd333353286d333b02d54ad8bfbd549d0a179a96e9c818d",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage7_seed7.jsonl",
+   "stage": 7,
+   "seed": 7,
+   "result": "dead",
+   "turns": 134,
+   "sha256": "b1fe0981f55018932576fdae5ef62f2ad5492dd3dd230a4070f23b80cc8ecb96",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage7_seed8.jsonl",
+   "stage": 7,
+   "seed": 8,
+   "result": "dead",
+   "turns": 116,
+   "sha256": "c6be6a662ca39ca6ceabf7fa09b39c844ba73e8e25d027a47fff3261f499f8c9",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage8_seed6.jsonl",
+   "stage": 8,
+   "seed": 6,
+   "result": "dead",
+   "turns": 133,
+   "sha256": "6d18f8826a0a6443fab0cb42b3e3603e85d2da1128aee9bc9e544fc688924024",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage8_seed7.jsonl",
+   "stage": 8,
+   "seed": 7,
+   "result": "dead",
+   "turns": 89,
+   "sha256": "5860be003cff7b9afb8fa20b0d2d007c7361d5c012165214eec7538ca86a9be7",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage8_seed8.jsonl",
+   "stage": 8,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 113,
+   "sha256": "5090633c2c183c52ab69098187170c7d1591fb13b7cd0e8b78e32192cd384fc4",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage9_seed6.jsonl",
+   "stage": 9,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 56,
+   "sha256": "819ca71e6fe9b77f678b85a2b4ca3bfc926bf2c96232fd627e90ca7ad2ed618c",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage9_seed7.jsonl",
+   "stage": 9,
+   "seed": 7,
+   "result": "dead",
+   "turns": 69,
+   "sha256": "fb857a1395c72fd9d84b015f41f2816d26d78de4e01737128c7e7bd8a034af6b",
+   "problems": []
+  },
+  {
+   "label": "baseline-hint-safe",
+   "log": "baseline-hint-safe_none-hint-safe_turn_stage9_seed8.jsonl",
+   "stage": 9,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 124,
+   "sha256": "89e0ff160ad5bcfd6618c44f86e86f16b1402e52a42145466eaa67dc16061e1e",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage10_seed6.jsonl",
+   "stage": 10,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 215,
+   "sha256": "341743ed7c96b68e40d997f2cef3729110e0649f7c05b7bdadbbd5caf148d4bc",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage10_seed7.jsonl",
+   "stage": 10,
+   "seed": 7,
+   "result": "dead",
+   "turns": 215,
+   "sha256": "fd6ccde67bed27c137b256c918342bdb3b6ebd2ee09612526efffdce655cd49a",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage10_seed8.jsonl",
+   "stage": 10,
+   "seed": 8,
+   "result": "dead",
+   "turns": 158,
+   "sha256": "fe6d0df914ca55b7ba9033e5ae44d16f79e1d1cc87e313514c68b4aaaede8d3e",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage11_seed6.jsonl",
+   "stage": 11,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 153,
+   "sha256": "a08f75ac23c0894850e5085bb539426add16e00ef0dec035aceb2d1d6358c1ec",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage11_seed7.jsonl",
+   "stage": 11,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 93,
+   "sha256": "44d6f79b89d221824e6fda1e1e4b64a334d50ba95e9a5f815ebfaf2166af4b46",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage11_seed8.jsonl",
+   "stage": 11,
+   "seed": 8,
+   "result": "dead",
+   "turns": 95,
+   "sha256": "4506a07616c167617a823013ddad3e24faa94438f584af51dab6bcce5c358deb",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage12_seed6.jsonl",
+   "stage": 12,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 100,
+   "sha256": "47878069f2ae8b596a92ee5c4409221bfb247022a5744369dab6f42227b33dfc",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage12_seed7.jsonl",
+   "stage": 12,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 85,
+   "sha256": "19d33bfcff8cc60bf99d852825def80758a6b0bc53b95e64d18d430af6dd80e4",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage12_seed8.jsonl",
+   "stage": 12,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 131,
+   "sha256": "30e24d3466b6f78881fa059506b162bab3c9ecc2fdccad8a5dcdb6acfed4345b",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage13_seed6.jsonl",
+   "stage": 13,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 95,
+   "sha256": "1b3c710d6274ccb0ca416ea3827d63e35cbeebb0e8bd2671121224007cfac1d0",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage13_seed7.jsonl",
+   "stage": 13,
+   "seed": 7,
+   "result": "won",
+   "turns": 178,
+   "sha256": "e2590719a080ef07988f25756e085ea19ee3b4fcc4f418d2567aaebef68c65b4",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage13_seed8.jsonl",
+   "stage": 13,
+   "seed": 8,
+   "result": "won",
+   "turns": 165,
+   "sha256": "0cfa7fc9b2a73adacfa3a0c799ef94f71a4987927a93690f845fbe7e4892bc53",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage14_seed6.jsonl",
+   "stage": 14,
+   "seed": 6,
+   "result": "dead",
+   "turns": 142,
+   "sha256": "cbe41fd110bf3dafda17503712707248212d73e08750e7a5ee62d3ca663d4274",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage14_seed7.jsonl",
+   "stage": 14,
+   "seed": 7,
+   "result": "dead",
+   "turns": 154,
+   "sha256": "b7ecfc54cf3f510afa1d5bb590e56a07292ebbf39a9034ec1ee0078258e78e40",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage14_seed8.jsonl",
+   "stage": 14,
+   "seed": 8,
+   "result": "dead",
+   "turns": 139,
+   "sha256": "c277199c9bea1be484c4612c0e16af0b8ebdc9481ad0213011c4ac5f32176488",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage15_seed6.jsonl",
+   "stage": 15,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 40,
+   "sha256": "63ae76913dd40597953d4c7285ced488d704bc7553e9d9106fb8bb3fa78915d2",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage15_seed7.jsonl",
+   "stage": 15,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 71,
+   "sha256": "7b52da0882f9f336c3ba5615c995d6ab62b3c7ccd5c612c557c79edbc1d0ac16",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage15_seed8.jsonl",
+   "stage": 15,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 92,
+   "sha256": "071b29781acdfcd009b7c8ec1f2a48e32150a5cb5f40670c86c96dd35625e0b2",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage16_seed6.jsonl",
+   "stage": 16,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 119,
+   "sha256": "ff29b3fef653d39af62a186d2a075fc9a690b36aadd2a0ead1354442100d121d",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage16_seed7.jsonl",
+   "stage": 16,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 168,
+   "sha256": "fcc2ee0c865256ccd4bd9c9778dcc29a228675625fe52f305ca283d76a27acb7",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage16_seed8.jsonl",
+   "stage": 16,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 193,
+   "sha256": "908fbc577b31d8061fe76f71af16b9ff0caec715d70bd51c5c211e205f8a6d23",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage17_seed6.jsonl",
+   "stage": 17,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 153,
+   "sha256": "a7c7b91cd3dfc985a9015869c44432b264a5ffccf567ab9128d1582f2ac84af0",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage17_seed7.jsonl",
+   "stage": 17,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 120,
+   "sha256": "d8c3718f89b01a5b029bc6e944420ad559e426196101f290508e594a303d1f64",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage17_seed8.jsonl",
+   "stage": 17,
+   "seed": 8,
+   "result": "dead",
+   "turns": 99,
+   "sha256": "b9b32bea87ee823813d6627858c7db8d96011417e11e00c7beb2eff86eae5c7e",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage18_seed6.jsonl",
+   "stage": 18,
+   "seed": 6,
+   "result": "won",
+   "turns": 163,
+   "sha256": "50fe1f8897c3f0e7718ff9d6527615518de82736a3947b5430161a4c2070ca81",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage18_seed7.jsonl",
+   "stage": 18,
+   "seed": 7,
+   "result": "dead",
+   "turns": 149,
+   "sha256": "7bb01258d7ff2440135c4691cbbb77d6d45007955e2227d30e9119f5ebe71223",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage18_seed8.jsonl",
+   "stage": 18,
+   "seed": 8,
+   "result": "won",
+   "turns": 163,
+   "sha256": "ffecf2f04b13bd14ef17ac004918581ecce47df4a0d0085b0fa47e3229d0bdd1",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage19_seed6.jsonl",
+   "stage": 19,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 117,
+   "sha256": "7e3398be5cbb9f520fbd37912de6d12e9941b5a6d028a03c0b054e0dff349bfc",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage19_seed7.jsonl",
+   "stage": 19,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 112,
+   "sha256": "62eb0f72222fbddfd1244c89103ae8b4970e3b737ef1cd3374f29f5ff57b7064",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage19_seed8.jsonl",
+   "stage": 19,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 105,
+   "sha256": "391fb964951f202ea3a92e62b0552b262cbb6389e8c1c40c9d68050a9d942395",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage1_seed6.jsonl",
+   "stage": 1,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 101,
+   "sha256": "dda81d13006ba597166e7ca054710cdb491c6d3197d697aa022ab926ecc2e6a8",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage1_seed7.jsonl",
+   "stage": 1,
+   "seed": 7,
+   "result": "won",
+   "turns": 188,
+   "sha256": "081407eb64484df732107ed76a97dd92426debfba179121e6830e106d9bab518",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage1_seed8.jsonl",
+   "stage": 1,
+   "seed": 8,
+   "result": "won",
+   "turns": 163,
+   "sha256": "a34bcb0566cd3bc33718e10a9a4d68abe02015a7683c561871aa16ddd7b4e6d1",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage20_seed6.jsonl",
+   "stage": 20,
+   "seed": 6,
+   "result": "dead",
+   "turns": 99,
+   "sha256": "6e0f77f00bc00e124a6daa601898ff348ec0be1f2c54a49aa59c42cbf2a017b3",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage20_seed7.jsonl",
+   "stage": 20,
+   "seed": 7,
+   "result": "dead",
+   "turns": 98,
+   "sha256": "92b41b6974a46cd6c154e5e28e691c2b9b3cb78336f06b489ee1d66ea4569be8",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage20_seed8.jsonl",
+   "stage": 20,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 62,
+   "sha256": "2af780f9b65f629430eaf2ae91b45d426019980d03981d53e9dffa859f9119bd",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage21_seed6.jsonl",
+   "stage": 21,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 116,
+   "sha256": "c7089b7bfd956c0a03ab402cebaa5611a7636c13c56f64f5252634a46a93181f",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage21_seed7.jsonl",
+   "stage": 21,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 93,
+   "sha256": "50fe760e054e5238c90141f3b27bd31071a976725f49d06ce82ae98694153ad4",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage21_seed8.jsonl",
+   "stage": 21,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 144,
+   "sha256": "4b115dd9a7a673aee21726346b6fd8af8964b77b7eaef74ff4777694226acf25",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage22_seed6.jsonl",
+   "stage": 22,
+   "seed": 6,
+   "result": "dead",
+   "turns": 150,
+   "sha256": "2e3a3737eaa85bac893847869e3538ded987124708f5247dcfd50b88978dd423",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage22_seed7.jsonl",
+   "stage": 22,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 101,
+   "sha256": "8b2f77fccb3bde521456149866868c53c17ba251c5a7166d62eca73b68b602ca",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage22_seed8.jsonl",
+   "stage": 22,
+   "seed": 8,
+   "result": "dead",
+   "turns": 104,
+   "sha256": "6ee39f0c210105e6ef17ec8e15888cdea6ded006dff8497abb05a5ffceb35064",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage23_seed6.jsonl",
+   "stage": 23,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 142,
+   "sha256": "b748bda2a195d883651f21cd51846e37b5b3161902109b4fb45c8eaeebc45e66",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage23_seed7.jsonl",
+   "stage": 23,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 185,
+   "sha256": "914bdbd9e9dc6877e4af9839e2e21e45c3b5293a833e727f3f02d084bc6cc0b7",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage23_seed8.jsonl",
+   "stage": 23,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 166,
+   "sha256": "adad43b2b57a2687005f65d1b5f704e3a783117fe0a6396b9d4f2f26851108b3",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage24_seed6.jsonl",
+   "stage": 24,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 131,
+   "sha256": "f2b0cc524ace5795b218b16466d8b85f5e67ef7a70d2452ac00dd8c5410fbbc4",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage24_seed7.jsonl",
+   "stage": 24,
+   "seed": 7,
+   "result": "dead",
+   "turns": 77,
+   "sha256": "20f0eab8b290c1b905a1d12b9b3047dec75677fde6bc5d6dcd81f110762d3e52",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage24_seed8.jsonl",
+   "stage": 24,
+   "seed": 8,
+   "result": "dead",
+   "turns": 98,
+   "sha256": "41789233d2c82094ac8e79faf402cdc97da2836b5741c99fe90ca028604bdc85",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage25_seed6.jsonl",
+   "stage": 25,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 176,
+   "sha256": "8cc45c519ed89b72c732c7dd60dbad997bd17d582af07d1ab7db0988001c0318",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage25_seed7.jsonl",
+   "stage": 25,
+   "seed": 7,
+   "result": "dead",
+   "turns": 169,
+   "sha256": "8c6d3efe6f35e613859131d9d291b861a699e0249a7338d580bc99bc15be9d89",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage25_seed8.jsonl",
+   "stage": 25,
+   "seed": 8,
+   "result": "won",
+   "turns": 275,
+   "sha256": "23f58553bb770f06e3399ac6f9dc2df21625eef97f2d24063211e0787bf07da1",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage26_seed6.jsonl",
+   "stage": 26,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 121,
+   "sha256": "50d85f60dbedff2a717412339878541a56dc1352b4a81b9f55a381671465a3d8",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage26_seed7.jsonl",
+   "stage": 26,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 171,
+   "sha256": "6e407f5392652d03e88cd93cdbb920800812f50e97917d95bfab0fab9011ff96",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage26_seed8.jsonl",
+   "stage": 26,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 101,
+   "sha256": "f0518ea13bd630116eaa7ee07a4ae925fc1fe3081a62c4659718cd4a97df94c9",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage27_seed6.jsonl",
+   "stage": 27,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 130,
+   "sha256": "a42e0a33a6dc49cf3b8df6f1d2cdac7125ca1003a19cb3322b1c6c0a35175ec2",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage27_seed7.jsonl",
+   "stage": 27,
+   "seed": 7,
+   "result": "dead",
+   "turns": 122,
+   "sha256": "bbdcde548843fe18e8649eb5a695289e1fc51a0f6c9465b13723079f9ae2e848",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage27_seed8.jsonl",
+   "stage": 27,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 127,
+   "sha256": "5c0a8ad48f04d5ceb8ded340795f6c1a7992567186d3152b0086d1f126e4ea76",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage28_seed6.jsonl",
+   "stage": 28,
+   "seed": 6,
+   "result": "dead",
+   "turns": 206,
+   "sha256": "a045e3b41bd670b34487575c38d38414fbf0a0cc9d73e6a512e5bf5ee722a5aa",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage28_seed7.jsonl",
+   "stage": 28,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 147,
+   "sha256": "b7f2f1f3d552f519afe1fb16c38b4e1d1542cceb40f11706167cdcba9b2d659c",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage28_seed8.jsonl",
+   "stage": 28,
+   "seed": 8,
+   "result": "dead",
+   "turns": 110,
+   "sha256": "97bc006c129740526d9d8a22a2eaaf59304cd55d5691beba65e6d406d42cbd8b",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage29_seed6.jsonl",
+   "stage": 29,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 195,
+   "sha256": "59a2d5e4fcb212e6896b19eb90f016d3760d6e617a76ba77236e31120b6557e9",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage29_seed7.jsonl",
+   "stage": 29,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 151,
+   "sha256": "9a236fb83cb70ac04046ededb56c363a44f8909841f34653bf7b5f392e6d6694",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage29_seed8.jsonl",
+   "stage": 29,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 78,
+   "sha256": "59dd0351ded17f0abb3f3a2a642bf395beeb437f327e2075e9759ad0b8dc15c6",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage2_seed6.jsonl",
+   "stage": 2,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 153,
+   "sha256": "1d50a9fe1d86a50c64de08212ee20d6e54e6f84a400c5fa1462684fcb9216bb6",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage2_seed7.jsonl",
+   "stage": 2,
+   "seed": 7,
+   "result": "won",
+   "turns": 275,
+   "sha256": "eb83c58a923c3da8efdf13f0b744059de1ad6a793b1eee6da783752d204ab6d4",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage2_seed8.jsonl",
+   "stage": 2,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 124,
+   "sha256": "a2dc81a2006467be66400f700a95de30a355769181bcd996d163c223d2885420",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage30_seed6.jsonl",
+   "stage": 30,
+   "seed": 6,
+   "result": "dead",
+   "turns": 132,
+   "sha256": "99632583a9195409fd8a01e2024967c58259f50ee1b7b8490d3502f2d6823e3a",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage30_seed7.jsonl",
+   "stage": 30,
+   "seed": 7,
+   "result": "dead",
+   "turns": 105,
+   "sha256": "d156dc4827fe749c23a2bad912f6d77faabb8852f760f46fcf6d2e7a44abd554",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage30_seed8.jsonl",
+   "stage": 30,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 159,
+   "sha256": "af9d62d7480b79a72275d080d68e347c4f5021edab80c78a2dcab03c91fcdbd3",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage31_seed6.jsonl",
+   "stage": 31,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 69,
+   "sha256": "279a6d34aee0f40d183ac98a467e987d0d08ad2f03e03e20ab9ec3253ae21a78",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage31_seed7.jsonl",
+   "stage": 31,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 88,
+   "sha256": "3aa4ebccf8ed2e26c1258849e38efdbe2da13385f92d0482a891f16375448076",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage31_seed8.jsonl",
+   "stage": 31,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 102,
+   "sha256": "afda8387a7d3d02178d7abcd7593b26931978c522adc764233f44fd72b92d9af",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage32_seed6.jsonl",
+   "stage": 32,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 202,
+   "sha256": "51568544797bca8ecec156dee0fad90fc44e1c33a9b04728c0be45dc1683e9d0",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage32_seed7.jsonl",
+   "stage": 32,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 179,
+   "sha256": "7736b387a82831153587b8286bd784f1860efea7453b0ece542a487458071d6c",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage32_seed8.jsonl",
+   "stage": 32,
+   "seed": 8,
+   "result": "won",
+   "turns": 233,
+   "sha256": "264aad29b01f555c18349595655eae13107ce577e71e8fe31e42b4ff253d3c5d",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage33_seed6.jsonl",
+   "stage": 33,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 124,
+   "sha256": "5963ea2c1dae5dca7eced7d5c7def600a9081fd8e8285c8095ad143addf425c7",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage33_seed7.jsonl",
+   "stage": 33,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 124,
+   "sha256": "80f46d7d801ecf6b5d55f75ee961c16bcbd116f607da1e8e279f62dd3c8d1682",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage33_seed8.jsonl",
+   "stage": 33,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 110,
+   "sha256": "f5c5b74c35e3e51caaf8fc72d7437a03f5d844c6531a4d3fe30009eafe16615d",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage34_seed6.jsonl",
+   "stage": 34,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 116,
+   "sha256": "90d6807dea7c995f6d3e29035d9d84230561c81d280e35d96b7dc694d91b7ecb",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage34_seed7.jsonl",
+   "stage": 34,
+   "seed": 7,
+   "result": "dead",
+   "turns": 155,
+   "sha256": "c8bc6b2345e54a4dc51b12d2b971b9c6c71eb59cfbf9e600ec73a11fdd571a1d",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage34_seed8.jsonl",
+   "stage": 34,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 98,
+   "sha256": "bfa99543deec9e17f1e0321bc8359a35e8acce4a7215355027b1f1b9baaabfb1",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage35_seed6.jsonl",
+   "stage": 35,
+   "seed": 6,
+   "result": "dead",
+   "turns": 175,
+   "sha256": "e7df351c246726c50a63237bfb9c0cb958cb21ec15095c6a56bcdf16a81f6d75",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage35_seed7.jsonl",
+   "stage": 35,
+   "seed": 7,
+   "result": "dead",
+   "turns": 86,
+   "sha256": "c94cb8643396738258e344913243a1569f077eec54153017817ac90daa7923fc",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage35_seed8.jsonl",
+   "stage": 35,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 150,
+   "sha256": "d58e6d869937219599689ea8c9e32e6126d42ecf729ab93f89abc7b31d7741d6",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage3_seed6.jsonl",
+   "stage": 3,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 166,
+   "sha256": "d0f50763558f4a1e9680fd2988493fe44938f835141063b27829d70eb5e82cbf",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage3_seed7.jsonl",
+   "stage": 3,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 133,
+   "sha256": "3ea029d98516cab6b913b17018475ca73685685570eba5eff7d52548f295abdf",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage3_seed8.jsonl",
+   "stage": 3,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 107,
+   "sha256": "f84b5e0b4423ccb7dae45ad514b59c4d853fbf1ab320c8bd6c0badb887665b99",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage4_seed6.jsonl",
+   "stage": 4,
+   "seed": 6,
+   "result": "dead",
+   "turns": 83,
+   "sha256": "3f4e2a72c30055a6daedd3ac1841cc5077b925a7c3ac981a872988e72b3c4c55",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage4_seed7.jsonl",
+   "stage": 4,
+   "seed": 7,
+   "result": "dead",
+   "turns": 191,
+   "sha256": "3e8c0168c6aac270a07ba67cdb9057e550ea3b68a50f5f70d84288a4c08bc429",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage4_seed8.jsonl",
+   "stage": 4,
+   "seed": 8,
+   "result": "dead",
+   "turns": 203,
+   "sha256": "5abce0705a2f9d46da71f40423cb7ae271009cfbfecba2600dcec494809bfb61",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage5_seed6.jsonl",
+   "stage": 5,
+   "seed": 6,
+   "result": "dead",
+   "turns": 89,
+   "sha256": "6681d40d9d2c1a7cc28d6de9b739ac8f8e5a97915134523c0a913350d2796a5c",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage5_seed7.jsonl",
+   "stage": 5,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 159,
+   "sha256": "2c28a6f23d4167856cff2b59bc751a94342135dcfbcc15789f7885c3a23dec7f",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage5_seed8.jsonl",
+   "stage": 5,
+   "seed": 8,
+   "result": "dead",
+   "turns": 109,
+   "sha256": "dd823b7b699869c811231bc7d13d16d619e0ba92a372597b3a7a9b5fa29bed76",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage6_seed6.jsonl",
+   "stage": 6,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 78,
+   "sha256": "0cba45cb383bbc3a9e57e4704475316f7ee9b04f9209992b65b92f7301d48d5e",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage6_seed7.jsonl",
+   "stage": 6,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 103,
+   "sha256": "65a58d697920304b249564820a01f4463f8b6e8de9d75db8f0c2e2a72c3378fd",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage6_seed8.jsonl",
+   "stage": 6,
+   "seed": 8,
+   "result": "dead",
+   "turns": 86,
+   "sha256": "c0abfc01d1d3cbd6de960be07259c5ca2a267493be7f48456fc9aac894628ba8",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage7_seed6.jsonl",
+   "stage": 7,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 71,
+   "sha256": "6c78aece89ddd7029581f66694192b1583d4bcd0470124a0f159a0559e8f69f6",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage7_seed7.jsonl",
+   "stage": 7,
+   "seed": 7,
+   "result": "dead",
+   "turns": 83,
+   "sha256": "0a113f78c09bf07693349807165a68ef30d9d8b701f148b0f8780a6d34f0a7fd",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage7_seed8.jsonl",
+   "stage": 7,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 173,
+   "sha256": "facbec76f8b2d28bb2374d1d4e3c7cae48bba7c9af462c61b15ba95fb98f1507",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage8_seed6.jsonl",
+   "stage": 8,
+   "seed": 6,
+   "result": "dead",
+   "turns": 137,
+   "sha256": "0e208ced2c9e748a00abba3ae11a6a818e8159bb9fc4d9b0f22389fa4dc43aec",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage8_seed7.jsonl",
+   "stage": 8,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 94,
+   "sha256": "cbfd86029307e1ee85a686d3b603f5262a3011bb43c23917de6ed7e96c4aaaa3",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage8_seed8.jsonl",
+   "stage": 8,
+   "seed": 8,
+   "result": "dead",
+   "turns": 99,
+   "sha256": "0b86fe6145ee57f0164339e2777900fc86e90bcce07faacd5c9ad3fe553f1b7d",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage9_seed6.jsonl",
+   "stage": 9,
+   "seed": 6,
+   "result": "eagle",
+   "turns": 78,
+   "sha256": "cef4a94c96ca7b57f155644ef49c3d409a8b36d2a01c6415dd9cb62edf5fa791",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage9_seed7.jsonl",
+   "stage": 9,
+   "seed": 7,
+   "result": "eagle",
+   "turns": 56,
+   "sha256": "ba739be99b71669d5884495fbc173010d518a5c9db31545ec1711ac875e31629",
+   "problems": []
+  },
+  {
+   "label": "baseline-turret",
+   "log": "baseline-turret_none-turret_turn_stage9_seed8.jsonl",
+   "stage": 9,
+   "seed": 8,
+   "result": "eagle",
+   "turns": 41,
+   "sha256": "967f18d0e8d90df6c2c8b989f0c2aa4e55f546d69d68423f22b9b0bcbdb66962",
+   "problems": []
+  }
+ ],
+ "problems": []
+}

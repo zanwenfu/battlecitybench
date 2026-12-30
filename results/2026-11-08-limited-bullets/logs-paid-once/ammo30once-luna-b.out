@@ -1,0 +1,17 @@
+sweep ammo30once-luna-b: 8 games, 8 at a time, code ce656c3
+Sweep ammo30once-luna-b: global.openai.gpt-6-luna (medium effort), turn mode, code ce656c3
+  8 of 8 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+     15    6  eagle          4     2    28.8      57       5.6  0.030
+     17    6  eagle          0     1    18.5      36       5.1  0.017
+     20    6  ammo          11     2    50.4     100       4.7  0.046
+     25    6  ammo          10     1    42.9      85       4.9  0.040
+     28    6  dead           9     3    37.1      73       4.7  0.034
+     29    6  dead          12     3    62.7     125       5.6  0.066
+     30    6  dead           4     3    24.2      48       5.2  0.023
+     34    6  ammo           5     0    27.9      55       4.5  0.024
+  wins 0/8 (0%, 95% CI 0%-32%); base lost 2
+  mean kills 6.88 (95% CI 4.12-9.50)
+  mean lives lost 1.88 (95% CI 1.12-2.62)
+  mean game seconds 36.56 (95% CI 27.76-46.71)
+  answers per game 72, 5.0 s per answer, unusable replies 0; cost $0.282 ($0.035 a game)

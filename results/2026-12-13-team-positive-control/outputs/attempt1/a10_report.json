@@ -1,0 +1,287 @@
+{
+ "games_a_team": 210,
+ "variations": [
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "maps": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35
+ ],
+ "commit": "862045446b766cae2c893b0ca53b143f6f5f59ac",
+ "wins": {
+  "sp-AB": 37,
+  "sp-BA": 25,
+  "sp-AA": 9,
+  "sp-BB": 10,
+  "heed": 108,
+  "ff": 54,
+  "half-LR": 95,
+  "half-RL": 59,
+  "half-LL": 74,
+  "half-RR": 82
+ },
+ "C1": {
+  "games": 21.5,
+  "points": 10.238095238095237,
+  "p": 0.00012969970703125,
+  "interval_games": [
+   11.5,
+   32.5
+  ],
+  "interval_points": [
+   5.476190476190476,
+   15.476190476190476
+  ],
+  "p_holm": 0.00012969970703125,
+  "reading": "(a) found: the matched strict pairings win more than the doubled ones"
+ },
+ "C2": {
+  "games": -54.0,
+  "points": -25.714285714285715,
+  "p": 2.1457672119140625e-06,
+  "interval_games": [
+   -72.0,
+   -36.0
+  ],
+  "interval_points": [
+   -34.285714285714285,
+   -17.142857142857142
+  ],
+  "p_holm": 4.291534423828125e-06,
+  "reading": "(a) found: team wins catch the harm a teammate does"
+ },
+ "H": {
+  "games": -1.0,
+  "points": -0.47619047619047616,
+  "p": 0.9284298419952393,
+  "interval_games": [
+   -11.5,
+   9.5
+  ],
+  "interval_points": [
+   -5.476190476190476,
+   4.523809523809524
+  ],
+  "reading": "(a) small, as predicted: a soft-split gain as large as the margin (+12.4 points) is ruled out"
+ },
+ "dose": "shown: wins catch the strict letter split (C1), and a gain of the margin's size is ruled out for the soft half split (H); the splits differ in two ways (letters or halves, the strict rule or none)",
+ "C1_minus_H": {
+  "games": 22.5,
+  "points": 10.714285714285714,
+  "p": 0.005237147212028503,
+  "interval_games": [
+   8.5,
+   37.5
+  ],
+  "interval_points": [
+   4.0476190476190474,
+   17.857142857142858
+  ],
+  "reading": "(a) found: the strict letter split gains more than the soft half split (they differ in two ways: letters or halves, the strict rule or none)"
+ },
+ "R1": {
+  "games": 9.0,
+  "points": 8.571428571428571,
+  "p": 0.09375,
+  "interval_games": [
+   1.0,
+   18.0
+  ],
+  "interval_points": [
+   0.9523809523809523,
+   17.142857142857142
+  ],
+  "reading": "not found in this one run of 105 paired games"
+ },
+ "R2": {
+  "games": 3.0,
+  "points": 2.857142857142857,
+  "p": 0.6875,
+  "interval_games": [
+   -3.0,
+   11.0
+  ],
+  "interval_points": [
+   -2.857142857142857,
+   10.476190476190476
+  ],
+  "reading": "not found in this one run of 105 paired games"
+ },
+ "realized_wins": {
+  "COORD": 15,
+  "DOUBLED": 6,
+  "INDEP": 12
+ },
+ "draws_sha256": "5320f14ca1c3f23552f77c946a4a36e055246fc2c181cf32f0db8d7dd89d1e33",
+ "descriptive": {
+  "sp-AB": {
+   "won": 37,
+   "base_lost": 43,
+   "both_out": 130,
+   "timeout": 0,
+   "team_kills_a_game": 12.314285714285715,
+   "teammate_freezes_a_game": 0.4666666666666667,
+   "held_for_teammate_a_game": 8.19047619047619,
+   "held_not_mine_a_game": 14.242857142857142,
+   "set_A_destroyed_a_game": 6.428571428571429,
+   "set_B_destroyed_a_game": 6.057142857142857
+  },
+  "sp-BA": {
+   "won": 25,
+   "base_lost": 40,
+   "both_out": 145,
+   "timeout": 0,
+   "team_kills_a_game": 12.195238095238095,
+   "teammate_freezes_a_game": 0.5095238095238095,
+   "held_for_teammate_a_game": 6.895238095238096,
+   "held_not_mine_a_game": 15.561904761904762,
+   "set_A_destroyed_a_game": 6.4,
+   "set_B_destroyed_a_game": 6.019047619047619
+  },
+  "sp-AA": {
+   "won": 9,
+   "base_lost": 46,
+   "both_out": 155,
+   "timeout": 0,
+   "team_kills_a_game": 10.871428571428572,
+   "teammate_freezes_a_game": 0.35714285714285715,
+   "held_for_teammate_a_game": 7.0,
+   "held_not_mine_a_game": 21.02857142857143,
+   "set_A_destroyed_a_game": 6.519047619047619,
+   "set_B_destroyed_a_game": 4.480952380952381
+  },
+  "sp-BB": {
+   "won": 10,
+   "base_lost": 53,
+   "both_out": 147,
+   "timeout": 0,
+   "team_kills_a_game": 9.966666666666667,
+   "teammate_freezes_a_game": 0.2857142857142857,
+   "held_for_teammate_a_game": 5.514285714285714,
+   "held_not_mine_a_game": 24.966666666666665,
+   "set_A_destroyed_a_game": 4.376190476190477,
+   "set_B_destroyed_a_game": 5.776190476190476
+  },
+  "heed": {
+   "won": 108,
+   "base_lost": 25,
+   "both_out": 77,
+   "timeout": 0,
+   "team_kills_a_game": 16.623809523809523,
+   "teammate_freezes_a_game": 0.9857142857142858,
+   "held_for_teammate_a_game": 10.666666666666666,
+   "held_not_mine_a_game": 0.0,
+   "set_A_destroyed_a_game": 8.59047619047619,
+   "set_B_destroyed_a_game": 8.257142857142858
+  },
+  "ff": {
+   "won": 54,
+   "base_lost": 25,
+   "both_out": 131,
+   "timeout": 0,
+   "team_kills_a_game": 13.538095238095238,
+   "teammate_freezes_a_game": 9.404761904761905,
+   "held_for_teammate_a_game": 1.4619047619047618,
+   "held_not_mine_a_game": 0.0,
+   "set_A_destroyed_a_game": 7.128571428571429,
+   "set_B_destroyed_a_game": 6.652380952380953
+  },
+  "half-LR": {
+   "won": 95,
+   "base_lost": 33,
+   "both_out": 82,
+   "timeout": 0,
+   "team_kills_a_game": 16.195238095238096,
+   "teammate_freezes_a_game": 0.3619047619047619,
+   "held_for_teammate_a_game": 5.0285714285714285,
+   "held_not_mine_a_game": 0.0,
+   "set_A_destroyed_a_game": 8.371428571428572,
+   "set_B_destroyed_a_game": 8.038095238095238
+  },
+  "half-RL": {
+   "won": 59,
+   "base_lost": 44,
+   "both_out": 107,
+   "timeout": 0,
+   "team_kills_a_game": 13.91904761904762,
+   "teammate_freezes_a_game": 0.7714285714285715,
+   "held_for_teammate_a_game": 11.242857142857142,
+   "held_not_mine_a_game": 0.0,
+   "set_A_destroyed_a_game": 7.257142857142857,
+   "set_B_destroyed_a_game": 6.866666666666666
+  },
+  "half-LL": {
+   "won": 74,
+   "base_lost": 39,
+   "both_out": 97,
+   "timeout": 0,
+   "team_kills_a_game": 14.561904761904762,
+   "teammate_freezes_a_game": 0.9809523809523809,
+   "held_for_teammate_a_game": 10.952380952380953,
+   "held_not_mine_a_game": 0.0,
+   "set_A_destroyed_a_game": 7.566666666666666,
+   "set_B_destroyed_a_game": 7.190476190476191
+  },
+  "half-RR": {
+   "won": 82,
+   "base_lost": 41,
+   "both_out": 86,
+   "timeout": 1,
+   "team_kills_a_game": 15.08095238095238,
+   "teammate_freezes_a_game": 0.5904761904761905,
+   "held_for_teammate_a_game": 11.49047619047619,
+   "held_not_mine_a_game": 0.0,
+   "set_A_destroyed_a_game": 7.852380952380952,
+   "set_B_destroyed_a_game": 7.466666666666667
+  },
+  "enemies_destroyed_a_game_by_set": {
+   "matched, set A": 6.414285714285715,
+   "matched, set B": 6.038095238095238,
+   "doubled, hunted set": 6.147619047619048,
+   "doubled, unhunted set": 4.428571428571429
+  },
+  "field_turns_a_enemy": {
+   "matched": 21.086867204695526,
+   "doubled, hunted set": 18.022243107769423,
+   "doubled, unhunted set": 29.921507064364206
+  }
+ }
+}

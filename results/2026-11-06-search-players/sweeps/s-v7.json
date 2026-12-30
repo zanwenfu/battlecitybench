@@ -1,0 +1,61 @@
+{
+ "label": "s-v7",
+ "commit": "b52a08c4cdf089e13b689e0e221a7b535093f513",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 1,
+   "log": "search-s-v7_none-s-v7_turn_stage1_seed1.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 2,
+   "log": "search-s-v7_none-s-v7_turn_stage1_seed2.jsonl"
+  },
+  {
+   "stage": 5,
+   "seed": 1,
+   "log": "search-s-v7_none-s-v7_turn_stage5_seed1.jsonl"
+  },
+  {
+   "stage": 5,
+   "seed": 2,
+   "log": "search-s-v7_none-s-v7_turn_stage5_seed2.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 1,
+   "log": "search-s-v7_none-s-v7_turn_stage12_seed1.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 2,
+   "log": "search-s-v7_none-s-v7_turn_stage12_seed2.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 1,
+   "log": "search-s-v7_none-s-v7_turn_stage20_seed1.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 2,
+   "log": "search-s-v7_none-s-v7_turn_stage20_seed2.jsonl"
+  }
+ ],
+ "settings": {
+  "width": 40,
+  "k": 3,
+  "h": 8,
+  "delay": 0,
+  "blind": 1,
+  "kill": 1000,
+  "life": 400,
+  "end": 20000,
+  "level": 60,
+  "near": 6,
+  "guard": 8,
+  "guardCells": 10
+ },
+ "note": "A search player, no model and no key (results/2026-11-06-search-players)."
+}

@@ -1,0 +1,18 @@
+sweep luna-sample-t: 1 games, 1 at a time, code 
+  stage 1 seed 6: exited 1: : t=21s score=500/600 kills=6 tokens in/out=99195/49047
+turn 60: t=31s score=700/700 kills=9 tokens in/out=150236/74649
+turn 80: t=41s score=1100/1400 kills=15 tokens in/out=202251/97804
+log: ../runs/luna-sample-t/20261117T195030Z_luna-sample-t_openai-global.openai.gpt-6-luna_turn_stage1_seed6.jsonl
+Sweep luna-sample-t: global.openai.gpt-6-luna (medium effort), turn mode, code 
+  0 of 1 games played to the end (1 stopped or failed)
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  error         16     2    45.6     180       5.3  0.087
+sweep luna-sample-k: 1 games, 1 at a time, code 
+  stage 1 seed 6: exited 1:  t=21s score=500/500 kills=6 tokens in/out=112368/49795
+turn 60: t=31s score=700/700 kills=10 tokens in/out=170441/75753
+turn 80: t=41s score=1300/900 kills=14 tokens in/out=227837/99492
+log: ../runs/luna-sample-k/20261117T195030Z_luna-sample-k_openai-global.openai.gpt-6-luna_turn_stage1_seed6.jsonl
+Sweep luna-sample-k: global.openai.gpt-6-luna (medium effort), turn mode, code 
+  0 of 1 games played to the end (1 stopped or failed)
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  error         16     0    46.6     184       7.0  0.093

@@ -1,0 +1,67 @@
+{
+ "label": "map1-driving",
+ "started": "20261101T222402Z",
+ "commit": "1dd8307",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 3,
+   "log": "20261101T222402Z_map1-driving_anthropic-claude-haiku-5-5_turn_stage1_seed3.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 4,
+   "log": "20261101T222402Z_map1-driving_anthropic-claude-haiku-5-5_turn_stage1_seed4.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 5,
+   "log": "20261101T222402Z_map1-driving_anthropic-claude-haiku-5-5_turn_stage1_seed5.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 6,
+   "log": "20261101T222402Z_map1-driving_anthropic-claude-haiku-5-5_turn_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 7,
+   "log": "20261101T222402Z_map1-driving_anthropic-claude-haiku-5-5_turn_stage1_seed7.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 8,
+   "log": "20261101T222402Z_map1-driving_anthropic-claude-haiku-5-5_turn_stage1_seed8.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 9,
+   "log": "20261101T222402Z_map1-driving_anthropic-claude-haiku-5-5_turn_stage1_seed9.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 10,
+   "log": "20261101T222402Z_map1-driving_anthropic-claude-haiku-5-5_turn_stage1_seed10.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 11,
+   "log": "20261101T222402Z_map1-driving_anthropic-claude-haiku-5-5_turn_stage1_seed11.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 12,
+   "log": "20261101T222402Z_map1-driving_anthropic-claude-haiku-5-5_turn_stage1_seed12.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180,
+  "max_cost": 1.0,
+  "dry_run": false
+ }
+}

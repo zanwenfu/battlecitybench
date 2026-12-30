@@ -1,0 +1,17 @@
+# A model on any server with an OpenAI-compatible API: a local runtime (Ollama, vLLM, LM Studio)
+# or a hosted router. Change base_url and model to match yours.
+#   cd python && python -m battle_city_bench.llm.run --config ../configs/local-openai-compatible.toml
+
+[run]
+stage = "1"
+seed = 0
+decision_ticks = 12
+max_seconds = 180
+max_turns = 50
+
+[p1]
+provider = "openai"
+base_url = "http://localhost:11434/v1"   # e.g. Ollama's default address
+model = "YOUR-MODEL-NAME"
+api_key_env = ""      # local servers need no key; for a hosted router, name its key variable here
+json_mode = "object"  # many compatible servers can't enforce a schema; "none" relies on the prompt alone

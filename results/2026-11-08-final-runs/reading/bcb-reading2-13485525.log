@@ -1,0 +1,11 @@
+code 41ee7b0
+{
+  "model": "claude-sonnet-5-5",
+  "asked": 47,
+  "of": 47,
+  "unusable": 1,
+  "cost_usd": 0.681021,
+  "estimate": 0.25,
+  "stopped": false,
+  "over_estimate": true
+}

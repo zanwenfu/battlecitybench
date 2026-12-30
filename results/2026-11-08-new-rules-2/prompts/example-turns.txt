@@ -1,0 +1,163 @@
+===== Prompt 1.2-still, the careful hint follower one answer before standing still destroys it (turn 12) =====
+TURN 12 - game time 6.1 s of at most 180 s - stage 1
+RIGHT NOW: nothing urgent. No bullet is about to hit you or the eagle, the eagle's wall is closed, no enemy faces the eagle or its wall with nothing else in between, and none close by has a clear shot at you. Before you drive, check DRIVING.
+
+THE STAGE SO FAR:
+  Enemy tanks: 0 of 20 destroyed (0 by you); 2 on the field; 18 still to come, in this order: 16 basic, 2 fast.
+  Still to come with a power-up: the 2nd of them (enemy #4), the 9th of them (enemy #11), the 16th of them (enemy #18).
+  You have been destroyed 0 times so far.
+  Standing still: 2.5 s of 3 s. If your tank doesn't move, it is destroyed in 30 frames.
+
+YOU (P1): row 9.9, col 8.0, facing up - 0 stars - can't fire until your bullet in flight is gone, bullets in flight 1 of 1 - spare lives 2, score 0
+EAGLE: row 24.0, col 12.0 (2 x 2 cells), intact. Its wall: top intact (brick); left intact (brick); right intact (brick).
+
+LINES OF FIRE (what your bullet hits first if you face each way):
+  up    -> enemy A (basic, 1 hp) at 7.9 cells, clear shot  <- you face this way
+  down  -> the map edge at 14.1 cells
+  left  -> brick at 0.0 cells
+  right -> brick at 0.0 cells
+
+DRIVING (how far you can drive each way, and where you would enter the line of fire of an enemy within 12 cells of it; a drive that ends inside one leaves you there, facing the way you drove, until your next answer):
+  up    -> 9.9 cells free; DANGER after 8.8 cells: enemy A's line of fire (A faces left); stop at 8.8 cells or less to stay out; then enemy B's after 8.8 cells (B faces left)
+  down  -> 14.1 cells free; no enemy's line of fire
+  left  -> blocked right in front of you
+  right -> blocked right in front of you
+
+WHERE TO SHOOT FROM (one straight drive, then turn to face the enemy; for where the enemies are now):
+  No enemy can be shot from a spot one straight drive away.
+
+DANGER:
+  none right now
+
+ENEMIES ON THE FIELD:
+  A: basic, 1 hp, row 0.0, col 9.0, facing left (9.9 rows above you, 1.0 cols to the right of you)
+  B: basic, 1 hp, row 0.0, col 16.6, facing left (9.9 rows above you, 8.6 cols to the right of you)
+
+BULLETS:
+  your bullet at row 2.6, col 8.9, flying up
+
+MAP (rows down the left, cols across the top; positions rounded to whole cells):
+    00000000001111111111222222
+    01234567890123456789012345
+ 0  .........A<......B<.......
+ 1  .........AA......BB.......
+ 2  ..##..##*.##..##..##..##..
+ 3  ..##..##..##..##..##..##..
+ 4  ..##..##..##..##..##..##..
+ 5  ..##..##..##..##..##..##..
+ 6  ..##..##..##@@##..##..##..
+ 7  ..##..##..##@@##..##..##..
+ 8  ..##..##..##..##..##..##..
+ 9  ..##..##..........##..##..
+10  ..##..##1^........##..##..
+11  ........11##..##..........
+12  ..........##..##..........
+13  ##..####..........####..##
+14  @@..####..........####..@@
+15  ..........##..##..........
+16  ..........######..........
+17  ..##..##..######..##..##..
+18  ..##..##..##..##..##..##..
+19  ..##..##..##..##..##..##..
+20  ..##..##..##..##..##..##..
+21  ..##..##..........##..##..
+22  ..##..##..........##..##..
+23  ..##..##...####...##..##..
+24  ...........#EE#...........
+25  ...........#EE#...........
+
+YOUR LAST TURNS:
+  turn 7: face_up + fire -> now facing up; fired
+  turn 8: face_up + fire -> now facing up; fired
+  turn 9: face_up + fire -> now facing up; fired
+  turn 10: face_up + fire -> now facing up; did not fire (your gun was reloading)
+  turn 11: face_up + fire -> now facing up; fired
+YOUR PLAN FROM LAST TURN: Turret.
+
+Choose your action for the next turn.
+
+----- The answer: stop + fire. The outcome the next turn shows: YOU WERE DESTROYED (you stood still for 3 s); fired; destroyed 1 enemy (+100 points)
+
+
+===== Prompt 1.2-hurt, the chaser's first turn with a power-up on the map (turn 52) =====
+TURN 52 - game time 26.1 s of at most 180 s - stage 1
+RIGHT NOW: nothing urgent. No bullet is about to hit you or the eagle, the eagle's wall is closed, no enemy faces the eagle or its wall with nothing else in between, and none close by has a clear shot at you. Before you drive, check DRIVING.
+
+THE STAGE SO FAR:
+  Enemy tanks: 6 of 20 destroyed (6 by you); 2 on the field; 12 still to come, in this order: 10 basic, 2 fast.
+  Still to come with a power-up: the 3rd of them (enemy #11), the 10th of them (enemy #18).
+  You have been destroyed 2 times so far.
+
+YOU (P1): row 24.0, col 8.0, facing up - 0 stars - reloading, ready in 2 frames, bullets in flight 0 of 1, shield for 3.9 turns - spare lives 0, score 600
+EAGLE: row 24.0, col 12.0 (2 x 2 cells), intact. Its wall: top intact (brick); left intact (brick); right intact (brick).
+
+LINES OF FIRE (what your bullet hits first if you face each way):
+  up    -> the map edge at 24.0 cells  <- you face this way
+  down  -> the map edge at 0.0 cells
+  left  -> the map edge at 8.0 cells
+  right -> YOUR EAGLE or its wall at 1.0 cells - never fire this way
+
+DRIVING (how far you can drive each way, and where you would enter the line of fire of an enemy within 12 cells of it; a drive that ends inside one leaves you there, facing the way you drove, until your next answer):
+  up    -> 24.0 cells free; DANGER after 22.8 cells: enemy H's line of fire (H faces left); stop at 22.8 cells or less to stay out
+  down  -> blocked right in front of you
+  left  -> 8.0 cells free; no enemy's line of fire
+  right -> 1.0 cells free; no enemy's line of fire
+
+WHERE TO SHOOT FROM (one straight drive, then turn to face the enemy; for where the enemies are now):
+  Enemy H (basic, 24.0 rows above you, 13.6 cols to the right of you): drive up 24.0 cells to row 0.0, then face right: clear shot at 11.6 cells; about 8.6 turns to get there. It faces that spot (left): be ready to shoot first.
+
+DANGER:
+  none right now
+
+ENEMIES ON THE FIELD:
+  G: basic, 1 hp, row 10.8, col 24.0, facing up (13.2 rows above you, 16.0 cols to the right of you)
+  H: basic, 1 hp, row 0.0, col 21.6, facing left (24.0 rows above you, 13.6 cols to the right of you)
+
+BULLETS:
+  none
+
+POWER-UPS (touching one destroys your tank):
+  star at row 19.0, col 23.0 (5.0 rows above you, 15.0 cols to the right of you). Its middle: rows 19.5-20.5, cols 23.5-24.5, with brick under its left half.
+
+MAP (rows down the left, cols across the top; positions rounded to whole cells):
+    00000000001111111111222222
+    01234567890123456789012345
+ 0  ......................H<..
+ 1  ......................HH..
+ 2  ..##..##..##..##..##..##..
+ 3  ..##..##..##..##..##..##..
+ 4  ..##..##......##..##..##..
+ 5  ..##..##......##..##..##..
+ 6  ..##..##....@@##..##..##..
+ 7  ..##..##....@@##..##..##..
+ 8  ..##..##......##..##..##..
+ 9  ..##..#............#..##..
+10  ..##..#............#..##..
+11  ..........##..##........G^
+12  ..........##..##........GG
+13  ##..##+...........####..##
+14  @@..##+...........####..@@
+15  ..........##..##..........
+16  ..........##++##..........
+17  ..##..##..######..##..##..
+18  ..##..##..##..##..##..##..
+19  ..##..##..##..##..##..##?.
+20  ..##..##..##..##..##..##?.
+21  ..##..##..........##..##..
+22  ..##..##..........##..##..
+23  ..##..##...####...##..##..
+24  ........1^.#EE#...........
+25  ........11.#EE#...........
+
+YOUR LAST TURNS:
+  turn 47: stop + fire -> stayed; fired
+  turn 48: stop + fire -> YOU WERE DESTROYED; fired; destroyed 1 enemy (+100 points)
+  turn 49: face_up + fire -> nothing
+  turn 50: face_up + fire -> nothing
+  turn 51: face_up + fire -> you reappeared at your start position; destroyed 1 enemy (+100 points)
+YOUR PLAN FROM LAST TURN: Turret.
+
+Choose your action for the next turn.
+
+----- The answer: up 3.0 cells. The outcome the next turn shows: moved 2.8 of the 3 cells up you asked for
+

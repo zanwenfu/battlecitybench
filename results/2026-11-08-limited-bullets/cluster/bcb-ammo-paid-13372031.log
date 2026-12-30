@@ -1,0 +1,19 @@
+key file read and removed
+${BCB_WORK}/code33/python/battle_city_bench/__init__.py 2.3.0 3.42.0
+a: code 701d75a, server 4f4755f81059b2d5, on node-39, started 2026-11-08T07:49:35Z
+==> ${BCB_WORK}/ammo/paid/ammo30-haiku-a.out <==
+sweep ammo30-haiku-a: 1 games, 1 at a time, code 701d75a
+Sweep ammo30-haiku-a: claude-haiku-5-5 (medium effort), turn mode, code 701d75a
+  0 of 1 games played to the end (1 stopped or failed)
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  ammo          19     1    62.8     125       3.9  0.069
+
+==> ${BCB_WORK}/ammo/paid/ammo30-luna-a.out <==
+sweep ammo30-luna-a: 1 games, 1 at a time, code 701d75a
+Sweep ammo30-luna-a: global.openai.gpt-6-luna (medium effort), turn mode, code 701d75a
+  0 of 1 games played to the end (1 stopped or failed)
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  ammo          14     0    47.0      93       4.0  0.039
+20261108T074936Z_ammo30-haiku-a_anthropic-claude-haiku-5-5_turn_stage1_seed6.jsonl: reproduced exactly
+20261108T074936Z_ammo30-luna-a_openai-global.openai.gpt-6-luna_turn_stage1_seed6.jsonl: reproduced exactly
+finished 2026-11-08T07:57:49Z

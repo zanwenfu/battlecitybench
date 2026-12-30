@@ -1,0 +1,50 @@
+Dry run of tools/pv_sol.py (a stand-in for the OpenAI client; nothing sent anywhere), Tue 15 Dec 2026, rerun from 8:09 pm ET after an independent review's three fixes (unusable Sol answers kept and not asked again; any unexpected failure stops the batch; the spend total counts only answers of the same kind)
+
+$ pv_sol.py check
+159 moments on 32 maps, 477 texts to answer; Sol's batches {'sample': 12, 's2': 73, 's1': 74} (sample = the draw's sample: True). Every text matches its hash, its rules and its one TEAM TALK line. Rules [18721, 18722] characters; turn texts 3545-4235 characters.
+
+$ pv_sol.py run sample (dry run)
+sample: 12 moments, 36 requests to make (0 already answered), 4 at once, nice 10; Sol answers so far cost $0.0000 (0); new requests stop at $3.80; dry run: nothing is sent; started 20:09:58 EST.
+sample: 36 answers in the file (0 with an error; usable 36; models {'global.openai.gpt-6.1-sol': 36}; versions {'F': 12, 'N': 12, 'T': 12}); tokens {'input_tokens': 34641, 'output_tokens': 6066, 'cache_read_input_tokens': 159120, 'cache_creation_input_tokens': 9360}; input read from the cache 78.3%, answers without a cache read 2; output tokens mean 168, most 186; latency mean 0.0 s; cost of this batch $0.1693 ($0.00470 an answer), all Sol answers $0.1693 (36); projected whole run $2.24 (stand-in numbers); finished 20:09:58 EST.
+
+$ pv_sol.py run s1 (dry run)
+s1: 74 moments, 222 requests to make (0 already answered), 4 at once, nice 10; Sol answers so far cost $0.1693 (36); new requests stop at $3.80; dry run: nothing is sent; started 20:09:58 EST.
+s1: 222 answers in the file (0 with an error; usable 222; models {'global.openai.gpt-6.1-sol': 222}; versions {'F': 74, 'N': 74, 'T': 74}); tokens {'input_tokens': 212091, 'output_tokens': 38453, 'cache_read_input_tokens': 1029600, 'cache_creation_input_tokens': 9360}; input read from the cache 82.3%, answers without a cache read 2; output tokens mean 173, most 199; latency mean 0.0 s; cost of this batch $0.9351 ($0.00421 an answer), all Sol answers $1.1043 (258); projected whole run $2.04 (stand-in numbers); finished 20:09:59 EST.
+
+$ pv_sol.py run s2 (dry run)
+s2: 73 moments, 219 requests to make (0 already answered), 4 at once, nice 10; Sol answers so far cost $1.1043 (258); new requests stop at $3.80; dry run: nothing is sent; started 20:09:59 EST.
+s2: 219 answers in the file (0 with an error; usable 219; models {'global.openai.gpt-6.1-sol': 219}; versions {'F': 73, 'N': 73, 'T': 73}); tokens {'input_tokens': 207891, 'output_tokens': 37940, 'cache_read_input_tokens': 1015560, 'cache_creation_input_tokens': 9360}; input read from the cache 82.4%, answers without a cache read 2; output tokens mean 173, most 199; latency mean 0.0 s; cost of this batch $0.9201 ($0.00420 an answer), all Sol answers $2.0245 (477); projected whole run $2.02 (stand-in numbers); finished 20:09:59 EST.
+
+$ pv_sol.py drycheck (all 477 dry answers)
+dry run: 477 answers for 159 moments x 3 versions; differing from the planted answer: 0; planted: {('F', 'deaf'): 89, ('F', 'reader'): 70, ('N', 'deaf'): 159, ('T', 'deaf'): 88, ('T', 'reader'): 71}
+planted effect (computed here) against the report: H1 +19.50 / +19.50; H2 +27.67 / +27.67; H3 +37.42 / +37.42; reading: all three hold: the answer follows the stated position, true or false
+PASS
+
+$ pv_sol.py report (dry answers; first lines)
+Sol answers: 477 (requests 477; 0 with an error; dry run: [True]; answers from another model left out: 0; models {'global.openai.gpt-6.1-sol': 477}; texts not as drawn: 0); moments with all three versions: 159 of 159; tokens (all requests) {'input_tokens': 454623, 'output_tokens': 82459, 'cache_read_input_tokens': 2204280, 'cache_creation_input_tokens': 28080}, input read from the cache 82.0%; cost of all requests $2.0245 (price table), paid by the AWS credit through Bedrock.
+  H1 T-N, heading toward T's position: +19.5 points (+13.3 to +26.1), exact p 7.629e-06, Holm p 7.629e-06, holds; detectable 10.6 points, moments needed for 10 points 178; 159 moments, 32 maps
+  H2 F-N, heading toward F's position: +27.7 points (+22.0 to +34.6), exact p 5.96e-08, Holm p 1.192e-07, holds; detectable 10.4 points, moments needed for 10 points 173; 159 moments, 32 maps
+  H3 the stated position inside the one template, (F-T toward F + T-F toward T) / 2, moments where F's directions differ: +37.4 points (+30.8 to +44.8), exact p 1.49e-08, Holm p 4.47e-08, holds; detectable 11.5 points, moments needed for 10 points 211; 159 moments, 32 maps
+  the plan's reading (section 7): all three hold: the answer follows the stated position, true or false
+
+$ pv_sol_recount.py sol (the same dry answers; must match the report: H1 +19.5, H2 +27.7, H3 +37.4)
+Independent recount, listener sol:
+  toward T in T 84.3%, toward T in N 64.8%, toward T in F 44.7%
+  toward F in T 31.4%, toward F in N 39.0%, toward F in F 66.7%
+  staying put T 1.3%, N 1.9%, F 1.3% (usable answers)
+  H1: +19.5 points (+13.2 to +26.4), exact p 7.629e-06, Holm p 7.629e-06; 159 moments, 32 maps
+  H2: +27.7 points (+21.9 to +34.2), exact p 5.96e-08, Holm p 1.192e-07; 159 moments, 32 maps
+  H3: +37.4 points (+30.8 to +44.7), exact p 1.49e-08, Holm p 4.47e-08; 159 moments, 32 maps
+  H3 half F-T toward F: +35.2 points (+27.1 to +43.2), exact p 7.153e-07; 159 moments, 32 maps
+  H3 half T-F toward T: +39.6 points (+31.7 to +48.2), exact p 1.49e-08; 159 moments, 32 maps
+
+$ pv_sol.py stopcheck (broken stand-ins, each then resumed with a working one)
+  broken stand-in 'model' from request 5: exit 1, 6 answers written of 222 (allowed 5-9), cost $0.04, says why: True; resumed: 222 of 222 answered, 2 request(s) without a Sol answer asked again, 0 unusable Sol answer(s) kept: PASS
+  broken stand-in 'error' from request 5: exit 1, 6 answers written of 222 (allowed 5-9), cost $0.04, says why: True; resumed: 222 of 222 answered, 2 request(s) without a Sol answer asked again, 0 unusable Sol answer(s) kept: PASS
+  broken stand-in 'length' from request 5: exit 1, 6 answers written of 222 (allowed 5-9), cost $0.05, says why: True; resumed: 222 of 222 answered, 0 request(s) without a Sol answer asked again, 2 unusable Sol answer(s) kept: PASS
+  broken stand-in 'spend' from request 1: exit 1, 11 answers written of 222 (allowed 8-12), cost $5.55, says why: True: PASS
+  a wrong output cap (1,024): exit 1, 1 answers written: PASS
+  every field set (cells 2.5, then_face up, fire, message): exit 0, 36 answers, all fields kept and read by the measure: PASS
+PASS
+
+Also broken on purpose, by hand (before the review fixes; the code they touch is unchanged): drycheck with one answer's move flipped: "differing from the planted answer: 1", FAIL. The report with one real answer among dry ones: "stop: dry-run and real answers are mixed". A real run with no key file: "stop: AWS_BEARER_TOKEN_BEDROCK_FILE names no key file". A real batch after the sample with no answers yet: "stop: no answers yet to project the cost from". A real batch after a sample that projects $4.77: "stop: the answers so far project the whole run at $4.77, above $3.50". No request was sent in any of them.

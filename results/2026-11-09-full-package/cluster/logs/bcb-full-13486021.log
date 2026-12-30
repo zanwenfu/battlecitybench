@@ -1,0 +1,92 @@
+dry: code 2e93407, server 4596c5aca704455d, on node-41, started 2026-11-09T07:38:30Z
+samples done 2026-11-09T07:38:48Z
+== f-samples-ffa.out
+== f-samples-glm5-haiku.out
+  2 of 2 games played to the end
+== f-samples-glm5-jev.out
+  2 of 2 games played to the end
+== f-samples-glm5-luna.out
+  2 of 2 games played to the end
+== f-samples-glm5-opus.out
+  2 of 2 games played to the end
+== f-samples-glm5-sol.out
+  2 of 2 games played to the end
+== f-samples-k2-opus-am.out
+  1 of 1 games played to the end
+== f-samples-r1.out
+== f-samples-sonnet-glm5.out
+  2 of 2 games played to the end
+== f-samples-sonnet-haiku.out
+  2 of 2 games played to the end
+== f-samples-sonnet-jev.out
+  2 of 2 games played to the end
+== f-samples-sonnet-luna.out
+  2 of 2 games played to the end
+== f-samples-sonnet-opus.out
+  2 of 2 games played to the end
+== f-samples-sonnet-sol.out
+  2 of 2 games played to the end
+samples: GATE PASSED
+samples: games by sweep {'f-samples-ffa': 1, 'f-samples-glm5-haiku': 2, 'f-samples-glm5-jev': 2, 'f-samples-glm5-luna': 2, 'f-samples-glm5-opus': 2, 'f-samples-glm5-sol': 2, 'f-samples-k2-opus-am': 1, 'f-samples-r1': 2, 'f-samples-sonnet-glm5': 2, 'f-samples-sonnet-haiku': 2, 'f-samples-sonnet-jev': 2, 'f-samples-sonnet-luna': 2, 'f-samples-sonnet-opus': 2, 'f-samples-sonnet-sol': 2} in all 26
+half1 done 2026-11-09T07:46:25Z
+== f-half1-ffa.out
+== f-half1-glm5-haiku.out
+  34 of 34 games played to the end
+== f-half1-glm5-jev.out
+  34 of 34 games played to the end
+== f-half1-glm5-luna.out
+  34 of 34 games played to the end
+== f-half1-glm5-opus.out
+  34 of 34 games played to the end
+== f-half1-glm5-sol.out
+  34 of 34 games played to the end
+== f-half1-k2-opus-am.out
+  11 of 11 games played to the end
+== f-half1-r1.out
+== f-half1-sonnet-glm5.out
+  34 of 34 games played to the end
+== f-half1-sonnet-haiku.out
+  34 of 34 games played to the end
+== f-half1-sonnet-jev.out
+  34 of 34 games played to the end
+== f-half1-sonnet-luna.out
+  34 of 34 games played to the end
+== f-half1-sonnet-opus.out
+  34 of 34 games played to the end
+== f-half1-sonnet-sol.out
+  34 of 34 games played to the end
+half1: GATE PASSED
+half1: games by sweep {'f-half1-ffa': 11, 'f-half1-glm5-haiku': 34, 'f-half1-glm5-jev': 34, 'f-half1-glm5-luna': 34, 'f-half1-glm5-opus': 34, 'f-half1-glm5-sol': 34, 'f-half1-k2-opus-am': 11, 'f-half1-r1': 8, 'f-half1-sonnet-glm5': 34, 'f-half1-sonnet-haiku': 34, 'f-half1-sonnet-jev': 34, 'f-half1-sonnet-luna': 34, 'f-half1-sonnet-opus': 34, 'f-half1-sonnet-sol': 34} in all 404
+half2 done 2026-11-09T07:54:50Z
+== f-half2-bed-opus-am.out
+  3 of 3 games played to the end
+== f-half2-ffa.out
+== f-half2-glm5-haiku.out
+  34 of 34 games played to the end
+== f-half2-glm5-jev.out
+  34 of 34 games played to the end
+== f-half2-glm5-luna.out
+  34 of 34 games played to the end
+== f-half2-glm5-opus.out
+  34 of 34 games played to the end
+== f-half2-glm5-sol.out
+  34 of 34 games played to the end
+== f-half2-k2-opus-am.out
+  8 of 8 games played to the end
+== f-half2-r1.out
+== f-half2-sonnet-glm5.out
+  34 of 34 games played to the end
+== f-half2-sonnet-haiku.out
+  34 of 34 games played to the end
+== f-half2-sonnet-jev.out
+  34 of 34 games played to the end
+== f-half2-sonnet-luna.out
+  34 of 34 games played to the end
+== f-half2-sonnet-opus.out
+  34 of 34 games played to the end
+== f-half2-sonnet-sol.out
+  34 of 34 games played to the end
+half2: GATE PASSED
+half2: games by sweep {'f-half2-bed-opus-am': 3, 'f-half2-ffa': 11, 'f-half2-glm5-haiku': 34, 'f-half2-glm5-jev': 34, 'f-half2-glm5-luna': 34, 'f-half2-glm5-opus': 34, 'f-half2-glm5-sol': 34, 'f-half2-k2-opus-am': 8, 'f-half2-r1': 8, 'f-half2-sonnet-glm5': 34, 'f-half2-sonnet-haiku': 34, 'f-half2-sonnet-jev': 34, 'f-half2-sonnet-luna': 34, 'f-half2-sonnet-opus': 34, 'f-half2-sonnet-sol': 34} in all 404
+dry: game counts must be samples 26 (22 duels + 1 + 2 + 1), half1 404 and half2 404 (374 duels + 11 + 8 + 11)
+finished 2026-11-09T07:55:10Z

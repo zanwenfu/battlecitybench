@@ -1,0 +1,695 @@
+{
+ "label": "racevs-full",
+ "started": "20261104T234555Z",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 7,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage1_seed7.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage1_seed7.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 7,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage1_seed7.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage1_seed7.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 6,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage3_seed6.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage3_seed6.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage3_seed6.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage3_seed6.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 7,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage3_seed7.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage3_seed7.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 7,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage3_seed7.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage3_seed7.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 7,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage4_seed7.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage4_seed7.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 7,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage4_seed7.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage4_seed7.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 7,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage8_seed7.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage8_seed7.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 7,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage8_seed7.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage8_seed7.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 7,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage12_seed7.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage12_seed7.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 7,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage12_seed7.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage12_seed7.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 7,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage15_seed7.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage15_seed7.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 7,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage15_seed7.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage15_seed7.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 7,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage22_seed7.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage22_seed7.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 7,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage22_seed7.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage22_seed7.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage34_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage34_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage34_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage34_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 7,
+   "p1": {
+    "name": "haiku"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_haiku_vs_text_stage34_seed7.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_haiku_stage34_seed7.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 7,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "text"
+   },
+   "log": "20261104T234555Z_racevs-full_luna_vs_text_stage34_seed7.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 7,
+   "p1": {
+    "name": "text"
+   },
+   "p2": {
+    "name": "luna"
+   },
+   "log": "20261104T234555Z_racevs-full_text_vs_luna_stage34_seed7.jsonl"
+  }
+ ],
+ "settings": {
+  "game": "collect",
+  "collect_hit": "respawn",
+  "mirrored": true,
+  "fair_pickups": false,
+  "decision_ticks": 30,
+  "max_seconds": 60,
+  "versus": [
+   {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   {
+    "name": "luna",
+    "provider": "openai",
+    "model": "global.openai.gpt-6-luna",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 4096
+   }
+  ],
+  "opponent": "text-follower",
+  "estimate": 4.23,
+  "hard_max_cost": 8.46,
+  "dry_run": false
+ }
+}

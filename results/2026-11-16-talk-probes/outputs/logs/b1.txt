@@ -1,0 +1,4 @@
+start 2:22 AM ET
+b1: 125 moments, 500 calls to make (0 already answered), 4 at once.
+b1: finished at 07:32:24 UTC.
+exit 0 at 2:32 AM ET

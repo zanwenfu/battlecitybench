@@ -1,0 +1,97 @@
+{
+ "label": "f-samples-glm5-luna",
+ "started": "20261109T075548Z",
+ "commit": "",
+ "games": [
+  {
+   "stage": 2,
+   "seed": 6,
+   "p1": {
+    "name": "glm5",
+    "provider": "openai",
+    "model": "zai.glm-5",
+    "effort": "default",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 4096
+   },
+   "p2": {
+    "name": "luna",
+    "provider": "openai",
+    "model": "global.openai.gpt-6-luna",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 4096,
+    "cache_rules": true
+   },
+   "log": "20261109T075548Z_f-samples-glm5-luna_glm5_vs_luna_stage2_seed6.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 6,
+   "p1": {
+    "name": "luna",
+    "provider": "openai",
+    "model": "global.openai.gpt-6-luna",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 4096,
+    "cache_rules": true
+   },
+   "p2": {
+    "name": "glm5",
+    "provider": "openai",
+    "model": "zai.glm-5",
+    "effort": "default",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 4096
+   },
+   "log": "20261109T075548Z_f-samples-glm5-luna_luna_vs_glm5_stage2_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.31,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2",
+  "team": "none",
+  "cache_rules": false,
+  "versus": [
+   {
+    "name": "glm5",
+    "provider": "openai",
+    "model": "zai.glm-5",
+    "effort": "default",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 4096
+   },
+   {
+    "name": "luna",
+    "provider": "openai",
+    "model": "global.openai.gpt-6-luna",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 4096,
+    "cache_rules": true
+   }
+  ],
+  "game": "duel",
+  "versus_prompt": "versus-4",
+  "mirrored": true,
+  "fair_pickups": false,
+  "hard_max_cost": 3.31
+ }
+}

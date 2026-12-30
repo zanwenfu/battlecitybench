@@ -1,0 +1,5 @@
+confirm-v1.2-sonnet against confirm-v1.2-haiku, paired on 32 games (same stage and seed):
+  wins: 17 -> 11; mean change per game -0.19 (95% CI -0.38 to +0.00); up in 2, down in 8, same in 22
+  kills: 498 -> 501; mean change per game +0.09 (95% CI -1.78 to +2.19); up in 12, down in 14, same in 6
+  lives lost: 63 -> 72; mean change per game +0.28 (95% CI -0.03 to +0.62); up in 9, down in 4, same in 19
+  base lost: 4 -> 3; mean change per game -0.03 (95% CI -0.16 to +0.09); up in 2, down in 3, same in 27

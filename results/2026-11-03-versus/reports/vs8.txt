@@ -1,0 +1,61 @@
+sweep vs8: 48 games, 24 at a time, code 7aa34c4
+Duels vs8: haiku, luna, jev, code 7aa34c4
+  48 of 48 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  haiku        jev          p1       eagle          11.2      44  0.017
+      1    6  haiku        luna         p1       eagle           5.4      20  0.013
+      1    6  jev          haiku        p2       eagle           5.4      20  0.008
+      1    6  jev          luna         p1       eagle           7.4      28  0.014
+      1    6  luna         haiku        p1       eagle          10.0      38  0.026
+      1    6  luna         jev          p1       eagle          12.1      46  0.024
+      3    6  haiku        jev          p2       eagle          66.7     266  0.114
+      3    6  haiku        luna         p2       eagle          35.2     140  0.092
+      3    6  jev          haiku        p2       lives          99.0     394  0.171
+      3    6  jev          luna         p1       eagle          37.8     150  0.075
+      3    6  luna         haiku        p2       eagle          22.4      88  0.067
+      3    6  luna         jev          p2       eagle          23.8      94  0.052
+      4    6  haiku        jev          p1       eagle          22.4      88  0.035
+      4    6  haiku        luna         p2       eagle          16.6      66  0.037
+      4    6  jev          haiku        p2       eagle          16.6      66  0.023
+      4    6  jev          luna         p2       eagle          13.4      52  0.023
+      4    6  luna         haiku        p1       eagle          13.4      52  0.028
+      4    6  luna         jev          p1       eagle          13.4      52  0.022
+      8    6  haiku        jev          p1       eagle          16.1      62  0.027
+      8    6  haiku        luna         p2       eagle          12.8      50  0.036
+      8    6  jev          haiku        p2       eagle          22.7      90  0.041
+      8    6  jev          luna         p2       eagle          17.5      68  0.033
+      8    6  luna         haiku        p1       eagle          14.1      54  0.041
+      8    6  luna         jev          p1       eagle          11.9      46  0.019
+     12    6  haiku        jev          timeout                180.0     718  0.279
+     12    6  haiku        luna         timeout                180.0     718  0.508
+     12    6  jev          haiku        timeout                180.0     718  0.272
+     12    6  jev          luna         p2       eagle          95.7     382  0.217
+     12    6  luna         haiku        timeout                180.0     718  0.507
+     12    6  luna         jev          p1       eagle         120.9     482  0.271
+     15    6  haiku        jev          p1       eagle          10.3      40  0.014
+     15    6  haiku        luna         p2       eagle           7.1      26  0.017
+     15    6  jev          haiku        p2       eagle          10.2      40  0.013
+     15    6  jev          luna         p2       eagle          10.8      42  0.017
+     15    6  luna         haiku        p1       eagle           6.8      26  0.016
+     15    6  luna         jev          p1       eagle           7.7      30  0.012
+     22    6  haiku        jev          p1       eagle           6.9      26  0.010
+     22    6  haiku        luna         p2       eagle           9.8      38  0.027
+     22    6  jev          haiku        p2       eagle           7.1      26  0.010
+     22    6  jev          luna         p2       eagle           6.4      24  0.010
+     22    6  luna         haiku        p1       lives          24.1      96  0.072
+     22    6  luna         jev          p1       eagle           6.5      24  0.010
+     34    6  haiku        jev          p1       eagle          21.8      86  0.034
+     34    6  haiku        luna         p2       eagle          13.3      52  0.029
+     34    6  jev          haiku        p2       eagle          28.0     110  0.042
+     34    6  jev          luna         p2       eagle          17.6      68  0.029
+     34    6  luna         haiku        p1       eagle          15.6      62  0.038
+     34    6  luna         jev          p1       eagle          13.7      54  0.023
+  per model:
+    haiku        15 won, 4 drawn, 13 lost of 32; points 53% (95% CI 36%-69%); cost $1.426
+    luna         25 won, 2 drawn, 5 lost of 32; points 81% (95% CI 67%-94%); cost $1.597
+    jev          4 won, 2 drawn, 26 lost of 32; points 16% (95% CI 5%-28%); cost $0.495
+  per pairing (the first model's results):
+    haiku vs luna: 2 won, 2 drawn, 12 lost of 16; points 19% (95% CI 3%-38%)
+    haiku vs jev: 13 won, 2 drawn, 1 lost of 16; points 88% (95% CI 72%-100%)
+    luna vs jev: 13 won, 0 drawn, 3 lost of 16; points 81% (95% CI 62%-100%)
+  sides: P1 won 22, P2 won 22, drawn 0, timed out 4

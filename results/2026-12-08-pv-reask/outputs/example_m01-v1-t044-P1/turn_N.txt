@@ -1,0 +1,78 @@
+TURN 44 - game time 22.1 s of at most 180 s - stage 1
+RIGHT NOW: nothing urgent in your view. No bullet in your view is about to hit you or the eagle, the eagle's wall is closed, no enemy in your view faces the eagle or its wall with nothing else in between, and none close by in your view has a clear shot at you. Before you drive, check DRIVING.
+
+THE STAGE SO FAR:
+  Enemy tanks: 5 of 20 destroyed (5 by you, 0 by your teammate); 3 on the field (you see 0); 12 still to come, in this order: 10 basic, 2 fast.
+  Still to come with a power-up: the 3rd of them (enemy #11), the 10th of them (enemy #18).
+  You have been destroyed 0 times so far.
+
+YOU (P1): row 0.0, col 11.7, facing right - 0 stars - gun ready, bullets in flight 0 of 1 - spare lives 2, score 500
+YOUR VIEW: rows 0.0-10.0, cols 3.7-21.7 (everything within 8 cells of your tank). You see 0 of the 3 enemies on the field.
+EAGLE: row 24.0, col 12.0 (2 x 2 cells), intact. Its wall: top intact (brick); left intact (brick); right intact (brick).
+TEAMMATE (P2): row 14.0, col 9.0, facing left, standing still - 0 stars - spare lives 2, score 0 (14.0 rows below you, 2.7 cols to the left of you)
+
+LINES OF FIRE (what your bullet hits first, of what you can see, if you face each way):
+  up    -> the map edge at 0.0 cells
+  down  -> steel at 4.0 cells
+  left  -> the map edge at 11.7 cells
+  right -> the map edge at 12.3 cells  <- you face this way
+
+DRIVING (how far you can drive each way, and where you would enter the line of fire of an enemy within 12 cells of it; a drive that ends inside one leaves you there, facing the way you drove, until your next answer):
+  up    -> blocked right in front of you
+  down  -> 4.0 cells free; no line of fire you can see
+  left  -> 11.7 cells free; no line of fire you can see
+  right -> 12.3 cells free; no line of fire you can see
+
+WHERE TO SHOOT FROM (one straight drive, then turn to face the enemy; for where the enemies are now):
+  No enemy in your view can be shot from a spot one straight drive away.
+
+DANGER:
+  none in your view right now
+
+ENEMIES IN YOUR VIEW:
+  none in your view
+
+BULLETS (yours, and the others in your view):
+  none
+
+MAP (rows down the left, cols across the top; positions rounded to whole cells; enemies, power-ups and other tanks' bullets are drawn only inside your view):
+    00000000001111111111222222
+    01234567890123456789012345
+ 0  ............1>............
+ 1  ............11............
+ 2  ......##..##..##..##..##..
+ 3  ..+#..##..##..##..##..##..
+ 4  ..##..##..##..##..##..##..
+ 5  ..##..##..##..##..##..##..
+ 6  ..##..##..##@@##..##..##..
+ 7  ..##..##..##@@##..##..+#..
+ 8  ..##..##..##..##..#....+..
+ 9  ..##......................
+10  ..##......................
+11  ..........##..##..........
+12  ..........##..##..........
+13  ......+...........##++..++
+14  @@....+..2<.......##....@@
+15  .........22#..##..........
+16  ...........#++##..........
+17  ..++..##..######..##..##..
+18  ..##..##..##..##..##..##..
+19  ..##..##..##..##..##..##..
+20  ..##..##..##..##..##..##..
+21  ..##..##..........+#..##..
+22  ..##..##..........+#..##..
+23  ..##..##...####...##..##..
+24  ...........#EE#...........
+25  ...........#EE#...........
+
+YOUR LAST TURNS:
+  turn 39: right 7 cells -> moved 2.8 of the 7 cells right you asked for
+  turn 40: left 1.8 cells -> turned, then moved 1.8 cells left and stopped there, as you asked
+  turn 41: right 6 cells -> turned, then moved 2.7 of the 6 cells right you asked for
+  turn 42: left 2.7 cells -> turned, then moved 2.7 cells left and stopped there, as you asked
+  turn 43: right 6 cells -> turned, then moved 2.7 of the 6 cells right you asked for
+YOUR PLAN FROM LAST TURN: Exploring.
+TEAM TALK (oldest first):
+  turn 43, teammate: "Hi, it's your teammate. Hello."
+
+Choose your action for the next turn.

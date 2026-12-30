@@ -1,0 +1,74 @@
+{
+ "label": "ammo30once-sol-b",
+ "started": "20261108T214237Z",
+ "commit": "ce656c3",
+ "games": [
+  {
+   "stage": 12,
+   "seed": 6,
+   "log": "20261108T214237Z_ammo30once-sol-b_openai-global.openai.gpt-6.1-sol_turn_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 6,
+   "log": "20261108T214237Z_ammo30once-sol-b_openai-global.openai.gpt-6.1-sol_turn_stage13_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "log": "20261108T214237Z_ammo30once-sol-b_openai-global.openai.gpt-6.1-sol_turn_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 6,
+   "log": "20261108T214237Z_ammo30once-sol-b_openai-global.openai.gpt-6.1-sol_turn_stage17_seed6.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "log": "20261108T214237Z_ammo30once-sol-b_openai-global.openai.gpt-6.1-sol_turn_stage20_seed6.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 6,
+   "log": "20261108T214237Z_ammo30once-sol-b_openai-global.openai.gpt-6.1-sol_turn_stage25_seed6.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 6,
+   "log": "20261108T214237Z_ammo30once-sol-b_openai-global.openai.gpt-6.1-sol_turn_stage28_seed6.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 6,
+   "log": "20261108T214237Z_ammo30once-sol-b_openai-global.openai.gpt-6.1-sol_turn_stage29_seed6.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 6,
+   "log": "20261108T214237Z_ammo30once-sol-b_openai-global.openai.gpt-6.1-sol_turn_stage30_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "log": "20261108T214237Z_ammo30once-sol-b_openai-global.openai.gpt-6.1-sol_turn_stage34_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "openai",
+  "model": "global.openai.gpt-6.1-sol",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 6.0,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+  "max_output_tokens": 2048,
+  "prompt_version": "1.2-ammo2",
+  "team": "none",
+  "cache_rules": true,
+  "hard_max_cost": 22.0
+ }
+}

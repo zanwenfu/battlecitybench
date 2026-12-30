@@ -1,0 +1,181 @@
+{
+ "label": "hf-s",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "sol"
+   },
+   "log": "20261104T062223Z_hf-s_hint_vs_sol_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 6,
+   "p1": {
+    "name": "sol"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-s_sol_vs_hint_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "sol"
+   },
+   "log": "20261104T062223Z_hf-s_hint_vs_sol_stage3_seed6.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 6,
+   "p1": {
+    "name": "sol"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-s_sol_vs_hint_stage3_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "sol"
+   },
+   "log": "20261104T062223Z_hf-s_hint_vs_sol_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "p1": {
+    "name": "sol"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-s_sol_vs_hint_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "sol"
+   },
+   "log": "20261104T062223Z_hf-s_hint_vs_sol_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "p1": {
+    "name": "sol"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-s_sol_vs_hint_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "sol"
+   },
+   "log": "20261104T062223Z_hf-s_hint_vs_sol_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "p1": {
+    "name": "sol"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-s_sol_vs_hint_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "sol"
+   },
+   "log": "20261104T062223Z_hf-s_hint_vs_sol_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "p1": {
+    "name": "sol"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-s_sol_vs_hint_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "sol"
+   },
+   "log": "20261104T062223Z_hf-s_hint_vs_sol_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "p1": {
+    "name": "sol"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-s_sol_vs_hint_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "p1": {
+    "name": "hint"
+   },
+   "p2": {
+    "name": "sol"
+   },
+   "log": "20261104T062223Z_hf-s_hint_vs_sol_stage34_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "p1": {
+    "name": "sol"
+   },
+   "p2": {
+    "name": "hint"
+   },
+   "log": "20261104T062223Z_hf-s_sol_vs_hint_stage34_seed6.jsonl"
+  }
+ ]
+}

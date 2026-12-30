@@ -1,0 +1,19 @@
+  joint     map 1 variation 6: 108 turns, won   , the base game's answers and outcome: same
+  joint     map 1 variation 7: 135 turns, won   , the base game's answers and outcome: same
+  joint     map 1 variation 8: 115 turns, won   , the base game's answers and outcome: same
+  joint     map 7 variation 6:  42 turns, eagle , the base game's answers and outcome: same
+  joint     map 7 variation 7: 119 turns, won   , the base game's answers and outcome: same
+  joint     map 7 variation 8:  51 turns, eagle , the base game's answers and outcome: same
+  strong    map 1 variation 6: 108 turns, won   , the base game's answers and outcome: same
+  strong    map 1 variation 7: 108 turns, won   , the base game's answers and outcome: same
+  strong    map 1 variation 8: 108 turns, won   , the base game's answers and outcome: same
+  strong    map 7 variation 6:  39 turns, eagle , the base game's answers and outcome: same
+  strong    map 7 variation 7: 112 turns, won   , the base game's answers and outcome: same
+  strong    map 7 variation 8:  92 turns, eagle , the base game's answers and outcome: same
+  separate  map 1 variation 6: 121 turns, won   , the base game's answers and outcome: same
+  separate  map 1 variation 7: 115 turns, won   , the base game's answers and outcome: same
+  separate  map 1 variation 8: 125 turns, won   , the base game's answers and outcome: same
+  separate  map 7 variation 6: 114 turns, eagle , the base game's answers and outcome: same
+  separate  map 7 variation 7: 116 turns, won   , the base game's answers and outcome: same
+  separate  map 7 variation 8:  38 turns, eagle , the base game's answers and outcome: same
+Maps without armor tanks play exactly as in the base game: yes

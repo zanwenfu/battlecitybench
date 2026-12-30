@@ -1,0 +1,16 @@
+The main finding under six ways of sorting kills. Base game, 105 games a model; per game; 95% intervals, the 35
+maps resampled. Top two = mean of Opus and Sol; the four = mean of Sonnet, Haiku, Luna, GLM.
+Lead in kills a game, top two minus the four: +5.60 (+4.65 to +6.59)
+
+V0  as used
+    other kills a game: Opus 5.00, Sol 4.75, Sonnet 1.68, Haiku 1.33, Luna 1.48, GLM 1.37
+    top two minus the four, other kills: +3.41 (+2.85 to +3.99)   HOLDS;   share of the lead 61% (49 to 76);   hinted kills: +1.88 (+0.87 to +2.85)
+    of all traced kills of the six models, sorted as other: 23%
+
+V6  led kills count as hinted when the hint named the enemy or its spot was taken
+    other kills a game: Opus 4.94, Sol 4.68, Sonnet 1.62, Haiku 1.24, Luna 1.35, GLM 1.33
+    top two minus the four, other kills: +3.42 (+2.85 to +4.00)   HOLDS;   share of the lead 61% (49 to 77);   hinted kills: +1.87 (+0.84 to +2.86)
+    of all traced kills of the six models, sorted as other: 22%
+
+
+Led kills (six models, base games): 733; of them the hint had named the enemy or its spot was taken: 47 (6%).

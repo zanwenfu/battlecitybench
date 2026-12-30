@@ -1,0 +1,20 @@
+{
+ "log": "pv-share_r8_stage1_seed1.jsonl",
+ "turn": 41,
+ "map": 1,
+ "variation": 1,
+ "view": 8,
+ "seen_p1": [
+  "G"
+ ],
+ "seen_p2": [
+  "G",
+  "H"
+ ],
+ "on_field": [
+  "E",
+  "G",
+  "H"
+ ],
+ "texts_replay_matches_practice_actions": true
+}

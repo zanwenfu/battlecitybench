@@ -1,0 +1,11 @@
+Thu Nov 12 06:10:33 PM EST 2026
+72 games
+Traceback (most recent call last):
+  File "${BCB_WORK}/moments-2026-11-11/results/2026-11-12-group-games/tools/ladder_play.py", line 171, in <module>
+    ref = [json.loads(x) for x in open(ROOT / "results/2026-11-06-new-rules/script-tests/per-game-paced.jsonl")]
+                                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '${BCB_WORK}/moments-2026-11-11/results/2026-11-06-new-rules/script-tests/per-game-paced.jsonl'
+check exit 1
+2592 games
+exit 0
+Thu Nov 12 06:12:45 PM EST 2026

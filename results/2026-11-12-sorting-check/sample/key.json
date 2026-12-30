@@ -1,0 +1,272 @@
+{
+ "1": {
+  "label": "at a spawn",
+  "player": "Sol",
+  "map": 6,
+  "variation": 8,
+  "turn": 95,
+  "kill_index": 94,
+  "letter": null
+ },
+ "2": {
+  "label": "offered",
+  "player": "Luna",
+  "map": 34,
+  "variation": 6,
+  "turn": 52,
+  "kill_index": 51,
+  "letter": "F"
+ },
+ "3": {
+  "label": "shown",
+  "player": "Sonnet",
+  "map": 27,
+  "variation": 8,
+  "turn": 89,
+  "kill_index": 88,
+  "letter": "C"
+ },
+ "4": {
+  "label": "shown",
+  "player": "Sol",
+  "map": 2,
+  "variation": 6,
+  "turn": 94,
+  "kill_index": 93,
+  "letter": "M"
+ },
+ "5": {
+  "label": "offered",
+  "player": "Opus",
+  "map": 3,
+  "variation": 7,
+  "turn": 78,
+  "kill_index": 78,
+  "letter": "M"
+ },
+ "6": {
+  "label": "offered",
+  "player": "Sol",
+  "map": 21,
+  "variation": 8,
+  "turn": 39,
+  "kill_index": 39,
+  "letter": "F"
+ },
+ "7": {
+  "label": "led",
+  "player": "Opus",
+  "map": 6,
+  "variation": 6,
+  "turn": 53,
+  "kill_index": 53,
+  "letter": "I"
+ },
+ "8": {
+  "label": "led",
+  "player": "Sonnet",
+  "map": 30,
+  "variation": 6,
+  "turn": 29,
+  "kill_index": 28,
+  "letter": "B"
+ },
+ "9": {
+  "label": "at a spawn",
+  "player": "Luna",
+  "map": 34,
+  "variation": 6,
+  "turn": 89,
+  "kill_index": 89,
+  "letter": null
+ },
+ "10": {
+  "label": "shown",
+  "player": "Sonnet",
+  "map": 6,
+  "variation": 7,
+  "turn": 80,
+  "kill_index": 79,
+  "letter": "M"
+ },
+ "11": {
+  "label": "own line",
+  "player": "Sol",
+  "map": 10,
+  "variation": 7,
+  "turn": 39,
+  "kill_index": 38,
+  "letter": null
+ },
+ "12": {
+  "label": "led",
+  "player": "Opus",
+  "map": 31,
+  "variation": 8,
+  "turn": 40,
+  "kill_index": 39,
+  "letter": "B"
+ },
+ "13": {
+  "label": "offered",
+  "player": "Luna",
+  "map": 27,
+  "variation": 8,
+  "turn": 49,
+  "kill_index": 48,
+  "letter": "D"
+ },
+ "14": {
+  "label": "shown",
+  "player": "Sonnet",
+  "map": 14,
+  "variation": 7,
+  "turn": 66,
+  "kill_index": 65,
+  "letter": "E"
+ },
+ "15": {
+  "label": "shown",
+  "player": "GLM",
+  "map": 13,
+  "variation": 8,
+  "turn": 98,
+  "kill_index": 97,
+  "letter": "K"
+ },
+ "16": {
+  "label": "own line",
+  "player": "Sol",
+  "map": 3,
+  "variation": 8,
+  "turn": 6,
+  "kill_index": 5,
+  "letter": "A"
+ },
+ "17": {
+  "label": "own line",
+  "player": "Haiku",
+  "map": 22,
+  "variation": 6,
+  "turn": 17,
+  "kill_index": 16,
+  "letter": "A"
+ },
+ "18": {
+  "label": "own line",
+  "player": "Opus",
+  "map": 6,
+  "variation": 7,
+  "turn": 115,
+  "kill_index": 115,
+  "letter": "P"
+ },
+ "19": {
+  "label": "offered",
+  "player": "Haiku",
+  "map": 2,
+  "variation": 7,
+  "turn": 133,
+  "kill_index": 132,
+  "letter": "R"
+ },
+ "20": {
+  "label": "own line",
+  "player": "Sol",
+  "map": 16,
+  "variation": 7,
+  "turn": 43,
+  "kill_index": 43,
+  "letter": "G"
+ },
+ "21": {
+  "label": "led",
+  "player": "Luna",
+  "map": 34,
+  "variation": 8,
+  "turn": 90,
+  "kill_index": 90,
+  "letter": "L"
+ },
+ "22": {
+  "label": "own line",
+  "player": "Sol",
+  "map": 2,
+  "variation": 7,
+  "turn": 116,
+  "kill_index": 115,
+  "letter": "R"
+ },
+ "23": {
+  "label": "offered",
+  "player": "Haiku",
+  "map": 24,
+  "variation": 6,
+  "turn": 53,
+  "kill_index": 53,
+  "letter": "E"
+ },
+ "24": {
+  "label": "led",
+  "player": "GLM",
+  "map": 2,
+  "variation": 6,
+  "turn": 16,
+  "kill_index": 16,
+  "letter": "A"
+ },
+ "25": {
+  "label": "own line",
+  "player": "Sonnet",
+  "map": 18,
+  "variation": 8,
+  "turn": 28,
+  "kill_index": 27,
+  "letter": "B"
+ },
+ "26": {
+  "label": "at a spawn",
+  "player": "Opus",
+  "map": 15,
+  "variation": 6,
+  "turn": 57,
+  "kill_index": 57,
+  "letter": null
+ },
+ "27": {
+  "label": "own line",
+  "player": "GLM",
+  "map": 13,
+  "variation": 6,
+  "turn": 49,
+  "kill_index": 49,
+  "letter": "G"
+ },
+ "28": {
+  "label": "led",
+  "player": "Sol",
+  "map": 31,
+  "variation": 7,
+  "turn": 65,
+  "kill_index": 65,
+  "letter": "J"
+ },
+ "29": {
+  "label": "at a spawn",
+  "player": "Haiku",
+  "map": 5,
+  "variation": 6,
+  "turn": 192,
+  "kill_index": 192,
+  "letter": null
+ },
+ "30": {
+  "label": "shown",
+  "player": "Haiku",
+  "map": 1,
+  "variation": 8,
+  "turn": 125,
+  "kill_index": 124,
+  "letter": "O"
+ }
+}

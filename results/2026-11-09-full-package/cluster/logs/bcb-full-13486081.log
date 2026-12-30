@@ -1,0 +1,39 @@
+half1: code 2e93407, server 4596c5aca704455d, on node-41, started 2026-11-09T08:16:43Z
+key file read and removed
+keys: AWS ...bz0=, TypeSafe ...76fa, Anthropic 2 ...vQAA
+half1 done 2026-11-09T09:05:22Z
+== f-half1-ffa.out
+== f-half1-glm5-haiku.out
+  34 of 34 games played to the end
+== f-half1-glm5-jev.out
+  OVER THE ESTIMATE: the spend $4.943 passed --estimate $4.90; every game still plays to its end (emergency stop at $9.80)
+  34 of 34 games played to the end
+== f-half1-glm5-luna.out
+  34 of 34 games played to the end
+== f-half1-glm5-opus.out
+  34 of 34 games played to the end
+== f-half1-glm5-sol.out
+  34 of 34 games played to the end
+== f-half1-k2-opus-am.out
+  OVER THE ESTIMATE: the spend $21.365 passed --estimate $21.30; every game still plays to its end (emergency stop at $30.00)
+  11 of 11 games played to the end
+== f-half1-r1.out
+== f-half1-sonnet-glm5.out
+  34 of 34 games played to the end
+== f-half1-sonnet-haiku.out
+  OVER THE ESTIMATE: the spend $4.508 passed --estimate $4.50; every game still plays to its end (emergency stop at $9.00)
+  34 of 34 games played to the end
+== f-half1-sonnet-jev.out
+  34 of 34 games played to the end
+== f-half1-sonnet-luna.out
+  34 of 34 games played to the end
+== f-half1-sonnet-opus.out
+  OVER THE ESTIMATE: the spend $15.649 passed --estimate $15.60; every game still plays to its end (emergency stop at $31.20)
+  34 of 34 games played to the end
+== f-half1-sonnet-sol.out
+  34 of 34 games played to the end
+half1: GATE FAILED: 1 check(s)
+  FAIL f-half1-sonnet-luna map 14 (29) claude-sonnet-5-5: 1 unusable, refused or fallback answers
+GATE FAILED: 1 check(s)
+half1: games by sweep {'f-half1-ffa': 11, 'f-half1-glm5-haiku': 34, 'f-half1-glm5-jev': 34, 'f-half1-glm5-luna': 34, 'f-half1-glm5-opus': 34, 'f-half1-glm5-sol': 34, 'f-half1-k2-opus-am': 11, 'f-half1-r1': 8, 'f-half1-sonnet-glm5': 34, 'f-half1-sonnet-haiku': 34, 'f-half1-sonnet-jev': 34, 'f-half1-sonnet-luna': 34, 'f-half1-sonnet-opus': 34, 'f-half1-sonnet-sol': 34} in all 404
+finished 2026-11-09T09:06:59Z

@@ -1,0 +1,10 @@
+sweep luna-sample2-t: 1 games, 1 at a time, code 
+Sweep luna-sample2-t: global.openai.gpt-6-luna (medium effort), turn mode, code 
+  1 of 1 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  won           20     1    57.6     228       5.9  0.107
+  wins 1/1 (100%, 95% CI 21%-100%); base lost 0
+  mean kills 20.00 (95% CI 20.00-20.00)
+  mean lives lost 1.00 (95% CI 1.00-1.00)
+  mean game seconds 57.60 (95% CI 57.60-57.60)
+  answers per game 228, 5.9 s per answer, unusable replies 0; cost $0.107 ($0.107 a game)

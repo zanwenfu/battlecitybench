@@ -1,0 +1,49 @@
+{
+ "view": 8,
+ "rule": [
+  10,
+  1
+ ],
+ "problems": [],
+ "scrambled": {
+  "acted": 3502,
+  "acted_near_any": 111,
+  "i": 0.0316961736150771,
+  "sightings": 19500,
+  "sightings_near_letter": 44,
+  "ii": 0.0022564102564102562,
+  "answers": 24624,
+  "sighting_answers": 3502,
+  "acting_share": 0.14221897335932424
+ },
+ "share": {
+  "acted": 3200,
+  "acted_near_any": 3200,
+  "i": 1.0,
+  "sightings": 21340,
+  "sightings_near_letter": 21340,
+  "ii": 1.0,
+  "answers": 24048,
+  "sighting_answers": 3200,
+  "acting_share": 0.1330671989354624
+ },
+ "acting_ratio": 1.0687755847953218,
+ "checks": {
+  "i": true,
+  "ii": true,
+  "iii": true
+ },
+ "px_minus_pn": {
+  "estimate": -1.9047619047619047,
+  "ci": [
+   -13.333333333333334,
+   8.571428571428571
+  ],
+  "se": 5.501474072546688,
+  "p": 0.867889404296875,
+  "pairs": 105,
+  "maps": 35
+ },
+ "games": 105,
+ "verdict": "the rule (10, 1) passes all three checks"
+}

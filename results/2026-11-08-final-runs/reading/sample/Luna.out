@@ -1,0 +1,9 @@
+{
+  "model": "global.openai.gpt-6-luna",
+  "asked": 5,
+  "of": 5,
+  "unusable": 0,
+  "cost_usd": 0.002503,
+  "estimate": 0.005,
+  "stopped": false
+}

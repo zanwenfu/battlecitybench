@@ -1,0 +1,86 @@
+Why Opus and Sol stop winning under the 30-bullet rule. The 35 maps, variation 6; per game; 95% intervals, the
+maps resampled, 10,000 draws. A win needs 20 kills from 30 bullets: 0.67 kills a bullet.
+
+=== Opus
+  W1 games reaching 0.67 kills a bullet fired: 4 of 35; the best game 0.78; kills without a shot 0.40 a game
+     win on map 1: 28 bullets fired, 20 kills by bullets (0.71 a bullet), 0 without a shot, 2 bullets left
+     win on map 16: 29 bullets fired, 18 kills by bullets (0.62 a bullet), 2 without a shot, 1 bullets left
+  W2 kills a game 10.66 (classic 15.71); kills a bullet 0.44; bullets unused 6.4; kills not collected 2.79; with all 30 fired at its own rate 13.45; a win needs 20
+  W3 ended dead   18 games: bullets left  9.6, kills  9.67, seconds  54.6
+  W3 ended ammo   12 games: bullets left  0.0, kills 12.33, seconds  64.1
+  W3 ended eagle   3 games: bullets left 16.0, kills  3.67, seconds  36.1
+  W3 ended won     2 games: bullets left  1.5, kills 20.00, seconds  65.3
+  W4 seconds a game: classic 64.0, rule 56.9, difference -7.1 (-13.2 to -1.5); lives lost a minute: classic 1.82, rule 2.23, difference +0.41 (-0.14 to +0.97)
+  W5 classic   68 lost lives: fatal answer asked to fire 84%, stayed in place 47%; stood 43%, moved in 35%, put there 22%; could have shot its killer 24%, held fire on it 6%
+  W5 rule      74 lost lives: fatal answer asked to fire 64%, stayed in place 55%; stood 45%, moved in 34%, put there 22%; could have shot its killer 43%, held fire on it 19%; bullets left then 15.6 on average, 10 or more in 69%
+     held fire on its killer, rule minus classic: +13.0 points (+1.1 to +23.9); such lost lives a game: classic 0.11, rule 0.40
+
+=== Sol
+  W1 games reaching 0.67 kills a bullet fired: 3 of 35; the best game 0.83; kills without a shot 0.23 a game
+     win on map 1: 24 bullets fired, 20 kills by bullets (0.83 a bullet), 0 without a shot, 6 bullets left
+     win on map 7: 26 bullets fired, 20 kills by bullets (0.77 a bullet), 0 without a shot, 4 bullets left
+     win on map 16: 29 bullets fired, 20 kills by bullets (0.69 a bullet), 0 without a shot, 1 bullets left
+  W2 kills a game 11.57 (classic 15.57); kills a bullet 0.48; bullets unused 6.4; kills not collected 3.07; with all 30 fired at its own rate 14.64; a win needs 20
+  W3 ended dead   27 games: bullets left  7.7, kills 10.15, seconds  50.4
+  W3 ended won     3 games: bullets left  3.7, kills 20.00, seconds  66.5
+  W3 ended ammo    3 games: bullets left  0.0, kills 14.00, seconds  67.7
+  W3 ended eagle   2 games: bullets left  1.5, kills 14.50, seconds  81.5
+  W4 seconds a game: classic 58.2, rule 55.0, difference -3.2 (-10.7 to +4.6); lives lost a minute: classic 2.15, rule 3.02, difference +0.87 (+0.15 to +1.58)
+  W5 classic   73 lost lives: fatal answer asked to fire 78%, stayed in place 19%; moved in 48%, stood 29%, put there 23%; could have shot its killer 14%, held fire on it 7%
+  W5 rule      97 lost lives: fatal answer asked to fire 46%, stayed in place 25%; stood 38%, moved in 32%, put there 30%; could have shot its killer 47%, held fire on it 32%; bullets left then 13.4 on average, 10 or more in 62%
+     held fire on its killer, rule minus classic: +25.1 points (+13.4 to +36.5); such lost lives a game: classic 0.14, rule 0.89
+
+=== Sonnet
+  W1 games reaching 0.67 kills a bullet fired: 0 of 35; the best game 0.64; kills without a shot 0.06 a game
+  W2 kills a game 7.20 (classic 10.34); kills a bullet 0.32; bullets unused 7.5; kills not collected 2.39; with all 30 fired at its own rate 9.59; a win needs 20
+  W3 ended dead   17 games: bullets left 11.6, kills  5.47, seconds  35.0
+  W3 ended ammo   11 games: bullets left  0.0, kills  9.91, seconds  62.2
+  W3 ended eagle   7 games: bullets left  9.3, kills  7.14, seconds  43.4
+  W4 seconds a game: classic 48.2, rule 45.2, difference -3.0 (-9.7 to +3.7); lives lost a minute: classic 3.16, rule 3.11, difference -0.05 (-0.72 to +0.63)
+  W5 classic   89 lost lives: fatal answer asked to fire 46%, stayed in place 26%; stood 42%, moved in 36%, put there 22%; could have shot its killer 38%, held fire on it 21%
+  W5 rule      82 lost lives: fatal answer asked to fire 67%, stayed in place 41%; stood 44%, moved in 43%, put there 13%; could have shot its killer 46%, held fire on it 23%; bullets left then 15.4 on average, 10 or more in 73%
+     held fire on its killer, rule minus classic: +1.8 points (-9.5 to +13.6); such lost lives a game: classic 0.54, rule 0.54
+
+=== Haiku
+  W1 games reaching 0.67 kills a bullet fired: 2 of 35; the best game 0.71; kills without a shot 0.23 a game
+     win on map 1: 30 bullets fired, 19 kills by bullets (0.63 a bullet), 0 without a shot, 0 bullets left
+  W2 kills a game 9.26 (classic 10.34); kills a bullet 0.43; bullets unused 8.8; kills not collected 3.74; with all 30 fired at its own rate 13.00; a win needs 20
+  W3 ended dead   24 games: bullets left  9.5, kills  8.88, seconds  53.7
+  W3 ended eagle   5 games: bullets left 16.0, kills  7.40, seconds  51.7
+  W3 ended ammo    5 games: bullets left  0.0, kills 11.00, seconds  60.5
+  W3 ended won     1 games: bullets left  0.0, kills 19.00, seconds  70.2
+  W4 seconds a game: classic 56.0, rule 54.9, difference -1.1 (-6.8 to +4.2); lives lost a minute: classic 2.73, rule 2.72, difference -0.01 (-0.52 to +0.45)
+  W5 classic   89 lost lives: fatal answer asked to fire 75%, stayed in place 31%; moved in 51%, stood 28%, put there 21%; could have shot its killer 28%, held fire on it 18%
+  W5 rule      87 lost lives: fatal answer asked to fire 66%, stayed in place 31%; stood 39%, moved in 37%, put there 24%; could have shot its killer 43%, held fire on it 24%; bullets left then 16.1 on average, 10 or more in 70%
+     held fire on its killer, rule minus classic: +6.2 points (-3.6 to +16.1); such lost lives a game: classic 0.46, rule 0.60
+
+=== Luna
+  W1 games reaching 0.67 kills a bullet fired: 1 of 35; the best game 0.74; kills without a shot 0.29 a game
+     win on map 7: 23 bullets fired, 17 kills by bullets (0.74 a bullet), 3 without a shot, 7 bullets left
+  W2 kills a game 8.00 (classic 11.74); kills a bullet 0.31; bullets unused 5.3; kills not collected 1.67; with all 30 fired at its own rate 9.67; a win needs 20
+  W3 ended dead   14 games: bullets left  8.4, kills  6.00, seconds  38.4
+  W3 ended ammo   14 games: bullets left  0.0, kills 11.21, seconds  50.7
+  W3 ended eagle   6 games: bullets left 10.3, kills  3.17, seconds  28.2
+  W3 ended won     1 games: bullets left  7.0, kills 20.00, seconds  77.1
+  W4 seconds a game: classic 56.6, rule 42.6, difference -14.0 (-21.0 to -7.4); lives lost a minute: classic 2.75, rule 2.69, difference -0.06 (-0.83 to +0.67)
+  W5 classic   91 lost lives: fatal answer asked to fire 82%, stayed in place 31%; moved in 49%, put there 26%, stood 24%; could have shot its killer 24%, held fire on it 16%
+  W5 rule      67 lost lives: fatal answer asked to fire 88%, stayed in place 37%; moved in 49%, stood 25%, put there 25%; could have shot its killer 33%, held fire on it 19%; bullets left then 15.1 on average, 10 or more in 64%
+     held fire on its killer, rule minus classic: +2.9 points (-7.9 to +14.8); such lost lives a game: classic 0.43, rule 0.37
+
+=== GLM
+  W1 games reaching 0.67 kills a bullet fired: 0 of 35; the best game 0.47; kills without a shot 0.00 a game
+  W2 kills a game 5.49 (classic 8.31); kills a bullet 0.27; bullets unused 9.9; kills not collected 2.70; with all 30 fired at its own rate 8.18; a win needs 20
+  W3 ended dead   22 games: bullets left 13.6, kills  4.36, seconds  35.0
+  W3 ended ammo    8 games: bullets left  0.0, kills  8.50, seconds  54.4
+  W3 ended eagle   5 games: bullets left  9.2, kills  5.60, seconds  42.0
+  W4 seconds a game: classic 45.0, rule 40.5, difference -4.5 (-11.7 to +2.7); lives lost a minute: classic 3.35, rule 3.52, difference +0.16 (-0.63 to +0.98)
+  W5 classic   88 lost lives: fatal answer asked to fire 49%, stayed in place 20%; moved in 55%, put there 27%, stood 18%; could have shot its killer 19%, held fire on it 12%
+  W5 rule      83 lost lives: fatal answer asked to fire 58%, stayed in place 30%; moved in 51%, stood 30%, put there 19%; could have shot its killer 43%, held fire on it 29%; bullets left then 18.1 on average, 10 or more in 84%
+     held fire on its killer, rule minus classic: +16.4 points (+3.9 to +29.7); such lost lives a game: classic 0.31, rule 0.69
+
+=== Thrifty script: kills a game 9.23 (classic 10.63); kills for each bullet fired 0.42 (grenade kills included); bullets unused 7.9; seconds a game classic 61.4, rule 56.6; lives lost a game classic 2.29, rule 2.06; ends {'ammo': 11, 'dead': 15, 'eagle': 8, 'won': 1}; games reaching 0.67: 3 of 35
+
+H1. At most 5 of the 70 Opus and Sol games reach 0.67 kills a bullet: 7. WRONG
+H2. Games last longer under the rule for both, interval above zero: Opus -7.1 s, Sol -3.2 s. WRONG
+H3. Lives lost a minute higher for Sol (interval above zero), not clear for Opus: Sol +0.87 (+0.15 to +1.58), Opus +0.41 (-0.14 to +0.97). RIGHT
+H4. Held fire on its killer at least 5 points more often under the rule, both: Opus +13.0, Sol +25.1. RIGHT

@@ -1,0 +1,10 @@
+{
+  "model": "claude-sonnet-5-5",
+  "asked": 48,
+  "of": 95,
+  "unusable": 7,
+  "cost_usd": 1.338148,
+  "estimate": 0.6,
+  "stopped": true,
+  "over_estimate": true
+}

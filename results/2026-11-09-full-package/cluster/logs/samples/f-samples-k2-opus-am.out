@@ -1,0 +1,11 @@
+sweep f-samples-k2-opus-am: 1 games, 1 at a time, code 
+  OVER THE ESTIMATE: the spend $1.009 passed --estimate $1.00; every game still plays to its end (emergency stop at $5.00)
+Sweep f-samples-k2-opus-am: claude-opus-5-5 (medium effort), turn mode, code 
+  1 of 1 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      2    6  ammo          16     1    65.4     130       5.2  1.999
+  wins 0/1 (0%, 95% CI 0%-79%); base lost 0
+  mean kills 16.00 (95% CI 16.00-16.00)
+  mean lives lost 1.00 (95% CI 1.00-1.00)
+  mean game seconds 65.40 (95% CI 65.40-65.40)
+  answers per game 130, 5.2 s per answer, unusable replies 0; cost $1.999 ($1.999 a game)

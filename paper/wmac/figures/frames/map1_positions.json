@@ -1,0 +1,124 @@
+{
+ "solo": {
+  "turn": 16,
+  "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage1_seed6.jsonl",
+  "tanks": [
+   {
+    "side": "player",
+    "player": 0,
+    "x": 64,
+    "y": 72,
+    "dir": "right"
+   },
+   {
+    "side": "bot",
+    "player": null,
+    "x": 128,
+    "y": 54.5,
+    "dir": "down"
+   },
+   {
+    "side": "bot",
+    "player": null,
+    "x": 25.5,
+    "y": 0,
+    "dir": "right"
+   }
+  ],
+  "eagle": {
+   "x": 96,
+   "y": 192,
+   "broken": false
+  },
+  "topEagle": null,
+  "players": [
+   "agent"
+  ],
+  "versus": null,
+  "models": [
+   "claude-opus-5-5",
+   null
+  ]
+ },
+ "team": {
+  "turn": 16,
+  "log": "20261102T235738Z_team-haiku_anthropic-claude-haiku-5-5_turn_stage1_seed6.jsonl",
+  "tanks": [
+   {
+    "side": "player",
+    "player": 0,
+    "x": 64,
+    "y": 12,
+    "dir": "down"
+   },
+   {
+    "side": "player",
+    "player": 1,
+    "x": 128,
+    "y": 15.75,
+    "dir": "up"
+   },
+   {
+    "side": "bot",
+    "player": null,
+    "x": 45.5,
+    "y": 0,
+    "dir": "right"
+   }
+  ],
+  "eagle": {
+   "x": 96,
+   "y": 192,
+   "broken": false
+  },
+  "topEagle": null,
+  "players": [
+   "agent",
+   "agent"
+  ],
+  "versus": null,
+  "models": [
+   "claude-haiku-5-5",
+   null
+  ]
+ },
+ "duel": {
+  "turn": 9,
+  "log": "20261104T060819Z_top-os-t_sol_vs_opus_stage1_seed6.jsonl",
+  "tanks": [
+   {
+    "side": "player",
+    "player": 0,
+    "x": 64,
+    "y": 12,
+    "dir": "up"
+   },
+   {
+    "side": "player",
+    "player": 1,
+    "x": 64,
+    "y": 88,
+    "dir": "up"
+   }
+  ],
+  "eagle": {
+   "x": 96,
+   "y": 192,
+   "broken": false
+  },
+  "topEagle": {
+   "x": 96,
+   "y": 0,
+   "broken": false
+  },
+  "players": [
+   "agent",
+   "agent"
+  ],
+  "versus": true,
+  "models": [
+   "global.openai.gpt-6.1-sol",
+   null
+  ]
+ }
+}

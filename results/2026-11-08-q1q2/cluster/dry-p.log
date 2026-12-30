@@ -1,0 +1,70 @@
+dry: code ce656c3, server 108c9872353cac3b, on node-37, started 2026-11-08T22:53:55Z
+samples done 2026-11-08T22:54:08Z
+s-opus-am-dryp: GATE PASSED
+s-sonnet-am-dryp: GATE PASSED
+s-glm-am-dryp: GATE PASSED
+s-jev-am-dryp: GATE PASSED
+s-sonnet-nh-dryp: GATE PASSED
+s-glm-nh-dryp: GATE PASSED
+s-jev-nh-dryp: GATE PASSED
+all samples passed 2026-11-08T22:54:22Z
+all sweeps done 2026-11-08T22:54:35Z
+== q-opus-nh-dryp.out
+  69 of 69 games played to the end
+  answers per game 91, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== q-sol-nh-dryp.out
+  69 of 69 games played to the end
+  answers per game 91, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== r-glm-am-dryp.out
+  11 of 11 games played to the end
+  answers per game 96, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== r-glm-nh-a-dryp.out
+  33 of 33 games played to the end
+  answers per game 102, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== r-glm-nh-b-dryp.out
+  2 of 2 games played to the end
+  answers per game 60, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== r-jev-am-dryp.out
+  11 of 11 games played to the end
+  answers per game 96, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== r-jev-nh-a-dryp.out
+  33 of 33 games played to the end
+  answers per game 102, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== r-jev-nh-b-dryp.out
+  2 of 2 games played to the end
+  answers per game 60, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== r-opus-am-dryp.out
+  11 of 11 games played to the end
+  answers per game 96, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== r-sonnet-am-dryp.out
+  11 of 11 games played to the end
+  answers per game 96, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== r-sonnet-nh-a-dryp.out
+  33 of 33 games played to the end
+  answers per game 102, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== r-sonnet-nh-b-dryp.out
+  2 of 2 games played to the end
+  answers per game 60, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== s-glm-am-dryp.out
+  1 of 1 games played to the end
+  answers per game 80, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== s-glm-nh-dryp.out
+  1 of 1 games played to the end
+  answers per game 80, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== s-jev-am-dryp.out
+  1 of 1 games played to the end
+  answers per game 80, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== s-jev-nh-dryp.out
+  1 of 1 games played to the end
+  answers per game 80, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== s-opus-am-dryp.out
+  1 of 1 games played to the end
+  answers per game 80, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== s-sonnet-am-dryp.out
+  1 of 1 games played to the end
+  answers per game 80, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+== s-sonnet-nh-dryp.out
+  1 of 1 games played to the end
+  answers per game 80, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+replay: every game reproduced exactly (294 of 294)
+finished 2026-11-08T22:56:27Z

@@ -1,0 +1,11 @@
+env/node_modules/
+env/dist/
+__pycache__/
+*.egg-info/
+runs/
+.env
+.venv/
+
+# The app library index of the study games and the games unpacked from archives on demand (env/viewer/tools/index_study.py).
+runs-study/
+paper/wmac_final/arxiv/src/

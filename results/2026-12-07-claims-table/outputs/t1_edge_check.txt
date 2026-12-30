@@ -1,0 +1,13 @@
+Base edge, all 105 games a model: +5.60 (+4.65 to +6.59); games a model: Opus 105, Sol 105, Sonnet 105, Haiku 105, Luna 105, GLM 105
+
+Change in the edge (kills a game), sign-flip by map, two-sided:
+  Help off                     before +5.29  under +8.15  change +2.86  p 0.00027  (random, 200000 sign patterns; 35 maps; games: Opus 105, Sol 105, Sonnet 105, Haiku 105, Luna 105, GLM 36)
+  30 bullets                   before +5.46  under +3.63  change -1.83  p 0.021  (random, 200000 sign patterns; 35 maps; games: Opus 35, Sol 35, Sonnet 35, Haiku 35, Luna 35, GLM 35)
+  Standing still               before +5.17  under +3.31  change -1.85  p 0.037  (exact, 4096 sign patterns; 12 maps; games: Opus 12, Sol 12, Sonnet 12, Haiku 12, Luna 12, GLM 12)
+  Standing still, count only   before +5.17  under +4.04  change -1.12  p 0.47  (exact, 4096 sign patterns; 12 maps; games: Opus 12, Sol 12, Sonnet 12, Haiku 12, Luna 12, GLM 12)
+  Real time                    before +5.46  under +1.23  change -4.23  p 0.00017  (random, 200000 sign patterns; 35 maps; games: Opus 35, Sol 35, Sonnet 35, Haiku 35, Luna 35, GLM 35)
+  Real time, low effort        before +1.16  under +1.34  change +0.19  p 0.83  (random, 200000 sign patterns; 35 maps; games: Opus 35, Sol 35, Haiku 35, Luna 35)
+
+Holm over the five setup rows (no low effort): Help off 0.0011; 30 bullets 0.063; Standing still 0.074; Standing still, count only 0.47; Real time 0.00087
+
+Holm over the all six rows: Help off 0.0014; 30 bullets 0.085; Standing still 0.11; Standing still, count only 0.93; Real time 0.001; Real time, low effort 0.93

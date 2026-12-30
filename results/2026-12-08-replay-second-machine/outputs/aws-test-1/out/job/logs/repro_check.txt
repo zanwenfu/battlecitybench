@@ -1,0 +1,3 @@
+saved game: arm joint, map 1, variation 6, k 5, 108 answers a tank, result won
+wall time: this machine 135 s, saved run 275 s
+SAME answer for answer (player, arm, settings, stage, seed, result, kills, destroyed, lives_lost, turns, joint_differs, answers)

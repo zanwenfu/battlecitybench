@@ -1,0 +1,8 @@
+hunt: 210 games, won 31, eagle lost 30, out of lives 149, time limit 0, kills a game 11.02, lives lost a game 2.55
+hint-safe: 210 games, won 30, results [('dead', 138), ('eagle', 42), ('won', 30)], kills a game 11.10
+210 games each
+wins: hunt 0.148, careful 0.143, difference +0.005 (95% by map -0.029 to +0.038), sign-flip p 1.0000
+kills: hunt 11.019, careful 11.105, difference -0.086 (95% by map -1.081 to +0.852), sign-flip p 0.8743
+eagle lost: hunt 0.143, careful 0.200, difference -0.057 (95% by map -0.124 to +0.010), sign-flip p 0.1444
+lives lost: hunt 2.552, careful 2.471, difference +0.081 (95% by map -0.057 to +0.224), sign-flip p 0.3119
+finished 2026-11-06T03:33:49Z

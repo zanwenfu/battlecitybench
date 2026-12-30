@@ -1,0 +1,60 @@
+Standing still costs a life: each player's base games replayed with the rule on (12 maps, variation 6)
+Maps: [1, 10, 12, 13, 15, 17, 20, 25, 28, 29, 30, 34]. An answer plays 30 frames (0.5 s); the rule destroys a tank that has not moved for 180 frames (3 s).
+Checks passed: 84 base games and 168 games under the rule replay exactly; the count alone changes no base game; the
+log-only stretches equal still-games.csv and still2-games.csv.
+
+Opus: the rule would have taken a life in 8 of 12 base games (six answers in a row that stay by choice, the earlier count: 8 of 12)
+    map 1: first in turn 13, between 6.6 s and 7.1 s of the game
+    map 10: first in turn 30, between 15.1 s and 15.6 s of the game
+    map 12: first in turn 92, between 46.1 s and 46.6 s of the game
+    map 13: first in turn 21, between 10.6 s and 11.1 s of the game
+    map 15: first in turn 45, between 22.6 s and 23.1 s of the game
+    map 25: first in turn 60, between 30.1 s and 30.6 s of the game
+    map 28: first in turn 9, between 4.6 s and 5.1 s of the game
+    map 34: first in turn 47, between 23.6 s and 24.1 s of the game
+    longest count at the start of a turn, each base game (s): 6.9, 22.6, 12.2, 4.5, 5.8, 2.0, 2.8, 6.1, 8.8, 2.3, 2.8, 9.6
+    under the rule: lives lost to it 0 in 24 games; longest count at the start of a turn 2.0 s (1.2-still), 2.5 s (1.2-still2)
+Sol: the rule would have taken a life in 2 of 12 base games (six answers in a row that stay by choice, the earlier count: 2 of 12)
+    map 10: first in turn 97, between 48.6 s and 49.1 s of the game
+    map 30: first in turn 62, between 31.1 s and 31.6 s of the game
+    longest count at the start of a turn, each base game (s): 2.5, 4.8, 1.5, 1.0, 1.8, 1.8, 1.5, 1.4, 0.9, 1.9, 3.4, 1.7
+    under the rule: lives lost to it 0 in 24 games; longest count at the start of a turn 1.5 s (1.2-still), 1.8 s (1.2-still2)
+Sonnet: the rule would have taken a life in 7 of 12 base games (six answers in a row that stay by choice, the earlier count: 6 of 12)
+    map 10: first in turn 29, between 14.6 s and 15.1 s of the game
+    map 13: first in turn 131, between 65.6 s and 66.1 s of the game
+    map 15: first in turn 34, between 17.1 s and 17.6 s of the game
+    map 17: first in turn 50, between 25.1 s and 25.6 s of the game
+    map 25: first in turn 9, between 4.6 s and 5.1 s of the game
+    map 30: first in turn 10, between 5.1 s and 5.6 s of the game
+    map 34: first in turn 12, between 6.1 s and 6.6 s of the game
+    longest count at the start of a turn, each base game (s): 1.8, 5.7, 2.1, 4.8, 11.6, 3.9, 2.0, 3.5, 1.5, 1.8, 3.5, 3.7
+    under the rule: lives lost to it 0 in 24 games; longest count at the start of a turn 1.9 s (1.2-still), 1.7 s (1.2-still2)
+Haiku: the rule would have taken a life in 6 of 12 base games (six answers in a row that stay by choice, the earlier count: 6 of 12)
+    map 1: first in turn 72, between 36.1 s and 36.6 s of the game
+    map 13: first in turn 37, between 18.6 s and 19.1 s of the game
+    map 17: first in turn 55, between 27.6 s and 28.1 s of the game
+    map 29: first in turn 40, between 20.1 s and 20.6 s of the game
+    map 30: first in turn 67, between 33.6 s and 34.1 s of the game
+    map 34: first in turn 35, between 17.6 s and 18.1 s of the game
+    longest count at the start of a turn, each base game (s): 3.5, 2.8, 2.6, 3.8, 2.6, 3.2, 2.6, 2.0, 1.6, 6.1, 3.5, 3.8
+    under the rule: lives lost to it 0 in 24 games; longest count at the start of a turn 2.0 s (1.2-still), 2.4 s (1.2-still2)
+Luna: the rule would have taken a life in 0 of 12 base games (six answers in a row that stay by choice, the earlier count: 0 of 12)
+    longest count at the start of a turn, each base game (s): 1.0, 2.7, 1.5, 2.8, 1.5, 1.3, 1.5, 2.0, 1.7, 1.5, 0.8, 2.9
+    under the rule: lives lost to it 0 in 24 games; longest count at the start of a turn 1.5 s (1.2-still), 1.5 s (1.2-still2)
+GLM: the rule would have taken a life in 1 of 12 base games (six answers in a row that stay by choice, the earlier count: 1 of 12)
+    map 10: first in turn 113, between 56.6 s and 57.1 s of the game
+    longest count at the start of a turn, each base game (s): 1.7, 3.0, 2.5, 2.0, 1.1, 1.6, 1.5, 2.9, 1.8, 0.9, 2.0, 0.8
+    under the rule: lives lost to it 0 in 24 games; longest count at the start of a turn 1.9 s (1.2-still), 2.0 s (1.2-still2)
+Jev: the rule would have taken a life in 7 of 12 base games (six answers in a row that stay by choice, the earlier count: 7 of 12)
+    map 1: first in turn 100, between 50.1 s and 50.6 s of the game
+    map 10: first in turn 18, between 9.1 s and 9.6 s of the game
+    map 12: first in turn 10, between 5.1 s and 5.6 s of the game
+    map 13: first in turn 7, between 3.6 s and 4.1 s of the game
+    map 15: first in turn 72, between 36.1 s and 36.6 s of the game
+    map 30: first in turn 14, between 7.1 s and 7.6 s of the game
+    map 34: first in turn 6, between 3.1 s and 3.6 s of the game
+    longest count at the start of a turn, each base game (s): 3.0, 4.0, 3.0, 10.8, 8.5, 0.8, 2.1, 1.5, 2.0, 1.8, 4.6, 3.0
+    under the rule: lives lost to it 0 in 24 games; longest count at the start of a turn 1.3 s (1.2-still), 1.2 s (1.2-still2)
+
+All seven players: 31 of 84 base games; the six LLMs: 24 of 72.
+Lives lost to the rule in the 168 games under it: 0.

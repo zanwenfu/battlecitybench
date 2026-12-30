@@ -1,0 +1,27 @@
+{
+ "label": "top-sl-r",
+ "games": [
+  {
+   "stage": 23,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "sol"
+   },
+   "log": "20261104T064032Z_top-sl-r_luna_vs_sol_stage23_seed6.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 6,
+   "p1": {
+    "name": "luna"
+   },
+   "p2": {
+    "name": "sol"
+   },
+   "log": "20261104T064032Z_top-sl-r_luna_vs_sol_stage24_seed6.jsonl"
+  }
+ ]
+}

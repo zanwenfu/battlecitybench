@@ -1,0 +1,22 @@
+code 701d75a, server 4f4755f81059b2d5, on node-40, started 2026-11-08T06:24:26Z
+turret free: 105 games, won 12, kills a game 10.24, results [('dead', 21), ('eagle', 72), ('won', 12)]
+hint-safe free: 105 games, won 14, kills a game 10.67, results [('dead', 70), ('eagle', 21), ('won', 14)]
+thrifty free: 105 games, won 14, kills a game 10.54, results [('dead', 58), ('eagle', 33), ('won', 14)]
+turret ammo20: 105 games, won 0, kills a game 1.78, results [('ammo', 105)]
+hint-safe ammo20: 105 games, won 0, kills a game 1.73, results [('ammo', 103), ('dead', 1), ('eagle', 1)]
+thrifty ammo20: 105 games, won 0, kills a game 6.54, results [('ammo', 73), ('dead', 15), ('eagle', 17)]
+turret ammo30: 105 games, won 0, kills a game 3.47, results [('ammo', 98), ('eagle', 7)]
+hint-safe ammo30: 105 games, won 0, kills a game 3.55, results [('ammo', 95), ('dead', 7), ('eagle', 3)]
+thrifty ammo30: 105 games, won 0, kills a game 8.24, results [('ammo', 52), ('dead', 29), ('eagle', 24)]
+turret ammo45: 105 games, won 0, kills a game 5.58, results [('ammo', 89), ('dead', 3), ('eagle', 13)]
+hint-safe ammo45: 105 games, won 0, kills a game 5.79, results [('ammo', 84), ('dead', 14), ('eagle', 7)]
+thrifty ammo45: 105 games, won 1, kills a game 9.85, results [('ammo', 26), ('dead', 47), ('eagle', 31), ('won', 1)]
+turret ammo60: 105 games, won 2, kills a game 7.10, results [('ammo', 68), ('dead', 7), ('eagle', 28), ('won', 2)]
+hint-safe ammo60: 105 games, won 1, kills a game 7.65, results [('ammo', 66), ('dead', 28), ('eagle', 10), ('won', 1)]
+thrifty ammo60: 105 games, won 11, kills a game 10.44, results [('ammo', 5), ('dead', 57), ('eagle', 32), ('won', 11)]
+played 2026-11-08T06:26:34Z
+1575
+replay exit code 0
+exact: 1575
+not exact: 0
+finished 2026-11-08T06:36:04Z

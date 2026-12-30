@@ -1,0 +1,5 @@
+half-LR: 35 games, 15 won, 10 base lost, 10 both out, 0 time; team kills a game 15.97
+half-RL: 35 games, 13 won, 6 base lost, 16 both out, 0 time; team kills a game 14.40
+half-LL: 35 games, 13 won, 6 base lost, 16 both out, 0 time; team kills a game 14.51
+half-RR: 35 games, 15 won, 6 base lost, 14 both out, 0 time; team kills a game 14.46
+replay problems in 0 games

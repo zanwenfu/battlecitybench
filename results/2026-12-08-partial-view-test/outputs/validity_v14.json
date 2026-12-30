@@ -1,0 +1,74 @@
+{
+ "variations": [
+  14
+ ],
+ "games_per_arm": {
+  "PS": 35,
+  "PN": 35,
+  "PX": 35,
+  "FS": 35,
+  "FN": 35,
+  "FX": 35,
+  "PT": 35,
+  "FT": 35,
+  "HEED": 35
+ },
+ "games": 315,
+ "validity": {
+  "load": [],
+  "test22": {},
+  "test28": {},
+  "test23": [],
+  "verify": [],
+  "ok": true
+ },
+ "batches": {
+  "count": 10,
+  "games": 315,
+  "nonzero_exit": [],
+  "stderr": []
+ },
+ "rows": {
+  "count": 315,
+  "results": {
+   "dead": 141,
+   "eagle": 39,
+   "won": 135
+  },
+  "bad_results": []
+ },
+ "scrambled_donors_by_rule": true,
+ "pacing": [
+  {
+   "fn": "_verify_job",
+   "first": 0,
+   "jobs": 20,
+   "start": "2:14:44 am ET",
+   "end": "2:14:48 am ET",
+   "wall_s": 4.1,
+   "load1_before": 3.7,
+   "memory_free_pct_before": 42
+  },
+  {
+   "fn": "_verify_job",
+   "first": 20,
+   "jobs": 291,
+   "start": "2:15:03 am ET",
+   "end": "2:16:09 am ET",
+   "wall_s": 66.1,
+   "load1_before": 3.82,
+   "memory_free_pct_before": 32
+  },
+  {
+   "fn": "_verify_job",
+   "first": 311,
+   "jobs": 4,
+   "start": "2:16:24 am ET",
+   "end": "2:16:25 am ET",
+   "wall_s": 0.8,
+   "load1_before": 4.71,
+   "memory_free_pct_before": 48
+  }
+ ],
+ "ok": true
+}

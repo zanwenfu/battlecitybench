@@ -1,0 +1,13 @@
+power-sample: stages 1-2, variations 7, estimate $0.40, 2 at once, on node-39, started Sun Nov 15 07:22:03 PM EST 2026
+sweep exit 0 at Sun Nov 15 07:34:53 PM EST 2026
+sweep power-sample: 2 games, 2 at a time, code 
+Sweep power-sample: claude-haiku-5-5 (medium effort), turn mode, code 
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    7  won           20     1    62.5     248       4.9  0.178
+      2    7  won           20     2    61.8     246       5.1  0.178
+  wins 2/2 (100%, 95% CI 34%-100%); base lost 0
+  mean kills 20.00 (95% CI 20.00-20.00)
+  mean lives lost 1.50 (95% CI 1.00-2.00)
+  mean game seconds 62.15 (95% CI 61.80-62.50)
+  answers per game 247, 5.0 s per answer, unusable replies 0; cost $0.356 ($0.178 a game)

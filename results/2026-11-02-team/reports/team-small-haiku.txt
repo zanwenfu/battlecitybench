@@ -1,0 +1,10 @@
+Sweep team-small-haiku: claude-haiku-5-5 (medium effort), turn mode, code d78f2e5
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  won           20     1    64.7     258       3.9  0.134
+     22    6  dead          18     6    73.5     292       4.7  0.164
+  wins 1/2 (50%, 95% CI 9%-91%); base lost 0
+  mean kills 19.00 (95% CI 18.00-20.00)
+  mean lives lost 3.50 (95% CI 1.00-6.00)
+  mean game seconds 69.10 (95% CI 64.70-73.50)
+  answers per game 275, 4.3 s per answer, unusable replies 0; cost $0.298 ($0.149 a game)

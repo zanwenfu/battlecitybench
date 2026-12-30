@@ -1,0 +1,29 @@
+{
+ "label": "ammo30-haiku-a",
+ "started": "20261108T074936Z",
+ "commit": "701d75a",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "log": "20261108T074936Z_ammo30-haiku-a_anthropic-claude-haiku-5-5_turn_stage1_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.08,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2-ammo",
+  "team": "none",
+  "cache_rules": false,
+  "hard_max_cost": 0.2
+ }
+}

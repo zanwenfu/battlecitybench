@@ -1,0 +1,9 @@
+cut8-r2: 6 games, 6 at a time, estimate $29.00, emergency stop $70.00
+cut8-r2 map  8 seed 6: opus vs sol -> p1 (11.0 s); all games $4.93
+cut8-r2 map 33 seed 6: sol vs opus -> p1 (24.3 s); all games $8.46
+cut8-r2 map  8 seed 6: sol vs opus -> p2 (56.9 s); all games $15.65
+cut8-r2 map 35 seed 6: opus vs sol -> p1 (63.7 s); all games $19.19
+OVER THE ESTIMATE: $29.08 against $29.00; every game still plays to its end (emergency stop at $70.00)
+cut8-r2 map 31 seed 6: sol vs opus -> timeout (180.0 s); all games $30.26
+cut8-r2 map 35 seed 6: sol vs opus -> timeout (180.0 s); all games $32.50
+cut8-r2: done, $32.50

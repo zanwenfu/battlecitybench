@@ -1,0 +1,83 @@
+61 items for 27 codes in /opt/bcb/a2/plans/pass1-run1/plan.tsv
+11 games with code git:b52a08c4cdf0 (/opt/bcb/a2/codes/b52a08c4cdf0/python)
+done 11 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:51:55 run1 pass1-run1.jsonl git:b52a08c4cdf0: 11 done (11 of 61); rows 11, errors 0, with checkpoint problems 0
+6 games with code duke:model-vs-script-2026-11-14 (/opt/bcb/a2/duke/model-vs-script-2026-11-14/python)
+done 6 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:51:56 run1 pass1-run1.jsonl duke:model-vs-script-2026-11-14: 6 done (17 of 61); rows 17, errors 0, with checkpoint problems 0
+5 games with code duke:talk-2026-11-14 (/opt/bcb/a2/duke/talk-2026-11-14/python)
+done 5 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:51:56 run1 pass1-run1.jsonl duke:talk-2026-11-14: 5 done (22 of 61); rows 22, errors 0, with checkpoint problems 0
+4 games with code duke:code42 (/opt/bcb/a2/duke/code42/python)
+done 4 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:51:57 run1 pass1-run1.jsonl duke:code42: 4 done (26 of 61); rows 26, errors 0, with checkpoint problems 0
+3 games with code duke:code38 (/opt/bcb/a2/duke/code38/python)
+done 3 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:51:57 run1 pass1-run1.jsonl duke:code38: 3 done (29 of 61); rows 29, errors 0, with checkpoint problems 0
+3 games with code git:ce656c3253cc+duke:code35 (/opt/bcb/a2/codes/ce656c3253cc/python)
+done 3 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:51:58 run1 pass1-run1.jsonl git:ce656c3253cc+duke:code35: 3 done (32 of 61); rows 32, errors 0, with checkpoint problems 0
+3 games with code git:dd00558c8538 (/opt/bcb/a2/codes/dd00558c8538/python)
+done 3 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:51:58 run1 pass1-run1.jsonl git:dd00558c8538: 3 done (35 of 61); rows 35, errors 0, with checkpoint problems 0
+2 games with code duke:code36 (/opt/bcb/a2/duke/code36/python)
+done 2 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:51:59 run1 pass1-run1.jsonl duke:code36: 2 done (37 of 61); rows 37, errors 0, with checkpoint problems 0
+2 games with code duke:code37 (/opt/bcb/a2/duke/code37/python)
+done 2 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:51:59 run1 pass1-run1.jsonl duke:code37: 2 done (39 of 61); rows 39, errors 0, with checkpoint problems 0
+2 games with code duke:joint-2026-11-17 (/opt/bcb/a2/duke/joint-2026-11-17/python)
+done 2 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:00 run1 pass1-run1.jsonl duke:joint-2026-11-17: 2 done (41 of 61); rows 41, errors 0, with checkpoint problems 0
+2 games with code duke:moments-2026-11-11 (/opt/bcb/a2/duke/moments-2026-11-11/python)
+done 2 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:00 run1 pass1-run1.jsonl duke:moments-2026-11-11: 2 done (43 of 61); rows 43, errors 0, with checkpoint problems 0
+2 games with code duke:positive-control-2026-11-15 (/opt/bcb/a2/duke/positive-control-2026-11-15/python)
+done 2 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:01 run1 pass1-run1.jsonl duke:positive-control-2026-11-15: 2 done (45 of 61); rows 45, errors 0, with checkpoint problems 0
+2 games with code git:43f12a46096b (/opt/bcb/a2/codes/43f12a46096b/python)
+done 2 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:02 run1 pass1-run1.jsonl git:43f12a46096b: 2 done (47 of 61); rows 47, errors 0, with checkpoint problems 0
+1 games with code duke:luna-2026-11-17 (/opt/bcb/a2/duke/luna-2026-11-17/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:02 run1 pass1-run1.jsonl duke:luna-2026-11-17: 1 done (48 of 61); rows 48, errors 0, with checkpoint problems 0
+1 games with code git:33a8c9d8d85a (/opt/bcb/a2/codes/33a8c9d8d85a/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:02 run1 pass1-run1.jsonl git:33a8c9d8d85a: 1 done (49 of 61); rows 49, errors 0, with checkpoint problems 0
+1 games with code git:3a2eb34c15f9+duke:code22 (/opt/bcb/a2/codes/3a2eb34c15f9/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:03 run1 pass1-run1.jsonl git:3a2eb34c15f9+duke:code22: 1 done (50 of 61); rows 50, errors 0, with checkpoint problems 0
+1 games with code git:4af8ee74ebff (/opt/bcb/a2/codes/4af8ee74ebff/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:03 run1 pass1-run1.jsonl git:4af8ee74ebff: 1 done (51 of 61); rows 51, errors 0, with checkpoint problems 0
+1 games with code git:511360a5a28e (/opt/bcb/a2/codes/511360a5a28e/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:03 run1 pass1-run1.jsonl git:511360a5a28e: 1 done (52 of 61); rows 52, errors 0, with checkpoint problems 0
+1 games with code git:5d4b5a90cd15 (/opt/bcb/a2/codes/5d4b5a90cd15/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:03 run1 pass1-run1.jsonl git:5d4b5a90cd15: 1 done (53 of 61); rows 53, errors 0, with checkpoint problems 0
+1 games with code git:77796931a9e5 (/opt/bcb/a2/codes/77796931a9e5/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:04 run1 pass1-run1.jsonl git:77796931a9e5: 1 done (54 of 61); rows 54, errors 0, with checkpoint problems 0
+1 games with code git:7e4642761c9f (/opt/bcb/a2/codes/7e4642761c9f/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:04 run1 pass1-run1.jsonl git:7e4642761c9f: 1 done (55 of 61); rows 55, errors 0, with checkpoint problems 0
+1 games with code git:96182d4fdef3 (/opt/bcb/a2/codes/96182d4fdef3/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:05 run1 pass1-run1.jsonl git:96182d4fdef3: 1 done (56 of 61); rows 56, errors 0, with checkpoint problems 0
+1 games with code git:a41d3d4961f2 (/opt/bcb/a2/codes/a41d3d4961f2/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:05 run1 pass1-run1.jsonl git:a41d3d4961f2: 1 done (57 of 61); rows 57, errors 0, with checkpoint problems 0
+1 games with code git:aaafa6fc7a83 (/opt/bcb/a2/codes/aaafa6fc7a83/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:05 run1 pass1-run1.jsonl git:aaafa6fc7a83: 1 done (58 of 61); rows 58, errors 0, with checkpoint problems 0
+1 games with code git:af102fb16dc1 (/opt/bcb/a2/codes/af102fb16dc1/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:06 run1 pass1-run1.jsonl git:af102fb16dc1: 1 done (59 of 61); rows 59, errors 0, with checkpoint problems 0
+1 games with code git:c2b88d7a66f7 (/opt/bcb/a2/codes/c2b88d7a66f7/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:06 run1 pass1-run1.jsonl git:c2b88d7a66f7: 1 done (60 of 61); rows 60, errors 0, with checkpoint problems 0
+1 games with code git:f2e7f7558eed (/opt/bcb/a2/codes/f2e7f7558eed/python)
+done 1 errors 0 with_checkpoint_problems 0
+BCB-JOB 21:52:07 run1 pass1-run1.jsonl git:f2e7f7558eed: 1 done (61 of 61); rows 61, errors 0, with checkpoint problems 0
+pass1-run1: 61 rows of 61; errors 0; with checkpoint differences 0; with a checkpoint not compared 0; bytes not as listed 0

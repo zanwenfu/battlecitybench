@@ -1,0 +1,26 @@
+sweep rf-hl: 16 games, 16 at a time, code 3a2eb34
+Duels rf-hl: haiku, luna, code 3a2eb34
+  16 of 16 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  haiku        luna         draw     12-12 power-ups   60.0     238  0.131
+      1    6  luna         haiku        p1       14-10 power-ups   60.0     238  0.132
+      3    6  haiku        luna         p1       12-11 power-ups   60.0     238  0.135
+      3    6  luna         haiku        p1       13-11 power-ups   60.0     238  0.134
+      4    6  haiku        luna         draw     12-12 power-ups   60.0     238  0.137
+      4    6  luna         haiku        p2       11-12 power-ups   60.0     238  0.133
+      8    6  haiku        luna         draw     12-12 power-ups   60.0     238  0.126
+      8    6  luna         haiku        p2       10-14 power-ups   60.0     238  0.134
+     12    6  haiku        luna         draw     12-12 power-ups   60.0     238  0.120
+     12    6  luna         haiku        p2       9-12 power-ups   60.0     238  0.135
+     15    6  haiku        luna         draw     12-12 power-ups   60.0     238  0.140
+     15    6  luna         haiku        draw     12-12 power-ups   60.0     238  0.135
+     22    6  haiku        luna         p1       12-11 power-ups   60.0     238  0.133
+     22    6  luna         haiku        draw     12-12 power-ups   60.0     238  0.112
+     34    6  haiku        luna         draw     11-11 power-ups   60.0     238  0.142
+     34    6  luna         haiku        p2       11-13 power-ups   60.0     238  0.132
+  per model:
+    haiku        6 won, 8 drawn, 2 lost of 16; points 62% (95% CI 47%-78%); cost $0.844
+    luna         2 won, 8 drawn, 6 lost of 16; points 38% (95% CI 22%-53%); cost $1.267
+  per pairing (the first model's results):
+    haiku vs luna: 6 won, 8 drawn, 2 lost of 16; points 62% (95% CI 47%-78%)
+  sides: P1 won 4, P2 won 4, drawn 8, timed out 0

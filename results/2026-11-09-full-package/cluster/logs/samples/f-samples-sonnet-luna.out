@@ -1,0 +1,12 @@
+sweep f-samples-sonnet-luna: 2 games, 2 at a time, code 
+Duels f-samples-sonnet-luna: sonnet, luna, code 
+  2 of 2 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      2    6  luna         sonnet       draw     eagle           5.5      20  0.059
+      2    6  sonnet       luna         p2       eagle           5.4      20  0.068
+  per model:
+    sonnet       0 won, 1 drawn, 1 lost of 2; points 25% (95% CI 0%-50%); cost $0.120
+    luna         1 won, 1 drawn, 0 lost of 2; points 75% (95% CI 50%-100%); cost $0.007
+  per pairing (the first model's results):
+    sonnet vs luna: 0 won, 1 drawn, 1 lost of 2; points 25% (95% CI 0%-50%)
+  sides: P1 won 0, P2 won 1, drawn 1, timed out 0

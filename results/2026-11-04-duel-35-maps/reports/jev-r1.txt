@@ -1,0 +1,4 @@
+jev-r1 map 10 seed 6: jev vs sol -> p2 (8.8 s) spent $0.19
+turn 20: t=11s score=0/0 kills=0 tokens in/out=148416/12786
+jev-r1 map 12 seed 6: opus vs jev -> p1 (10.6 s) spent $0.49
+jev-r1: 2 games, $0.49

@@ -1,0 +1,1 @@
+Duke copies: 9612 files; {'equals a git log': 6758, 'in the list': 2854}; listed Duke logs 4321, read 4321, cannot be read 0, sharing bytes 8; pass True

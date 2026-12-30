@@ -1,0 +1,20 @@
+BCB-JOB 21:50:27 run1 A2 run1 start: tools commit d8372a5f1e06afe9df045192b64ae4b1d2096803, 16 processors, dry=0
+BCB-JOB 21:50:27 run1 facts: start
+BCB-JOB 21:50:27 run1 facts: exit 0, 0 s: 
+BCB-JOB 21:50:27 run1 inputs: start
+BCB-JOB 21:50:28 run1 inputs: exit 0, 1 s: inputs: 140 files, SHA-256 OK
+BCB-JOB 21:50:28 run1 codes: start
+BCB-JOB 21:50:31 run1 codes: exit 0, 3 s: codes: 18 unpacked, bundles built
+BCB-JOB 21:50:31 run1 duke: start
+BCB-JOB 21:51:26 run1 duke: exit 0, 55 s: Duke archive: size and MD5 OK; 11327 listed paths present; 1 links, 0 pointed from a Duke path to the unpacked copy, 0 resolve to nothing
+BCB-JOB 21:51:26 run1 gitlogs: start
+BCB-JOB 21:51:42 run1 gitlogs: exit 0, 16 s: git archives unpacked: 33; loose git logs: 48
+BCB-JOB 21:51:42 run1 code_check: start
+BCB-JOB 21:51:43 run1 code_check: exit 0, 1 s: code check: 28 codes, PASS
+BCB-JOB 21:51:43 run1 duke_counts: start
+BCB-JOB 21:51:49 run1 duke_counts: exit 0, 6 s: Duke logs read: 4321; without a checkpoint on every turn: 0; problems: 0
+BCB-JOB 21:51:49 run1 duke_copies: start
+BCB-JOB 21:51:53 run1 duke_copies: exit 0, 4 s: Duke copies: 9612 files; {'equals a git log': 6758, 'in the list': 2854}; listed Duke logs 4321, read 4321, cannot be read 0, sharing bytes 8; pass True
+BCB-JOB 21:51:53 run1 pass1_sample: start
+BCB-JOB 21:52:07 run1 pass1_sample: exit 0, 14 s: pass1-run1: 61 rows of 61; errors 0; with checkpoint differences 0; with a checkpoint not compared 0; bytes not as listed 0
+BCB-JOB 21:52:07 run1 VERDICT PASS

@@ -1,0 +1,22 @@
+# Claude plays stage 1 alone, capped at 50 model calls.
+#   cd python && python -m battle_city_bench.llm.run --config ../configs/claude.toml
+# Any setting can be overridden on the command line, e.g. --stage 3 --model claude-sonnet-5-5.
+
+[run]
+stage = "1"            # "1" to "35"
+seed = 0               # same seed + same moves = same game
+decision_ticks = 12    # frames per turn: 12 = 200 ms of game time
+max_seconds = 180      # game-time limit for the stage
+max_turns = 50         # cost cap: stop after this many model calls (remove for a full stage)
+assist = true          # include the engine-computed LINES OF FIRE and DANGER sections
+
+[p1]
+provider = "anthropic"         # key: ANTHROPIC_API_KEY in .env
+model = "claude-opus-5-5"
+effort = "medium"              # low | medium | high | xhigh | max, or "default" to leave it unset
+fallbacks = "auto"             # refusal fallbacks to another Claude model: auto | on | off
+thinking_summary = false       # true logs a readable summary of the model's reasoning each turn
+
+# Uncomment for the game's built-in AI as a teammate (P2).
+# [p2]
+# provider = "autopilot"

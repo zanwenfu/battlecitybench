@@ -1,0 +1,72 @@
+[
+ {
+  "player": "Claude Opus 5.5",
+  "never_seen_deaths": 57,
+  "in_order_state_pct": 11,
+  "only_later_pct": 25,
+  "not_named_pct": 26,
+  "unknown_pct": 19,
+  "killer_not_on_field_pct": 19,
+  "prompts_naming_any_pct": 48
+ },
+ {
+  "player": "gpt-6.1-sol",
+  "never_seen_deaths": 59,
+  "in_order_state_pct": 17,
+  "only_later_pct": 27,
+  "not_named_pct": 22,
+  "unknown_pct": 20,
+  "killer_not_on_field_pct": 14,
+  "prompts_naming_any_pct": 56
+ },
+ {
+  "player": "gpt-6-luna",
+  "never_seen_deaths": 43,
+  "in_order_state_pct": 2,
+  "only_later_pct": 16,
+  "not_named_pct": 28,
+  "unknown_pct": 35,
+  "killer_not_on_field_pct": 19,
+  "prompts_naming_any_pct": 36
+ },
+ {
+  "player": "Claude Haiku 5.5",
+  "never_seen_deaths": 52,
+  "in_order_state_pct": 29,
+  "only_later_pct": 31,
+  "not_named_pct": 23,
+  "unknown_pct": 17,
+  "killer_not_on_field_pct": 0,
+  "prompts_naming_any_pct": 39
+ },
+ {
+  "player": "Claude Sonnet 5.5",
+  "never_seen_deaths": 53,
+  "in_order_state_pct": 57,
+  "only_later_pct": 30,
+  "not_named_pct": 8,
+  "unknown_pct": 6,
+  "killer_not_on_field_pct": 0,
+  "prompts_naming_any_pct": 54
+ },
+ {
+  "player": "GLM 5 (open weights)",
+  "never_seen_deaths": 41,
+  "in_order_state_pct": 46,
+  "only_later_pct": 34,
+  "not_named_pct": 12,
+  "unknown_pct": 7,
+  "killer_not_on_field_pct": 0,
+  "prompts_naming_any_pct": 48
+ },
+ {
+  "player": "TypeSafe Jev 1.14",
+  "never_seen_deaths": 9,
+  "in_order_state_pct": 67,
+  "only_later_pct": 11,
+  "not_named_pct": 22,
+  "unknown_pct": 0,
+  "killer_not_on_field_pct": 0,
+  "prompts_naming_any_pct": 26
+ }
+]

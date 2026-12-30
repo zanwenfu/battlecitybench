@@ -1,0 +1,20 @@
+Sweep v1.3a-small-a: claude-haiku-5-5 (medium effort), turn mode, code 34be323
+  12 of 12 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  won           20     0    62.7     125       3.8  0.065
+      1    7  won           20     0    64.1     127       3.7  0.066
+      1    8  won           20     0    71.4     142       3.9  0.077
+      2    6  won           19     2    69.8     139       3.6  0.071
+      2    7  dead           7     3    33.9      67       3.4  0.034
+      2    8  dead           8     3    37.6      74       3.5  0.036
+      3    6  won           20     0    78.5     156       3.8  0.083
+      3    7  dead          18     3    83.3     166       3.7  0.087
+      3    8  dead           8     3    43.5      86       4.4  0.052
+      4    6  dead          17     4   105.6     210       3.6  0.103
+      4    7  dead           8     3    72.7     145       3.7  0.071
+      4    8  won           20     3   118.3     236       3.8  0.118
+  wins 6/12 (50%, 95% CI 25%-75%); base lost 0
+  mean kills 15.42 (95% CI 12.25-18.42)
+  mean lives lost 2.00 (95% CI 1.17-2.83)
+  mean game seconds 70.12 (95% CI 57.27-83.83)
+  answers per game 139, 3.7 s per answer, unusable replies 0; cost $0.862 ($0.072 a game)

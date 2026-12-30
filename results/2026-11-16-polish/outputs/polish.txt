@@ -1,0 +1,53 @@
+Three free checks (16 Nov 2026). Plan: research_notes/polish_plan_2026-11-16.md. Intervals 95%, maps resampled with their variations (10,000 draws, seed 1).
+
+1. COST OF EACH ARRANGEMENT (list price; command-line games were not billed)
+   One model alone (105 games each, through the API or each model's own service):
+     Claude Opus 5.5             : $2.077 a game (1.952 to 2.191); 126 answers a game
+     gpt-6.1-sol                 : $1.257 a game (1.182 to 1.328); 114 answers a game
+     Claude Sonnet 5.5           : $0.547 a game (0.501 to 0.595); 101 answers a game
+     GLM 5 (open weights)        : $0.486 a game (0.446 to 0.528); 96 answers a game
+     gpt-6-luna                  : $0.080 a game (0.071 to 0.089); 100 answers a game
+     Claude Haiku 5.5            : $0.059 a game (0.053 to 0.066); 114 answers a game
+     TypeSafe Jev 1.14           : $0.019 a game (0.017 to 0.021); 78 answers a game
+   Two Haiku teammates:
+     Two Haiku, API, no talk (35)            : $0.126 a game (0.117 to 0.135); 249 answers, 2007k input and 130.4k output tokens a game
+     Two Haiku, command line, no talk (105)  : $0.172 a game (0.165 to 0.179); 238 answers, 2058k input and 181.3k output tokens a game
+       of which variation 6 (35)             : $0.172 a game (0.161 to 0.183); 238 answers, 2060k input and 181.4k output tokens a game
+     Two Haiku, command line, talk (35)      : $0.192 a game (0.176 to 0.208); 241 answers, 2246k input and 189.8k output tokens a game
+   Script teams: no model and no cost.
+   Paired on the same games (maps 1-35, variation 6), ratio of dollars a game (95% interval):
+     C1 two Haiku through the API / one Haiku alone  : 2.16 (1.88 to 2.49) on 35 games
+     C2 command line / API, the same pair games      : 1.37 (1.27 to 1.47) on 35 games
+     C3 talk / no talk, both command line            : 1.11 (1.04 to 1.19) on 35 games
+        talk / no talk, output tokens                : 1.05 (0.97 to 1.12) on 35 games
+        talk / no talk, input tokens                 : 1.09 (1.02 to 1.16) on 35 games
+        talk / no talk, answers                      : 1.01 (0.95 to 1.08) on 35 games
+   Talk's extra a game, by token type at Haiku 5.5's list prices: input +0.0k tokens = $+0.0000; cache read +66.0k tokens = $+0.0007; cache creation +119.6k tokens = $+0.0149; output +8.4k tokens = $+0.0042
+   Totals at list price: Two Haiku, API, no talk (35) $4.40; Two Haiku, command line, no talk (105) $18.08; of which variation 6 (35) $6.04; Two Haiku, command line, talk (35) $6.73
+
+2. REPEAT-RUN RELIABILITY: the Haiku pair on the same 35 games, twice (API on 2 Nov; command line on 14-15 Nov)
+   Wins: API 19 of 35, command line 19 of 35.
+   R1 same outcome (won or not): 25 of 35 = 0.71 (0.57 to 0.86); kappa 0.42 (0.10 to 0.71)
+   Base lost: API 3, command line 5; same outcome 31 of 35.
+   R2 team kills: API 16.17, command line 16.40 a game; difference 0.23 (-1.23 to 1.63); correlation 0.60 (0.38 to 0.76)
+   R3 share of the variance in team kills from the map (intraclass correlation): 0.61 (0.38 to 0.74)
+      the same for wins: 0.44 (0.10 to 0.72)
+
+3. RATINGS WITH ERROR RANGES: Bradley-Terry on the 1,470 eagle duels (draws half a win each)
+   Games 1470, agents 7, pairs 21 (games a pair: [70]), maps 35; draws 57.
+   Resampled fits: 10000; with an agent left without a finite rating 0, not converged 0.
+   Rating (Elo scale, mean 0; 95% interval) and rank (95% interval, one agent at a time); solo kills a game for reference:
+     Sol    :    +434 (+363 to +523); rank 1 (1 to 1); solo 15.45
+     Opus   :    +262 (+206 to +331); rank 2 (2 to 2); solo 15.69
+     Luna   :     +52 (+1 to +102); rank 3 (3 to 4); solo 10.24
+     Sonnet :     -14 (-55 to +28); rank 4 (3 to 5); solo 10.53
+     Haiku  :     -38 (-75 to -2); rank 5 (4 to 5); solo 10.43
+     GLM    :    -262 (-307 to -225); rank 6 (6 to 6); solo 8.67
+     Jev    :    -434 (-530 to -362); rank 7 (7 to 7); solo 4.67
+   Rating order: Sol, Opus, Luna, Sonnet, Haiku, GLM, Jev. Solo order: Opus, Sol, Sonnet, Haiku, Luna, GLM, Jev.
+   K4 Kendall's tau, solo order against rating order: 0.71
+   K1 split halves (1,000 random splits of the maps into 17 and 18): mean tau 0.97 (middle 95% of splits 0.90 to 1.00); the same full order in 66.1% of splits.
+      Pairs the two halves order differently, in % of splits: Sonnet-Haiku 30.8, Sonnet-Luna 5.1, Haiku-Luna 0.2
+   K2 transitivity: 19 of 21 pairs are clear (map-resampled interval of the win share excludes 50%); 0 go against the rating order; cyclic triads among clear pairs: 0.
+      Pairs not clear: Sonnet-Haiku, Sonnet-Luna
+

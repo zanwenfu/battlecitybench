@@ -1,0 +1,1402 @@
+{
+ "label": "top-os",
+ "started": "20261104T061145Z",
+ "commit": "3a2eb34",
+ "games": [
+  {
+   "stage": 3,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage3_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage34_seed6.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage2_seed6.jsonl"
+  },
+  {
+   "stage": 5,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage5_seed6.jsonl"
+  },
+  {
+   "stage": 6,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage6_seed6.jsonl"
+  },
+  {
+   "stage": 7,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage7_seed6.jsonl"
+  },
+  {
+   "stage": 9,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage9_seed6.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage10_seed6.jsonl"
+  },
+  {
+   "stage": 11,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage11_seed6.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage13_seed6.jsonl"
+  },
+  {
+   "stage": 14,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage14_seed6.jsonl"
+  },
+  {
+   "stage": 16,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage16_seed6.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage17_seed6.jsonl"
+  },
+  {
+   "stage": 18,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage18_seed6.jsonl"
+  },
+  {
+   "stage": 19,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage19_seed6.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage20_seed6.jsonl"
+  },
+  {
+   "stage": 21,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage21_seed6.jsonl"
+  },
+  {
+   "stage": 23,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage23_seed6.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage24_seed6.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage25_seed6.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage26_seed6.jsonl"
+  },
+  {
+   "stage": 27,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage27_seed6.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage28_seed6.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage29_seed6.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage30_seed6.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage31_seed6.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage32_seed6.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage33_seed6.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 6,
+   "p1": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "log": "20261104T061145Z_top-os_opus_vs_sol_stage35_seed6.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage3_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage34_seed6.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage2_seed6.jsonl"
+  },
+  {
+   "stage": 5,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage5_seed6.jsonl"
+  },
+  {
+   "stage": 6,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage6_seed6.jsonl"
+  },
+  {
+   "stage": 7,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage7_seed6.jsonl"
+  },
+  {
+   "stage": 9,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage9_seed6.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage10_seed6.jsonl"
+  },
+  {
+   "stage": 11,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage11_seed6.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage13_seed6.jsonl"
+  },
+  {
+   "stage": 14,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage14_seed6.jsonl"
+  },
+  {
+   "stage": 16,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage16_seed6.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage17_seed6.jsonl"
+  },
+  {
+   "stage": 18,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage18_seed6.jsonl"
+  },
+  {
+   "stage": 19,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage19_seed6.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage20_seed6.jsonl"
+  },
+  {
+   "stage": 21,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage21_seed6.jsonl"
+  },
+  {
+   "stage": 23,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage23_seed6.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage24_seed6.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage25_seed6.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage26_seed6.jsonl"
+  },
+  {
+   "stage": 27,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage27_seed6.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage28_seed6.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage29_seed6.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage30_seed6.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage31_seed6.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage32_seed6.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage33_seed6.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 6,
+   "p1": {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   },
+   "p2": {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T061145Z_top-os_sol_vs_opus_stage35_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "max_cost": 50.0,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2",
+  "team": "none",
+  "versus": [
+   {
+    "name": "opus",
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   },
+   {
+    "name": "sol",
+    "provider": "openai",
+    "model": "global.openai.gpt-6.1-sol",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+    "max_output_tokens": 2048
+   }
+  ],
+  "game": "duel",
+  "versus_prompt": "versus-4",
+  "mirrored": true
+ }
+}

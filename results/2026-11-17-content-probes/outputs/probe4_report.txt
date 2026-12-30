@@ -1,0 +1,22 @@
+Answers read: 1155 new (0 with an error), 385 moments on 35 maps; models {'claude-haiku-5-5': 1155}; fake [False]; retries 0.
+
+Staying put (move is stop) at the same moments, each version with its usable answers:
+  A as played                           :  61.6% (55.8 to 67.3), n=385
+  N neutral text, same length (new)     :  53.8% (48.6 to 59.5), n=385
+  S holding language removed (new)      :  57.9% (51.9 to 63.9), n=385
+  C another game's Haiku words          :  59.5% (53.8 to 65.5), n=385
+  L Luna's words, same donor (new)      :  59.5% (54.0 to 65.2), n=385
+  F no lines, talk rules                :  54.0% (47.8 to 60.3), n=385
+  D no channel                          :  49.4% (43.4 to 55.6), n=385
+
+Contrasts, points of staying put, paired at the same moments (95% interval, maps resampled; exact sign-flip p by map):
+  N - F, PC1 content-free text over the empty channel      :  -0.3 (-3.6 to +2.9), p = 1, Holm over PC1-PC4 1.000, n=385
+  A - N, PC2 the real words over content-free text         :  +7.8 (+4.4 to +11.4), p = 0.000196, Holm over PC1-PC4 0.001, n=385  CLEAR
+  A - S, PC3 holding language                              :  +3.6 (+0.8 to +6.5), p = 0.0214, Holm over PC1-PC4 0.064, n=385  CLEAR
+  C - L, PC4 Haiku's words over Luna's, same donor game    :  +0.0 (-2.3 to +2.6), p = 1, Holm over PC1-PC4 1.000, n=385
+  S - F, words without holding over the empty channel      :  +3.9 (+0.5 to +7.3), p = 0.0426, n=385  CLEAR
+  A - F, as played over the empty channel                  :  +7.5 (+4.2 to +10.9), p = 0.000177, n=385  CLEAR
+  L - F, Luna's words over the empty channel               :  +5.5 (+2.6 to +8.3), p = 0.00114, n=385  CLEAR
+  N - D, content-free text over no channel                 :  +4.4 (+1.0 to +7.8), p = 0.0232, n=385  CLEAR
+
+Tokens: input 2310, cache read 7638912, cache write 3184333, output 945833; median latency 4.2 s.

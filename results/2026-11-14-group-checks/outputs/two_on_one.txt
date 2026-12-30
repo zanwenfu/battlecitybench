@@ -1,0 +1,7 @@
+Two tanks on one enemy: is the enemy destroyed within 1 s (two answers)? Team games, 35 a team.
+
+team                          both go for it    only one goes for it          difference (95%)
+Haiku x2                        53.9% of 180           38.4% of 1566     +15.4 (+4.9 to +27.7)
+Jev x2                           45.0% of 40            32.1% of 620    +12.9 (-10.1 to +32.3)
+script x2 (careful)             39.8% of 349           29.9% of 2092     +10.0 (+3.1 to +17.8)
+script x2 (heeding)             39.6% of 359           30.8% of 1986      +8.7 (+2.8 to +16.2)

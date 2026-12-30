@@ -1,0 +1,9 @@
+{
+  "model": "claude-haiku-5-5",
+  "asked": 5,
+  "of": 5,
+  "unusable": 0,
+  "cost_usd": 0.003372,
+  "estimate": 0.005,
+  "stopped": false
+}

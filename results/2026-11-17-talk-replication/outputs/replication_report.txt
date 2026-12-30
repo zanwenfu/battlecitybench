@@ -1,0 +1,19 @@
+The talk replication: two Claude Haiku 5.5 teammates with the channel (1.2-talk) against the Haiku pair without it
+(v1.2), 70 pairs: maps 1-35 x variations 7-8. Unusable answers: talk 0 of 17238, no talk 0 of 16662. Kills from the turn outcomes match every summary: yes.
+
+Talk minus no talk on the 70 new games (95% intervals: the maps resampled with their variations):
+  PR1 standing still (points)                     +18.90  (+16.61 to +21.11); p = 0.0000 (label swap by map)  CLEAR   [talk 63.9%, no talk 45.0%]
+  PR2 nearer tank from the eagle (cells)           -1.63  (-2.32 to -0.96); p = 0.0000 (label swap by map)  CLEAR   [talk 6.05, no talk 7.68]
+  PR3 standing still at the first turn (points)    +2.14  (-4.29 to +9.29); p = 0.7041 (sign-flip, exact)   [talk 24 of 140, no talk 21 of 140]
+  wins (points)                                    -4.29  (-12.86 to +4.29); p = 0.5488 (sign-flip, exact)   [talk 37, no talk 40 of 70]
+  team kills                                       +0.04  (-0.81 to +0.89)   [talk 16.31, no talk 16.27]
+  hits on the teammate a game                      -0.39  (-0.76 to -0.01)  CLEAR   [talk 0.54, no talk 0.93]
+  same target above chance (points)                +0.25  (-3.48 to +4.30)   [talk +4.6, no talk +4.4]
+  Holm over PR1-PR3: PR1 0.0000, PR2 0.0001, PR3 0.7041
+  variation 7: wins talk 18, no talk 19 of 35; standing still talk 62.8%, no talk 45.2%
+  variation 8: wins talk 19, no talk 21 of 35; standing still talk 65.0%, no talk 44.8%
+
+All 105 games (maps 1-35 x variations 6-8):
+  wins talk 53, no talk 59: -5.7 points (-14.3 to +2.9); p = 0.2906 (sign-flip, exact); detectable about 12.2 points
+  standing still +17.7 points (+15.7 to +19.7); p = 0.0000 (label swap by map)
+  team kills -0.10 (-0.71 to +0.50)

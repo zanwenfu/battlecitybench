@@ -1,0 +1,4 @@
+flagged wrong by the rules: 40 items; the reader says consistent 10, inconsistent 5, unclear 25; agrees with the rules on 5 (12%)
+   confirmed wrong, by kind: letter 2/25, facing 3/14, position 0/1
+   confirmed wrong, by model: GLM 3/27, Opus 0/7, Haiku 2/3, Sonnet 0/3
+judged right by the rules: 20 items; the reader says consistent 20, inconsistent 0, unclear 0; agrees with the rules on 20 (100%)

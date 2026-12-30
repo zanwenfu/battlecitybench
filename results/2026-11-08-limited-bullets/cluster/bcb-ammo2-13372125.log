@@ -1,0 +1,24 @@
+code ce656c3, server 108c9872353cac3b, on node-39, started 2026-11-08T08:36:40Z
+python suite exit 0: Ran 232 tests in 199.466s OK 
+turret ammo20once: 105 games, won 0, kills a game 1.90, results [('ammo', 104), ('eagle', 1)]
+hint-safe ammo20once: 105 games, won 0, kills a game 2.13, results [('ammo', 104), ('dead', 1)]
+thrifty ammo20once: 105 games, won 0, kills a game 6.98, results [('ammo', 59), ('dead', 25), ('eagle', 21)]
+turret ammo30once: 105 games, won 0, kills a game 3.62, results [('ammo', 100), ('eagle', 5)]
+hint-safe ammo30once: 105 games, won 0, kills a game 4.19, results [('ammo', 91), ('dead', 10), ('eagle', 4)]
+thrifty ammo30once: 105 games, won 2, kills a game 8.43, results [('ammo', 33), ('dead', 46), ('eagle', 24), ('won', 2)]
+turret ammo45once: 105 games, won 0, kills a game 5.79, results [('ammo', 85), ('dead', 4), ('eagle', 16)]
+hint-safe ammo45once: 105 games, won 0, kills a game 6.49, results [('ammo', 71), ('dead', 26), ('eagle', 8)]
+thrifty ammo45once: 105 games, won 8, kills a game 9.38, results [('ammo', 11), ('dead', 62), ('eagle', 24), ('won', 8)]
+turret ammo60once: 105 games, won 2, kills a game 7.28, results [('ammo', 63), ('dead', 10), ('eagle', 30), ('won', 2)]
+hint-safe ammo60once: 105 games, won 1, kills a game 8.13, results [('ammo', 51), ('dead', 42), ('eagle', 11), ('won', 1)]
+thrifty ammo60once: 105 games, won 13, kills a game 9.54, results [('ammo', 1), ('dead', 67), ('eagle', 24), ('won', 13)]
+played 2026-11-08T08:41:40Z
+1260
+replay exit code 0
+exact: 1260
+not exact: 0
+sweep ammo30once-dry: 12 games, 4 at a time, code ce656c3
+  12 of 12 games played to the end
+12
+practice log: 1.2-ammo2 30 True | rule in the rules: True | turn shows Bullets left: 30.: True
+finished 2026-11-08T08:48:48Z

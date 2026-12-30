@@ -1,0 +1,29 @@
+{
+ "label": "s-jev-am",
+ "started": "20261109T042621Z",
+ "commit": "",
+ "games": [
+  {
+   "stage": 2,
+   "seed": 6,
+   "log": "20261109T042621Z_s-jev-am_typesafe-jev-1.14.0_turn_stage2_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "typesafe",
+  "model": "jev-1.14.0",
+  "effort": "default",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.02,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2-ammo2",
+  "team": "none",
+  "cache_rules": false,
+  "hard_max_cost": 0.1
+ }
+}

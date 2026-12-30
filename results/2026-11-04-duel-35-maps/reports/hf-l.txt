@@ -1,0 +1,89 @@
+hf-l map  2 seed 6: luna vs hint -> draw (5.5 s) spent $0.00
+hf-l map  2 seed 6: hint vs luna -> draw (5.5 s) spent $0.00
+hf-l map  3 seed 6: luna vs hint -> p1 (7.2 s) spent $0.00
+hf-l map  1 seed 6: hint vs luna -> draw (5.5 s) spent $0.00
+hf-l map  5 seed 6: luna vs hint -> draw (6.2 s) spent $0.00
+hf-l map  5 seed 6: hint vs luna -> p2 (6.1 s) spent $0.00
+hf-l map  1 seed 6: luna vs hint -> p2 (5.5 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=94460/8520
+hf-l map  3 seed 6: hint vs luna -> p2 (7.7 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=94744/8382
+hf-l map  4 seed 6: luna vs hint -> p2 (11.3 s) spent $0.00
+hf-l map  4 seed 6: hint vs luna -> p2 (11.1 s) spent $0.00
+hf-l map  9 seed 6: luna vs hint -> p1 (4.3 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=93327/8257
+turn 20: t=11s score=0/0 kills=0 tokens in/out=93416/9083
+hf-l map  9 seed 6: hint vs luna -> p2 (5.3 s) spent $0.00
+hf-l map  6 seed 6: hint vs luna -> p2 (9.3 s) spent $0.00
+hf-l map  7 seed 6: luna vs hint -> p1 (15.8 s) spent $0.00
+hf-l map 10 seed 6: hint vs luna -> p1 (9.3 s) spent $0.00
+hf-l map  8 seed 6: hint vs luna -> p1 (8.8 s) spent $0.00
+hf-l map  6 seed 6: luna vs hint -> p2 (7.7 s) spent $0.00
+hf-l map  8 seed 6: luna vs hint -> p1 (8.2 s) spent $0.00
+hf-l map 10 seed 6: luna vs hint -> p2 (9.3 s) spent $0.00
+hf-l map  7 seed 6: hint vs luna -> p2 (15.6 s) spent $0.00
+hf-l map 11 seed 6: luna vs hint -> p2 (5.4 s) spent $0.00
+hf-l map 14 seed 6: hint vs luna -> draw (6.3 s) spent $0.00
+hf-l map 14 seed 6: luna vs hint -> draw (6.3 s) spent $0.00
+hf-l map 13 seed 6: luna vs hint -> draw (6.9 s) spent $0.00
+hf-l map 15 seed 6: luna vs hint -> p1 (6.7 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=94161/8699
+turn 20: t=11s score=0/0 kills=0 tokens in/out=95875/14686
+hf-l map 12 seed 6: luna vs hint -> p1 (10.7 s) spent $0.00
+hf-l map 16 seed 6: hint vs luna -> p2 (4.3 s) spent $0.00
+hf-l map 16 seed 6: luna vs hint -> p1 (4.3 s) spent $0.00
+hf-l map 13 seed 6: hint vs luna -> p1 (6.9 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=93006/13429
+hf-l map 18 seed 6: hint vs luna -> p2 (6.5 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=96026/11065
+hf-l map 18 seed 6: luna vs hint -> p2 (6.6 s) spent $0.00
+hf-l map 11 seed 6: hint vs luna -> p2 (13.2 s) spent $0.00
+hf-l map 20 seed 6: hint vs luna -> p2 (5.5 s) spent $0.00
+hf-l map 15 seed 6: hint vs luna -> p1 (12.0 s) spent $0.00
+hf-l map 17 seed 6: hint vs luna -> p1 (6.0 s) spent $0.00
+hf-l map 17 seed 6: luna vs hint -> p2 (6.0 s) spent $0.00
+hf-l map 12 seed 6: hint vs luna -> p2 (18.8 s) spent $0.00
+hf-l map 20 seed 6: luna vs hint -> draw (5.5 s) spent $0.00
+hf-l map 19 seed 6: hint vs luna -> p2 (6.0 s) spent $0.00
+hf-l map 19 seed 6: luna vs hint -> p2 (6.2 s) spent $0.00
+hf-l map 22 seed 6: luna vs hint -> p1 (5.4 s) spent $0.00
+hf-l map 25 seed 6: hint vs luna -> draw (5.5 s) spent $0.00
+hf-l map 24 seed 6: hint vs luna -> p2 (4.3 s) spent $0.00
+hf-l map 24 seed 6: luna vs hint -> p1 (4.1 s) spent $0.00
+hf-l map 23 seed 6: luna vs hint -> p1 (7.1 s) spent $0.00
+hf-l map 23 seed 6: hint vs luna -> p2 (7.7 s) spent $0.00
+hf-l map 22 seed 6: hint vs luna -> p2 (8.7 s) spent $0.00
+hf-l map 25 seed 6: luna vs hint -> draw (5.5 s) spent $0.00
+hf-l map 26 seed 6: hint vs luna -> draw (6.6 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=94247/10870
+turn 20: t=11s score=0/0 kills=0 tokens in/out=91171/11535
+hf-l map 26 seed 6: luna vs hint -> p1 (6.5 s) spent $0.00
+hf-l map 28 seed 6: luna vs hint -> p1 (4.3 s) spent $0.00
+hf-l map 21 seed 6: luna vs hint -> p1 (11.6 s) spent $0.00
+hf-l map 28 seed 6: hint vs luna -> p2 (4.1 s) spent $0.00
+hf-l map 27 seed 6: luna vs hint -> p1 (8.1 s) spent $0.00
+hf-l map 27 seed 6: hint vs luna -> p2 (8.1 s) spent $0.00
+hf-l map 21 seed 6: hint vs luna -> p1 (13.0 s) spent $0.00
+hf-l map 29 seed 6: luna vs hint -> p1 (6.3 s) spent $0.00
+hf-l map 29 seed 6: hint vs luna -> p2 (7.8 s) spent $0.00
+hf-l map 32 seed 6: luna vs hint -> p2 (5.5 s) spent $0.00
+hf-l map 32 seed 6: hint vs luna -> p1 (5.5 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=92163/7198
+hf-l map 30 seed 6: luna vs hint -> p2 (5.7 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=94112/8726
+hf-l map 31 seed 6: luna vs hint -> p1 (13.6 s) spent $0.00
+hf-l map 31 seed 6: hint vs luna -> p2 (8.1 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=94316/13380
+turn 20: t=11s score=0/0 kills=0 tokens in/out=89026/9277
+turn 20: t=11s score=0/0 kills=0 tokens in/out=90705/8227
+hf-l map 34 seed 6: hint vs luna -> p2 (11.6 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=96199/8757
+turn 20: t=11s score=0/0 kills=0 tokens in/out=95646/8222
+hf-l map 34 seed 6: luna vs hint -> p1 (12.2 s) spent $0.00
+hf-l map 35 seed 6: hint vs luna -> p2 (12.2 s) spent $0.00
+hf-l map 30 seed 6: hint vs luna -> p2 (13.2 s) spent $0.00
+turn 20: t=11s score=0/0 kills=0 tokens in/out=95743/8392
+hf-l map 35 seed 6: luna vs hint -> p1 (12.9 s) spent $0.00
+hf-l map 33 seed 6: hint vs luna -> p2 (16.0 s) spent $0.00
+hf-l map 33 seed 6: luna vs hint -> p2 (18.2 s) spent $0.00
+hf-l: 70 games, $0.00

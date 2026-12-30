@@ -1,0 +1,93 @@
+[
+ {
+  "player": "Claude Opus 5.5",
+  "games": 35,
+  "wins_real_time": 0,
+  "wins_turn_mode": 18,
+  "kills_real_time": 6.2,
+  "kills_turn_mode": 15.7,
+  "kills_diff": -9.54,
+  "kills_ci_low": -11.34,
+  "kills_ci_high": -7.69,
+  "s_per_answer": 7.5,
+  "usd_total": 5.46
+ },
+ {
+  "player": "gpt-6.1-sol",
+  "games": 35,
+  "wins_real_time": 0,
+  "wins_turn_mode": 17,
+  "kills_real_time": 3.7,
+  "kills_turn_mode": 15.6,
+  "kills_diff": -11.83,
+  "kills_ci_low": -13.83,
+  "kills_ci_high": -9.71,
+  "s_per_answer": 3.8,
+  "usd_total": 3.95
+ },
+ {
+  "player": "gpt-6-luna",
+  "games": 35,
+  "wins_real_time": 2,
+  "wins_turn_mode": 8,
+  "kills_real_time": 4.4,
+  "kills_turn_mode": 11.7,
+  "kills_diff": -7.31,
+  "kills_ci_low": -10.09,
+  "kills_ci_high": -4.4,
+  "s_per_answer": 15.5,
+  "usd_total": 0.09
+ },
+ {
+  "player": "Claude Haiku 5.5",
+  "games": 35,
+  "wins_real_time": 0,
+  "wins_turn_mode": 4,
+  "kills_real_time": 3.2,
+  "kills_turn_mode": 10.3,
+  "kills_diff": -7.17,
+  "kills_ci_low": -8.97,
+  "kills_ci_high": -5.46,
+  "s_per_answer": 3.4,
+  "usd_total": 0.24
+ },
+ {
+  "player": "Claude Sonnet 5.5",
+  "games": 35,
+  "wins_real_time": 0,
+  "wins_turn_mode": 5,
+  "kills_real_time": 5.1,
+  "kills_turn_mode": 10.3,
+  "kills_diff": -5.29,
+  "kills_ci_low": -7.14,
+  "kills_ci_high": -3.37,
+  "s_per_answer": 1.7,
+  "usd_total": 6.1
+ },
+ {
+  "player": "GLM 5 (open weights)",
+  "games": 35,
+  "wins_real_time": 0,
+  "wins_turn_mode": 1,
+  "kills_real_time": 2.3,
+  "kills_turn_mode": 8.3,
+  "kills_diff": -6.06,
+  "kills_ci_low": -8.09,
+  "kills_ci_high": -4.14,
+  "s_per_answer": 1.6,
+  "usd_total": 3.8
+ },
+ {
+  "player": "TypeSafe Jev 1.14",
+  "games": 35,
+  "wins_real_time": 0,
+  "wins_turn_mode": 1,
+  "kills_real_time": 5.4,
+  "kills_turn_mode": 5.4,
+  "kills_diff": 0.03,
+  "kills_ci_low": -1.4,
+  "kills_ci_high": 1.46,
+  "s_per_answer": 0.2,
+  "usd_total": 2.18
+ }
+]

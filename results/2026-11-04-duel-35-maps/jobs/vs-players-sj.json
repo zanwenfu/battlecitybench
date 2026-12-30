@@ -1,0 +1,16 @@
+[
+ {
+  "name": "sol",
+  "provider": "openai",
+  "model": "global.openai.gpt-6.1-sol",
+  "effort": "medium",
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+  "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+  "max_output_tokens": 2048
+ },
+ {
+  "name": "jev",
+  "provider": "typesafe",
+  "model": "jev-1.14.0"
+ }
+]

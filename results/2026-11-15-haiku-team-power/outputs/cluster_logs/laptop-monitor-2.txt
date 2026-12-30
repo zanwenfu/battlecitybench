@@ -1,0 +1,14 @@
+10:39 PM load 4.66 free 39% thermal 0 | my batch 21% CPU, calls over 4 min: 0 | started, finished, usage, turns: 31 27 4.923 3431
+10:41 PM load 4.97 free 36% thermal 0 | my batch 40% CPU, calls over 4 min: 0 | started, finished, usage, turns: 32 28 5.043 3513
+10:43 PM load 4.59 free 42% thermal 0 | my batch 38% CPU, calls over 4 min: 0 | started, finished, usage, turns: 32 28 5.161 3590
+10:45 PM load 3.53 free 39% thermal 0 | my batch 24% CPU, calls over 4 min: 0 | started, finished, usage, turns: 33 29 5.277 3665
+10:47 PM load 3.48 free 39% thermal 0 | my batch 28% CPU, calls over 4 min: 0 | started, finished, usage, turns: 33 29 5.404 3750
+10:49 PM load 3.07 free 40% thermal 0 | my batch 3% CPU, calls over 4 min: 0 | started, finished, usage, turns: 33 29 5.514 3820
+10:51 PM load 3.20 free 40% thermal 0 | my batch 117% CPU, calls over 4 min: 0 | started, finished, usage, turns: 35 31 5.635 3898
+10:53 PM load 3.45 free 40% thermal 0 | my batch 57% CPU, calls over 4 min: 0 | started, finished, usage, turns: 35 32 5.736 3964
+10:55 PM load 3.19 free 41% thermal 0 | my batch 8% CPU, calls over 4 min: 0 | started, finished, usage, turns: 35 32 5.824 4024
+10:57 PM load 3.52 free 41% thermal 0 | my batch 93% CPU, calls over 4 min: 0 | started, finished, usage, turns: 35 32 5.918 4089
+10:59 PM load 5.17 free 44% thermal 0 | my batch 21% CPU, calls over 4 min: 0 | started, finished, usage, turns: 35 32 6.008 4151
+11:01 PM load 5.64 free 43% thermal 0 | my batch 99% CPU, calls over 4 min: 0 | started, finished, usage, turns: 35 32 6.089 4207
+11:03 PM load 6.10 free 41% thermal 0 | my batch 29% CPU, calls over 4 min: 0 | started, finished, usage, turns: 35 33 6.158 4263
+11:05 PM load 4.81 free 40% thermal 0 | my batch 7% CPU, calls over 4 min: 0 | started, finished, usage, turns: 35 34 6.196 4298

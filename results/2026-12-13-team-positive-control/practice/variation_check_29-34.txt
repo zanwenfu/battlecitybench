@@ -1,0 +1,17 @@
+# variation_check.py REPO HEAD 29-34, Sun 13 Dec 2026 about 10:57 am ET (31 s, exit 0), HEAD 20fddf5 with the A10 plan and tools uncommitted
+git 20fddf5339d7: 4548 paths by name; 231 data files added or changed since b992566 read
+runs/: 3282 files by name and first line
+partial-view folders: 2272 files
+A2's list: 10085 game logs (4321 on Duke); variations seen [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+NO GAME ON 29-34 (outside A3b's own folder)
+December folders in the working copy: 3944 files
+CLEAR: NO GAME ON 29-34 (outside this folder)
+
+# variation_check.py REPO HEAD 29-34 (the version that leaves out only practice/), Sun 13 Dec 2026 about 4:44 pm ET (34 s, exit 0), HEAD b47cc43 with the A10 fixes uncommitted; run again from the pinned clone in the rehearsal at about 4:59 and 5:00 pm ET with the same result (clone_rehearsal.txt)
+git b47cc435c73e: 4640 paths by name; 293 data files added or changed since b992566 read
+runs/: 3282 files by name and first line
+partial-view folders: 2272 files
+A2's list: 10085 game logs (4321 on Duke); variations seen [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+NO GAME ON 29-34 (outside results/2026-12-13-team-positive-control/practice/)
+December folders in the working copy ${BCB_REPO}: 4048 files (left out: results/2026-12-13-team-positive-control/practice/)
+CLEAR: NO GAME ON 29-34 (outside results/2026-12-13-team-positive-control/practice/)

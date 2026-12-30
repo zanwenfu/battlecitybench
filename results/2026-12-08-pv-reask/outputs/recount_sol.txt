@@ -1,0 +1,9 @@
+Independent recount, listener sol:
+  toward T in T 76.1%, toward T in N 63.5%, toward T in F 60.4%
+  toward F in T 35.2%, toward F in N 36.5%, toward F in F 47.8%
+  staying put T 0.0%, N 0.6%, F 0.6% (usable answers)
+  H1: +12.6 points (+5.0 to +20.5), exact p 0.006714, Holm p 0.01172; 159 moments, 32 maps
+  H2: +11.3 points (+4.9 to +18.1), exact p 0.005859, Holm p 0.01172; 159 moments, 32 maps
+  H3: +14.2 points (+7.3 to +20.9), exact p 0.001083, Holm p 0.00325; 159 moments, 32 maps
+  H3 half F-T toward F: +12.6 points (+4.9 to +20.1), exact p 0.009171; 159 moments, 32 maps
+  H3 half T-F toward T: +15.7 points (+7.6 to +23.8), exact p 0.002441; 159 moments, 32 maps

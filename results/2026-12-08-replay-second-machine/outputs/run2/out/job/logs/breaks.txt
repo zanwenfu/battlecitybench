@@ -1,0 +1,81 @@
+60 family-kind pairs (43 from git logs); first log with no turn: 1, of which 1 also break their first log with a turn
+61 items for 17 codes in /opt/bcb/a2/plans/breaks/plan.tsv
+S4 Haiku pairs, variations 7-8 | turn/model/team/1.2: same twice True, [('fire', True)]
+S5 talk replication, Haiku pairs | turn/model/team-talk/1.2-talk: same twice True, [('fire', True)]
+S5 talk test, Haiku pairs | turn/model/team-talk/1.2-talk: same twice True, [('fire', True)]
+S5 talk test, Haiku pairs | turn/model/team/1.2: same twice True, [('fire', True)]
+talk practice (stand-ins) | turn/script/team-talk/1.2-talk: same twice True, [('variation', True)]
+talk practice (stand-ins) | turn/script/team/1.2: same twice True, [('variation', True)]
+talk replication dry run (stand-ins) | turn/script/team-talk/1.2-talk: same twice True, [('variation', True)]
+BCB-JOB 01:32:57 run2 breaks.jsonl duke:talk-2026-11-14: 7 pairs done (7 of 61); not all caught so far 0
+P-variant coordination reward, script teams | turn/script/team/1.2: same twice True, [('fire', True)]
+P-variant coordination reward, script teams | turn/script/team/1.2/armor_pair: same twice True, [('fire', True)]
+P-variant coordination reward, search teams | turn/script/team/1.2/armor_pair: same twice True, [('fire', True)]
+P-variant screen games | turn/script/team/1.2/armor_pair: same twice True, [('fire', True)]
+P-variant screen games | turn/script/team/1.2/eagle_open: same twice True, [('fire', True)]
+P-variant screen test batches | turn/script/team/1.2/armor_pair: same twice True, [('fire', True)]
+P-variant screen test batches | turn/script/team/1.2/eagle_open: same twice True, [('fire', True)]
+BCB-JOB 01:33:12 run2 breaks.jsonl git:43f12a46096b: 7 pairs done (14 of 61); not all caught so far 0
+Luna games lost to the key (partial) | turn/model/team-talk/1.2-talk: same twice True, [('fire', True)]
+Luna games lost to the key (partial) | turn/model/team/1.2: same twice True, [('fire', True)]
+Luna practice (stand-ins) | turn/script/team-talk/1.2-talk: same twice True, [('variation', True)]
+Luna practice (stand-ins) | turn/script/team/1.2: same twice True, [('variation', True)]
+S4 Luna pairs | turn/model/team/1.2: same twice True, [('fire', True)]
+S5 Luna talk | turn/model/team-talk/1.2-talk: same twice True, [('fire', True)]
+BCB-JOB 01:33:19 run2 breaks.jsonl duke:luna-2026-11-17: 6 pairs done (20 of 61); not all caught so far 0
+S1 stronger scripts (hunt ladder) | turn/script/solo/1.2: same twice True, [('fire', True)]
+S4 careful-script team | turn/script/team/1.2: same twice True, [('fire', True)]
+S4 focus-fire script team, 2-map check | turn/script/team/1.2: same twice True, [('fire', True)]
+S4 guard and focus-fire script teams | turn/script/team/1.2: same twice True, [('fire', True)]
+S4 heeding and split script teams | turn/script/team/1.2: same twice True, [('fire', True)]
+S4 heeding scripts, variations 7-8 | turn/script/team/1.2: same twice True, [('fire', True)]
+BCB-JOB 01:33:29 run2 breaks.jsonl duke:model-vs-script-2026-11-14: 6 pairs done (26 of 61); not all caught so far 0
+S1 hints off and T1 bullets, models (final list) | turn/model/solo/1.2-ammo2/ammo+fire_once: same twice True, [('bullet', True), ('fire', True)]
+S1 hints off and T1 bullets, models (final list) | turn/model/solo/1.2-nohints/no-hints: same twice True, [('fire', True)]
+final list practice (stand-ins) | turn/script/solo/1.2-ammo2/ammo+fire_once: same twice True, [('bullet', True), ('variation', True)]
+final list practice (stand-ins) | turn/script/solo/1.2-nohints/no-hints: same twice True, [('variation', True)]
+BCB-JOB 01:33:32 run2 breaks.jsonl duke:code38: 4 pairs done (30 of 61); not all caught so far 0
+S3 duels, free-for-all, one against two, Opus bullets (models) | turn/model/arena-free-for-all/arena-1: same twice True, [('fire', True)]
+S3 duels, free-for-all, one against two, Opus bullets (models) | turn/model/arena-one-against-two/arena-1: same twice True, [('fire', True)]
+S3 duels, free-for-all, one against two, Opus bullets (models) | turn/model/duel/versus-4: same twice True, [('fire', True)]
+S3 duels, free-for-all, one against two, Opus bullets (models) | turn/model/solo/1.2-ammo2/ammo+fire_once: same twice True, [('bullet', True), ('fire', True)]
+BCB-JOB 01:33:36 run2 breaks.jsonl duke:code42: 4 pairs done (34 of 61); not all caught so far 0
+S4 search calibration (variation 1) | turn/script/team/1.2: same twice True, [('fire', True)]
+S4 search teams, 2-map check | turn/script/team/1.2: same twice True, [('fire', True)]
+S4 search teams, stronger search | turn/script/team/1.2: same twice True, [('fire', True)]
+S4 search teams, weaker search | turn/script/team/1.2: same twice True, [('fire', True)]
+BCB-JOB 01:33:42 run2 breaks.jsonl duke:positive-control-2026-11-15: 4 pairs done (38 of 61); not all caught so far 0
+S1 hints off and T1 bullets, models | turn/model/solo/1.2-nohints/no-hints: same twice True, [('fire', True)]
+T1 bullets, models (8 Nov evening) | turn/model/solo/1.2-ammo2/ammo+fire_once: same twice True, [('bullet', True), ('fire', True)]
+two questions practice (stand-ins) | turn/script/solo/1.2-ammo2/ammo+fire_once: same twice True, [('bullet', True), ('variation', True)]
+two questions practice (stand-ins) | turn/script/solo/1.2-nohints/no-hints: same twice True, [('variation', True)]
+BCB-JOB 01:33:46 run2 breaks.jsonl git:ce656c3253cc+duke:code35: 4 pairs done (42 of 61); not all caught so far 0
+T1 bullet-aware scripts | turn/script/solo/1.2-ammo2/ammo+fire_once: same twice True, [('bullet', True), ('fire', True)]
+T1 scripts on all 35 maps (scripts35 job) | turn/script/solo/1.2: same twice True, [('fire', True)]
+T1 scripts on all 35 maps (scripts35 job) | turn/script/solo/1.2-ammo2/ammo+fire_once: same twice True, [('bullet', True), ('fire', True)]
+BCB-JOB 01:33:50 run2 breaks.jsonl duke:moments-2026-11-11: 3 pairs done (45 of 61); not all caught so far 0
+T1 new rules, scripts | turn/script/solo/1.2: same twice True, [('fire', True)]
+T1 new rules, scripts | turn/script/solo/1.2-hurt: same twice True, [('fire', True)]
+T1 new rules, scripts | turn/script/solo/1.2-still/still_limit: same twice True, [('fire', True)]
+BCB-JOB 01:33:54 run2 breaks.jsonl git:dd00558c8538: 3 pairs done (48 of 61); not all caught so far 0
+S4 hold-fire first run (set aside) | turn/script/team/1.2: same twice True, [('fire', True)]
+S4 hold-fire sample games | turn/script/team/1.2: same twice True, [('fire', True)]
+S4 hold-fire search teams | turn/script/team/1.2: same twice True, [('fire', True)]
+BCB-JOB 01:33:59 run2 breaks.jsonl git:f2e7f7558eed: 3 pairs done (51 of 61); not all caught so far 0
+T1 standing-still rule, models | turn/model/solo/1.2-still/still_limit: same twice True, [('fire', True)]
+standing-still practice (stand-ins) | turn/script/solo/1.2-still/still_limit: same twice True, [('variation', True)]
+BCB-JOB 01:34:01 run2 breaks.jsonl duke:code36: 2 pairs done (53 of 61); not all caught so far 0
+T1 standing-still rule, count only, models | turn/model/solo/1.2-still2/still_limit: same twice True, [('fire', True)]
+standing-still count practice (stand-ins) | turn/script/solo/1.2-still2/still_limit: same twice True, [('variation', True)]
+BCB-JOB 01:34:02 run2 breaks.jsonl duke:code37: 2 pairs done (55 of 61); not all caught so far 0
+S4 one Haiku for both tanks | turn/model/team-joint/1.2-joint: same twice True, [('fire', True)]
+one-Haiku practice (stand-ins) | turn/script/team-joint/1.2-joint: same twice True, [('variation', True)]
+BCB-JOB 01:34:05 run2 breaks.jsonl duke:joint-2026-11-17: 2 pairs done (57 of 61); not all caught so far 0
+first single games before the freeze (1 Nov, models) | realtime/model/solo/1.2: same twice True, [('fire', True)]
+first single games before the freeze (1 Nov, models) | turn/model/solo/1.2: same twice True, [('fire', True)]
+BCB-JOB 01:34:06 run2 breaks.jsonl git:33a8c9d8d85a: 2 pairs done (59 of 61); not all caught so far 0
+S3 side-bias test, scripts (4 Nov; never hashed) | turn/script/duel/versus-4: same twice True, [('fire', True)]
+BCB-JOB 01:34:06 run2 breaks.jsonl git:3a2eb34c15f9+duke:code22: 1 pairs done (60 of 61); not all caught so far 0
+first single games before the freeze (1 Nov, models) | turn/model/solo/1.2: same twice True, [('map', True)]
+BCB-JOB 01:34:06 run2 breaks.jsonl git:77796931a9e5: 1 pairs done (61 of 61); not all caught so far 0
+breaks: 61 family-kind pairs, 68 breaks, not caught or plain replays differ: 0 []; checkpoint check alone caught 35

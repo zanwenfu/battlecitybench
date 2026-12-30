@@ -1,0 +1,13 @@
+Firing spots the enemy faces, and lining up exactly head-on (effort_habits.py). 32 games a setting.
+
+Sonnet:                                                  medium            high     high minus medium, points (95%)
+  faced spots taken (calm answers)                13.7% of 804      7.0% of 659          -6.7 (-9.7 to -3.8)
+  free spots taken (calm answers)                 32.4% of 1540    26.3% of 1369         -6.1 (-9.5 to -2.5)
+  head-on beside the lane: exact lane              0.0% of 58       5.0% of 20           +5.0 (+0.0 to +18.2)
+  head-on beside the lane: offered distance       72.4% of 58      80.0% of 20           +7.6 (-14.7 to +26.3)
+
+Haiku:                                                  medium            high     high minus medium, points (95%)
+  faced spots taken (calm answers)                11.7% of 831     13.3% of 784          +1.6 (-1.7 to +4.7)
+  free spots taken (calm answers)                 44.1% of 1883    49.2% of 1666         +5.1 (+0.1 to +9.9)
+  head-on beside the lane: exact lane              0.0% of 50       0.0% of 62           +0.0 (+0.0 to +0.0)
+  head-on beside the lane: offered distance       56.0% of 50      64.5% of 62           +8.5 (-11.1 to +28.0)

@@ -1,0 +1,11 @@
+{
+ "stats": {
+  "jsonl_files": 8036,
+  "config_logs": 5794,
+  "row_files_scanned": 2029,
+  "archives": 284,
+  "archive_members": 29764
+ },
+ "hits": [],
+ "n_hits": 0
+}

@@ -1,0 +1,8 @@
+git 070b1d247634: 6565 paths by name; 2011 data files added or changed since b992566 read
+runs/: 3282 files by name and first line
+partial-view folders: 2272 files
+A2's list: 10085 game logs (4321 on Duke); variations seen [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+NO GAME ON 43-48 (outside results/2026-12-13-team-positive-control/practice/)
+December folders in the working copy ${BCB_REPO}: 9680 files (left out: results/2026-12-13-team-positive-control/practice/)
+CLEAR: NO GAME ON 43-48 (outside results/2026-12-13-team-positive-control/practice/)
+nice -n 10 python3 -I  ${BCB_REPO} HEAD   55.83s user 11.30s system 90% cpu 1:14.49 total

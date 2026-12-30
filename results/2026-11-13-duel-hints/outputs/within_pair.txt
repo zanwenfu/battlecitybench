@@ -1,0 +1,9 @@
+Win share at first differences where exactly one side follows the hints (decided duels).
+player    all decided duels   it departed, opponent followed   it followed, opponent departed  paired by opponent (departed minus followed)
+Sol                     91%                     97% of  90                         93% of 143     +5 points over 6 opponents
+Opus                    80%                     77% of  60                         80% of 107     +3 points over 5 opponents
+Luna                    56%                     40% of 101                         61% of  59     -5 points over 6 opponents
+Sonnet                  48%                     30% of  74                         48% of  86     -6 points over 6 opponents
+Haiku                   45%                     28% of  46                         45% of 128     -1 points over 6 opponents
+GLM                     22%                     15% of  95                         25% of  59     +4 points over 6 opponents
+Jev                      9%                      8% of 136                          5% of  20     +2 points over 5 opponents

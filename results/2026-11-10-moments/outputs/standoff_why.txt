@@ -1,0 +1,26 @@
+Duel exchange turns (both bullets would cancel), 1470 duels; after-state keys ['p1', 'p2', 'p2_score', 'score', 'tick']
+within 3 s: share of turns after which the player lost a life (me) or the opponent did (opp)
+
+  Opus     1092 turns: stays and fires  98% (me   3%, opp  10%); sideways   1% (me  46%, opp  23%); other   0% (me   0%, opp  40%)
+  Sol       956 turns: stays and fires  91% (me   2%, opp   5%); sideways   8% (me  12%, opp  27%); other   1% (me  50%, opp  33%)
+  Sonnet    235 turns: stays and fires  11% (me  32%, opp  28%); sideways  76% (me  23%, opp  10%); other  13% (me  19%, opp   3%)
+  Haiku     230 turns: stays and fires  17% (me  33%, opp  21%); sideways  74% (me  23%, opp   9%); other   9% (me  25%, opp  30%)
+  Luna      161 turns: stays and fires  14% (me  32%, opp  27%); sideways  77% (me  31%, opp  10%); other   9% (me  13%, opp  53%)
+  GLM        95 turns: stays and fires   2% (me   0%, opp 100%); sideways  85% (me  33%, opp   5%); other  13% (me  33%, opp   0%)
+  Jev        24 turns: stays and fires   0% (me   0%, opp   0%); sideways  79% (me  42%, opp   0%); other  21% (me  80%, opp  40%)
+
+Pooled over players: stays: me 4%, opp 8% (n 2035); sideways: me 25%, opp 11% (n 664); other: me 26%, opp 22% (n 94)
+
+Plan words on exchange turns (share of plans):
+  Opus    stays     n=300: cancel 100%, advice/step out 4%, eagle 100%, block/defend 97%
+  Opus    sideways  n= 13: cancel 69%, advice/step out 38%, eagle 100%, block/defend 15%
+  Sol     stays     n=300: cancel 84%, advice/step out 8%, eagle 95%, block/defend 71%
+  Sol     sideways  n= 77: cancel 48%, advice/step out 22%, eagle 77%, block/defend 9%
+  Sonnet  stays     n= 25: cancel 100%, advice/step out 4%, eagle 20%, block/defend 52%
+  Sonnet  sideways  n=179: cancel 52%, advice/step out 97%, eagle 27%, block/defend 1%
+  Haiku   stays     n= 39: cancel 92%, advice/step out 23%, eagle 38%, block/defend 56%
+  Haiku   sideways  n=171: cancel 34%, advice/step out 93%, eagle 54%, block/defend 1%
+  Luna    stays     n= 22: cancel 95%, advice/step out 5%, eagle 9%, block/defend 41%
+  Luna    sideways  n=124: cancel 52%, advice/step out 43%, eagle 19%, block/defend 2%
+  GLM     stays     n=  2: cancel 100%, advice/step out 0%, eagle 0%, block/defend 0%
+  GLM     sideways  n= 81: cancel 91%, advice/step out 43%, eagle 35%, block/defend 4%

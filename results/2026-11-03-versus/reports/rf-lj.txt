@@ -1,0 +1,26 @@
+sweep rf-lj: 16 games, 16 at a time, code 3a2eb34
+Duels rf-lj: luna, jev, code 3a2eb34
+  16 of 16 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  jev          luna         p2       10-12 power-ups   60.0     238  0.107
+      1    6  luna         jev          draw     12-12 power-ups   60.0     238  0.109
+      3    6  jev          luna         p2       10-14 power-ups   60.0     238  0.102
+      3    6  luna         jev          p1       14-10 power-ups   60.0     238  0.102
+      4    6  jev          luna         p2       2-19 power-ups   60.0     238  0.106
+      4    6  luna         jev          p1       18-4 power-ups   60.0     238  0.108
+      8    6  jev          luna         p2       8-15 power-ups   60.0     238  0.111
+      8    6  luna         jev          p1       19-3 power-ups   60.0     238  0.108
+     12    6  jev          luna         p2       4-12 power-ups   60.0     238  0.112
+     12    6  luna         jev          p1       17-6 power-ups   60.0     238  0.098
+     15    6  jev          luna         p2       1-20 power-ups   60.0     238  0.099
+     15    6  luna         jev          p1       18-4 power-ups   60.0     238  0.102
+     22    6  jev          luna         p2       11-12 power-ups   60.0     238  0.099
+     22    6  luna         jev          draw     12-12 power-ups   60.0     238  0.097
+     34    6  jev          luna         p2       0-22 power-ups   60.0     238  0.103
+     34    6  luna         jev          p1       22-0 power-ups   60.0     238  0.101
+  per model:
+    luna         14 won, 2 drawn, 0 lost of 16; points 94% (95% CI 84%-100%); cost $1.245
+    jev          0 won, 2 drawn, 14 lost of 16; points 6% (95% CI 0%-16%); cost $0.417
+  per pairing (the first model's results):
+    luna vs jev: 14 won, 2 drawn, 0 lost of 16; points 94% (95% CI 84%-100%)
+  sides: P1 won 6, P2 won 8, drawn 2, timed out 0

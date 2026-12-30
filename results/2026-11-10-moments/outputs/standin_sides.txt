@@ -1,0 +1,16 @@
+Lives lost per 1,000 answers by the side the killing shot came from (standin_sides.py).
+player        answers  lives      from above   from the left  from the right      from below         unknown  at start spot  near it  won  base lost  out of lives
+Opus            12739   16.8             6.8             3.8             3.8             1.1             1.2           2.1%     5.5%   54          5            46
+Sol             11458   19.1             7.5             4.3             4.9             1.7             0.8           1.2%     2.9%   49          5            51
+Sonnet          10072   27.2            12.3             5.8             6.5             1.6             1.1           4.6%    12.1%    8         16            81
+Haiku           11357   24.2            11.2             4.2             5.5             2.2             1.1           4.2%    16.5%   11         16            78
+Luna             9942   28.0            11.4             5.8             7.9             1.6             1.2           2.3%     6.4%   18          7            80
+GLM              9475   28.6            11.3             5.6             8.0             2.3             1.4           2.3%     8.4%    4         24            77
+Jev              7524   38.9            16.6             6.4            11.0             3.5             1.5           4.3%    22.3%    1         11            93
+hint-careful    11376   23.7             8.7             5.4             6.7             1.8             1.2          26.6%    31.6%   12         20            73
+hint-literal     9959   29.3            13.0             5.3             8.8             1.5             0.7          27.9%    31.9%    4         15            85
+hint-home       12526   19.0             8.9             4.5             4.7             0.3             0.6          60.4%    82.5%    3         41            61
+turret          13406   12.8             8.5             3.5             0.3             0.0             0.5         100.0%   100.0%    9         64            32
+idle             9427   24.1            17.3             5.4             0.6             0.0             0.7         100.0%   100.0%    0         48            57
+
+Near it = within about one tank (rows 22-24, columns 6-10). Games: 105 a player (35 maps x 3 variations).

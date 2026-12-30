@@ -1,0 +1,12 @@
+sweep f-samples-glm5-luna: 2 games, 2 at a time, code 
+Duels f-samples-glm5-luna: glm5, luna, code 
+  2 of 2 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      2    6  glm5         luna         p2       eagle           5.5      20  0.064
+      2    6  luna         glm5         p1       eagle           5.5      20  0.064
+  per model:
+    glm5         0 won, 0 drawn, 2 lost of 2; points 0% (95% CI 0%-0%); cost $0.121
+    luna         2 won, 0 drawn, 0 lost of 2; points 100% (95% CI 100%-100%); cost $0.007
+  per pairing (the first model's results):
+    glm5 vs luna: 0 won, 0 drawn, 2 lost of 2; points 0% (95% CI 0%-0%)
+  sides: P1 won 1, P2 won 1, drawn 0, timed out 0

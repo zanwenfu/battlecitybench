@@ -1,0 +1,41 @@
+[
+ {
+  "team": "Built-in game AI",
+  "games": 35,
+  "wins_team": 28,
+  "wins_alone": 13,
+  "wins_diff": 0.43,
+  "ci_low": 0.26,
+  "ci_high": 0.6,
+  "kills_team": 18.9,
+  "kills_alone": 15.1,
+  "lives_lost_team": 3.09,
+  "usd_total": null
+ },
+ {
+  "team": "Claude Haiku 5.5",
+  "games": 35,
+  "wins_team": 19,
+  "wins_alone": 4,
+  "wins_diff": 0.43,
+  "ci_low": 0.26,
+  "ci_high": 0.6,
+  "kills_team": 16.2,
+  "kills_alone": 10.3,
+  "lives_lost_team": 4.57,
+  "usd_total": 4.4
+ },
+ {
+  "team": "TypeSafe Jev 1.14",
+  "games": 35,
+  "wins_team": 3,
+  "wins_alone": 1,
+  "wins_diff": 0.06,
+  "ci_low": 0.0,
+  "ci_high": 0.14,
+  "kills_team": 8.8,
+  "kills_alone": 5.4,
+  "lives_lost_team": 5.4,
+  "usd_total": 1.64
+ }
+]

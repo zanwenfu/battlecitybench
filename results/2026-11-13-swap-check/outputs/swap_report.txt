@@ -1,0 +1,29 @@
+840 scripted duels. Checks: replay problems in 0; the closed loop with no swap gives the logged game exactly in 840 of 840.
+Decided with a first difference: 822. The closed loop plays the same actions as the open loop through the swapped answer in 1644 of 1644 replays.
+
+A. The loser plays the winner's answer at the first difference
+  all            (822): original winner still wins: open loop  73.8%, closed loop  70.7%; open minus closed  +3.2 points (-4.1 to +10.2)
+     open:   winner still wins 607, unresolved 172, draw 25, loser wins 18
+     closed: winner still wins 581, loser wins 196, draw 45
+     agree on 'still wins': 620 of 822; open yes / closed no 114; open no / closed yes 88
+  noise 10%      (403): original winner still wins: open loop  74.4%, closed loop  65.8%; open minus closed  +8.7 points (-1.0 to +18.3)
+  noise 30%      (419): original winner still wins: open loop  73.3%, closed loop  75.4%; open minus closed  -2.1 points (-12.1 to +7.6)
+  mixed          (419): original winner still wins: open loop  75.2%, closed loop  73.3%; open minus closed  +1.9 points (-5.0 to +8.8)
+  control-stand  (201): original winner still wins: open loop  72.1%, closed loop  67.2%; open minus closed  +5.0 points (-3.0 to +12.6)
+  control-drive  (202): original winner still wins: open loop  72.8%, closed loop  68.8%; open minus closed  +4.0 points (-3.9 to +11.4)
+
+B. The winner plays the loser's answer at the first difference
+  all            (822): original winner still wins: open loop  27.7%, closed loop  66.9%; open minus closed -39.2 points (-48.0 to -29.7)
+     open:   unresolved 450, winner still wins 228, loser wins 132, draw 12
+     closed: winner still wins 550, loser wins 221, draw 51
+     agree on 'still wins': 420 of 822; open yes / closed no 40; open no / closed yes 362
+  noise 10%      (403): original winner still wins: open loop  24.3%, closed loop  67.0%; open minus closed -42.7 points (-51.2 to -33.5)
+  noise 30%      (419): original winner still wins: open loop  31.0%, closed loop  66.8%; open minus closed -35.8 points (-47.3 to -23.6)
+  mixed          (419): original winner still wins: open loop  27.9%, closed loop  69.7%; open minus closed -41.8 points (-50.5 to -32.3)
+  control-stand  (201): original winner still wins: open loop  27.9%, closed loop  63.7%; open minus closed -35.8 points (-45.3 to -25.5)
+  control-drive  (202): original winner still wins: open loop  27.2%, closed loop  64.4%; open minus closed -37.1 points (-46.3 to -27.3)
+
+For scale, the model duels (open loop, all 1,470): the winner still wins 80.6% after the loser plays its answer.
+
+S1. In A the open loop says 'still wins' at least 10 points more often than the closed loop: +3.2 (-4.1 to +10.2). WRONG
+S2. In B the open loop says 'still wins' less often than the closed loop: -39.2 (-48.0 to -29.7). RIGHT

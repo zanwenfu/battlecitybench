@@ -1,0 +1,42 @@
+sweep v2m-lj: 32 games, 16 at a time, code 3a2eb34
+Duels v2m-lj: luna, jev, code 3a2eb34
+  32 of 32 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  jev          luna         p2       eagle           5.8      22  0.010
+      1    6  luna         jev          p1       eagle           6.6      26  0.013
+      1    7  jev          luna         p2       eagle           6.8      26  0.011
+      1    7  luna         jev          p1       eagle           9.8      38  0.018
+      3    6  jev          luna         p2       lives          38.6     152  0.082
+      3    6  luna         jev          p1       eagle          16.3      64  0.030
+      3    7  jev          luna         p2       lives          28.4     112  0.060
+      3    7  luna         jev          p1       eagle          26.8     106  0.049
+      4    6  jev          luna         p2       eagle          14.4      56  0.024
+      4    6  luna         jev          p1       eagle          14.9      58  0.026
+      4    7  jev          luna         p2       eagle          13.4      52  0.022
+      4    7  luna         jev          p1       eagle          13.4      52  0.022
+      8    6  jev          luna         p2       eagle          27.2     108  0.053
+      8    6  luna         jev          p1       eagle          13.8      54  0.024
+      8    7  jev          luna         p2       eagle          13.2      52  0.021
+      8    7  luna         jev          p1       eagle          13.2      52  0.024
+     12    6  jev          luna         p2       lives          58.4     232  0.127
+     12    6  luna         jev          timeout                180.0     718  0.411
+     12    7  jev          luna         timeout                180.0     718  0.408
+     12    7  luna         jev          p1       lives         150.2     600  0.341
+     15    6  jev          luna         p2       eagle          11.4      44  0.018
+     15    6  luna         jev          p1       eagle          10.4      40  0.016
+     15    7  jev          luna         p2       eagle           7.8      30  0.012
+     15    7  luna         jev          p1       eagle           7.1      26  0.012
+     22    6  jev          luna         p2       eagle           7.3      28  0.013
+     22    6  luna         jev          p1       eagle           7.8      30  0.014
+     22    7  jev          luna         p2       eagle           7.3      28  0.012
+     22    7  luna         jev          p1       eagle           7.6      28  0.013
+     34    6  jev          luna         p2       eagle          11.9      46  0.019
+     34    6  luna         jev          p1       eagle          14.6      58  0.025
+     34    7  jev          luna         p2       eagle          11.7      46  0.020
+     34    7  luna         jev          p1       eagle          12.3      48  0.020
+  per model:
+    luna         30 won, 2 drawn, 0 lost of 32; points 97% (95% CI 92%-100%); cost $1.553
+    jev          0 won, 2 drawn, 30 lost of 32; points 3% (95% CI 0%-8%); cost $0.417
+  per pairing (the first model's results):
+    luna vs jev: 30 won, 2 drawn, 0 lost of 32; points 97% (95% CI 92%-100%)
+  sides: P1 won 15, P2 won 15, drawn 0, timed out 2

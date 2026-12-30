@@ -1,0 +1,44 @@
+{
+ "label": "nf-b-opus-b",
+ "started": "20261105T075606Z",
+ "commit": "b52a08c",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 7,
+   "log": "20261105T075606Z_nf-b-opus-b_anthropic-claude-opus-5-5_turn_stage1_seed7.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 8,
+   "log": "20261105T075606Z_nf-b-opus-b_anthropic-claude-opus-5-5_turn_stage1_seed8.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 7,
+   "log": "20261105T075606Z_nf-b-opus-b_anthropic-claude-opus-5-5_turn_stage15_seed7.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 8,
+   "log": "20261105T075606Z_nf-b-opus-b_anthropic-claude-opus-5-5_turn_stage15_seed8.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 9.4,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2-nohints",
+  "team": "none",
+  "cache_rules": false,
+  "hard_max_cost": 19.0
+ }
+}

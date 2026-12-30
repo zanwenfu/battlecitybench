@@ -1,0 +1,26 @@
+# Claude plays stage 1 in REAL TIME: the game keeps running while Claude thinks.
+# Enemies and bullets don't wait; a slow answer means the game has moved on when it lands.
+#   cd python && python -m battle_city_bench.llm.run --config ../configs/claude-realtime.toml
+# Any setting can be overridden on the command line, e.g. --speed 0.5 --while-thinking stop.
+
+[run]
+mode = "realtime"      # "turn" pauses the game for each answer; "realtime" never pauses
+speed = 1.0            # 1 = normal game speed (60 frames per second); 0.5 = half speed, easier for slow models
+while_thinking = "hold" # what your tank does until the next answer: "hold" the last keys, or "stop"
+decision_ticks = 12    # with while_thinking = "stop": an order lasts this many frames, then the tank stands still
+stage = "1"            # "1" to "35"
+seed = 0               # same seed + same inputs at the same frames = same game
+max_seconds = 180      # game-time limit for the stage
+max_turns = 50         # cost cap: stop after this many model answers (remove for a full stage)
+assist = true          # include the engine-computed LINES OF FIRE and DANGER sections
+
+[p1]
+provider = "anthropic"         # key: ANTHROPIC_API_KEY in .env
+model = "claude-opus-5-5"
+effort = "low"                 # in real time, faster answers matter: low | medium | high | xhigh | max
+fallbacks = "auto"             # refusal fallbacks to another Claude model: auto | on | off
+thinking_summary = false       # true logs a readable summary of the model's reasoning each turn
+
+# Uncomment for the game's built-in AI as a teammate (P2). It moves on its own clock too.
+# [p2]
+# provider = "autopilot"

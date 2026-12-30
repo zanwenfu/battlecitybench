@@ -1,0 +1,13 @@
+sweep rf-self-l: 8 games, 8 at a time, code 3a2eb34
+Duels rf-self-l: luna, code 3a2eb34
+  8 of 8 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  luna         luna         p2       11-12 power-ups   60.0     238  0.165
+      3    6  luna         luna         p2       10-14 power-ups   60.0     238  0.157
+      4    6  luna         luna         p1       13-10 power-ups   60.0     238  0.156
+      8    6  luna         luna         p2       11-12 power-ups   60.0     238  0.161
+     12    6  luna         luna         p2       10-14 power-ups   60.0     238  0.150
+     15    6  luna         luna         draw     12-12 power-ups   60.0     238  0.161
+     22    6  luna         luna         draw     12-12 power-ups   60.0     238  0.145
+     34    6  luna         luna         p1       12-11 power-ups   60.0     238  0.156
+  luna against itself: P1 won 2, P2 won 4, drawn 2, timed out 0 of 8

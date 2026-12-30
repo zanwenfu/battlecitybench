@@ -1,0 +1,4 @@
+start 2:20 AM ET
+sample: 12 moments, 48 calls to make (0 already answered), 4 at once.
+sample: finished at 07:21:50 UTC.
+exit 0 at 2:21 AM ET

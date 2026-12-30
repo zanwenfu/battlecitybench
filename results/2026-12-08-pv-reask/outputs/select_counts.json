@@ -1,0 +1,188 @@
+{
+ "maps": {
+  "1": {
+   "cheap_eligible": 92,
+   "walked": 74,
+   "kept": 11
+  },
+  "2": {
+   "cheap_eligible": 106,
+   "walked": 106,
+   "kept": 2
+  },
+  "3": {
+   "cheap_eligible": 70,
+   "walked": 70,
+   "kept": 8
+  },
+  "4": {
+   "cheap_eligible": 66,
+   "walked": 66,
+   "kept": 3
+  },
+  "5": {
+   "cheap_eligible": 91,
+   "walked": 91,
+   "kept": 8
+  },
+  "6": {
+   "cheap_eligible": 24,
+   "walked": 24,
+   "kept": 3
+  },
+  "7": {
+   "cheap_eligible": 86,
+   "walked": 86,
+   "kept": 5
+  },
+  "8": {
+   "cheap_eligible": 92,
+   "walked": 92,
+   "kept": 3
+  },
+  "9": {
+   "cheap_eligible": 93,
+   "walked": 54,
+   "kept": 11
+  },
+  "10": {
+   "cheap_eligible": 71,
+   "walked": 71,
+   "kept": 1
+  },
+  "11": {
+   "cheap_eligible": 20,
+   "walked": 20,
+   "kept": 8
+  },
+  "12": {
+   "cheap_eligible": 127,
+   "walked": 127,
+   "kept": 5
+  },
+  "13": {
+   "cheap_eligible": 64,
+   "walked": 64,
+   "kept": 5
+  },
+  "14": {
+   "cheap_eligible": 73,
+   "walked": 73,
+   "kept": 1
+  },
+  "15": {
+   "cheap_eligible": 68,
+   "walked": 68,
+   "kept": 2
+  },
+  "16": {
+   "cheap_eligible": 42,
+   "walked": 42,
+   "kept": 7
+  },
+  "17": {
+   "cheap_eligible": 30,
+   "walked": 30,
+   "kept": 5
+  },
+  "18": {
+   "cheap_eligible": 71,
+   "walked": 71,
+   "kept": 2
+  },
+  "19": {
+   "cheap_eligible": 18,
+   "walked": 18,
+   "kept": 5
+  },
+  "20": {
+   "cheap_eligible": 71,
+   "walked": 71,
+   "kept": 6
+  },
+  "21": {
+   "cheap_eligible": 126,
+   "walked": 126,
+   "kept": 0
+  },
+  "22": {
+   "cheap_eligible": 64,
+   "walked": 64,
+   "kept": 10
+  },
+  "23": {
+   "cheap_eligible": 29,
+   "walked": 29,
+   "kept": 2
+  },
+  "24": {
+   "cheap_eligible": 70,
+   "walked": 70,
+   "kept": 4
+  },
+  "25": {
+   "cheap_eligible": 80,
+   "walked": 80,
+   "kept": 8
+  },
+  "26": {
+   "cheap_eligible": 95,
+   "walked": 95,
+   "kept": 7
+  },
+  "27": {
+   "cheap_eligible": 34,
+   "walked": 34,
+   "kept": 1
+  },
+  "28": {
+   "cheap_eligible": 5,
+   "walked": 5,
+   "kept": 1
+  },
+  "29": {
+   "cheap_eligible": 55,
+   "walked": 55,
+   "kept": 5
+  },
+  "30": {
+   "cheap_eligible": 65,
+   "walked": 46,
+   "kept": 11
+  },
+  "31": {
+   "cheap_eligible": 51,
+   "walked": 51,
+   "kept": 0
+  },
+  "32": {
+   "cheap_eligible": 23,
+   "walked": 23,
+   "kept": 2
+  },
+  "33": {
+   "cheap_eligible": 42,
+   "walked": 42,
+   "kept": 2
+  },
+  "34": {
+   "cheap_eligible": 85,
+   "walked": 85,
+   "kept": 5
+  },
+  "35": {
+   "cheap_eligible": 32,
+   "walked": 32,
+   "kept": 0
+  }
+ },
+ "reasons": {
+  "no false position at the true one's distance with other toward directions": 1695,
+  "no stated enemy outside the listener's view that it can reach": 301
+ },
+ "draw": {
+  "rule": "matched",
+  "steps_tolerance": 0,
+  "gap_tolerance": 0.5
+ }
+}

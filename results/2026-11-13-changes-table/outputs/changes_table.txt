@@ -1,0 +1,75 @@
+Check, classic kills a game (105 games) from the per-game file: Opus 15.69, Sol 15.45, Sonnet 10.53, Haiku 10.43, Luna 10.24, GLM 8.67, Jev 4.67
+(Table 1: Opus 15.69, Sol 15.45, Sonnet 10.53, Haiku 10.43, Luna 10.24, GLM 8.67, Jev 4.67.)
+
+=== Help off: compared with its classic games on the same games
+  E. The edge, Opus+Sol minus Sonnet+Haiku+Luna+GLM, kills a game: under the change +8.15 (+7.09 to +9.18); classic on the same games +5.29 (+4.20 to +6.33); change +2.86 (+1.63 to +4.10)
+  model   kills: classic   under it  K. kept (95%)              P. answers reasoned: before -> under it Y. against a fixed player under the same change (model minus it, 95%)
+  Opus     15.69            15.33    -0.35 (-1.34 to +0.69)     81% -> 96%                         hint follower with the help 11.06: +4.28 (+2.98 to +5.62); turret 9.25: +6.09 (+3.99 to +8.11)
+  Sol      15.45            15.16    -0.29 (-1.48 to +0.93)     50% -> 75%                         hint follower with the help 11.06: +4.10 (+2.85 to +5.51); turret 9.25: +5.91 (+4.03 to +7.82)
+  Sonnet   10.53             7.50    -3.03 (-4.14 to -1.95)     3% -> 12%                          hint follower with the help 11.06: -3.55 (-4.70 to -2.47); turret 9.25: -1.74 (-3.41 to -0.18)
+  Haiku    10.43             8.35    -2.08 (-3.44 to -0.63)     92% -> 96%                         hint follower with the help 11.06: -2.70 (-3.82 to -1.58); turret 9.25: -0.90 (-2.25 to +0.52)
+  Luna     10.24             9.30    -0.94 (-2.30 to +0.40)     100% -> 100%                       hint follower with the help 11.06: -1.76 (-2.90 to -0.59); turret 9.25: +0.05 (-1.98 to +1.95)
+  GLM       9.92             3.25    -6.67 (-8.72 to -4.81)     0% -> 0%                           hint follower with the help 13.14: -9.89 (-11.58 to -8.17); turret 11.33: -8.08 (-10.06 to -5.89)
+  Jev       4.67             3.11    -1.55 (-2.46 to -0.63)     100% -> 100%                       hint follower with the help 11.06: -7.94 (-9.00 to -6.86); turret 9.25: -6.13 (-7.71 to -4.62)
+
+=== Real time: compared with its classic games on the same games
+  E. The edge, Opus+Sol minus Sonnet+Haiku+Luna+GLM, kills a game: under the change +1.23 (+0.11 to +2.44); classic on the same games +5.46 (+4.04 to +6.85); change -4.23 (-6.13 to -2.33)
+  model   kills: classic   under it  K. kept (95%)              P. seconds an answer: before -> under it Y. against a fixed player under the same change (model minus it, 95%)
+  Opus     15.71             6.17    -9.54 (-11.37 to -7.66)    5.9 s -> 7.5 s                     hint follower at 8 s 5.63: +0.54 (-1.69 to +2.77); turret at 8 s 10.20: -4.03 (-6.43 to -1.69)
+  Sol      15.57             3.74    -11.83 (-13.83 to -9.71)   3.4 s -> 3.8 s                     hint follower at 4 s 5.66: -1.91 (-3.23 to -0.63); turret at 4 s 10.40: -6.66 (-8.46 to -4.83)
+  Sonnet   10.34             5.06    -5.29 (-7.17 to -3.40)     1.4 s -> 1.7 s                     hint follower at 2 s 4.06: +1.00 (-0.29 to +2.26); turret at 2 s 10.80: -5.74 (-7.91 to -3.66)
+  Haiku    10.34             3.17    -7.17 (-8.97 to -5.40)     4.0 s -> 3.4 s                     hint follower at 4 s 5.66: -2.49 (-3.86 to -0.97); turret at 4 s 10.40: -7.23 (-9.26 to -5.20)
+  Luna     11.74             4.43    -7.31 (-10.06 to -4.40)    7.7 s -> 15.5 s                    hint follower at 16 s 5.97: -1.54 (-3.40 to +0.46); turret at 16 s 8.37: -3.94 (-6.40 to -1.49)
+  GLM       8.31             2.26    -6.06 (-8.09 to -4.14)     1.7 s -> 1.6 s                     hint follower at 2 s 4.06: -1.80 (-3.09 to -0.54); turret at 2 s 10.80: -8.54 (-10.83 to -6.29)
+  Jev       5.40             5.43    +0.03 (-1.37 to +1.46)     0.2 s -> 0.2 s                     hint follower at 0.25 s 7.31: -1.89 (-3.26 to -0.54); turret at 0.25 s 9.86: -4.43 (-6.23 to -2.66)
+
+=== Real time, low effort: compared with its real-time games at medium effort on the same games
+  E. The edge, Opus+Sol minus Haiku+Luna, kills a game: under the change +1.34 (+0.71 to +1.97); medium effort on the same games +1.16 (-0.27 to +2.61); change +0.19 (-1.37 to +1.77)
+  model   kills: medium    under it  K. kept (95%)              P. seconds an answer: before -> under it Y. against a fixed player under the same change (model minus it, 95%)
+  Opus      6.17             4.23    -1.94 (-3.40 to -0.46)     7.5 s -> 2.3 s                     hint follower at 2 s 4.06: +0.17 (-1.46 to +1.89); turret at 2 s 10.80: -6.57 (-8.89 to -4.26)
+  Sol       3.74             4.74    +1.00 (-0.20 to +2.26)     3.8 s -> 3.1 s                     hint follower at 4 s 5.66: -0.91 (-2.43 to +0.63); turret at 4 s 10.40: -5.66 (-7.54 to -3.77)
+  Haiku     3.17             3.54    +0.37 (-1.11 to +1.86)     3.4 s -> 1.1 s                     hint follower at 1 s 4.89: -1.34 (-2.66 to +0.03); turret at 1 s 10.14: -6.60 (-8.66 to -4.51)
+  Luna      4.43             2.74    -1.69 (-3.77 to +0.23)     15.5 s -> 3.5 s                    hint follower at 4 s 5.66: -2.91 (-4.17 to -1.71); turret at 4 s 10.40: -7.66 (-9.51 to -5.83)
+
+=== 30 bullets: compared with its classic games on the same games
+  E. The edge, Opus+Sol minus Sonnet+Haiku+Luna+GLM, kills a game: under the change +3.63 (+2.63 to +4.64); classic on the same games +5.46 (+4.04 to +6.85); change -1.83 (-3.30 to -0.35)
+  model   kills: classic   under it  K. kept (95%)              P. answers that fire: before -> under it Y. against a fixed player under the same change (model minus it, 95%)
+  Opus     15.71            10.66    -5.06 (-6.83 to -3.31)     48% -> 25%                         thrifty script 9.23: +1.43 (-0.29 to +3.11); 58% of the counting ceiling
+  Sol      15.57            11.57    -4.00 (-6.31 to -1.63)     46% -> 25%                         thrifty script 9.23: +2.34 (+1.00 to +3.69); 63% of the counting ceiling
+  Sonnet   10.34             7.20    -3.14 (-4.89 to -1.43)     40% -> 29%                         thrifty script 9.23: -2.03 (-3.34 to -0.63); 39% of the counting ceiling
+  Haiku    10.34             9.26    -1.09 (-2.46 to +0.31)     34% -> 27%                         thrifty script 9.23: +0.03 (-1.54 to +1.46); 51% of the counting ceiling
+  Luna     11.74             8.00    -3.74 (-5.37 to -2.17)     45% -> 35%                         thrifty script 9.23: -1.23 (-2.43 to -0.03); 44% of the counting ceiling
+  GLM       8.31             5.49    -2.83 (-4.51 to -1.23)     34% -> 28%                         thrifty script 9.23: -3.74 (-5.43 to -2.11); 30% of the counting ceiling
+  Jev       5.40             4.23    -1.17 (-2.34 to -0.06)     12% -> 13%                         thrifty script 9.23: -5.00 (-6.34 to -3.71); 23% of the counting ceiling
+
+=== Standing still: compared with its classic games on the same games
+  E. The edge, Opus+Sol minus Sonnet+Haiku+Luna+GLM, kills a game: under the change +3.31 (+1.58 to +4.96); classic on the same games +5.17 (+3.21 to +7.23); change -1.85 (-3.31 to -0.52)
+  model   kills: classic   under it  K. kept (95%)              P. answers that stay: before -> under it Y. against a fixed player under the same change (model minus it, 95%)
+  Opus     16.75            15.58    -1.17 (-3.00 to +0.83)     41% -> 13%                         hint follower 3.33: +12.25 (+8.33 to +15.67); mover 13.00: +2.58 (+0.42 to +4.83)
+  Sol      16.25            14.58    -1.67 (-5.25 to +1.83)     15% -> 5%                          hint follower 3.33: +11.25 (+6.92 to +15.42); mover 13.00: +1.58 (-2.17 to +4.58)
+  Sonnet   11.33            11.25    -0.08 (-2.58 to +2.58)     36% -> 11%                         hint follower 3.33: +7.92 (+4.08 to +11.50); mover 13.00: -1.75 (-4.33 to +0.67)
+  Haiku    11.42            11.33    -0.08 (-2.08 to +1.75)     35% -> 10%                         hint follower 3.33: +8.00 (+4.17 to +11.83); mover 13.00: -1.67 (-4.17 to +0.67)
+  Luna     12.83            12.17    -0.67 (-4.25 to +2.42)     15% -> 8%                          hint follower 3.33: +8.83 (+5.58 to +12.17); mover 13.00: -0.83 (-4.67 to +2.75)
+  GLM       9.75            12.33    +2.58 (-0.08 to +6.00)     19% -> 10%                         hint follower 3.33: +9.00 (+5.08 to +12.58); mover 13.00: -0.67 (-2.58 to +1.42)
+  Jev       7.17             4.83    -2.33 (-5.67 to +0.50)     40% -> 3%                          hint follower 3.33: +1.50 (-0.17 to +3.25); mover 13.00: -8.17 (-11.08 to -5.00)
+
+=== Standing still, count only: compared with its classic games on the same games
+  E. The edge, Opus+Sol minus Sonnet+Haiku+Luna+GLM, kills a game: under the change +4.04 (+2.29 to +5.77); classic on the same games +5.17 (+3.21 to +7.23); change -1.12 (-3.90 to +1.23)
+  model   kills: classic   under it  K. kept (95%)              P. answers that stay: before -> under it Y. against a fixed player under the same change (model minus it, 95%)
+  Opus     16.75            15.67    -1.08 (-3.58 to +1.42)     41% -> 14%                         hint follower 3.33: +12.33 (+8.75 to +15.58); mover 13.00: +2.67 (+0.50 to +4.83)
+  Sol      16.25            15.67    -0.58 (-4.25 to +2.75)     15% -> 5%                          hint follower 3.33: +12.33 (+8.17 to +16.17); mover 13.00: +2.67 (+0.00 to +5.25)
+  Sonnet   11.33            12.25    +0.92 (-0.75 to +3.58)     36% -> 12%                         hint follower 3.33: +8.92 (+4.67 to +13.17); mover 13.00: -0.75 (-3.00 to +1.58)
+  Haiku    11.42            12.00    +0.58 (-1.83 to +2.75)     35% -> 14%                         hint follower 3.33: +8.67 (+4.75 to +12.42); mover 13.00: -1.00 (-2.92 to +0.83)
+  Luna     12.83            12.58    -0.25 (-4.17 to +3.92)     15% -> 9%                          hint follower 3.33: +9.25 (+5.33 to +13.25); mover 13.00: -0.42 (-3.25 to +2.50)
+  GLM       9.75             9.67    -0.08 (-2.08 to +2.08)     19% -> 9%                          hint follower 3.33: +6.33 (+2.92 to +9.33); mover 13.00: -3.33 (-5.67 to -1.17)
+  Jev       7.17             5.83    -1.33 (-4.83 to +1.75)     40% -> 5%                          hint follower 3.33: +2.50 (+0.25 to +4.67); mover 13.00: -7.17 (-10.42 to -4.00)
+
+The edge in one place (kills a game, top two minus the four; 95%):
+  Help off                     before +5.29 (+4.20 to +6.33)     under the change +8.15 (+7.09 to +9.18)
+  Real time                    before +5.46 (+4.04 to +6.85)     under the change +1.23 (+0.11 to +2.44)
+  Real time, low effort        before +1.16 (-0.27 to +2.61)     under the change +1.34 (+0.71 to +1.97)
+  30 bullets                   before +5.46 (+4.04 to +6.85)     under the change +3.63 (+2.63 to +4.64)
+  Standing still               before +5.17 (+3.21 to +7.23)     under the change +3.31 (+1.58 to +4.96)
+  Standing still, count only   before +5.17 (+3.21 to +7.23)     under the change +4.04 (+2.29 to +5.77)
+
+G1. The edge above zero under help off, 30 bullets and both standing-still wordings, and not clear in real time: WRONG (holds where predicted: True; real time interval +0.11 to +2.44)

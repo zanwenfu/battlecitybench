@@ -1,0 +1,44 @@
+sweep f-half2-glm5-haiku: 34 games, 5 at a time, code 
+Duels f-half2-glm5-haiku: glm5, haiku, code 
+  34 of 34 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+     19    6  glm5         haiku        p2       eagle           7.5      28  0.094
+     19    6  haiku        glm5         p2       eagle          14.7      58  0.203
+     20    6  glm5         haiku        p2       eagle           5.5      20  0.066
+     20    6  haiku        glm5         p1       eagle           5.5      20  0.067
+     21    6  glm5         haiku        p2       eagle          11.8      46  0.152
+     21    6  haiku        glm5         p1       eagle          11.7      46  0.151
+     22    6  glm5         haiku        p2       eagle           5.7      22  0.071
+     22    6  haiku        glm5         p1       lives          14.1      54  0.179
+     23    6  glm5         haiku        p2       eagle          16.6      64  0.209
+     23    6  haiku        glm5         p2       eagle          13.1      50  0.163
+     24    6  glm5         haiku        p2       eagle           6.2      24  0.081
+     24    6  haiku        glm5         p1       eagle           5.3      20  0.067
+     25    6  glm5         haiku        p1       eagle           5.7      22  0.072
+     25    6  haiku        glm5         p1       eagle           5.5      20  0.065
+     26    6  glm5         haiku        p2       eagle           6.6      24  0.079
+     26    6  haiku        glm5         p1       eagle           6.6      24  0.078
+     27    6  glm5         haiku        p2       lives          13.7      54  0.177
+     27    6  haiku        glm5         p1       lives          12.4      48  0.160
+     28    6  glm5         haiku        p2       eagle           5.3      20  0.068
+     28    6  haiku        glm5         p1       eagle           5.3      20  0.068
+     29    6  glm5         haiku        p1       eagle           6.3      24  0.081
+     29    6  haiku        glm5         p1       eagle           7.0      26  0.086
+     30    6  glm5         haiku        p2       eagle           7.8      30  0.099
+     30    6  haiku        glm5         p1       eagle          13.8      54  0.179
+     31    6  glm5         haiku        p2       eagle           8.7      34  0.113
+     31    6  haiku        glm5         p1       eagle          15.8      62  0.213
+     32    6  glm5         haiku        p2       eagle          14.1      54  0.177
+     32    6  haiku        glm5         p1       eagle           5.9      22  0.071
+     33    6  glm5         haiku        p2       lives          22.3      88  0.294
+     33    6  haiku        glm5         p1       eagle          24.6      96  0.320
+     34    6  glm5         haiku        p2       eagle          10.6      42  0.139
+     34    6  haiku        glm5         p1       eagle          12.7      50  0.166
+     35    6  glm5         haiku        p2       eagle          10.1      38  0.128
+     35    6  haiku        glm5         p2       eagle          12.5      48  0.165
+  per model:
+    glm5         5 won, 0 drawn, 29 lost of 34; points 15% (95% CI 3%-26%); cost $4.117
+    haiku        29 won, 0 drawn, 5 lost of 34; points 85% (95% CI 74%-97%); cost $0.385
+  per pairing (the first model's results):
+    glm5 vs haiku: 5 won, 0 drawn, 29 lost of 34; points 15% (95% CI 3%-26%)
+  sides: P1 won 16, P2 won 18, drawn 0, timed out 0

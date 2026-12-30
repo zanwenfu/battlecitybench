@@ -1,0 +1,79 @@
+sweep top-os: 68 games, 8 at a time, code 3a2eb34
+STOPPED: the spend $50.205 passed --max-cost $50.00
+Duels top-os: opus, sol, code 3a2eb34
+  62 of 68 games played to the end (6 stopped or failed)
+  stage seed  P1           P2           result   how          game s answers   cost
+      2    6  opus         sol          p2       eagle           5.4      20  0.234
+      2    6  sol          opus         p1       eagle           5.4      20  0.257
+      3    6  opus         sol          p2       eagle           7.1      26  0.305
+      3    6  sol          opus         p1       eagle           7.1      26  0.317
+      4    6  opus         sol          p2       eagle          10.0      38  0.418
+      4    6  sol          opus         p1       eagle          10.0      38  0.364
+      5    6  opus         sol          p2       eagle           6.1      24  0.383
+      5    6  sol          opus         p1       eagle           6.0      22  0.236
+      6    6  opus         sol          p2       eagle           5.0      18  0.291
+      6    6  sol          opus         p1       eagle           7.3      28  0.372
+      7    6  opus         sol          p1       lives          35.7     142  2.191
+      7    6  sol          opus         p2       lives          37.0     146  2.174
+      8    6  opus         sol          stopped                108.6     432  6.905
+      8    6  sol          opus         stopped                 71.1     282  4.387
+      9    6  opus         sol          p2       eagle           5.1      20  0.340
+      9    6  sol          opus         p1       eagle           5.0      18  0.324
+     10    6  opus         sol          p1       eagle           8.8      34  0.389
+     10    6  sol          opus         p1       eagle           8.6      32  0.346
+     11    6  opus         sol          p2       eagle           7.4      28  0.409
+     11    6  sol          opus         p1       eagle           6.4      24  0.373
+     12    6  opus         sol          p1       eagle          16.4      64  0.784
+     12    6  sol          opus         p1       eagle          10.2      40  0.486
+     13    6  opus         sol          p1       lives          20.6      80  1.154
+     13    6  sol          opus         p1       eagle           7.0      26  0.282
+     14    6  opus         sol          p2       eagle           6.2      24  0.276
+     14    6  sol          opus         p1       eagle           6.2      24  0.266
+     15    6  opus         sol          p2       eagle          16.4      64  0.942
+     15    6  sol          opus         p1       eagle           8.4      32  0.484
+     16    6  opus         sol          p2       eagle           5.3      20  0.402
+     16    6  sol          opus         p1       eagle           7.5      28  0.518
+     17    6  opus         sol          p2       eagle           6.3      24  0.388
+     17    6  sol          opus         p1       eagle           6.5      24  0.373
+     18    6  opus         sol          p2       eagle           6.3      24  0.277
+     18    6  sol          opus         p1       eagle           6.2      24  0.276
+     19    6  opus         sol          p1       eagle           9.2      36  0.523
+     19    6  sol          opus         p2       eagle          13.5      52  0.770
+     20    6  opus         sol          p2       eagle           5.4      20  0.295
+     20    6  sol          opus         p1       eagle           5.4      20  0.266
+     21    6  opus         sol          p1       eagle          16.8      66  0.830
+     21    6  sol          opus         p2       eagle          13.8      54  0.632
+     22    6  opus         sol          p2       eagle           5.0      18  0.270
+     22    6  sol          opus         p1       eagle           5.0      18  0.254
+     23    6  opus         sol          p2       lives          17.2      68  1.018
+     23    6  sol          opus         p2       eagle          20.1      78  1.214
+     24    6  opus         sol          p2       eagle           6.1      22  0.366
+     24    6  sol          opus         p1       eagle           4.6      18  0.322
+     25    6  opus         sol          p2       eagle           5.4      20  0.213
+     25    6  sol          opus         p1       eagle           5.4      20  0.185
+     26    6  opus         sol          p2       eagle           6.5      24  0.263
+     26    6  sol          opus         p1       eagle           6.5      24  0.242
+     27    6  opus         sol          p2       eagle           6.2      24  0.287
+     27    6  sol          opus         p1       eagle           6.1      24  0.281
+     28    6  opus         sol          p2       eagle           6.0      22  0.416
+     28    6  sol          opus         p1       eagle          10.8      42  0.767
+     29    6  opus         sol          p1       eagle           7.2      28  0.361
+     29    6  sol          opus         p2       eagle           7.2      28  0.370
+     30    6  opus         sol          p2       eagle           6.9      26  0.406
+     30    6  sol          opus         p1       eagle           7.1      26  0.445
+     31    6  opus         sol          p1       eagle          22.1      86  1.345
+     31    6  sol          opus         stopped                 11.6      44  0.731
+     32    6  opus         sol          p1       eagle           6.1      22  0.298
+     32    6  sol          opus         p2       eagle           6.1      22  0.292
+     33    6  opus         sol          p1       lives          39.0     154  2.153
+     33    6  sol          opus         stopped                 12.1      46  0.597
+     34    6  opus         sol          p1       eagle          10.1      38  0.452
+     34    6  sol          opus         p1       eagle          10.2      40  0.431
+     35    6  opus         sol          stopped                 74.6     296  4.557
+     35    6  sol          opus         stopped                  9.1      34  0.429
+  per model:
+    opus         17 won, 0 drawn, 45 lost of 62; points 27% (95% CI 16%-39%); cost $30.360
+    sol          45 won, 0 drawn, 17 lost of 62; points 73% (95% CI 61%-84%); cost $19.845
+  per pairing (the first model's results):
+    opus vs sol: 17 won, 0 drawn, 45 lost of 62; points 27% (95% CI 16%-39%)
+  sides: P1 won 35, P2 won 27, drawn 0, timed out 0

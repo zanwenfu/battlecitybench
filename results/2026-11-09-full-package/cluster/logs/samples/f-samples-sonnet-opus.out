@@ -1,0 +1,12 @@
+sweep f-samples-sonnet-opus: 2 games, 2 at a time, code 
+Duels f-samples-sonnet-opus: sonnet, opus, code 
+  2 of 2 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      2    6  opus         sonnet       draw     eagle           5.5      20  0.163
+      2    6  sonnet       opus         draw     eagle           5.5      20  0.253
+  per model:
+    sonnet       0 won, 2 drawn, 0 lost of 2; points 50% (95% CI 50%-50%); cost $0.122
+    opus         0 won, 2 drawn, 0 lost of 2; points 50% (95% CI 50%-50%); cost $0.294
+  per pairing (the first model's results):
+    sonnet vs opus: 0 won, 2 drawn, 0 lost of 2; points 50% (95% CI 50%-50%)
+  sides: P1 won 0, P2 won 0, drawn 2, timed out 0

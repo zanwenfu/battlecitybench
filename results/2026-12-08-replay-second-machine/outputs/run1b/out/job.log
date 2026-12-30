@@ -1,0 +1,20 @@
+BCB-JOB 21:01:03 run1 A2 run1 start: tools commit bd0106d780e5af6365b6123a498ed2b57e2cee0f, 16 processors, dry=0
+BCB-JOB 21:01:03 run1 facts: start
+BCB-JOB 21:01:03 run1 facts: exit 0, 0 s: 
+BCB-JOB 21:01:03 run1 inputs: start
+BCB-JOB 21:01:03 run1 inputs: exit 0, 0 s: inputs: 139 files, SHA-256 OK
+BCB-JOB 21:01:03 run1 codes: start
+BCB-JOB 21:01:07 run1 codes: exit 0, 4 s: codes: 18 unpacked, bundles built
+BCB-JOB 21:01:07 run1 duke: start
+BCB-JOB 21:02:05 run1 duke: exit 0, 58 s: Duke archive: size and MD5 OK; 11327 listed paths present; 1 links, 0 pointed from a Duke path to the unpacked copy, 0 resolve to nothing
+BCB-JOB 21:02:05 run1 gitlogs: start
+BCB-JOB 21:02:20 run1 gitlogs: exit 0, 15 s: git archives unpacked: 33; loose git logs: 48
+BCB-JOB 21:02:20 run1 code_check: start
+BCB-JOB 21:02:21 run1 code_check: exit 0, 1 s: code check: 28 codes, PASS
+BCB-JOB 21:02:21 run1 duke_counts: start
+BCB-JOB 21:02:27 run1 duke_counts: exit 0, 6 s: Duke logs read: 4251; without a checkpoint on every turn: 0; problems: 0
+BCB-JOB 21:02:27 run1 duke_copies: start
+BCB-JOB 21:02:32 run1 duke_copies: exit 1, 5 s: Duke copies: 9612 files; {'equals a git log': 6758, 'in the list': 2784, 'UNMATCHED': 70}; pass False
+BCB-JOB 21:02:32 run1 STOP after duke_copies
+BCB-JOB 21:02:32 run1 pass1_sample: skipped (the run stopped earlier)
+BCB-JOB 21:02:32 run1 VERDICT FAIL: duke_copies pass1_sample(skipped) 

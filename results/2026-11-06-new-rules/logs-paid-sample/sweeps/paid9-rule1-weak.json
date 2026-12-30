@@ -1,0 +1,316 @@
+{
+ "label": "paid9-rule1-weak",
+ "started": "20261108T002559Z",
+ "commit": "dac1570",
+ "prompt_version": "arena-1",
+ "games": [
+  {
+   "stage": 13,
+   "seed": 6,
+   "rotation": 1,
+   "lone_side": 0,
+   "lone_slot": 0,
+   "seats": [
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    },
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    },
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    }
+   ],
+   "log": "20261108T002559Z_paid9-rule1-weak_stage13_seed6_r1_s0.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 6,
+   "rotation": 1,
+   "lone_side": 1,
+   "lone_slot": 1,
+   "seats": [
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    },
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    },
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    }
+   ],
+   "log": "20261108T002559Z_paid9-rule1-weak_stage13_seed6_r1_s1.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "rotation": 0,
+   "lone_side": 0,
+   "lone_slot": 2,
+   "seats": [
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    },
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    },
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    }
+   ],
+   "log": "20261108T002559Z_paid9-rule1-weak_stage15_seed6_r0_s0.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "rotation": 0,
+   "lone_side": 1,
+   "lone_slot": 0,
+   "seats": [
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    },
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    },
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    }
+   ],
+   "log": "20261108T002559Z_paid9-rule1-weak_stage15_seed6_r0_s1.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 6,
+   "rotation": 1,
+   "lone_side": 0,
+   "lone_slot": 1,
+   "seats": [
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    },
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    },
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    }
+   ],
+   "log": "20261108T002559Z_paid9-rule1-weak_stage17_seed6_r1_s0.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 6,
+   "rotation": 1,
+   "lone_side": 1,
+   "lone_slot": 2,
+   "seats": [
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    },
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    },
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    }
+   ],
+   "log": "20261108T002559Z_paid9-rule1-weak_stage17_seed6_r1_s1.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "rotation": 0,
+   "lone_side": 0,
+   "lone_slot": 0,
+   "seats": [
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    },
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    },
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    }
+   ],
+   "log": "20261108T002559Z_paid9-rule1-weak_stage20_seed6_r0_s0.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "rotation": 0,
+   "lone_side": 1,
+   "lone_slot": 1,
+   "seats": [
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    },
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    },
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    }
+   ],
+   "log": "20261108T002559Z_paid9-rule1-weak_stage20_seed6_r0_s1.jsonl"
+  }
+ ],
+ "settings": {
+  "game": "one-against-two",
+  "mode": "turn",
+  "max_seconds": 60,
+  "lives": 3,
+  "decision_ticks": 30,
+  "estimate": 4.0,
+  "hard_max_cost": 8.0,
+  "dry_run": false,
+  "parallel": 8,
+  "pair_orders": "alternate"
+ }
+}

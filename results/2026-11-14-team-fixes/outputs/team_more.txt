@@ -1,0 +1,8 @@
+Team games, maps 1-35, variation 6; 35 games a team. Intervals: maps resampled.
+
+team                     same target   chance        above chance (95%)  turns  double shots/game cells apart within 4 same half
+Haiku x2                       63.0%    56.5%      +6.5 (+2.8 to +10.3)    300               0.20        13.5       5%       30%
+Jev x2                         66.7%    51.2%     +15.5 (+6.4 to +25.6)     63               0.00        11.9       6%       25%
+script x2 (careful)            53.9%    52.4%       +1.5 (-1.7 to +5.2)    670               1.03        11.7       6%       30%
+script x2 (heeding)            55.2%    52.7%       +2.5 (-1.7 to +7.1)    678               1.11        11.7       8%       28%
+script x2 (splitting)          23.4%    31.1%      -7.8 (-12.2 to -2.4)    278               0.06        12.7       3%       20%

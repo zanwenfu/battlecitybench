@@ -1,0 +1,21 @@
+log	bytes	seconds	exit	output
+v4_turn_collect.jsonl	439281	0.8	0	v4_turn_collect.jsonl: reproduced exactly
+v4_turn_versus_fair_pickups.jsonl	220661	0.4	0	v4_turn_versus_fair_pickups.jsonl: reproduced exactly
+v4_turn_versus_mirrored.jsonl	172550	0.2	0	v4_turn_versus_mirrored.jsonl: reproduced exactly
+v4_turn_versus.jsonl	168379	0.2	0	v4_turn_versus.jsonl: reproduced exactly
+v4_turn_partial_view_talk.jsonl	155078	0.1	0	v4_turn_partial_view_talk.jsonl: reproduced exactly
+v4_turn_partial_view_r6.jsonl	142035	0.1	0	v4_turn_partial_view_r6.jsonl: reproduced exactly
+v4_turn_joint.jsonl	124391	0.1	0	v4_turn_joint.jsonl: reproduced exactly
+v4_turn_talk.jsonl	122421	0.1	0	v4_turn_talk.jsonl: reproduced exactly
+v4_turn_arena_free_for_all.jsonl	94050	0.2	0	v4_turn_arena_free_for_all.jsonl: reproduced exactly
+v4_turn_ammo2.jsonl	80637	0.2	0	v4_turn_ammo2.jsonl: reproduced exactly
+v4_turn_partial_view.jsonl	78095	0.1	0	v4_turn_partial_view.jsonl: reproduced exactly
+v4_realtime_arena_one_against_two.jsonl	72930	0.1	0	v4_realtime_arena_one_against_two.jsonl: reproduced exactly
+v4_turn_still.jsonl	69066	0.2	0	v4_turn_still.jsonl: reproduced exactly
+v4_turn_armor_pair.jsonl	67937	0.2	0	v4_turn_armor_pair.jsonl: reproduced exactly
+v4_turn_ammo.jsonl	61134	0.1	0	v4_turn_ammo.jsonl: reproduced exactly
+v4_turn_v13.jsonl	59461	0.1	0	v4_turn_v13.jsonl: reproduced exactly
+v4_turn_lookahead.jsonl	59321	0.1	0	v4_turn_lookahead.jsonl: reproduced exactly
+v4_realtime_then_face.jsonl	55164	0.1	0	v4_realtime_then_face.jsonl: reproduced exactly
+v4_turn_hurt.jsonl	47120	0.2	0	v4_turn_hurt.jsonl: reproduced exactly
+v4_turn_then_face.jsonl	38647	0.1	0	v4_turn_then_face.jsonl: reproduced exactly

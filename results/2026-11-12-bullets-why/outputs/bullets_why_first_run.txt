@@ -1,0 +1,78 @@
+Where the bullets go under the 30-bullet rule. The 35 maps, variation 6; each model's games under the rule beside its
+own classic games on the same maps. Per game; 95% intervals, the 35 maps resampled, 10,000 draws.
+
+=== Opus (35 games under the rule, 35 classic on the same maps)
+  B1 classic  ends: won 18, dead 14, eagle 3; lives lost a game 1.94; kills a game 15.71
+  B1 rule     ends: dead 18, ammo 12, eagle 3, won 2; lives lost a game 2.11; kills a game 10.66
+     bullets counted from the outcome text against the game's own count: exact in 27 of 35 games; missed 10 of 826 bullets in all
+  B2 classic            bullets a game  47.0: named enemy 36%, brick 27%, nothing 35%, other 2%   B3 kills a bullet: named enemy 0.41, brick 0.18, nothing 0.35, other 0.20; all 0.32
+  B2 classic, first 30  bullets a game  28.8: named enemy 31%, brick 34%, nothing 33%, other 2%   B3 kills a bullet: named enemy 0.45, brick 0.17, nothing 0.38, other 0.35; all 0.33
+  B2 rule               bullets a game  23.3: named enemy 52%, brick 18%, nothing 27%, other 3%   B3 kills a bullet: named enemy 0.47, brick 0.31, nothing 0.47, other 0.25; all 0.44
+     under the rule, bullets at brick or at nothing: 45% (40 to 50)
+  B4 bullets 1-10, 11-20, 21-30: at a named enemy 45%, 56%, 58%; kills a bullet 0.43, 0.46, 0.39; bullets 338, 297, 181
+  B5 shown shots taken (gun ready, an enemy named as a first hit): classic 230 of 293 = 78%; rule 338 of 482 = 70%
+     check: for bullets that killed, the direction rule matches the traced bullet in 232 of 355
+
+=== Sol (35 games under the rule, 35 classic on the same maps)
+  B1 classic  ends: won 17, dead 16, eagle 2; lives lost a game 2.09; kills a game 15.57
+  B1 rule     ends: dead 27, won 3, ammo 3, eagle 2; lives lost a game 2.77; kills a game 11.57
+     bullets counted from the outcome text against the game's own count: exact in 32 of 35 games; missed 3 of 827 bullets in all
+  B2 classic            bullets a game  44.5: named enemy 27%, brick 38%, nothing 33%, other 2%   B3 kills a bullet: named enemy 0.52, brick 0.12, nothing 0.44, other 0.34; all 0.34
+  B2 classic, first 30  bullets a game  28.2: named enemy 25%, brick 44%, nothing 29%, other 2%   B3 kills a bullet: named enemy 0.54, brick 0.11, nothing 0.47, other 0.42; all 0.33
+  B2 rule               bullets a game  23.5: named enemy 49%, brick 20%, nothing 27%, other 4%   B3 kills a bullet: named enemy 0.57, brick 0.24, nothing 0.50, other 0.45; all 0.48
+     under the rule, bullets at brick or at nothing: 47% (43 to 52)
+  B4 bullets 1-10, 11-20, 21-30: at a named enemy 43%, 53%, 56%; kills a bullet 0.44, 0.52, 0.48; bullets 347, 312, 165
+  B5 shown shots taken (gun ready, an enemy named as a first hit): classic 185 of 269 = 69%; rule 358 of 640 = 56%
+     check: for bullets that killed, the direction rule matches the traced bullet in 249 of 397
+
+=== Sonnet (35 games under the rule, 35 classic on the same maps)
+  B1 classic  ends: dead 26, won 5, eagle 4; lives lost a game 2.54; kills a game 10.34
+  B1 rule     ends: dead 17, ammo 11, eagle 7; lives lost a game 2.34; kills a game 7.20
+     bullets counted from the outcome text against the game's own count: exact in 25 of 35 games; missed 11 of 787 bullets in all
+  B2 classic            bullets a game  31.4: named enemy 34%, brick 40%, nothing 23%, other 3%   B3 kills a bullet: named enemy 0.55, brick 0.11, nothing 0.31, other 0.44; all 0.32
+  B2 classic, first 30  bullets a game  24.0: named enemy 33%, brick 43%, nothing 21%, other 3%   B3 kills a bullet: named enemy 0.55, brick 0.10, nothing 0.31, other 0.52; all 0.30
+  B2 rule               bullets a game  22.2: named enemy 41%, brick 42%, nothing 13%, other 4%   B3 kills a bullet: named enemy 0.52, brick 0.11, nothing 0.31, other 0.28; all 0.31
+     under the rule, bullets at brick or at nothing: 55% (48 to 61)
+  B4 bullets 1-10, 11-20, 21-30: at a named enemy 30%, 46%, 60%; kills a bullet 0.22, 0.37, 0.43; bullets 341, 279, 156
+  B5 shown shots taken (gun ready, an enemy named as a first hit): classic 205 of 310 = 66%; rule 285 of 395 = 72%
+     check: for bullets that killed, the direction rule matches the traced bullet in 169 of 244
+
+=== Haiku (35 games under the rule, 35 classic on the same maps)
+  B1 classic  ends: dead 26, eagle 5, won 4; lives lost a game 2.54; kills a game 10.34
+  B1 rule     ends: dead 24, eagle 5, ammo 5, won 1; lives lost a game 2.49; kills a game 9.26
+     bullets counted from the outcome text against the game's own count: exact in 26 of 35 games; missed 13 of 743 bullets in all
+  B2 classic            bullets a game  25.8: named enemy 39%, brick 27%, nothing 29%, other 4%   B3 kills a bullet: named enemy 0.51, brick 0.28, nothing 0.37, other 0.35; all 0.40
+  B2 classic, first 30  bullets a game  23.2: named enemy 39%, brick 27%, nothing 30%, other 4%   B3 kills a bullet: named enemy 0.50, brick 0.28, nothing 0.37, other 0.37; all 0.40
+  B2 rule               bullets a game  20.9: named enemy 47%, brick 20%, nothing 29%, other 5%   B3 kills a bullet: named enemy 0.53, brick 0.31, nothing 0.38, other 0.26; all 0.43
+     under the rule, bullets at brick or at nothing: 49% (44 to 54)
+  B4 bullets 1-10, 11-20, 21-30: at a named enemy 44%, 52%, 43%; kills a bullet 0.46, 0.40, 0.41; bullets 341, 268, 121
+  B5 shown shots taken (gun ready, an enemy named as a first hit): classic 184 of 318 = 58%; rule 287 of 450 = 64%
+     check: for bullets that killed, the direction rule matches the traced bullet in 179 of 314
+
+=== Luna (35 games under the rule, 35 classic on the same maps)
+  B1 classic  ends: dead 25, won 8, eagle 2; lives lost a game 2.60; kills a game 11.74
+  B1 rule     ends: dead 14, ammo 14, eagle 6, won 1; lives lost a game 1.91; kills a game 8.00
+     bullets counted from the outcome text against the game's own count: exact in 24 of 35 games; missed 16 of 863 bullets in all
+  B2 classic            bullets a game  39.8: named enemy 27%, brick 40%, nothing 29%, other 4%   B3 kills a bullet: named enemy 0.49, brick 0.13, nothing 0.30, other 0.32; all 0.28
+  B2 classic, first 30  bullets a game  27.7: named enemy 26%, brick 43%, nothing 28%, other 4%   B3 kills a bullet: named enemy 0.53, brick 0.11, nothing 0.31, other 0.33; all 0.28
+  B2 rule               bullets a game  24.2: named enemy 30%, brick 37%, nothing 30%, other 3%   B3 kills a bullet: named enemy 0.48, brick 0.16, nothing 0.36, other 0.21; all 0.32
+     under the rule, bullets at brick or at nothing: 67% (62 to 72)
+  B4 bullets 1-10, 11-20, 21-30: at a named enemy 23%, 36%, 32%; kills a bullet 0.21, 0.38, 0.41; bullets 350, 302, 195
+  B5 shown shots taken (gun ready, an enemy named as a first hit): classic 166 of 278 = 60%; rule 199 of 327 = 61%
+     check: for bullets that killed, the direction rule matches the traced bullet in 120 of 267
+
+=== GLM (35 games under the rule, 35 classic on the same maps)
+  B1 classic  ends: dead 24, eagle 10, won 1; lives lost a game 2.51; kills a game 8.31
+  B1 rule     ends: dead 22, ammo 8, eagle 5; lives lost a game 2.37; kills a game 5.49
+     bullets counted from the outcome text against the game's own count: exact in 21 of 35 games; missed 17 of 704 bullets in all
+  B2 classic            bullets a game  26.2: named enemy 27%, brick 38%, nothing 31%, other 3%   B3 kills a bullet: named enemy 0.68, brick 0.10, nothing 0.22, other 0.30; all 0.30
+  B2 classic, first 30  bullets a game  22.3: named enemy 26%, brick 40%, nothing 30%, other 4%   B3 kills a bullet: named enemy 0.69, brick 0.10, nothing 0.24, other 0.31; all 0.30
+  B2 rule               bullets a game  19.6: named enemy 34%, brick 38%, nothing 24%, other 3%   B3 kills a bullet: named enemy 0.50, brick 0.10, nothing 0.22, other 0.32; all 0.28
+     under the rule, bullets at brick or at nothing: 62% (57 to 67)
+  B4 bullets 1-10, 11-20, 21-30: at a named enemy 28%, 40%, 43%; kills a bullet 0.20, 0.34, 0.36; bullets 330, 242, 115
+  B5 shown shots taken (gun ready, an enemy named as a first hit): classic 192 of 296 = 65%; rule 226 of 350 = 65%
+     check: for bullets that killed, the direction rule matches the traced bullet in 124 of 190
+
+G1. A fifth or more of the bullets at brick or nothing under the rule: Opus, Sol, Sonnet, Haiku, Luna, GLM (6 of 6). RIGHT
+G2. Share at a named enemy in bullets 21-30 within 10 points of bullets 1-10: Haiku, Luna (2 of 6). WRONG
+G3. Shown shots taken less often under the rule than in the classic game: Opus, Sol, GLM (3 of 6). WRONG

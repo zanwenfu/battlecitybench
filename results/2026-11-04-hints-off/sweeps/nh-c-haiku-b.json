@@ -1,0 +1,43 @@
+{
+ "label": "nh-c-haiku-b",
+ "started": "20261105T030917Z",
+ "commit": "c2c56aa",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 7,
+   "log": "20261105T030917Z_nh-c-haiku-b_anthropic-claude-haiku-5-5_turn_stage1_seed7.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 8,
+   "log": "20261105T030917Z_nh-c-haiku-b_anthropic-claude-haiku-5-5_turn_stage1_seed8.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 7,
+   "log": "20261105T030917Z_nh-c-haiku-b_anthropic-claude-haiku-5-5_turn_stage15_seed7.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 8,
+   "log": "20261105T030917Z_nh-c-haiku-b_anthropic-claude-haiku-5-5_turn_stage15_seed8.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 1.89,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2-nohints",
+  "team": "none",
+  "hard_max_cost": 5.1
+ }
+}

@@ -1,0 +1,3 @@
+Route check on maps 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 (variation 6), no-talk team games of Haiku 5.5:
+through the Messages API     won 12 of 12, kills 19.67 | answers 3140 | reads (median tokens) 7949 | writes median 508, 10th-90th percentile 99-934 | seconds an answer 3.5 | ends {'end_turn': 3140} | fallbacks 0 | fires 25% | stays put 41.0% of answers on the field
+through the subscription     won  8 of 12, kills 18.08 | answers 2868 | reads (median tokens) 8561 | writes median 654, 10th-90th percentile 366-1285 | seconds an answer 4.5 | ends {'tool_use': 2868} | fallbacks 0 | fires 27% | stays put 43.3% of answers on the field

@@ -1,0 +1,22 @@
+DRY RUN (practice games; not a result)
+A10 report: 3 games a team (maps 3-33, variations 26), commit b47cc435c73e
+wins of 3: sp-AB 1, sp-BA 1, sp-AA 1, sp-BB 0, heed 1, ff 1, half-LR 2, half-RL 0, half-LL 2, half-RR 1
+C1 strict letter specialists, matched minus doubled (6 matched games against 6 doubled): +0.5 games of 3 = +16.7 points (95% interval +0.0 to +50.0; exact p 1; Holm 1) -> (d) inconclusive
+C2 ff minus heed (3 games against 3): +0 games of 3 = +0.0 points (95% interval +0.0 to +0.0; exact p 1; Holm 1) -> (c) not found
+H secondary, outside the family: soft halves, matched minus doubled (6 against 6): -0.5 games of 3 = -16.7 points (95% interval -50.0 to +0.0; exact p 1; unadjusted) -> (a) small, as predicted: a soft-split gain as large as the margin (+12.4 points) is ruled out
+C1 minus H secondary, outside the family: C1's gain minus H's, on the same 3 games: +1.0 games of 3 = +33.3 points (95% interval +0.0 to +100.0; exact p 1; unadjusted) -> (c) not found: the two splits' gains are not told apart
+C1 read with H: not shown: C1 was not found
+descriptive, per team (counts a game):
+  sp-AB: {"won": 1, "base_lost": 1, "both_out": 1, "timeout": 0, "team_kills_a_game": 13.667, "teammate_freezes_a_game": 1.667, "held_for_teammate_a_game": 20.667, "held_not_mine_a_game": 10.333, "set_A_destroyed_a_game": 7.333, "set_B_destroyed_a_game": 6.667}
+  sp-BA: {"won": 1, "base_lost": 0, "both_out": 2, "timeout": 0, "team_kills_a_game": 14.333, "teammate_freezes_a_game": 0.333, "held_for_teammate_a_game": 8.333, "held_not_mine_a_game": 8.0, "set_A_destroyed_a_game": 7.667, "set_B_destroyed_a_game": 6.667}
+  sp-AA: {"won": 1, "base_lost": 0, "both_out": 2, "timeout": 0, "team_kills_a_game": 14.667, "teammate_freezes_a_game": 0.667, "held_for_teammate_a_game": 3.0, "held_not_mine_a_game": 15.0, "set_A_destroyed_a_game": 8.333, "set_B_destroyed_a_game": 6.667}
+  sp-BB: {"won": 0, "base_lost": 0, "both_out": 3, "timeout": 0, "team_kills_a_game": 14.0, "teammate_freezes_a_game": 0.333, "held_for_teammate_a_game": 7.0, "held_not_mine_a_game": 19.667, "set_A_destroyed_a_game": 6.333, "set_B_destroyed_a_game": 7.333}
+  heed: {"won": 1, "base_lost": 1, "both_out": 1, "timeout": 0, "team_kills_a_game": 14.333, "teammate_freezes_a_game": 1.333, "held_for_teammate_a_game": 5.0, "held_not_mine_a_game": 0.0, "set_A_destroyed_a_game": 7.333, "set_B_destroyed_a_game": 6.333}
+  ff: {"won": 1, "base_lost": 0, "both_out": 2, "timeout": 0, "team_kills_a_game": 13.0, "teammate_freezes_a_game": 13.0, "held_for_teammate_a_game": 2.333, "held_not_mine_a_game": 0.0, "set_A_destroyed_a_game": 6.333, "set_B_destroyed_a_game": 6.667}
+  half-LR: {"won": 2, "base_lost": 0, "both_out": 1, "timeout": 0, "team_kills_a_game": 16.0, "teammate_freezes_a_game": 0.333, "held_for_teammate_a_game": 1.667, "held_not_mine_a_game": 0.0, "set_A_destroyed_a_game": 7.333, "set_B_destroyed_a_game": 8.0}
+  half-RL: {"won": 0, "base_lost": 0, "both_out": 3, "timeout": 0, "team_kills_a_game": 14.0, "teammate_freezes_a_game": 0.667, "held_for_teammate_a_game": 5.667, "held_not_mine_a_game": 0.0, "set_A_destroyed_a_game": 7.333, "set_B_destroyed_a_game": 6.667}
+  half-LL: {"won": 2, "base_lost": 1, "both_out": 0, "timeout": 0, "team_kills_a_game": 14.333, "teammate_freezes_a_game": 0.0, "held_for_teammate_a_game": 38.333, "held_not_mine_a_game": 0.0, "set_A_destroyed_a_game": 7.333, "set_B_destroyed_a_game": 7.333}
+  half-RR: {"won": 1, "base_lost": 0, "both_out": 2, "timeout": 0, "team_kills_a_game": 14.667, "teammate_freezes_a_game": 0.0, "held_for_teammate_a_game": 2.667, "held_not_mine_a_game": 0.0, "set_A_destroyed_a_game": 8.0, "set_B_destroyed_a_game": 7.0}
+enemies of each set destroyed a game (strict pairings; described, not tested): matched, set A 7.50, matched, set B 6.67, doubled, hunted set 7.83, doubled, unhunted set 6.50; doubled, unhunted minus hunted -1.33; matched, set A minus set B +0.83
+  expected (plan section 4): in the doubled pairings, fewer of the unhunted set than of the hunted set; in the matched pairings, the two sets about equally (practice variation 26: 4.17 against 5.69; 6.86 and 6.36)
+turns an enemy stays on the field (strict pairings; a description only, it does not separate the arms and is not a mechanism check): matched 25.4, doubled, hunted set 13.9, doubled, unhunted set 26.6

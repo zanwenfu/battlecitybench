@@ -1,0 +1,23 @@
+1. Shield timing: head-on attacks per 100 answers, shielded and not
+Opus   shielded answers 11.3% of answers; attack rate shielded 3.3%, unshielded 0.9%, ratio 3.6
+Sol    shielded answers 13.0% of answers; attack rate shielded 1.9%, unshielded 1.2%, ratio 1.6
+Sonnet shielded answers 13.8% of answers; attack rate shielded 1.3%, unshielded 1.9%, ratio 0.7
+Haiku  shielded answers 13.1% of answers; attack rate shielded 2.6%, unshielded 2.0%, ratio 1.3
+Luna   shielded answers 15.1% of answers; attack rate shielded 2.3%, unshielded 2.7%, ratio 0.9
+GLM    shielded answers 14.4% of answers; attack rate shielded 2.1%, unshielded 4.0%, ratio 0.5
+
+2. Power-ups taken
+Opus   power-ups seen 245, taken 60.4% | star 60/93 helmet 13/29 grenade 12/20 timer 18/32 shovel 25/45 tank 20/26
+Sol    power-ups seen 248, taken 68.1% | star 81/110 helmet 16/22 grenade 23/34 timer 15/23 shovel 19/31 tank 15/28
+Sonnet power-ups seen 168, taken 48.8% | star 41/74 helmet 5/10 grenade 11/15 timer 12/31 shovel 9/27 tank 4/11
+Haiku  power-ups seen 173, taken 40.5% | star 29/68 helmet 8/18 grenade 9/21 timer 7/21 shovel 11/29 tank 6/16
+Luna   power-ups seen 171, taken 49.1% | star 35/71 helmet 9/20 grenade 8/15 timer 9/23 shovel 15/26 tank 8/16
+GLM    power-ups seen 141, taken 45.4% | star 31/68 helmet 4/20 grenade 8/11 timer 2/7 shovel 11/23 tank 8/12
+
+3. Drive distances copied from the help
+Opus   drives  8032, with a distance 96.6%; distance copied from the help 36.9% (spots 27.4%, power-up routes 9.5%, danger 0.0%, right now 0.0%)
+Sol    drives  9998, with a distance 98.5%; distance copied from the help 18.3% (spots 12.2%, power-up routes 6.1%, danger 0.0%, right now 0.0%)
+Sonnet drives  6486, with a distance 97.4%; distance copied from the help 29.5% (spots 26.3%, power-up routes 3.2%, danger 0.0%, right now 0.0%)
+Haiku  drives  7040, with a distance 99.8%; distance copied from the help 38.5% (spots 34.0%, power-up routes 4.5%, danger 0.0%, right now 0.0%)
+Luna   drives  8664, with a distance 98.4%; distance copied from the help 20.6% (spots 18.2%, power-up routes 2.4%, danger 0.0%, right now 0.0%)
+GLM    drives  7837, with a distance 61.3%; distance copied from the help 35.1% (spots 30.9%, power-up routes 4.2%, danger 0.0%, right now 0.0%)

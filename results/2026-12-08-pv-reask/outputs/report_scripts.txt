@@ -1,0 +1,60 @@
+Partial-view re-ask (A4): 159 moments, 32 maps; false positions: 99 share no toward direction with T, 60 share some, 0 have the same ones.
+F's draw: ['matched'] (the plan's is 'matched': F at T's distance, route steps within 0 and the gap within 0.5 cells; 'old' is for the record only). F at T's distance at 159 of H3's 159 moments.
+Cells beyond the edge of the listener's view at H3's 159 moments (a listener can read it from its own text): T median 2.0, F median 2.1; F nearer at 51, T nearer at 49, equal at 59; largest difference 0.5. Route steps: T median 3, F median 3, equal at 159.
+
+deaf:
+  toward T in T: 64.8%
+  toward T in N: 64.8%
+  toward T in F: 64.8%
+  toward F in T: 39.0%
+  toward F in N: 39.0%
+  toward F in F: 39.0%
+  staying put in T: 1.9%
+  staying put in N: 1.9%
+  staying put in F: 1.9%
+  H1 T-N, heading toward T's position: +0.0 points (+0.0 to +0.0), exact p 1, Holm p 1, ruled out; detectable 0.0 points, moments needed for 10 points 0; 159 moments, 32 maps
+  H2 F-N, heading toward F's position: +0.0 points (+0.0 to +0.0), exact p 1, Holm p 1, ruled out; detectable 0.0 points, moments needed for 10 points 0; 159 moments, 32 maps
+  H3 the stated position inside the one template, (F-T toward F + T-F toward T) / 2, moments where F's directions differ: +0.0 points (+0.0 to +0.0), exact p 1, Holm p 1, ruled out; detectable 0.0 points, moments needed for 10 points 0; 159 moments, 32 maps
+    H3's half F-T toward F (alone, exact p < 0.05 needed; detectable 0.0 points): +0.0 points (+0.0 to +0.0), exact p 1; 159 moments, 32 maps
+    H3's half T-F toward T (alone, exact p < 0.05 needed; detectable 0.0 points): +0.0 points (+0.0 to +0.0), exact p 1; 159 moments, 32 maps
+  the plan's reading (section 7): H1 and H3 ruled out, H2 does not hold: following the text without using its facts (as far as the test can see: no pull of 10 points or more toward a stated position, H3 within 10 points of 0 either way, and neither half of H3 clearly away from 0)
+  secondary (two-sided, outside the family; staying put leaves out answers that cannot be used):
+    straight T-N toward T: +0.0 points (+0.0 to +0.0), exact p 1; 159 moments, 32 maps
+    straight F-N toward F: +0.0 points (+0.0 to +0.0), exact p 1; 159 moments, 32 maps
+    drive T-N toward T: +0.0 points (+0.0 to +0.0), exact p 1; 159 moments, 32 maps
+    drive F-N toward F: +0.0 points (+0.0 to +0.0), exact p 1; 159 moments, 32 maps
+    staying put T-N (usable answers in both): +0.0 points (+0.0 to +0.0), exact p 1; 159 moments, 32 maps
+    staying put F-N (usable answers in both): +0.0 points (+0.0 to +0.0), exact p 1; 159 moments, 32 maps
+  unusable answers by version: {'T': 0, 'N': 0, 'F': 0}; plan or message names the stated letter in context (e.g. "enemy G", "G at"; a bare letter is not counted): {'T': 0, 'N': 0, 'F': 0}
+
+reader:
+  toward T in T: 100.0%
+  toward T in N: 64.8%
+  toward T in F: 27.0%
+  toward F in T: 27.7%
+  toward F in N: 39.0%
+  toward F in F: 100.0%
+  staying put in T: 0.0%
+  staying put in N: 1.9%
+  staying put in F: 0.0%
+  H1 T-N, heading toward T's position: +35.2 points (+26.1 to +44.3), exact p 4.768e-07, Holm p 4.768e-07, holds; detectable 15.1 points, moments needed for 10 points 365; 159 moments, 32 maps
+  H2 F-N, heading toward F's position: +61.0 points (+53.9 to +68.8), exact p 9.313e-10, Holm p 1.863e-09, holds; detectable 12.5 points, moments needed for 10 points 249; 159 moments, 32 maps
+  H3 the stated position inside the one template, (F-T toward F + T-F toward T) / 2, moments where F's directions differ: +72.6 points (+66.7 to +78.9), exact p 4.657e-10, Holm p 1.397e-09, holds; detectable 10.1 points, moments needed for 10 points 164; 159 moments, 32 maps
+    H3's half F-T toward F (alone, exact p < 0.05 needed; detectable 10.8 points): +72.3 points (+64.9 to +80.0), exact p 4.657e-10; 159 moments, 32 maps
+    H3's half T-F toward T (alone, exact p < 0.05 needed; detectable 10.2 points): +73.0 points (+65.6 to +80.0), exact p 9.313e-10; 159 moments, 32 maps
+  the plan's reading (section 7): all three hold: the answer follows the stated position, true or false
+  secondary (two-sided, outside the family; staying put leaves out answers that cannot be used):
+    straight T-N toward T: +21.4 points (+13.5 to +29.1), exact p 0.0001125; 159 moments, 32 maps
+    straight F-N toward F: +34.6 points (+24.7 to +44.0), exact p 4.768e-06; 159 moments, 32 maps
+    drive T-N toward T: +36.5 points (+26.8 to +45.9), exact p 4.768e-07; 159 moments, 32 maps
+    drive F-N toward F: +61.0 points (+53.9 to +68.8), exact p 9.313e-10; 159 moments, 32 maps
+    staying put T-N (usable answers in both): -1.9 points (-4.9 to +0.0), exact p 0.5; 159 moments, 32 maps
+    staying put F-N (usable answers in both): -1.9 points (-4.9 to +0.0), exact p 0.5; 159 moments, 32 maps
+  unusable answers by version: {'T': 0, 'N': 0, 'F': 0}; plan or message names the stated letter in context (e.g. "enemy G", "G at"; a bare letter is not counted): {'T': 159, 'N': 0, 'F': 159}
+
+Known answers of the scripts (pipeline checks, never results):
+  PASS K0 both scripts at the logged text give the logged answer (0 differ)
+  PASS K1 the reader acts on the sighting and heads toward it at >= 90% of moments, in T and in F (T 159/159, F 159/159)
+  PASS K2 the deaf script answers the same in T, N and F at every moment (0 differ)
+  PASS K3 the reader's answer in N equals the deaf script's at every moment (0 differ)
+  PASS K4 H1, H2 and H3 (with both its halves) hold for the reader; all three and both halves are exactly 0 for the deaf script (reader +35.2 / +61.0 / +72.6 (halves +72.3 / +73.0), deaf +0.0 / +0.0 / +0.0 (halves +0.0 / +0.0))

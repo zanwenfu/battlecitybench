@@ -1,0 +1,45 @@
+sweep f-half2-sonnet-haiku: 34 games, 3 at a time, code 
+  OVER THE ESTIMATE: the spend $4.508 passed --estimate $4.50; every game still plays to its end (emergency stop at $9.00)
+Duels f-half2-sonnet-haiku: sonnet, haiku, code 
+  34 of 34 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+     19    6  haiku        sonnet       p2       eagle           6.7      26  0.085
+     19    6  sonnet       haiku        p1       eagle           7.4      28  0.109
+     20    6  haiku        sonnet       draw     eagle           5.5      20  0.060
+     20    6  sonnet       haiku        p2       eagle           6.2      24  0.071
+     21    6  haiku        sonnet       p2       eagle          12.9      50  0.150
+     21    6  sonnet       haiku        p1       eagle          13.0      50  0.153
+     22    6  haiku        sonnet       p2       eagle           9.3      36  0.115
+     22    6  sonnet       haiku        p2       eagle           7.0      26  0.089
+     23    6  haiku        sonnet       p1       eagle          12.6      48  0.137
+     23    6  sonnet       haiku        p2       lives          20.7      82  0.241
+     24    6  haiku        sonnet       p2       eagle           7.9      30  0.100
+     24    6  sonnet       haiku        p1       eagle          10.1      40  0.143
+     25    6  haiku        sonnet       p2       eagle           5.8      22  0.064
+     25    6  sonnet       haiku        p2       eagle           5.8      22  0.063
+     26    6  haiku        sonnet       p1       eagle           6.6      24  0.072
+     26    6  sonnet       haiku        draw     eagle           6.6      24  0.075
+     27    6  haiku        sonnet       p1       eagle           9.6      38  0.127
+     27    6  sonnet       haiku        p2       eagle          10.6      40  0.124
+     28    6  haiku        sonnet       p2       eagle           9.7      38  0.141
+     28    6  sonnet       haiku        p2       lives          11.9      46  0.159
+     29    6  haiku        sonnet       p1       eagle          12.9      50  0.200
+     29    6  sonnet       haiku        p1       eagle          34.6     136  0.494
+     30    6  haiku        sonnet       p2       eagle          12.6      48  0.150
+     30    6  sonnet       haiku        p2       eagle          20.5      80  0.258
+     31    6  haiku        sonnet       p2       eagle          13.6      52  0.178
+     31    6  sonnet       haiku        p1       eagle          30.9     122  0.458
+     32    6  haiku        sonnet       p2       eagle           5.5      20  0.059
+     32    6  sonnet       haiku        p1       eagle           5.4      20  0.059
+     33    6  haiku        sonnet       p2       lives          27.2     108  0.333
+     33    6  sonnet       haiku        draw     lives          16.9      66  0.191
+     34    6  haiku        sonnet       p1       eagle          10.1      38  0.113
+     34    6  sonnet       haiku        draw     eagle          12.1      46  0.140
+     35    6  haiku        sonnet       p2       eagle           9.4      36  0.120
+     35    6  sonnet       haiku        p1       eagle           9.1      36  0.116
+  per model:
+    sonnet       18 won, 4 drawn, 12 lost of 34; points 59% (95% CI 43%-75%); cost $4.660
+    haiku        12 won, 4 drawn, 18 lost of 34; points 41% (95% CI 25%-57%); cost $0.486
+  per pairing (the first model's results):
+    sonnet vs haiku: 18 won, 4 drawn, 12 lost of 34; points 59% (95% CI 43%-75%)
+  sides: P1 won 12, P2 won 18, drawn 4, timed out 0

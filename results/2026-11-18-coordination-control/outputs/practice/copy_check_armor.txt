@@ -1,0 +1,24 @@
+stage 2:
+straight: 90 steps, result eagle, armor kills [0,0], armor tanks with a lone hit pending 2
+through a copy each step: 0 of 90 steps differ
+with side trips between steps: 0 of 90 steps differ apart from id numbers (90 differ in id numbers only)
+broken on purpose (the rule taken off a copy): 85 steps differ, as they should
+broken on purpose (no rule): 85 steps differ, as they should
+stage 12:
+straight: 73 steps, result dead, armor kills [0,0], armor tanks with a lone hit pending 0
+through a copy each step: 0 of 73 steps differ
+with side trips between steps: 0 of 73 steps differ apart from id numbers (73 differ in id numbers only)
+broken on purpose (the rule taken off a copy): SAME, the check is blind
+broken on purpose (no rule): SAME, the check is blind
+stage 15:
+straight: 102 steps, result dead, armor kills [0,0], armor tanks with a lone hit pending 1
+through a copy each step: 0 of 102 steps differ
+with side trips between steps: 0 of 102 steps differ apart from id numbers (101 differ in id numbers only)
+broken on purpose (the rule taken off a copy): 12 steps differ, as they should
+broken on purpose (no rule): 12 steps differ, as they should
+stage 20:
+straight: 103 steps, result dead, armor kills [0,0], armor tanks with a lone hit pending 2
+through a copy each step: 0 of 103 steps differ
+with side trips between steps: 0 of 103 steps differ apart from id numbers (103 differ in id numbers only)
+broken on purpose (the rule taken off a copy): 24 steps differ, as they should
+broken on purpose (no rule): 24 steps differ, as they should

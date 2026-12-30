@@ -1,0 +1,16 @@
+run run1
+date_utc 2026-12-08T20:11:27Z
+host ip-172-31-90-149.ec2.internal
+cores 16
+Architecture:                            x86_64
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Xeon(R) Platinum 8488C
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+Socket(s):                               1
+Mem:           31552         544       27559           0        3448       30617
+PRETTY_NAME="Amazon Linux 2023.12.20261204"
+Linux 6.12.116-143.222.amzn2023.x86_64 x86_64
+node v22.22.1 npm 10.9.4
+python Python 3.12.16
+tools commit 25447ae5f4939db9d553d1a0408f456d1e4e0d0e

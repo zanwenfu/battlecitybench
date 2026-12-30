@@ -1,0 +1,16 @@
+{
+ "F1_by_game": {
+  "points": -1.2,
+  "p": 0.63609343825645,
+  "inverted_95": [
+   -5.1,
+   2.7
+  ]
+ },
+ "games_with_a_nonzero_gain": 59,
+ "games": 210,
+ "sum_sq_map_totals": 41,
+ "sum_sq_game_values": 71,
+ "share_of_random_game_signs_at_or_below": 0.0595,
+ "answers_changed_pct": 10.9
+}

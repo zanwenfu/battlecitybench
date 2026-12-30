@@ -1,0 +1,46 @@
+BCB 02:29:26 a2-run3 START instance=i-004d7d94446fd7e3e type=c7g.4xlarge az=us-east-1b hard stop in 90 min
+BCB 02:29:26 a2-run3 step inputs
+BCB 02:29:29 a2-run3 inputs ok: commit d8372a5f1e06afe9df045192b64ae4b1d2096803
+BCB 02:29:29 a2-run3 Duke archive download started in the background
+BCB 02:29:29 a2-run3 processor aarch64, launch asked for aarch64: Node package node-v22.22.1-linux-arm64.tar.xz, sha256 0f3550d58d45e5d3
+BCB 02:29:29 a2-run3 step packages
+
+Installed:
+  git-2.50.1-1.amzn2023.0.2.aarch64                                             
+  git-core-2.50.1-1.amzn2023.0.2.aarch64                                        
+  git-core-doc-2.50.1-1.amzn2023.0.2.noarch                                     
+  mpdecimal-2.5.1-3.amzn2023.0.3.aarch64                                        
+  perl-Error-1:0.17030-2.amzn2023.0.1.noarch                                    
+  perl-File-Find-1.37-477.amzn2023.0.11.noarch                                  
+  perl-Git-2.50.1-1.amzn2023.0.2.noarch                                         
+  perl-TermReadKey-2.38-9.amzn2023.0.3.aarch64                                  
+  perl-lib-0.65-477.amzn2023.0.11.aarch64                                       
+  python3.12-3.12.16-2.amzn2023.0.1.aarch64                                     
+  python3.12-libs-3.12.16-2.amzn2023.0.1.aarch64                                
+  python3.12-pip-23.2.1-4.amzn2023.0.12.noarch                                  
+  python3.12-pip-wheel-23.2.1-4.amzn2023.0.12.noarch                            
+  python3.12-setuptools-68.2.2-4.amzn2023.0.3.noarch                            
+
+BCB 02:30:14 a2-run3 step node
+BCB 02:30:16 a2-run3 step venv
+BCB 02:30:26 a2-run3 alive 1 min, step venv, load 1.34 0.37 0.13
+BCB 02:30:28 a2-run3 tools: node v22.22.1, Python 3.12.16
+BCB 02:30:28 a2-run3 step job
+BCB 02:30:28 a2-run3 job job_run3.sh starts, limit 72 min
+BCB 02:31:26 a2-run3 alive 2 min, step job, load 1.35 0.54 0.20
+BCB 02:32:26 a2-run3 alive 3 min, step job, load 17.09 4.58 1.58
+BCB 02:33:27 a2-run3 alive 4 min, step job, load 32.96 11.28 4.06
+BCB 02:34:27 a2-run3 alive 5 min, step job, load 41.21 17.56 6.68
+BCB 02:35:27 a2-run3 alive 6 min, step job, load 43.81 22.62 9.10
+BCB 02:36:27 a2-run3 alive 7 min, step job, load 44.13 26.43 11.25
+BCB 02:37:27 a2-run3 alive 8 min, step job, load 41.81 29.04 13.10
+BCB 02:38:27 a2-run3 alive 9 min, step job, load 39.78 30.74 14.68
+BCB 02:39:27 a2-run3 alive 10 min, step job, load 41.41 32.95 16.45
+BCB 02:40:27 a2-run3 alive 11 min, step job, load 40.59 34.25 17.94
+BCB 02:41:27 a2-run3 alive 12 min, step job, load 40.21 35.13 19.25
+BCB 02:41:50 a2-run3 job exit 0 (124 means it ran out of time)
+BCB 02:41:50 a2-run3 step pack
+BCB 02:41:50 a2-run3 READY-FOR-UPLOAD instance=i-004d7d94446fd7e3e setup=0 job=0 verdict=[PASS] out_bytes=1075031 out_sha256=37a8b0499b0ebbf0aafa28751492a1218f530cd697759cc6a52cdd7040a45c12 minutes=12
+BCB 02:41:50 a2-run3 WAITING-FOR-UPLOAD-LINKS until 88 min after start
+BCB 02:44:21 a2-run3 LINKS-READ: the link tags may be deleted now
+BCB 02:44:21 a2-run3 uploaded out.tar.gz: HTTP 200

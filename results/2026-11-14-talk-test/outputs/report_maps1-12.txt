@@ -1,0 +1,43 @@
+The talk test: maps 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 (variation 6); 12 pairs. Intervals: maps resampled.
+
+arm        games  won   kills   lives  seconds  same target  chance  above chance  friendly hits  answers  unusable  stays put
+no talk       12    8   18.08    3.58     60.0        55.8%   55.6%         +0.1           0.67     2868         0      43.3%
+talk          12   10   18.75    3.17     65.1        50.0%   51.0%         -1.0           0.67     3108         0      60.7%
+
+Talk minus no talk, paired by map (95%):
+  team kills a game          +0.67   (-0.92 to +2.42)
+  lives lost a game          -0.42   (-1.58 to +0.92)
+  game seconds               +5.15   (-2.27 to +12.70)
+  friendly hits a game       +0.00   (-0.75 to +0.83)
+  wins (share of games)      +0.17   (-0.17 to +0.50)
+  same target above chance    -1.2   (-12.0 to +9.8) points
+  stays put (added)          +17.2   (+13.4 to +21.2) points, the share of answers on the field; exploratory, added after batch 1
+  gap between the tanks (added)    +8.0   (+1.5 to +14.6) points of staying put, the tank that stays put more minus the other; no talk 6.8, talk 14.7
+  nearer tank from eagle (added)    -2.0   (-4.0 to -0.1) cells, turns with both tanks on the field; no talk 8.7, talk 6.6
+  farther tank from eagle (added)    -2.4   (-5.0 to +0.1) cells; no talk 14.4, talk 11.9
+  maps needed (added): the paired differences in team kills spread 3.03 (SD); to detect 1 kill a game takes about 72 maps, 2 kills about 18 (80% power, two-sided 5%)
+
+Messages (talk arm): 3108 in 3108 answers (100%), median 167 characters; claim or assign a side or target 1063, warn the teammate 209, mention the eagle 1552, ask for help 21 (crude word counts).
+
+Claims (the plan's measure 5, last part; crude word matches, written after batch 1): when a tank's text offers it enemy E, how often it goes for E, by what the messages it is shown (the last 3 turns) said about E:
+  no claim                  1685 cases, goes for E 36.5%
+  teammate claimed it         73 cases, goes for E 23.3%; minus no claim -13.2 points (-21.3 to -4.0)
+  teammate handed it over     32 cases, goes for E 62.5%; minus no claim +26.0 points (+12.4 to +48.5)
+  I claimed it               132 cases, goes for E 51.5%; minus no claim +15.0 points (+8.6 to +22.0)
+  (no-talk arm, for reference: goes for an offered enemy 46.3% of the time)
+
+Route check: no-talk arm (subscription) minus the API team games, team kills on 12 maps: -1.58 (-3.17 to -0.25). Wins (added after batch 1): 8 of 12 through the subscription, 12 of 12 through the API.
+
+Per map (kills / lives; no talk | talk):
+  map  1: 20 / 3    won | 20 / 1    won
+  map  2: 20 / 1    won | 19 / 3    won
+  map  3: 20 / 3    won | 20 / 1    won
+  map  4: 20 / 3    won | 19 / 4  eagle
+  map  5: 14 / 4  eagle | 20 / 2    won
+  map  6: 19 / 4    won | 19 / 3    won
+  map  7: 13 / 6   dead |  9 / 6   dead
+  map  8: 19 / 3    won | 20 / 3    won
+  map  9: 19 / 5  eagle | 20 / 3    won
+  map 10: 20 / 1    won | 19 / 6    won
+  map 11: 13 / 6   dead | 20 / 2    won
+  map 12: 20 / 4    won | 20 / 4    won

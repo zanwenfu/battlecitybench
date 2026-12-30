@@ -1,0 +1,25 @@
+Fri Nov 13 08:28:49 PM EST 2026
+793 logs unpacked to duel700_logs
+Duels: does the winner depart from the hints? 1,470 games; versus-4 only. 'Follows' = the same move as the literal hint
+script on the same turn text (direction, distance within half a cell, then-face; turning the way the tank faces = staying).
+Left out (other prompt versions): none
+
+D1. Share of answers that follow the hints
+player    answers  follows  follows, fire too  at the eagle line  elsewhere
+Sol          8044    41.5%              25.0%              47.5%      40.5%
+Opus         9392    38.4%              25.5%              86.6%      28.6%
+Luna         7955    23.0%              15.4%              66.6%      16.9%
+Sonnet       8954    28.2%              17.3%              73.6%      21.3%
+Haiku        8392    42.1%              25.0%              86.7%      35.2%
+GLM          8377    22.4%               9.0%              78.0%      17.4%
+Jev          8244    11.2%               8.1%              43.8%       9.5%
+
+D2. All first differences where exactly one side follows the hints: 602 duels; the departing side won 233 = 38.7% (31.2 to 46.5)
+   departing side, by player (won / times it was the one departing): Sol 87/90, Opus 46/60, Luna 40/101, Sonnet 22/74, Haiku 13/46, GLM 14/95, Jev 11/136
+D3. The same, leaving out first differences at the eagle line: 515 duels; the departing side won 164 = 31.8% (24.2 to 39.3)
+   departing side, by player (won / times it was the one departing): Sol 57/60, Opus 41/55, Luna 30/85, Sonnet 7/52, Haiku 10/42, GLM 12/89, Jev 7/132
+
+G1. Sol and Opus each follow the hints less often than each of Sonnet, Haiku, Luna and GLM: WRONG
+G2. departing side wins at least 60% with interval above 50%: 38.7% (31.2 to 46.5). WRONG
+G3. departing side wins more than half, interval above 50%: 31.8% (24.2 to 39.3). WRONG
+Fri Nov 13 08:28:54 PM EST 2026

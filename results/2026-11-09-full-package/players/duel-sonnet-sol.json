@@ -1,0 +1,20 @@
+[
+ {
+  "name": "sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+  "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+ },
+ {
+  "name": "sol",
+  "provider": "openai",
+  "model": "global.openai.gpt-6.1-sol",
+  "effort": "medium",
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+  "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+  "max_output_tokens": 2048,
+  "cache_rules": true
+ }
+]

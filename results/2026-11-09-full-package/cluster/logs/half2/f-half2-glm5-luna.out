@@ -1,0 +1,44 @@
+sweep f-half2-glm5-luna: 34 games, 5 at a time, code 
+Duels f-half2-glm5-luna: glm5, luna, code 
+  34 of 34 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+     19    6  glm5         luna         p1       eagle          11.8      46  0.158
+     19    6  luna         glm5         p1       eagle           9.4      36  0.122
+     20    6  glm5         luna         p2       eagle           5.5      20  0.064
+     20    6  luna         glm5         p1       eagle           7.4      28  0.091
+     21    6  glm5         luna         p2       eagle          12.1      46  0.147
+     21    6  luna         glm5         p1       eagle          11.4      44  0.140
+     22    6  glm5         luna         p2       eagle           6.5      24  0.077
+     22    6  luna         glm5         p1       eagle           8.0      30  0.098
+     23    6  glm5         luna         p2       eagle          12.6      48  0.152
+     23    6  luna         glm5         p1       eagle          15.4      60  0.192
+     24    6  glm5         luna         p2       eagle           5.8      22  0.073
+     24    6  luna         glm5         p1       eagle           7.6      30  0.099
+     25    6  glm5         luna         p2       eagle           5.5      20  0.064
+     25    6  luna         glm5         p1       eagle           5.5      20  0.063
+     26    6  glm5         luna         p2       eagle           6.6      24  0.077
+     26    6  luna         glm5         p1       eagle           6.6      24  0.076
+     27    6  glm5         luna         p2       eagle           6.0      22  0.070
+     27    6  luna         glm5         p2       eagle           7.9      30  0.100
+     28    6  glm5         luna         p2       eagle           4.1      16  0.054
+     28    6  luna         glm5         p1       eagle           9.9      38  0.127
+     29    6  glm5         luna         p2       eagle           7.3      28  0.090
+     29    6  luna         glm5         p1       eagle           5.8      22  0.071
+     30    6  glm5         luna         p2       eagle          18.3      72  0.235
+     30    6  luna         glm5         p1       eagle           5.7      22  0.070
+     31    6  glm5         luna         p2       eagle           7.5      28  0.093
+     31    6  luna         glm5         p2       eagle          27.3     108  0.372
+     32    6  glm5         luna         p2       eagle           5.5      20  0.064
+     32    6  luna         glm5         p1       eagle           6.6      24  0.075
+     33    6  glm5         luna         p2       lives          20.7      82  0.265
+     33    6  luna         glm5         p1       eagle           8.1      30  0.096
+     34    6  glm5         luna         p2       eagle          11.6      44  0.141
+     34    6  luna         glm5         p1       eagle          11.4      44  0.141
+     35    6  glm5         luna         p1       eagle          12.2      48  0.161
+     35    6  luna         glm5         p1       eagle           9.9      38  0.125
+  per model:
+    glm5         4 won, 0 drawn, 30 lost of 34; points 12% (95% CI 3%-24%); cost $3.775
+    luna         30 won, 0 drawn, 4 lost of 34; points 88% (95% CI 76%-97%); cost $0.269
+  per pairing (the first model's results):
+    glm5 vs luna: 4 won, 0 drawn, 30 lost of 34; points 12% (95% CI 3%-24%)
+  sides: P1 won 17, P2 won 17, drawn 0, timed out 0

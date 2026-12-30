@@ -1,0 +1,5 @@
+10081 items for 1 codes in /opt/bcb/a2/plans/current/plan.tsv
+10081 games with code git:b992566ac56d (/opt/bcb/a2/codes/b992566ac56d/python)
+done 10081 errors 0 with_checkpoint_problems 0
+BCB-JOB 01:32:49 run2 current.jsonl git:b992566ac56d: 10081 done (10081 of 10081); rows 10081, errors 0, with checkpoint problems 0
+current: 10081 rows of 10081; errors 0; with checkpoint differences 0; with a checkpoint not compared 0; bytes not as listed 0

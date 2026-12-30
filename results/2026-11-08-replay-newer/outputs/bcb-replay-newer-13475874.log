@@ -1,0 +1,21 @@
+pass1 on node-38 (AMD EPYC 9554 64-Core Processor), code ce656c3, server 108c9872353cac3b, Python 3.14.4, node v22.22.1, started 2026-11-08T22:42:48Z
+replay module: ${BCB_WORK}/code35/python/battle_city_bench/llm/replay.py
+6913 logs
+500 done
+1000 done
+1500 done
+2000 done
+2500 done
+3000 done
+3500 done
+4000 done
+4500 done
+5000 done
+5500 done
+6000 done
+6500 done
+written ${BCB_WORK}/replay-newer/pass1.jsonl
+hashed 2026-11-08T22:50:55Z
+
+**14 kinds checked: every hash was the same twice, stayed the same for presses that changed nothing, and changed when the game was broken.**
+finished 2026-11-08T22:51:19Z

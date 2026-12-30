@@ -1,0 +1,79 @@
+sweep top-oh: 68 games, 25 at a time, code 3a2eb34
+STOPPED: the spend $30.040 passed --max-cost $30.00
+Duels top-oh: opus, haiku, code 3a2eb34
+  66 of 68 games played to the end (2 stopped or failed)
+  stage seed  P1           P2           result   how          game s answers   cost
+      2    6  haiku        opus         draw     eagle           5.5      20  0.136
+      2    6  opus         haiku        draw     eagle           5.5      20  0.117
+      3    6  haiku        opus         draw     eagle           7.2      28  0.174
+      3    6  opus         haiku        p1       eagle           7.2      28  0.179
+      4    6  haiku        opus         p2       eagle          10.7      42  0.227
+      4    6  opus         haiku        p1       eagle          10.7      42  0.247
+      5    6  haiku        opus         p2       eagle           7.2      28  0.179
+      5    6  opus         haiku        p1       eagle           7.1      26  0.166
+      6    6  haiku        opus         p2       eagle           8.9      34  0.253
+      6    6  opus         haiku        p1       eagle           8.0      30  0.233
+      7    6  haiku        opus         p2       eagle          32.4     128  1.328
+      7    6  opus         haiku        p1       lives          35.3     140  1.523
+      8    6  haiku        opus         p2       eagle          10.1      38  0.279
+      8    6  opus         haiku        p1       eagle           8.5      32  0.230
+      9    6  haiku        opus         p2       eagle          15.7      62  0.659
+      9    6  opus         haiku        p1       eagle           7.2      28  0.269
+     10    6  haiku        opus         p2       eagle           8.8      34  0.206
+     10    6  opus         haiku        draw     eagle           8.8      34  0.224
+     11    6  haiku        opus         p2       eagle           9.4      36  0.283
+     11    6  opus         haiku        p1       eagle           8.2      32  0.271
+     12    6  haiku        opus         p2       eagle          32.1     126  0.901
+     12    6  opus         haiku        p2       eagle          16.8      66  0.557
+     13    6  haiku        opus         p2       eagle           7.1      26  0.178
+     13    6  opus         haiku        p1       eagle          14.9      58  0.490
+     14    6  haiku        opus         draw     eagle           6.3      24  0.160
+     14    6  opus         haiku        draw     eagle           6.3      24  0.186
+     15    6  haiku        opus         p2       eagle           7.0      26  0.181
+     15    6  opus         haiku        stopped                112.6     448  3.360
+     16    6  haiku        opus         p2       eagle           6.1      24  0.320
+     16    6  opus         haiku        p1       eagle           8.7      34  0.301
+     17    6  haiku        opus         p2       eagle           8.8      34  0.247
+     17    6  opus         haiku        p1       eagle          13.4      52  0.443
+     18    6  haiku        opus         p2       eagle           6.5      24  0.151
+     18    6  opus         haiku        p1       eagle           6.4      24  0.152
+     19    6  haiku        opus         p2       eagle          18.3      72  0.628
+     19    6  opus         haiku        p1       eagle          16.6      64  0.602
+     20    6  haiku        opus         draw     eagle           5.5      20  0.148
+     20    6  opus         haiku        stopped                 94.1     374  3.504
+     21    6  haiku        opus         p2       eagle          12.6      48  0.338
+     21    6  opus         haiku        p2       eagle          13.1      50  0.435
+     22    6  haiku        opus         p2       eagle           5.5      20  0.189
+     22    6  opus         haiku        p1       eagle           5.3      20  0.163
+     23    6  haiku        opus         p2       lives          20.0      78  0.774
+     23    6  opus         haiku        p1       eagle          13.1      50  0.553
+     24    6  haiku        opus         p2       eagle           8.9      34  0.471
+     24    6  opus         haiku        p1       eagle          11.0      42  0.412
+     25    6  haiku        opus         p2       eagle           5.5      20  0.109
+     25    6  opus         haiku        draw     eagle           5.5      20  0.112
+     26    6  haiku        opus         draw     eagle           6.6      24  0.144
+     26    6  opus         haiku        draw     eagle           6.6      24  0.138
+     27    6  haiku        opus         p2       eagle          11.1      42  0.352
+     27    6  opus         haiku        p1       eagle          10.1      38  0.347
+     28    6  haiku        opus         p2       eagle           5.0      18  0.180
+     28    6  opus         haiku        p1       eagle           9.1      34  0.351
+     29    6  haiku        opus         p2       eagle           6.3      24  0.162
+     29    6  opus         haiku        p1       eagle          15.0      58  0.558
+     30    6  haiku        opus         p2       lives          42.4     168  1.542
+     30    6  opus         haiku        p1       eagle           6.3      24  0.179
+     31    6  haiku        opus         p2       eagle          13.3      52  0.456
+     31    6  opus         haiku        p1       eagle           7.8      30  0.230
+     32    6  haiku        opus         p2       eagle           5.9      22  0.164
+     32    6  opus         haiku        p1       eagle           6.6      24  0.186
+     33    6  haiku        opus         p2       eagle           7.8      30  0.235
+     33    6  opus         haiku        p2       eagle          15.1      58  0.560
+     34    6  haiku        opus         p2       eagle          10.1      38  0.212
+     34    6  opus         haiku        p1       eagle          10.7      42  0.233
+     35    6  haiku        opus         p2       eagle           8.9      34  0.253
+     35    6  opus         haiku        p1       eagle          10.7      42  0.310
+  per model:
+    opus         53 won, 10 drawn, 3 lost of 66; points 88% (95% CI 81%-94%); cost $28.948
+    haiku        3 won, 10 drawn, 53 lost of 66; points 12% (95% CI 6%-19%); cost $1.091
+  per pairing (the first model's results):
+    opus vs haiku: 53 won, 10 drawn, 3 lost of 66; points 88% (95% CI 81%-94%)
+  sides: P1 won 24, P2 won 32, drawn 10, timed out 0

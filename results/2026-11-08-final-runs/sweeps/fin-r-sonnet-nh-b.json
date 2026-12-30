@@ -1,0 +1,34 @@
+{
+ "label": "r-sonnet-nh-b",
+ "started": "20261109T043138Z",
+ "commit": "",
+ "games": [
+  {
+   "stage": 2,
+   "seed": 7,
+   "log": "20261109T043138Z_r-sonnet-nh-b_anthropic-claude-sonnet-5-5_turn_stage2_seed7.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 8,
+   "log": "20261109T043138Z_r-sonnet-nh-b_anthropic-claude-sonnet-5-5_turn_stage2_seed8.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.85,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+  "max_output_tokens": null,
+  "prompt_version": "1.2-nohints",
+  "team": "none",
+  "cache_rules": false,
+  "hard_max_cost": 3.2
+ }
+}

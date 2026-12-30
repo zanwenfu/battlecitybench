@@ -1,0 +1,25 @@
+no YOU line: 20261107T054632Z_paid2-rule2_stage1_seed6_r0_s0.jsonl 4 YOU (tank 4): DESTROYED. You reappear at a random open spot in 39 frames, using up one of your 2 spare lives. |  | OTHER TANKS: |   Tank 1: row 24.0, col 8.0, facing 
+no YOU line: 20261107T054632Z_paid2-rule2_stage1_seed6_r0_s0.jsonl 5 YOU (tank 5): DESTROYED. You reappear at a random open spot in 57 frames, using up one of your 2 spare lives. |  | OTHER TANKS: |   Tank 1: row 13.0, col 8.0, facing 
+no YOU line: 20261107T054632Z_paid2-rule2_stage1_seed6_r0_s0.jsonl 12 YOU (tank 2): DESTROYED. You reappear at a random open spot in 63 frames, using up one of your 2 spare lives. |  | OTHER TANKS: |   Tank 1: row 24.0, col 16.0, facing
+A 12 games, live turns only
+   sol 0/228=0% vs 3/300=1%; sonnet 163/350=47% vs 67/380=18%; opus 32/161=20% vs 79/414=19%; glm5 10/165=6% vs 11/294=4%; luna 1/200=0% vs 3/288=1%; haiku 150/236=64% vs 285/517=55%; jev 82/150=55% vs 112/371=30%
+   jev fires 58/521 = 11.1%
+B 12 games, all turns (incl. destroyed/reappearing)
+   sol 0/239=0% vs 3/318=1%; sonnet 176/363=48% vs 77/394=20%; opus 40/174=23% vs 82/429=19%; glm5 14/179=8% vs 13/307=4%; luna 1/212=0% vs 3/304=1%; haiku 162/250=65% vs 299/531=56%; jev 96/164=59% vs 129/388=33%
+   jev fires 58/552 = 10.5%
+C first 7 games (paid4+paid6), live only
+   sol 0/161=0% vs 1/177=1%; sonnet 111/265=42% vs 34/240=14%; opus 13/76=17% vs 14/203=7%; glm5 6/78=8% vs 6/228=3%; luna 1/142=1% vs 2/128=2%; haiku 85/125=68% vs 189/306=62%; jev 22/70=31% vs 90/239=38%
+   jev fires 31/309 = 10.0%
+D first 7 games, all turns
+   sol 0/167=0% vs 1/189=1%; sonnet 119/273=44% vs 41/248=17%; opus 17/84=20% vs 16/212=8%; glm5 8/86=9% vs 8/235=3%; luna 1/149=1% vs 2/136=1%; haiku 92/133=69% vs 197/314=63%; jev 29/77=38% vs 101/250=40%
+   jev fires 31/327 = 9.5%
+E first 7 + 2 s game, all turns
+   sol 0/167=0% vs 1/205=0%; sonnet 121/275=44% vs 42/256=16%; opus 18/95=19% vs 16/217=7%; glm5 8/88=9% vs 9/242=4%; luna 1/153=1% vs 2/142=1%; haiku 92/137=67% vs 198/321=62%; jev 29/79=37% vs 102/255=40%
+   jev fires 33/334 = 9.9%
+F first 7 + 2 s game, live only
+   sol 0/161=0% vs 1/192=1%; sonnet 112/266=42% vs 34/247=14%; opus 14/86=16% vs 14/208=7%; glm5 6/80=8% vs 7/234=3%; luna 1/146=1% vs 2/134=1%; haiku 85/129=66% vs 189/312=61%; jev 22/72=31% vs 90/243=37%
+   jev fires 33/315 = 10.5%
+G last 5 games only (paid11), live only
+   sol 0/67=0% vs 2/123=2%; sonnet 52/85=61% vs 33/140=24%; opus 19/85=22% vs 65/211=31%; glm5 4/87=5% vs 5/66=8%; luna 0/58=0% vs 1/160=1%; haiku 65/111=59% vs 96/211=45%; jev 60/80=75% vs 22/132=17%
+   jev fires 27/212 = 12.7%
+draft: sol 0 vs 1; sonnet 42 vs 19; opus 17 vs 9; glm5 8 vs 4; luna 1 vs 1; haiku 68 vs 63; jev 31 vs 42; jev fires 9%

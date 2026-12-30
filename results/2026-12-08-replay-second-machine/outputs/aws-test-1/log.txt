@@ -1,0 +1,34 @@
+BCB 06:23:50 aws-test-1 START instance=i-09b752794df17a08d type=c7i.4xlarge az=us-east-1a hard stop in 30 min
+BCB 06:23:50 aws-test-1 step inputs
+BCB 06:23:50 aws-test-1 inputs ok: commit b992566ac56dff8ac8d3f732d656eb6afb7b6544
+BCB 06:23:50 aws-test-1 step packages
+
+Installed:
+  git-2.50.1-1.amzn2023.0.2.x86_64                                              
+  git-core-2.50.1-1.amzn2023.0.2.x86_64                                         
+  git-core-doc-2.50.1-1.amzn2023.0.2.noarch                                     
+  mpdecimal-2.5.1-3.amzn2023.0.3.x86_64                                         
+  perl-Error-1:0.17030-2.amzn2023.0.1.noarch                                    
+  perl-File-Find-1.37-477.amzn2023.0.11.noarch                                  
+  perl-Git-2.50.1-1.amzn2023.0.2.noarch                                         
+  perl-TermReadKey-2.38-9.amzn2023.0.3.x86_64                                   
+  perl-lib-0.65-477.amzn2023.0.11.x86_64                                        
+  python3.12-3.12.16-2.amzn2023.0.1.x86_64                                      
+  python3.12-libs-3.12.16-2.amzn2023.0.1.x86_64                                 
+  python3.12-pip-23.2.1-4.amzn2023.0.12.noarch                                  
+  python3.12-pip-wheel-23.2.1-4.amzn2023.0.12.noarch                            
+  python3.12-setuptools-68.2.2-4.amzn2023.0.3.noarch                            
+
+BCB 06:24:14 aws-test-1 step node
+BCB 06:24:17 aws-test-1 step venv
+BCB 06:24:24 aws-test-1 tools: node v22.22.1, Python 3.12.16
+BCB 06:24:24 aws-test-1 step job
+BCB 06:24:24 aws-test-1 job job_test.sh starts, limit 12 min
+BCB 06:24:52 aws-test-1 alive 1 min, step job, load 2.16 0.56 0.19
+BCB 06:25:52 aws-test-1 alive 2 min, step job, load 2.69 1.01 0.37
+BCB 06:26:52 aws-test-1 alive 3 min, step job, load 2.39 1.26 0.50
+BCB 06:27:17 aws-test-1 job exit 0 (124 means it ran out of time)
+BCB 06:27:17 aws-test-1 step pack
+BCB 06:27:17 aws-test-1 READY-FOR-UPLOAD instance=i-09b752794df17a08d setup=0 job=0 verdict=[PASS] out_bytes=148886 out_sha256=69b39fa6b19bfd33dd36b34246dfa451f6db970a5d219b1b1464d0df1664a4b1 minutes=3
+BCB 06:27:17 aws-test-1 WAITING-FOR-UPLOAD-LINKS until 28 min after start
+BCB 06:29:18 aws-test-1 uploaded out.tar.gz: HTTP 200

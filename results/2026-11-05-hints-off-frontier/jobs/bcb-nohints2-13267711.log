@@ -1,0 +1,17 @@
+key file read and removed
+nohints2-a: code b52a08c on node-42, started 2026-11-05T07:11:24Z
+== nf-a-opus.txt
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 1/2 (50%, 95% CI 9%-91%); base lost 1
+  mean kills 17.50 (95% CI 15.00-20.00)
+  answers per game 126, 8.3 s per answer, unusable replies 0; cost $4.618 ($2.309 a game)
+== nf-a-sol.txt
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 1/2 (50%, 95% CI 9%-91%); base lost 0
+  mean kills 13.50 (95% CI 8.00-19.00)
+  answers per game 93, 5.8 s per answer, unusable replies 0; cost $0.671 ($0.336 a game)
+nf-a-opus 2 logs; replay problems 0 ; results {'won': 1, 'eagle': 1}
+nf-a-sol 2 logs; replay problems 0 ; results {'won': 1, 'dead': 1}
+finished 2026-11-05T07:30:02Z

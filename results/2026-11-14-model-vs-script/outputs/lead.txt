@@ -1,0 +1,27 @@
+Part C. The top two (mean of Opus and Sol) against the four (mean of Sonnet, Haiku, Luna, GLM), base games, per game.
+95% intervals: the 35 maps resampled, 10,000 draws, seed 1.
+
+C(a) Other kills by kind (the hints neither showed nor offered the shot):
+  kind            top two    four                      difference
+  other              4.88    1.46          +3.41 (+2.85 to +3.99)
+  own line           2.15    0.59          +1.56 (+1.32 to +1.80)
+  led                1.89    0.80          +1.09 (+0.79 to +1.40)
+  at a spawn         0.84    0.08          +0.76 (+0.48 to +1.10)
+  kills             15.57    9.97          +5.60 (+4.65 to +6.59)
+  hinted            10.14    8.26          +1.88 (+0.87 to +2.85)
+  (check: the three kinds add up to 'other' within 0.000 a game for the top two)
+
+C(b) Hinted kills = answers a game x hinted kills per answer:
+  answers a game: top two 115.2, four 97.3; hinted kills per 1,000 answers: top two 88.0, four 85.0
+  difference in hinted kills a game +1.88 = time +1.55 (+0.87 to +2.24) + rate +0.33 (-0.41 to +1.06)
+  time's share of it: 83 (54 to 140) %
+
+C(c) Lives lost per 1,000 answers, by kind, and lost eagles a game:
+  kind                top two    four                      difference
+  lives                  17.9    26.9         -8.99 (-11.64 to -6.50)
+  warned                  8.6    16.1          -7.51 (-9.69 to -5.45)
+  foreseeable             0.7     2.0          -1.26 (-1.81 to -0.75)
+  not foreseeable         8.6     8.8          -0.22 (-1.70 to +1.27)
+  warned losses' share of the gap in lives lost per answer: 84 (69 to 102) %
+  lost eagles a game: top two 0.048, four 0.150, difference -0.102 (-0.155 to -0.055)
+  games won (share): top two 0.490, four 0.098, difference +0.393 (+0.319 to +0.464)

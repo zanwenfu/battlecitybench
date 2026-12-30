@@ -1,0 +1,27 @@
+The team built to coordinate (joint: one search planning both tanks) against two searches planning apart (separate).
+105 games a team: maps 1-35 (35), variations [6, 7, 8]. Every game played again through the harness gave the search's own result, and replays exactly.
+
+  team         won  kills eagle lost both out timeout lives lost s to clear* at 19-20 hits on mate  same target above chance staying put
+  separate      44  14.92         32       29       0       3.71       130.6      45%         3.16           n/a (17 turns)        28.4%
+  joint         57  16.10         20       28       0       3.47       115.9      55%         2.90           n/a (15 turns)        31.0%
+  * the game's seconds if won, else 180. The joint pair differs from the separate rule's pair in 32.2% of the joint team's turns.
+
+Joint minus separate, paired by map and variation (95%; CLEAR: the interval excludes 0; detectable: the smallest difference these games can detect):
+  wins (points)                         +12.38  (+3.81 to +20.95); detectable: 12.60  CLEAR
+  win ratio (net share of pairs)         +0.30  (+0.11 to +0.49); detectable: 0.27  CLEAR
+  team kills                             +1.18  (+0.29 to +2.10); detectable: 1.29  CLEAR
+  seconds to clear                      -14.63  (-24.83 to -4.45); detectable: 14.64  CLEAR
+  eagle lost (points)                   -11.43  (-20.00 to -3.81); detectable: 11.97  CLEAR
+  both tanks out (points)                -0.95  (-9.52 to +8.57); detectable: 12.88
+  lives lost                             -0.25  (-0.62 to +0.11); detectable: 0.52
+  hits on the teammate a game            -0.26  (-0.99 to +0.50); detectable: 1.05
+  Win ratio pairs: joint better 68, worse 36, neither 1.
+  Wins by pair: both won 36, only joint 21, only separate 8, neither 40.
+
+Variation 6 only (35 maps), beside the earlier teams:
+  search, separate  won 17  kills 15.49  eagle lost 12  both out  6
+  search, joint     won 17  kills 15.89  eagle lost  8  both out 10
+  Haiku x2          won 19  kills 16.17  eagle lost  3  both out 13
+  heeding scripts   won 18  kills 16.80  eagle lost  9  both out  8
+  careful scripts   won 17  kills 16.71  eagle lost  6  both out 12
+  game AI x2        won 28  kills 18.86  eagle lost  2  both out  5

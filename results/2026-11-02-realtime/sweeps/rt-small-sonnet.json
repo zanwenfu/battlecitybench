@@ -1,0 +1,31 @@
+{
+ "label": "rt-small-sonnet",
+ "started": "20261102T222441Z",
+ "commit": "fb317c7",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "log": "20261102T222441Z_rt-small-sonnet_anthropic-claude-sonnet-5-5_realtime_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "log": "20261102T222441Z_rt-small-sonnet_anthropic-claude-sonnet-5-5_realtime_stage22_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "mode": "realtime",
+  "decision_ticks": 30,
+  "max_seconds": 180,
+  "max_cost": 1.8,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2"
+ }
+}

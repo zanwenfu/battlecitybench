@@ -1,0 +1,10 @@
+step	seconds	exit	note
+facts	0	0	
+inputs	1	0	inputs: 140 files, SHA-256 OK
+codes	3	0	codes: 18 unpacked, bundles built
+duke	55	0	Duke archive: size and MD5 OK; 11327 listed paths present; 1 links, 0 pointed from a Duke path to the unpacked copy, 0 resolve to nothing
+gitlogs	16	0	git archives unpacked: 33; loose git logs: 48
+code_check	1	0	code check: 28 codes, PASS
+duke_counts	6	0	Duke logs read: 4321; without a checkpoint on every turn: 0; problems: 0
+duke_copies	4	0	Duke copies: 9612 files; {'equals a git log': 6758, 'in the list': 2854}; listed Duke logs 4321, read 4321, cannot be read 0, sharing bytes 8; pass True
+pass1_sample	14	0	pass1-run1: 61 rows of 61; errors 0; with checkpoint differences 0; with a checkpoint not compared 0; bytes not as listed 0

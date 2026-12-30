@@ -1,0 +1,55 @@
+dry: code ce656c3, server 108c9872353cac3b, on node-44, started 2026-11-08T21:30:04Z
+batch 1 done 2026-11-08T21:30:16Z
+==> ${BCB_WORK}/ammo/dry3-dryf/ammo30once-haiku-b-dryf.out <==
+Sweep ammo30once-haiku-b-dryf: claude-haiku-5-5 (medium effort), turn mode, code ce656c3
+  8 of 8 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+     15    6  eagle          0     0    63.0     125       0.0  0.000
+     17    6  eagle          0     1    25.8      51       0.0  0.000
+     20    6  dead           0     3    13.4      26       0.0  0.000
+     25    6  dead           0     3    32.9      65       0.0  0.000
+     28    6  dead           0     3    41.8      83       0.0  0.000
+     29    6  dead           0     3    33.6      66       0.0  0.000
+     30    6  eagle          0     1    53.1     106       0.0  0.000
+     34    6  eagle          0     3   103.4     206       0.0  0.000
+  wins 0/8 (0%, 95% CI 0%-32%); base lost 4
+  mean kills 0.00 (95% CI 0.00-0.00)
+  mean lives lost 2.12 (95% CI 1.25-2.75)
+  mean game seconds 45.88 (95% CI 29.54-64.53)
+  answers per game 91, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+
+==> ${BCB_WORK}/ammo/dry3-dryf/ammo30once-luna-b-dryf.out <==
+Sweep ammo30once-luna-b-dryf: global.openai.gpt-6-luna (medium effort), turn mode, code ce656c3
+  8 of 8 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+     15    6  eagle          0     0    63.0     125       0.0  0.000
+     17    6  eagle          0     1    25.8      51       0.0  0.000
+     20    6  dead           0     3    13.4      26       0.0  0.000
+     25    6  dead           0     3    32.9      65       0.0  0.000
+     28    6  dead           0     3    41.8      83       0.0  0.000
+     29    6  dead           0     3    33.6      66       0.0  0.000
+     30    6  eagle          0     1    53.1     106       0.0  0.000
+     34    6  eagle          0     3   103.4     206       0.0  0.000
+  wins 0/8 (0%, 95% CI 0%-32%); base lost 4
+  mean kills 0.00 (95% CI 0.00-0.00)
+  mean lives lost 2.12 (95% CI 1.25-2.75)
+  mean game seconds 45.88 (95% CI 29.54-64.53)
+  answers per game 91, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+
+==> ${BCB_WORK}/ammo/dry3-dryf/ammo30once-sol-a-dryf.out <==
+sweep ammo30once-sol-a-dryf: 2 games, 2 at a time, code ce656c3
+Sweep ammo30once-sol-a-dryf: global.openai.gpt-6.1-sol (medium effort), turn mode, code ce656c3
+  2 of 2 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  dead           0     3    40.6      80       0.0  0.000
+     10    6  dead           0     3    62.0     123       0.0  0.000
+  wins 0/2 (0%, 95% CI 0%-66%); base lost 0
+  mean kills 0.00 (95% CI 0.00-0.00)
+  mean lives lost 3.00 (95% CI 3.00-3.00)
+  mean game seconds 51.30 (95% CI 40.60-62.00)
+  answers per game 102, 0.0 s per answer, unusable replies 0; cost $0.000 ($0.000 a game)
+GATE FAILED: 2 check(s)
+  FAIL ammo30once-sol-a-dryf map 1: 80 answers (bound 1)
+  FAIL ammo30once-sol-a-dryf map 10: 123 answers (bound 1)
+GATE FAILED: 2 check(s)
+stopped before batch 2 2026-11-08T21:30:26Z

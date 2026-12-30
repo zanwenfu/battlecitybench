@@ -1,0 +1,117 @@
+1470 duels, 7 players, 21 pairs, 35 maps. Order on all duels: Sol, Opus, Luna, Sonnet, Haiku, GLM, Jev (as in the earlier analysis). Check of the fast fit against a copy of the earlier code on 300 random sub-tournaments: the same order on all 240 without a tie, and the same 60 ties.
+
+== Check 1: two arenas on different maps (n maps each, no map shared), 2,000 draws ==
+  n maps  duels a pair   whole order: two arenas agree | arena right (earlier measure)   every pair's leader: agree | right
+      1          2         0.3%                      3.6%                         0.0%         0.0%      (an arena's order has a tie:  68.0%)
+      2          4         4.9%                     15.2%                         0.1%         3.0%      (an arena's order has a tie:  29.8%)
+      3          6        10.4%                     25.7%                         0.8%         7.5%      (an arena's order has a tie:  16.4%)
+      5         10        20.4%                     38.7%                         5.3%        21.0%      (an arena's order has a tie:  10.9%)
+      8         16        29.3%                     53.6%                        14.6%        38.0%      (an arena's order has a tie:   6.5%)
+     12         24        41.9%                     66.3%                        30.0%        56.8%      (an arena's order has a tie:   4.2%)
+     17         34        59.4%                     78.3%                        54.6%        74.2%      (an arena's order has a tie:   3.5%)
+
+  Each pair: two arenas name the same leader | the arena's leader is the full-data leader (earlier measure)
+  pair (record over 70 duels)          n=1          n=2          n=3          n=5          n=8          n=12         n=17       
+  Sonnet over Haiku (35-26)             20% |  40%   30% |  50%   35% |  54%   41% |  60%   46% |  68%   50% |  74%   63% |  81%
+  Luna over Sonnet (40-25)              18% |  41%   28% |  53%   38% |  62%   49% |  71%   63% |  80%   78% |  89%   92% |  96%
+  Luna over Haiku (41-24)               26% |  48%   35% |  58%   42% |  64%   53% |  73%   66% |  82%   80% |  90%   94% |  97%
+  Sol over Opus (47-21)                 37% |  56%   38% |  61%   52% |  71%   65% |  82%   80% |  90%   92% |  96%   98% |  99%
+  Opus over Luna (48-13)                33% |  56%   55% |  75%   71% |  84%   88% |  94%   98% |  99%  100% | 100%  100% | 100%
+  GLM over Jev (53-17)                  33% |  56%   56% |  75%   72% |  85%   89% |  95%   98% |  99%  100% | 100%  100% | 100%
+  Sonnet over GLM (54-14)               36% |  59%   71% |  85%   88% |  95%   99% |  99%  100% | 100%  100% | 100%  100% | 100%
+  Opus over Sonnet (51-8)               43% |  64%   76% |  88%   92% |  96%   99% | 100%  100% | 100%  100% | 100%  100% | 100%
+  Haiku over GLM (61-9)                 55% |  73%   88% |  94%   97% |  99%  100% | 100%  100% | 100%  100% | 100%  100% | 100%
+  Luna over GLM (61-9)                  60% |  79%   83% |  91%   93% |  96%   99% | 100%  100% | 100%  100% | 100%  100% | 100%
+  Haiku over Jev (61-9)                 60% |  76%   81% |  90%   92% |  96%   99% | 100%  100% | 100%  100% | 100%  100% | 100%
+  Opus over Haiku (56-4)                63% |  79%   94% |  97%   99% | 100%  100% | 100%  100% | 100%  100% | 100%  100% | 100%
+  Luna over Jev (65-5)                  80% |  90%   89% |  95%   97% |  98%  100% | 100%  100% | 100%  100% | 100%  100% | 100%
+  Sol over Luna (65-5)                  72% |  84%   97% |  98%  100% | 100%  100% | 100%  100% | 100%  100% | 100%  100% | 100%
+  Opus over GLM (64-2)                  87% |  93%   98% |  99%  100% | 100%  100% | 100%  100% | 100%  100% | 100%  100% | 100%
+  Sol over GLM (66-4)                   83% |  90%   87% |  93%   98% |  99%  100% | 100%  100% | 100%  100% | 100%  100% | 100%
+  Sol over Haiku (66-4)                 78% |  88%   98% |  99%  100% | 100%  100% | 100%  100% | 100%  100% | 100%  100% | 100%
+  Sonnet over Jev (66-4)                83% |  91%   88% |  94%   98% |  99%  100% | 100%  100% | 100%  100% | 100%  100% | 100%
+  Opus over Jev (68-2)                  88% |  94%  100% | 100%  100% | 100%  100% | 100%  100% | 100%  100% | 100%  100% | 100%
+  Sol over Sonnet (68-2)                89% |  94%  100% | 100%  100% | 100%  100% | 100%  100% | 100%  100% | 100%  100% | 100%
+  Sol over Jev (70-0)                  100% | 100%  100% | 100%  100% | 100%  100% | 100%  100% | 100%  100% | 100%  100% | 100%
+
+  Smallest n tried at which two arenas agree on the pair's leader in at least 95% of draws, and (earlier measure) the arena is right in 95%:
+  Sonnet over Haiku (35-26)            two arenas agree: not by 17 maps; right: not by 17 maps
+  Luna over Sonnet (40-25)             two arenas agree: not by 17 maps; right: 17 maps
+  Luna over Haiku (41-24)              two arenas agree: not by 17 maps; right: 17 maps
+  Sol over Opus (47-21)                two arenas agree: 17 maps; right: 12 maps
+  Opus over Luna (48-13)               two arenas agree: 8 maps; right: 8 maps
+  GLM over Jev (53-17)                 two arenas agree: 8 maps; right: 8 maps
+  Sonnet over GLM (54-14)              two arenas agree: 5 maps; right: 5 maps
+  Opus over Sonnet (51-8)              two arenas agree: 5 maps; right: 3 maps
+  Haiku over GLM (61-9)                two arenas agree: 3 maps; right: 3 maps
+  Luna over GLM (61-9)                 two arenas agree: 5 maps; right: 3 maps
+  Haiku over Jev (61-9)                two arenas agree: 5 maps; right: 3 maps
+  Opus over Haiku (56-4)               two arenas agree: 3 maps; right: 2 maps
+  Luna over Jev (65-5)                 two arenas agree: 3 maps; right: 3 maps
+  Sol over Luna (65-5)                 two arenas agree: 2 maps; right: 2 maps
+  Opus over GLM (64-2)                 two arenas agree: 2 maps; right: 2 maps
+  Sol over GLM (66-4)                  two arenas agree: 3 maps; right: 3 maps
+  Sol over Haiku (66-4)                two arenas agree: 2 maps; right: 2 maps
+  Sonnet over Jev (66-4)               two arenas agree: 3 maps; right: 3 maps
+  Opus over Jev (68-2)                 two arenas agree: 2 maps; right: 2 maps
+  Sol over Sonnet (68-2)               two arenas agree: 2 maps; right: 2 maps
+  Sol over Jev (70-0)                  two arenas agree: 1 maps; right: 1 maps
+
+== Check 2: planning an arena's games with the solo scores ==
+  Solo kills a game (105 games a player): GLM 8.67, Haiku 10.43, Jev 4.67, Luna 10.24, Opus 15.69, Sol 15.45, Sonnet 10.53
+  Pre-screen: 4 close pairs (the paired solo interval includes 0), 17 clear:
+    Sonnet over Haiku (35-26)            solo Haiku minus Sonnet: -0.10 (-1.04 to +0.80)  CLOSE; the solo leader is the head-to-head leader
+    Luna over Sonnet (40-25)             solo Luna minus Sonnet: -0.30 (-1.30 to +0.64)  CLOSE; the solo leader is NOT the head-to-head leader
+    Luna over Haiku (41-24)              solo Haiku minus Luna: +0.19 (-0.83 to +1.19)  CLOSE; the solo leader is NOT the head-to-head leader
+    Sol over Opus (47-21)                solo Opus minus Sol: +0.24 (-1.07 to +1.54)  CLOSE; the solo leader is NOT the head-to-head leader
+    Opus over Luna (48-13)               solo Luna minus Opus: -5.45 (-6.71 to -4.28)  clear; the solo leader is the head-to-head leader
+    GLM over Jev (53-17)                 solo GLM minus Jev: +4.00 (+3.02 to +5.05)  clear; the solo leader is the head-to-head leader
+    Sonnet over GLM (54-14)              solo GLM minus Sonnet: -1.87 (-2.99 to -0.77)  clear; the solo leader is the head-to-head leader
+    Opus over Sonnet (51-8)              solo Opus minus Sonnet: +5.15 (+3.95 to +6.37)  clear; the solo leader is the head-to-head leader
+    Haiku over GLM (61-9)                solo GLM minus Haiku: -1.76 (-3.05 to -0.46)  clear; the solo leader is the head-to-head leader
+    Luna over GLM (61-9)                 solo GLM minus Luna: -1.57 (-2.68 to -0.49)  clear; the solo leader is the head-to-head leader
+    Haiku over Jev (61-9)                solo Haiku minus Jev: +5.76 (+4.77 to +6.77)  clear; the solo leader is the head-to-head leader
+    Opus over Haiku (56-4)               solo Haiku minus Opus: -5.26 (-6.48 to -4.09)  clear; the solo leader is the head-to-head leader
+    Luna over Jev (65-5)                 solo Jev minus Luna: -5.57 (-6.84 to -4.37)  clear; the solo leader is the head-to-head leader
+    Sol over Luna (65-5)                 solo Luna minus Sol: -5.21 (-6.79 to -3.67)  clear; the solo leader is the head-to-head leader
+    Opus over GLM (64-2)                 solo GLM minus Opus: -7.02 (-8.14 to -5.87)  clear; the solo leader is the head-to-head leader
+    Sol over GLM (66-4)                  solo GLM minus Sol: -6.78 (-8.15 to -5.47)  clear; the solo leader is the head-to-head leader
+    Sol over Haiku (66-4)                solo Haiku minus Sol: -5.02 (-6.36 to -3.63)  clear; the solo leader is the head-to-head leader
+    Sonnet over Jev (66-4)               solo Jev minus Sonnet: -5.87 (-7.00 to -4.78)  clear; the solo leader is the head-to-head leader
+    Opus over Jev (68-2)                 solo Jev minus Opus: -11.02 (-12.16 to -9.82)  clear; the solo leader is the head-to-head leader
+    Sol over Sonnet (68-2)               solo Sol minus Sonnet: +4.91 (+3.28 to +6.55)  clear; the solo leader is the head-to-head leader
+    Sol over Jev (70-0)                  solo Jev minus Sol: -10.78 (-11.96 to -9.60)  clear; the solo leader is the head-to-head leader
+  With variation 6 alone (35 games a player): close pairs: GLM-Sonnet, Haiku-Luna, Haiku-Sonnet, Luna-Sonnet, Opus-Sol
+  With variation 7 alone (35 games a player): close pairs: GLM-Haiku, GLM-Luna, GLM-Sonnet, Haiku-Luna, Haiku-Sonnet, Luna-Sonnet, Opus-Sol
+  With variation 8 alone (35 games a player): close pairs: GLM-Haiku, GLM-Luna, Haiku-Luna, Haiku-Sonnet, Luna-Sonnet, Opus-Sol
+
+  (a) Two arenas on different maps (each its own 17 maps; a pair at most 17 maps), and (b) one arena against all 70 duels (a pair at most 35 maps; once a close pair has all 35 its record is the truth by construction):
+  budget  scheme         (a) duels used  whole order agrees  every leader agrees  close pairs' leaders agree   (b) duels used  whole order right  every leader right
+     84   Even                     84      5.6%                0.3%                 2.0%                          84     15.9%               3.1%
+     84   Solo-planned             82      7.4%                0.0%                10.5%                          82     21.9%               3.1%
+     84   Two-stage                80     10.2%                4.0%                 8.0%                          80     25.6%              16.4%
+    126   Even                    126     10.4%                1.2%                 4.0%                         126     24.3%               7.8%
+    126   Solo-planned            122     14.8%                0.1%                26.9%                         122     35.8%               5.0%
+    126   Two-stage               119     16.1%                7.3%                11.7%                         120     35.1%              22.6%
+    168   Even                    168     15.4%                2.9%                 5.8%                         168     30.9%              13.8%
+    168   Solo-planned            162     25.1%                0.4%                48.8%                         162     49.9%               7.7%
+    168   Two-stage               152     20.1%                9.2%                13.6%                         160     41.8%              27.1%
+    210   Even                    210     19.8%                6.2%                 8.9%                         210     37.9%              20.5%
+    210   Solo-planned            170     27.0%                0.4%                53.8%                         210     60.5%               9.3%
+    210   Two-stage               176     23.2%               10.8%                15.8%                         200     48.8%              30.8%
+    252   Even                    252     23.4%                8.6%                10.5%                         252     43.0%              27.9%
+    252   Solo-planned            170     27.0%                0.4%                53.8%                         250     68.0%              10.0%
+    252   Two-stage               188     25.6%               11.5%                16.3%                         239     53.3%              34.2%
+    336   Even                    336     30.9%               14.3%                15.3%                         336     51.0%              37.5%
+    336   Solo-planned            170     27.0%                0.4%                53.8%                         314     71.9%              10.4%
+    336   Two-stage               204     27.7%               11.8%                17.2%                         297     58.2%              37.4%
+    504   Even                    504     42.0%               29.0%                29.0%                         504     65.1%              54.5%
+    504   Solo-planned            170     27.0%                0.4%                53.8%                         314     71.9%              10.4%
+    504   Two-stage               205     27.7%               11.8%                17.4%                         356     62.2%              39.2%
+    714   Even                    714     59.5%               53.8%                53.8%                         714     77.1%              73.5%
+    714   Solo-planned            170     27.0%                0.4%                53.8%                         314     71.9%              10.4%
+    714   Two-stage               205     27.7%               11.8%                17.4%                         387     62.5%              39.3%
+
+  Even at 17 maps a pair (714 duels an arena): two arenas agree on the whole order in  59.5%.
+  Solo-planned first matches or passes it at: no budget tried
+  Two-stage first matches or passes it at: no budget tried

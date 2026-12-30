@@ -1,0 +1,189 @@
+{
+ "label": "r-glm-nh-a",
+ "started": "20261108T230652Z",
+ "commit": "ce656c3",
+ "games": [
+  {
+   "stage": 10,
+   "seed": 6,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage10_seed6.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 7,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage10_seed7.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 8,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage10_seed8.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 7,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage12_seed7.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 8,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage12_seed8.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 6,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage13_seed6.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 7,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage13_seed7.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 8,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage13_seed8.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 7,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage15_seed7.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 8,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage15_seed8.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 6,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage17_seed6.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 7,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage17_seed7.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 8,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage17_seed8.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage20_seed6.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 7,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage20_seed7.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 8,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage20_seed8.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 6,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage25_seed6.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 7,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage25_seed7.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 8,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage25_seed8.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 6,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage28_seed6.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 7,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage28_seed7.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 8,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage28_seed8.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 6,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage29_seed6.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 7,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage29_seed7.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 8,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage29_seed8.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 6,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage30_seed6.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 7,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage30_seed7.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 8,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage30_seed8.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage34_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 7,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage34_seed7.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 8,
+   "log": "20261108T230652Z_r-glm-nh-a_openai-zai.glm-5_turn_stage34_seed8.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "openai",
+  "model": "zai.glm-5",
+  "effort": "default",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 21.6,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+  "max_output_tokens": 4096,
+  "prompt_version": "1.2-nohints",
+  "team": "none",
+  "cache_rules": false,
+  "hard_max_cost": 83.0
+ }
+}

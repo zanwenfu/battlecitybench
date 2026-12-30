@@ -1,0 +1,34 @@
+{
+ "label": "r-jev-nh-b",
+ "started": "20261108T230652Z",
+ "commit": "ce656c3",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 7,
+   "log": "20261108T230652Z_r-jev-nh-b_typesafe-jev-1.14.0_turn_stage1_seed7.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 8,
+   "log": "20261108T230652Z_r-jev-nh-b_typesafe-jev-1.14.0_turn_stage1_seed8.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "typesafe",
+  "model": "jev-1.14.0",
+  "effort": "default",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.04,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2-nohints",
+  "team": "none",
+  "cache_rules": false,
+  "hard_max_cost": 0.2
+ }
+}

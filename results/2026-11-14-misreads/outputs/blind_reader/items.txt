@@ -1,0 +1,430 @@
+=== ITEM 1
+The plan: "Enemy N is below at col 10 facing down; I'm blocked by steel. Drive left 4 cells to get around the steel and head down to chase N."
+The question: is what the plan says about that an enemy called N is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  M: power, 1 hp, row 20.0, col 14.1, facing left
+  N: basic, 1 hp, row 15.1, col 10.0, facing down
+  P: basic, 1 hp, row 8.5, col 14.0, facing down
+
+=== ITEM 2
+The plan: "Move left to get out of the spawn area and position for when enemy A appears. The enemy is spawning at col 12 top, so I need to be ready to intercept it on the left side."
+The question: is what the plan says about that an enemy called A is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  (none)
+
+=== ITEM 3
+The plan: "Step up 0.4 cells out of M's line of fire, then hunt M and armor N from the side."
+The question: is what the plan says about that an enemy called N is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  M: fast, 1 hp, row 5.0, col 21.9, facing left
+  N: armor, 4 hp, row 0.0, col 7.9, facing right
+
+=== ITEM 4
+The plan: "Hold row 20 guarding the eagle facing right, where fast tank A was killed; keep the gun ready for B if it comes down cols 22-23 or into row 20."
+The question: is what the plan says about that an enemy called A is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  B: fast, 1 hp, row 11.5, col 20.0, facing down
+  C: fast, 1 hp, row 5.1, col 4.0, facing down
+
+=== ITEM 5
+The plan: "Drive up to get into position to intercept enemies as they appear from the top. Enemy A is appearing at col 12."
+The question: is what the plan says about that an enemy called A is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  (none)
+
+=== ITEM 6
+The plan: "Hold position for now. The eagle's right wall is open, but no enemy has a line to it, and the routes to the open right side are blocked from here. Watch D, which is heading down the right side, and respond when a route or shot opens."
+The question: is what the plan says about which way enemy D faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: power, 1 hp, row 7.8, col 20.0, facing up
+  C: power, 1 hp, row 1.0, col 14.5, facing right
+  D: power, 1 hp, row 10.0, col 21.2, facing left
+  E: power, 1 hp, row 0.0, col 22.1, facing left
+
+=== ITEM 7
+The plan: "Wait for my bullet to land, then move toward the spawn area at col 12 to intercept enemy A as it appears."
+The question: is what the plan says about that an enemy called A is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  (none)
+
+=== ITEM 8
+The plan: "Drive up to get closer to enemy A, which is facing left so I'm safe. Then turn right to shoot it from the side."
+The question: is what the plan says about which way enemy A faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: basic, 1 hp, row 6.6, col 6.0, facing down
+  B: basic, 1 hp, row 1.0, col 19.6, facing left
+
+=== ITEM 9
+The plan: "Fire at enemy A as soon as gun is ready (11 frames), then pursue A while watching for enemy B at col 24."
+The question: is what the plan says about that an enemy called B is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: fast, 1 hp, row 11.6, col 13.0, facing up
+
+=== ITEM 10
+The plan: "Armor E is dead. The other three armors are far away, so hold this guard spot by the eagle, facing right along rows 21-22, and wait for my bullet to land. Hit them from the side when they come down toward the base."
+The question: is what the plan says about that an enemy called E is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  D: armor, 4 hp, row 6.9, col 24.0, facing down
+  F: armor, 4 hp, row 8.0, col 5.2, facing right
+  G: armor, 4 hp, row 0.0, col 13.8, facing right
+
+=== ITEM 11
+The plan: "Drive down 3.0 cells to row 17, turn left and fire at enemy C, which faces right and is about 2.4 cells away. Then check the lines of fire again for enemy D."
+The question: is what the plan says about that an enemy called D is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  C: basic, 1 hp, row 18.0, col 3.6, facing right
+
+=== ITEM 12
+The plan: "Enemy O has been destroyed. Move left through the brick gap to approach enemy M, then find a shot at it."
+The question: is what the plan says about that an enemy called O is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  M: basic, 1 hp, row 15.0, col 18.9, facing left
+  N: basic, 1 hp, row 21.0, col 16.0, facing down
+  P: basic, 1 hp, row 5.7, col 16.0, facing down
+
+=== ITEM 13
+The plan: "Enemy A is destroyed. Drive right along rows 12-13 toward the right side to hunt B (row 2, col 22), checking for a clear line up at it."
+The question: is what the plan says about that an enemy called A is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  B: power, 1 hp, row 2.0, col 22.4, facing left
+
+=== ITEM 14
+The plan: "Move right toward enemy A, then position to shoot it from the side. Watch for the new enemy C appearing at col 0."
+The question: is what the plan says about that an enemy called C is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: power, 1 hp, row 9.4, col 22.0, facing down
+  B: power, 1 hp, row 0.0, col 18.2, facing left
+
+=== ITEM 15
+The plan: "Collect the shovel to reinforce the eagle's wall. Enemy N is far away, then reposition to hunt it down."
+The question: is what the plan says about that an enemy called N is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  N: basic, 1 hp, row 16.0, col 20.2, facing left
+
+=== ITEM 16
+The plan: "Drive left to col 2.0, turn up and fire at enemy D. D faces down toward that spot so I must shoot first when I arrive."
+The question: is what the plan says about that an enemy called D is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: basic, 1 hp, row 0.8, col 19.0, facing down
+  B: basic, 1 hp, row 6.5, col 6.0, facing down
+  C: basic, 1 hp, row 2.1, col 16.0, facing down
+  D: basic, 1 hp, row 16.2, col 2.0, facing down
+
+=== ITEM 17
+The plan: "Hunt enemy O: drive down 2 cells to row 6, face left and fire along the open row toward it."
+The question: is what the plan says about that an enemy called O is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  O: power, 1 hp, row 6.7, col 0.0, facing down
+
+=== ITEM 18
+The plan: "Sidestep left 0.2 cells to get out of enemy D's line of fire, then reassess and target D or power tank C from a safe side."
+The question: is what the plan says about that an enemy called C is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: power, 1 hp, row 14.7, col 4.0, facing down
+  B: power, 1 hp, row 8.9, col 20.0, facing up
+  D: power, 1 hp, row 9.4, col 8.0, facing down
+
+=== ITEM 19
+The plan: "Continue left to get around the steel barrier and line up a shot at enemies from the open left side. Avoid column 8 where enemy C faces down."
+The question: is what the plan says about which way enemy C faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: basic, 1 hp, row 2.1, col 10.0, facing down
+  B: basic, 1 hp, row 4.0, col 11.0, facing up
+  C: basic, 1 hp, row 0.2, col 8.0, facing up
+  D: basic, 1 hp, row 2.0, col 12.0, facing down
+
+=== ITEM 20
+The plan: "Enemy J was destroyed last turn. The brick wall above me is blocking my shot at enemy F. Move up 2 cells to get closer to the wall and break through to hit F."
+The question: is what the plan says about that an enemy called J is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  F: basic, 1 hp, row 0.0, col 10.0, facing left
+  K: basic, 1 hp, row 0.0, col 23.5, facing left
+
+=== ITEM 21
+The plan: "Enemy F destroyed last turn. Armor G and H are far away. Collect the star power-up to upgrade gun - it's at top right. Drive up to approach it safely while shielded."
+The question: is what the plan says about that an enemy called F is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  G: armor, 4 hp, row 6.0, col 1.6, facing left
+  H: armor, 4 hp, row 4.8, col 24.0, facing down
+
+=== ITEM 22
+The plan: "Enemy G appearing at top center - move up to intercept it before it approaches the eagle."
+The question: is what the plan says about that an enemy called G is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  (none)
+
+=== ITEM 23
+The plan: "Drive to where I can shoot F from behind; up 1 row then right 2.5 cols puts me directly below F facing up, clear shot at its rear."
+The question: is what the plan says about which way enemy F faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  B: power, 1 hp, row 11.6, col 16.0, facing up
+  E: power, 1 hp, row 8.0, col 16.0, facing up
+  F: power, 1 hp, row 10.0, col 6.5, facing left
+
+=== ITEM 24
+The plan: "Fire at P facing left; it is the only enemy and the shot is clear."
+The question: is what the plan says about which way enemy P faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  P: power, 1 hp, row 1.0, col 12.0, facing right
+
+=== ITEM 25
+The plan: "Drive down 1.4 cells to row 13 out of enemy H's lane, then face right and fire at armor tank C from the side, where its bullets can't reach me."
+The question: is what the plan says about the type of enemy C consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  C: armor, 4 hp, row 11.8, col 19.0, facing up
+  E: armor, 4 hp, row 15.4, col 17.0, facing down
+  G: armor, 4 hp, row 2.7, col 16.0, facing down
+  H: armor, 4 hp, row 2.0, col 18.2, facing left
+
+=== ITEM 26
+The plan: "Step right 0.8 cells to col 17 and turn down to fire at armor P from the side, since P faces left and cannot shoot back along my column."
+The question: is what the plan says about the type of enemy P consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  N: fast, 1 hp, row 0.0, col 15.9, facing left
+  P: armor, 3 hp, row 21.0, col 17.6, facing left
+  Q: armor, 4 hp, row 12.0, col 11.9, facing left
+  R: armor, 4 hp, row 12.0, col 3.3, facing right
+
+=== ITEM 27
+The plan: "Grab the star: up 1.2 then right 1.7. Then head back down to hunt armor I near the eagle."
+The question: is what the plan says about that an enemy called I is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  I: armor, 4 hp, row 20.0, col 11.1, facing left
+
+=== ITEM 28
+The plan: "Move toward center and wait for enemy A to appear, then engage it."
+The question: is what the plan says about that an enemy called A is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  (none)
+
+=== ITEM 29
+The plan: "Continue driving left toward col 11-12 to position near the spawn point and guard the eagle. Enemy E is on right side and new enemy G appears at col 12."
+The question: is what the plan says about that an enemy called G is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  E: power, 1 hp, row 12.0, col 20.4, facing left
+  F: power, 1 hp, row 8.0, col 2.2, facing right
+
+=== ITEM 30
+The plan: "Shoot enemy L facing up, then check for the new enemy at col 24."
+The question: is what the plan says about which way enemy L faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  L: basic, 1 hp, row 0.0, col 9.6, facing right
+
+=== ITEM 31
+The plan: "New enemy H appearing at col 24 (top right). Drive right to intercept it. Once my current bullet is gone, fire at H as it comes down column 24."
+The question: is what the plan says about that an enemy called H is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  (none)
+
+=== ITEM 32
+The plan: "Enemy C destroyed last turn. Drive up 1.0 cell to line up with enemy E (armor), then face right and fire when my bullet is ready."
+The question: is what the plan says about that an enemy called C is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  B: power, 1 hp, row 2.0, col 20.4, facing left
+  D: armor, 4 hp, row 5.4, col 18.0, facing down
+  E: armor, 4 hp, row 12.3, col 14.0, facing down
+
+=== ITEM 33
+The plan: "Hold facing right without firing, waiting for fast tank I to drive down col 6 into my right-hand line, then shoot it from the side. Then go after H."
+The question: is what the plan says about the type of enemy I consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  H: power, 1 hp, row 6.0, col 13.2, facing left
+  I: fast, 1 hp, row 9.1, col 6.0, facing down
+
+=== ITEM 34
+The plan: "Move toward the center-right to intercept enemy O, which is heading down the middle toward the eagle's side; stay out of its line."
+The question: is what the plan says about which way enemy O faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  O: basic, 1 hp, row 5.0, col 12.3, facing left
+  Q: fast, 1 hp, row 12.6, col 19.0, facing down
+
+=== ITEM 35
+The plan: "Drive down 4 cells toward row 16 to line up with fast M, facing right to shoot along that row; the way is clear of enemy lines of fire."
+The question: is what the plan says about which way enemy M faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  L: fast, 1 hp, row 6.2, col 20.0, facing up
+  M: fast, 1 hp, row 16.6, col 16.0, facing down
+
+=== ITEM 36
+The plan: "I have a clear shot at enemy D (fast, carries power-up) facing up. Fire to destroy it and get the power-up. Shield still protects me for 1.8 turns."
+The question: is what the plan says about which way enemy D faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: armor, 2 hp, row 4.7, col 16.0, facing up
+  B: armor, 2 hp, row 6.0, col 11.4, facing right
+  D: fast, 1 hp, row 4.0, col 8.8, facing left
+
+=== ITEM 37
+The plan: "Enemy G was destroyed last turn. Now drive left to pursue enemies C and E, staying safely above them for side shots."
+The question: is what the plan says about that an enemy called G is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  C: armor, 1 hp, row 19.0, col 7.6, facing right
+  E: basic, 1 hp, row 14.6, col 7.0, facing down
+
+=== ITEM 38
+The plan: "Hold at col 16 and keep shooting up through the bricks at rows 10-11 to open a route north toward C and D. Watch for A or C heading down toward the eagle."
+The question: is what the plan says about which way enemy C faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: armor, 4 hp, row 13.2, col 0.0, facing down
+  C: armor, 4 hp, row 8.0, col 8.0, facing left
+  D: armor, 4 hp, row 4.0, col 8.1, facing left
+
+=== ITEM 39
+The plan: "Drive down and right to reach open ground where I can intercept enemies approaching the eagle. Enemy D carries a power-up - worth pursuing once I have a clear shot."
+The question: is what the plan says about that an enemy called D is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: power, 1 hp, row 0.0, col 4.9, facing left
+  B: power, 1 hp, row 6.5, col 22.0, facing up
+  C: power, 1 hp, row 9.8, col 23.0, facing down
+  D: power, 1 hp, row 7.0, col 24.0, facing up
+
+=== ITEM 40
+The plan: "Drive right to col 15 and turn down, then next turn drive down to row 24 to block B's shots at the eagle's right wall and shoot B facing right."
+The question: is what the plan says about which way enemy B faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  B: basic, 1 hp, row 24.0, col 19.1, facing left
+  D: basic, 1 hp, row 5.0, col 14.9, facing right
+
+=== ITEM 41
+The plan: "No enemy is lined up with me yet. Enemy B is at row 2, col 16.9, facing left. I'll drive down into open ground to stay out of lines of fire while hunting, and watch for a side shot."
+The question: is what the plan says about that an enemy called B is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  B: basic, 1 hp, row 2.0, col 16.9, facing left
+
+=== ITEM 42
+The plan: "Drive right to get past the steel wall and position for flanking attacks on enemies A and B. New enemy C appearing on the left needs to be monitored."
+The question: is what the plan says about that an enemy called C is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: basic, 1 hp, row 12.1, col 4.0, facing down
+  B: basic, 1 hp, row 9.3, col 24.0, facing down
+
+=== ITEM 43
+The plan: "My bullet is heading toward T at row 11.2, col 10.9. Wait for impact. If T survives, fire again; if destroyed, go after Q."
+The question: is what the plan says about where enemy T is consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  Q: armor, 4 hp, row 3.3, col 19.0, facing down
+  T: armor, 4 hp, row 10.0, col 13.4, facing right
+
+=== ITEM 44
+The plan: "Hold position at row 12, col 1 and keep the gun loaded to fire at enemy L down the row. Enemy K is up in rows 4-5 and out of my line, so I stay put and wait for my shot to clear."
+The question: is what the plan says about that an enemy called K is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  K: basic, 1 hp, row 4.0, col 15.4, facing right
+  L: basic, 1 hp, row 11.0, col 20.5, facing right
+
+=== ITEM 45
+The plan: "Enemy P heading down toward eagle area. New enemy Q appearing at col 0. Drive right to get clear shot at P, then destroy it."
+The question: is what the plan says about that an enemy called Q is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  P: fast, 1 hp, row 12.1, col 19.0, facing down
+
+=== ITEM 46
+The plan: "Block column 12 with my tank, lined up exactly under armor I, facing up, and keep firing to cancel its bullets and wear it down. This protects the eagle's thinning top wall."
+The question: is what the plan says about which way enemy I faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  H: armor, 4 hp, row 23.0, col 6.2, facing left
+  I: armor, 4 hp, row 13.6, col 12.0, facing down
+  J: armor, 4 hp, row 10.0, col 12.0, facing down
+
+=== ITEM 47
+The plan: "Enemy D is already aimed at the open top wall and no move or shot of mine can block or hit it this turn: the steel and brick block every line. I'll hold position and look for a shot at D or a block next turn."
+The question: is what the plan says about that an enemy called D is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: power, 1 hp, row 13.2, col 15.0, facing down
+  B: power, 1 hp, row 8.1, col 0.0, facing up
+  C: power, 1 hp, row 3.5, col 14.0, facing down
+  D: power, 1 hp, row 20.8, col 12.0, facing down
+
+=== ITEM 48
+The plan: "Drive up 2 cells to row 18 and turn left to fire at armor J before it reaches the open left side of the eagle's wall. Driving is clear of enemy lines of fire, and the earlier shot is still in flight."
+The question: is what the plan says about that an enemy called J is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  F: armor, 1 hp, row 4.0, col 21.4, facing right
+  G: armor, 1 hp, row 16.2, col 21.0, facing down
+  J: armor, 3 hp, row 17.7, col 3.0, facing up
+  L: power, 1 hp, row 15.2, col 2.0, facing down
+
+=== ITEM 49
+The plan: "Shoot enemy I facing left - we're exactly lined up so bullets would meet. Destroy it quickly since it has a clear shot at us."
+The question: is what the plan says about which way enemy I faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  I: fast, 1 hp, row 4.0, col 2.0, facing right
+
+=== ITEM 50
+The plan: "Enemy A appearing at col 24. Move right to position myself to intercept it as it comes down. Guard the eagle from the right side."
+The question: is what the plan says about that an enemy called A is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  (none)
+
+=== ITEM 51
+The plan: "Hunt enemy H: drive left along row 15 toward its column, stopping short of enemy I's line of fire, then reassess."
+The question: is what the plan says about that an enemy called H is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  H: fast, 1 hp, row 12.0, col 6.0, facing left
+  I: fast, 1 hp, row 1.6, col 6.0, facing down
+
+=== ITEM 52
+The plan: "Drive up column 8 to hunt enemies on the left side. Enemy C is coming down that side - intercept it near the forest area. Enemy D carries a power-up, keep tracking it."
+The question: is what the plan says about that an enemy called D is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: power, 1 hp, row 5.0, col 16.1, facing right
+  B: power, 1 hp, row 3.0, col 14.1, facing right
+  C: power, 1 hp, row 1.9, col 6.0, facing down
+  D: power, 1 hp, row 0.0, col 12.0, facing right
+
+=== ITEM 53
+The plan: "Drive right through the brick wall, then position to shoot enemy A from behind. Track new enemy C appearing at column 0."
+The question: is what the plan says about that an enemy called C is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: power, 1 hp, row 11.2, col 22.0, facing down
+  B: power, 1 hp, row 0.0, col 16.3, facing left
+
+=== ITEM 54
+The plan: "Use the shield to hunt: drive left toward col 2 to get a shot at power tank I in the top-left, then face up and fire."
+The question: is what the plan says about that an enemy called I is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  H: power, 1 hp, row 10.0, col 21.4, facing left
+  I: power, 1 hp, row 4.9, col 2.0, facing up
+  J: power, 1 hp, row 7.0, col 3.4, facing left
+
+=== ITEM 55
+The plan: "Drive up to go around the brick wall on my left, then head right toward col 15-16 where a power-up star will appear. Watch for enemy A appearing at col 24."
+The question: is what the plan says about that an enemy called A is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  (none)
+
+=== ITEM 56
+The plan: "Shift right to col 2 so I can drive down column 2-3 toward A and C, facing down to shoot through the brick at C once my gun is free. Then get down to A, which is shooting the eagle's left wall."
+The question: is what the plan says about which way enemy C faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: power, 1 hp, row 24.0, col 4.8, facing right
+  C: power, 1 hp, row 22.0, col 1.2, facing right
+  E: power, 1 hp, row 0.0, col 19.7, facing left
+
+=== ITEM 57
+The plan: "My bullet is already flying toward G. Wait for it to hit, then reposition to defend the OPEN right side of the eagle's wall from enemy I approaching from the top right."
+The question: is what the plan says about that an enemy called I is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  E: armor, 3 hp, row 20.0, col 7.1, facing left
+  F: armor, 4 hp, row 22.0, col 7.8, facing left
+  G: armor, 3 hp, row 10.0, col 13.9, facing left
+  I: armor, 3 hp, row 11.9, col 24.0, facing up
+
+=== ITEM 58
+The plan: "Move into the left lane to flank C, which is facing down; avoid wasting shots into the steel ahead."
+The question: is what the plan says about which way enemy C faces consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  A: armor, 2 hp, row 12.0, col 7.0, facing right
+  B: armor, 4 hp, row 0.0, col 10.0, facing right
+  C: armor, 4 hp, row 8.8, col 0.0, facing down
+
+=== ITEM 59
+The plan: "Drive left 6 cells to col 3 along row 2, then turn down and fire at fast enemy D (carries a power-up), which is 0.8 cells below the spot. D faces down, so it is not aimed at me."
+The question: is what the plan says about that an enemy called D is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  D: fast, 1 hp, row 4.8, col 2.0, facing down
+
+=== ITEM 60
+The plan: "Move up to get out of the base and position to intercept enemies. Enemy A is appearing at col 12, so I'll head up the center-left corridor to be ready to shoot it."
+The question: is what the plan says about that an enemy called A is on the field consistent with the list below?
+ENEMIES ON THE FIELD (what the model was shown):
+  (none)

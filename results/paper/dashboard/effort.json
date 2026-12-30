@@ -1,0 +1,56 @@
+[
+ {
+  "setting": "Built-in game AI",
+  "wins": 25,
+  "games": 32,
+  "win_rate_pct": 78.1,
+  "kills_per_game": 17.8,
+  "s_per_answer": null,
+  "usd_per_game": null
+ },
+ {
+  "setting": "Claude Haiku 5.5, medium",
+  "wins": 17,
+  "games": 32,
+  "win_rate_pct": 53.1,
+  "kills_per_game": 15.6,
+  "s_per_answer": 4.0,
+  "usd_per_game": 0.078
+ },
+ {
+  "setting": "Claude Haiku 5.5, high",
+  "wins": 20,
+  "games": 32,
+  "win_rate_pct": 62.5,
+  "kills_per_game": 16.4,
+  "s_per_answer": 6.1,
+  "usd_per_game": 0.11
+ },
+ {
+  "setting": "Claude Sonnet 5.5, medium",
+  "wins": 11,
+  "games": 32,
+  "win_rate_pct": 34.4,
+  "kills_per_game": 15.7,
+  "s_per_answer": 1.4,
+  "usd_per_game": 0.65
+ },
+ {
+  "setting": "Claude Sonnet 5.5, high",
+  "wins": 18,
+  "games": 32,
+  "win_rate_pct": 56.2,
+  "kills_per_game": 17.1,
+  "s_per_answer": 5.4,
+  "usd_per_game": 1.209
+ },
+ {
+  "setting": "gpt-6-luna, medium",
+  "wins": 16,
+  "games": 32,
+  "win_rate_pct": 50.0,
+  "kills_per_game": 15.8,
+  "s_per_answer": 7.1,
+  "usd_per_game": 0.097
+ }
+]

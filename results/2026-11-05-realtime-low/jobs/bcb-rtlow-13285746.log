@@ -1,0 +1,11 @@
+key file read and removed
+rtlow-bh: code b52a08c on node-36, started 2026-11-06T02:11:38Z 
+== rtl-bh-haiku.txt
+  33 of 33 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 0/33 (0%, 95% CI 0%-10%); base lost 14
+  mean kills 3.55 (95% CI 2.30-4.91)
+  answers per game 39, 1.2 s per answer, unusable replies 0; cost $0.423 ($0.013 a game), plus $0.013 for 33 answers that arrived after their game ended
+  real-time clock: 0 of 1282 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.03 s; 0 answers delayed by a retried request
+haiku: 33 logs; replay problems 0; results {'dead': 19, 'eagle': 14}; rules same as Table 6 33/33; first turn same 33/33; effort low, cache_rules False, cap None
+finished 2026-11-06T02:14:27Z

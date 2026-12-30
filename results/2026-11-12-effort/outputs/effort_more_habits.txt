@@ -1,0 +1,24 @@
+1. In the line below an appearing enemy (within 12 cells, line clear, no shield): what the answer did, and lives
+lost within 1.5 s; the same place below a spawn point with nothing appearing as the control.
+player        moments  shoot up  leave  stay  lost: moment  control
+Sonnet-medium       8       25%    12%   62%           38%       8%
+Sonnet-high        28       71%    11%   18%            0%       3%
+Haiku-medium        6        0%    33%   67%            0%       4%
+Haiku-high          6       33%     0%   67%            0%       3%
+
+2. Back-and-forth driving. Calm reversal: a drive followed in the next answer by a drive the opposite way, with
+no DANGER entry in either turn, no kill and no bullet on the field. Straightness: over 3 s (6 answers) without a
+lost life, the distance between start and end over the distance driven (1 = a straight line).
+player            calm reversals per 1000 answers        straightness
+Sonnet-medium                30.5 ( 22.4- 39.2)           0.67 (0.64-0.70)
+Sonnet-high                  28.7 ( 20.8- 37.5)           0.74 (0.70-0.77)
+Haiku-medium                 37.3 ( 29.1- 46.3)           0.67 (0.63-0.71)
+Haiku-high                   37.7 ( 31.0- 44.9)           0.67 (0.63-0.70)
+
+3. Plans that talk about what will happen next (word patterns in the tool's FUT), and in-place shots with the gun
+ready: at a line holding no enemy now, against at an enemy, the share whose plan talks about what will happen.
+player   words a plan  future talk  shots at an empty line  shots at an enemy
+Sonnet-medium         22.6          18%             20% of  173         5% of  241
+Sonnet-high         21.7          31%             55% of  117         6% of  218
+Haiku-medium         34.1          10%              7% of   75         9% of  234
+Haiku-high         35.4          13%             29% of   49         9% of  247

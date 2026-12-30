@@ -1,0 +1,5 @@
+sweep ammo30-luna-a: 1 games, 1 at a time, code 701d75a
+Sweep ammo30-luna-a: global.openai.gpt-6-luna (medium effort), turn mode, code 701d75a
+  0 of 1 games played to the end (1 stopped or failed)
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  ammo          14     0    47.0      93       4.0  0.039

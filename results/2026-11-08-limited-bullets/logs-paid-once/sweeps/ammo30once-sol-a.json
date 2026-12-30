@@ -1,0 +1,34 @@
+{
+ "label": "ammo30once-sol-a",
+ "started": "20261108T213034Z",
+ "commit": "ce656c3",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "log": "20261108T213034Z_ammo30once-sol-a_openai-global.openai.gpt-6.1-sol_turn_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 6,
+   "log": "20261108T213034Z_ammo30once-sol-a_openai-global.openai.gpt-6.1-sol_turn_stage10_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "openai",
+  "model": "global.openai.gpt-6.1-sol",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 1.2,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+  "max_output_tokens": 2048,
+  "prompt_version": "1.2-ammo2",
+  "team": "none",
+  "cache_rules": true,
+  "hard_max_cost": 4.4
+ }
+}

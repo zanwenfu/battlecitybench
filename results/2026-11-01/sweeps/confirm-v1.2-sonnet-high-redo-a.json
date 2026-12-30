@@ -1,0 +1,22 @@
+{
+ "label": "confirm-v1.2-sonnet-high-redo-a",
+ "started": "20261102T032208Z",
+ "commit": "62222f1",
+ "games": [
+  {
+   "stage": 3,
+   "seed": 6,
+   "log": "20261102T032208Z_confirm-v1.2-sonnet-high-redo-a_anthropic-claude-sonnet-5-5_turn_stage3_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180,
+  "max_cost": 2.5,
+  "dry_run": false
+ }
+}

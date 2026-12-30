@@ -1,0 +1,9 @@
+{
+  "model": "global.openai.gpt-6.1-sol",
+  "asked": 95,
+  "of": 95,
+  "unusable": 0,
+  "cost_usd": 0.337857,
+  "estimate": 0.4,
+  "stopped": false
+}

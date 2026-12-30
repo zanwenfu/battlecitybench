@@ -1,0 +1,11 @@
+# Broken on purpose (Amendment 3 dry run): the report and the recheck on stand-in rows (practice games relabelled; scratchpad only)
+duplicated game:
+heed (1, 49) twice
+a game with a replay problem:
+replay problems in STANDIN-pf-AB-6-49
+a missing game (sp-BB, map 7, variation 50):
+sp-BB: 1 games missing
+the recheck on a report with two numbers changed (the slope +0.01; pf F1's top +0.1):
+DIFF pf F1: end 5.3 kept False True
+DIFF trend b10 1.63 1.64
+2 DIFFERENCES

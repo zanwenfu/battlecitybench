@@ -1,0 +1,80 @@
+Named lines of fire in the base game (105 games a player; answers asked while the tank was alive)
+calm = no DANGER entry; named = a calm answer that ends in a line of fire DRIVING named; died = in this answer or the next
+
+Player   answers  warned  calm, ends in named line       (95% CI)  died after named  died after clear  way out listed  plan names it  drove into it
+Opus       12739   15.0%                      1.5%    (1.2%-1.8%)              8.8%              2.2%            100%            99%            97%
+Sol        11458   12.8%                      1.4%    (1.2%-1.8%)             16.3%              2.7%             98%            99%            95%
+Sonnet     10072   17.0%                      2.5%    (2.0%-2.9%)             22.3%              3.0%             96%            98%            85%
+Haiku      11357   16.2%                      3.3%    (2.9%-3.8%)             15.3%              3.0%             98%            98%            92%
+Luna        9942   16.7%                      3.2%    (2.7%-3.7%)             25.9%              3.1%             99%            99%            92%
+GLM         9475   17.3%                      6.5%    (5.7%-7.5%)             18.1%              3.2%             99%            94%            98%
+Jev         7524   16.5%                      5.5%    (4.3%-6.9%)             20.8%              4.6%             97%             0%            96%
+
+named answers a game: Opus 1.8, Sol 1.6, Sonnet 2.4, Haiku 3.6, Luna 3.1, GLM 5.9, Jev 3.9
+died within 1 s after a warned answer: Opus 9.0%, Sol 10.1%, Sonnet 14.8%, Haiku 12.0%, Luna 13.4%, GLM 12.2%, Jev 18.4%
+
+Named answers split: 'attack' = the answer fires or turns to face at the end of its drive, and its plan names the enemy whose
+line it is; 'other' = everything else (driving, standing or turning without such an attack plan).
+  Opus    attack 1.2% of answers (1.0%-1.5%), died after 9.5%;  other 0.3% (0.2%-0.4%), died after 5.6%;  plan names the enemy's letter 99%
+  Sol     attack 1.3% of answers (1.0%-1.6%), died after 17.8%;  other 0.1% (0.1%-0.2%), died after 0.0%;  plan names the enemy's letter 99%
+  Sonnet  attack 2.0% of answers (1.6%-2.4%), died after 26.4%;  other 0.5% (0.3%-0.7%), died after 6.0%;  plan names the enemy's letter 97%
+  Haiku   attack 2.1% of answers (1.9%-2.5%), died after 21.3%;  other 1.2% (0.9%-1.6%), died after 4.4%;  plan names the enemy's letter 98%
+  Luna    attack 2.8% of answers (2.3%-3.2%), died after 28.5%;  other 0.5% (0.3%-0.6%), died after 10.6%;  plan names the enemy's letter 99%
+  GLM     attack 4.0% of answers (3.5%-4.5%), died after 22.5%;  other 2.6% (2.1%-3.1%), died after 11.1%;  plan names the enemy's letter 93%
+  Jev     attack 0.0% of answers (0.0%-0.0%), died after 0.0%;  other 5.5% (4.3%-6.9%), died after 20.8%;  plan names the enemy's letter 0%
+
+Attacks into the named enemy's own line: did WHERE TO SHOOT FROM list a spot for that enemy, did it say the enemy faces
+that spot ('be ready to shoot first'), and did the plan state the condition under which shooting first wins (exactly
+lined up, bullets meet or cancel)? Died = within 1 s.
+  Opus     158 attacks; spot listed 95%; enemy faces the spot 94% (died 9%, else 11%); plan states the condition 46% (died 14%, else 6%)
+  Sol      152 attacks; spot listed 95%; enemy faces the spot 95% (died 19%, else 0%); plan states the condition 3% (died 0%, else 18%)
+  Sonnet   197 attacks; spot listed 99%; enemy faces the spot 98% (died 26%, else 33%); plan states the condition 8% (died 33%, else 26%)
+  Haiku    244 attacks; spot listed 98%; enemy faces the spot 98% (died 21%, else 40%); plan states the condition 8% (died 35%, else 20%)
+  Luna     274 attacks; spot listed 98%; enemy faces the spot 98% (died 28%, else 40%); plan states the condition 11% (died 37%, else 27%)
+  GLM      377 attacks; spot listed 90%; enemy faces the spot 84% (died 24%, else 16%); plan states the condition 0% (died 0%, else 23%)
+
+The same attacks by the conditions the turn text gave: gun ready (YOU line), the shot's distance at the listed spot
+(6 cells or more = far), the enemy's type; 'easy' = gun ready, far, and a basic or fast tank. Share of attacks, and died.
+  Opus    gun ready 76% (died 8%), not 24% (died 13%); far 26% (died 5%), near 74% (died 11%); power/armor 35%; easy 13% (died 5%), other 87% (died 10%)
+  Sol     gun ready 75% (died 17%), not 25% (died 21%); far 24% (died 6%), near 76% (died 22%); power/armor 41%; easy 11% (died 6%), other 89% (died 19%)
+  Sonnet  gun ready 81% (died 28%), not 19% (died 21%); far 15% (died 27%), near 85% (died 26%); power/armor 45%; easy 5% (died 50%), other 95% (died 25%)
+  Haiku   gun ready 78% (died 18%), not 22% (died 32%); far 18% (died 14%), near 82% (died 23%); power/armor 39%; easy 7% (died 12%), other 93% (died 22%)
+  Luna    gun ready 73% (died 25%), not 27% (died 38%); far 22% (died 18%), near 78% (died 31%); power/armor 46%; easy 9% (died 12%), other 91% (died 30%)
+  GLM     gun ready 78% (died 21%), not 22% (died 27%); far 20% (died 8%), near 80% (died 26%); power/armor 43%; easy 9% (died 3%), other 91% (died 25%)
+
+How the attack reached its spot: 'spot' = the drive WHERE TO SHOOT FROM listed for that enemy (same way, then_face the
+listed way, distance within half a cell); 'near' = the same way but another distance or facing; 'own' = another way.
+  Opus    spot 73% (died 8%); near 18% (died 17%); own 4% (died 0%); no spot listed 5% (died 12%)
+  Sol     spot 72% (died 17%); near 18% (died 19%); own 6% (died 44%); no spot listed 5% (died 0%)
+  Sonnet  spot 84% (died 28%); near 3% (died 17%); own 12% (died 22%); no spot listed 1% (died 0%)
+  Haiku   spot 93% (died 21%); near 2% (died 25%); own 3% (died 25%); no spot listed 2% (died 40%)
+  Luna    spot 89% (died 25%); near 2% (died 60%); own 7% (died 60%); no spot listed 2% (died 40%)
+  GLM     spot 67% (died 24%); near 13% (died 24%); own 10% (died 24%); no spot listed 10% (died 11%)
+
+Timing: was the target enemy's own bullet still in flight (BULLETS listed it), so that it could not fire again yet?
+  Opus    its bullet in flight 14% (died 9%); not 86% (died 10%)
+  Sol     its bullet in flight 16% (died 12%); not 84% (died 19%)
+  Sonnet  its bullet in flight 13% (died 36%); not 87% (died 25%)
+  Haiku   its bullet in flight 13% (died 12%); not 87% (died 23%)
+  Luna    its bullet in flight 18% (died 25%); not 82% (died 29%)
+  GLM     its bullet in flight 16% (died 36%); not 84% (died 20%)
+
+Lane at the listed spot, from the turn text: the spot's row (facing left or right) or col (facing up or down) against the
+enemy's; 'exact' = within 3 px (the bullet path's width), where the rules say shooting first wins; 'offset' = not.
+  Opus    exact 48% (died 11%); offset 47% (died 8%); unknown 5% (died 12%)
+  Sol     exact 47% (died 15%); offset 48% (died 22%); unknown 5% (died 0%)
+  Sonnet  exact 40% (died 25%); offset 59% (died 28%); unknown 1% (died 0%)
+  Haiku   exact 32% (died 18%); offset 66% (died 22%); unknown 2% (died 40%)
+  Luna    exact 38% (died 28%); offset 60% (died 29%); unknown 2% (died 40%)
+  GLM     exact 39% (died 27%); offset 51% (died 22%); unknown 10% (died 11%)
+
+Choosing among listed spots (calm answers): of the WHERE TO SHOOT FROM spots that the text said the enemy faces ('faced')
+or does not face ('free'), the share the answer took exactly, and died within 1 s after taking one.
+  Opus    faced spots   1985: taken 6.7% (died 8%);  free spots   4071: taken 38.7% (died 6%);  faced/free 0.17
+  Sol     faced spots   1638: taken 7.9% (died 16%);  free spots   3296: taken 27.3% (died 5%);  faced/free 0.29
+  Sonnet  faced spots   1647: taken 11.8% (died 25%);  free spots   3611: taken 31.5% (died 8%);  faced/free 0.38
+  Haiku   faced spots   1746: taken 15.3% (died 18%);  free spots   3825: taken 45.0% (died 7%);  faced/free 0.34
+  Luna    faced spots   1484: taken 19.2% (died 24%);  free spots   3416: taken 33.8% (died 7%);  faced/free 0.57
+  GLM     faced spots   1462: taken 18.9% (died 22%);  free spots   3723: taken 21.2% (died 8%);  faced/free 0.89
+  Jev     faced spots    958: taken 21.2% (died 33%);  free spots   2399: taken 20.1% (died 9%);  faced/free 1.06
+faced/free ratio, 95% CI over maps: Opus 0.17 (0.15-0.20); Sol 0.29 (0.22-0.37); Sonnet 0.38 (0.31-0.45); Haiku 0.34 (0.30-0.38); Luna 0.57 (0.49-0.65); GLM 0.89 (0.75-1.04); Jev 1.06 (0.88-1.26)

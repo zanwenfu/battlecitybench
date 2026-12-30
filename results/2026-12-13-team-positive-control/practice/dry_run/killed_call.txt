@@ -1,0 +1,1 @@
+2026-12-13T22:08:16Z batch v26_sp: 1 logs of a killed call moved to counted/killed/v26_sp_20261213T220816Z; the batch is played again from its first game

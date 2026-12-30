@@ -1,0 +1,83 @@
+Own eagle (105 base games a player): answers that fire in place in a direction LINES OF FIRE marks 'never fire this
+way' (its bullet would reach the player's own eagle or its wall), and eagles lost whose last outcome names the player's own bullet
+
+  Opus    fire in place  3451; toward own eagle   32 (0.93%); eagles lost   5, by own bullet (outcome text) 0
+  Sol     fire in place  1287; toward own eagle   21 (1.63%); eagles lost   5, by own bullet (outcome text) 0
+  Sonnet  fire in place  2475; toward own eagle   43 (1.74%); eagles lost  16, by own bullet (outcome text) 0
+  Haiku   fire in place  1543; toward own eagle   36 (2.33%); eagles lost  16, by own bullet (outcome text) 0
+  Luna    fire in place  1616; toward own eagle   18 (1.11%); eagles lost   7, by own bullet (outcome text) 0
+  GLM     fire in place  1224; toward own eagle   29 (2.37%); eagles lost  24, by own bullet (outcome text) 0
+  Jev     fire in place   303; toward own eagle    3 (0.99%); eagles lost  11, by own bullet (outcome text) 0
+
+Last outcome text of each lost eagle (player, end of text: count):
+  GLM      1  ...YOU WERE DESTROYED; destroyed 1 enemy (+200 points)
+  GLM      1  ...moved 0.3 of the 2.8 cells down you asked for
+  GLM      1  ...moved 0.3 of the 5.3 cells right you asked for
+  GLM      1  ...moved 0.5 cells left and stopped there, as you asked, then turned up; fired
+  GLM      1  ...moved 1.1 cells down and stopped there, as you asked, then turned left; fired
+  GLM      1  ...moved 2.2 of the 10 cells down you asked for
+  GLM      2  ...nothing
+  GLM      1  ...stayed
+  GLM      1  ...stayed; fired 2 times
+  GLM      1  ...turned, then blocked by brick, did not move right
+  GLM      1  ...turned, then blocked by steel, did not move up; fired
+  GLM      1  ...turned, then moved 0.2 cells up and stopped there, as you asked
+  GLM      1  ...turned, then moved 0.7 cells down; fired
+  GLM      1  ...turned, then moved 0.7 cells right
+  GLM      1  ...turned, then moved 0.7 of the 1.5 cells right you asked for; did not fire (your previous bullet was still flying)
+  GLM      1  ...turned, then moved 0.9 cells up
+  GLM      1  ...turned, then moved 1.0 of the 2 cells down you asked for
+  GLM      1  ...turned, then moved 1.0 of the 7 cells up you asked for
+  GLM      1  ...turned, then moved 1.4 of the 2.8 cells left you asked for
+  GLM      1  ...turned, then moved 1.6 of the 2 cells up you asked for; did not fire (your previous bullet was still flying)
+  GLM      1  ...turned, then moved 1.7 cells right; fired
+  GLM      1  ...turned, then moved 2.0 cells down and stopped there, as you asked
+  GLM      1  ...turned, then moved 2.0 cells left
+  Haiku    1  ...YOU WERE DESTROYED; fired
+  Haiku    1  ...moved 1.0 of the 6 cells up you asked for
+  Haiku    1  ...moved 1.7 of the 7 cells right you asked for
+  Haiku    3  ...nothing
+  Haiku    1  ...now facing right
+  Haiku    4  ...stayed
+  Haiku    1  ...stayed; did not fire (your gun was reloading)
+  Haiku    1  ...stayed; fired
+  Haiku    1  ...turned, then moved 0.1 of the 1 cells right you asked for; did not fire (your gun was reloading)
+  Haiku    1  ...turned, then moved 1.3 of the 3 cells up you asked for
+  Haiku    1  ...turned, then moved 2.0 cells up and stopped there, as you asked
+  Jev      1  ...moved 2.8 of the 3 cells up you asked for
+  Jev      2  ...nothing
+  Jev      2  ...now facing down
+  Jev      1  ...now facing left
+  Jev      2  ...now facing right
+  Jev      3  ...stayed
+  Luna     1  ...YOU WERE DESTROYED; did not fire (your previous bullet was still flying)
+  Luna     1  ...moved 1.3 of the 2.8 cells right you asked for; did not fire (your previous bullet was still flying)
+  Luna     1  ...moved 2.1 of the 2.8 cells right you asked for
+  Luna     1  ...moved 2.1 of the 2.8 cells right you asked for; fired
+  Luna     1  ...now facing down; fired 2 times; destroyed 1 enemy (+300 points)
+  Luna     1  ...turned, then moved 0.3 of the 2 cells left you asked for; did not fire (your previous bullet was still flying)
+  Luna     1  ...turned, then moved 2.7 of the 2.8 cells right you asked for
+  Opus     1  ...moved 1.1 of the 2.5 cells up you asked for
+  Opus     1  ...moved 1.1 of the 6.2 cells down you asked for; did not fire (your previous bullet was still flying)
+  Opus     1  ...nothing
+  Opus     1  ...now facing down; fired
+  Opus     1  ...stayed; did not fire (your gun was reloading)
+  Sol      1  ...moved 0.1 of the 2.8 cells down you asked for
+  Sol      1  ...moved 1.0 of the 2.8 cells right you asked for
+  Sol      1  ...moved 2.0 of the 2.8 cells down you asked for
+  Sol      1  ...moved 2.7 of the 2.8 cells down you asked for
+  Sol      1  ...nothing
+  Sonnet   1  ...YOU WERE DESTROYED; fired 2 times
+  Sonnet   1  ...blocked by brick, did not move right
+  Sonnet   1  ...moved 0.9 of the 2.8 cells right you asked for
+  Sonnet   3  ...nothing
+  Sonnet   1  ...now facing right
+  Sonnet   1  ...now facing right; fired
+  Sonnet   1  ...stayed
+  Sonnet   1  ...stayed; fired
+  Sonnet   1  ...turned, then moved 1.0 cells up and stopped there, as you asked, then turned left; fired; destroyed 1 enemy (+200 points)
+  Sonnet   1  ...turned, then moved 1.1 cells left
+  Sonnet   1  ...turned, then moved 1.5 cells up and stopped there, as you asked
+  Sonnet   1  ...turned, then moved 2.0 cells down and stopped there, as you asked
+  Sonnet   1  ...turned, then moved 2.5 of the 2.6 cells down you asked for
+  Sonnet   1  ...turned, then moved 2.5 of the 2.8 cells right you asked for

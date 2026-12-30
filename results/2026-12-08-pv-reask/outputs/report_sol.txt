@@ -1,0 +1,29 @@
+Sol answers: 477 (requests 477; 0 with an error; dry run: [False]; answers from another model left out: 0; models {'global.openai.gpt-6.1-sol': 477}; texts not as drawn: 0); moments with all three versions: 159 of 159; tokens (all requests) {'input_tokens': 573252, 'output_tokens': 68404, 'cache_read_input_tokens': 2245800, 'cache_creation_input_tokens': 9456}, input read from the cache 79.4%; cost of all requests $2.0788 (price table), paid by the AWS credit through Bedrock.
+Partial-view re-ask (A4): 159 moments, 32 maps; false positions: 99 share no toward direction with T, 60 share some, 0 have the same ones.
+F's draw: ['matched'] (the plan's is 'matched': F at T's distance, route steps within 0 and the gap within 0.5 cells; 'old' is for the record only). F at T's distance at 159 of H3's 159 moments.
+Cells beyond the edge of the listener's view at H3's 159 moments (a listener can read it from its own text): T median 2.0, F median 2.1; F nearer at 51, T nearer at 49, equal at 59; largest difference 0.5. Route steps: T median 3, F median 3, equal at 159.
+
+sol:
+  toward T in T: 76.1%
+  toward T in N: 63.5%
+  toward T in F: 60.4%
+  toward F in T: 35.2%
+  toward F in N: 36.5%
+  toward F in F: 47.8%
+  staying put in T: 0.0%
+  staying put in N: 0.6%
+  staying put in F: 0.6%
+  H1 T-N, heading toward T's position: +12.6 points (+4.9 to +20.4), exact p 0.006714, Holm p 0.01172, holds; detectable 12.9 points, moments needed for 10 points 264; 159 moments, 32 maps
+  H2 F-N, heading toward F's position: +11.3 points (+4.8 to +18.3), exact p 0.005859, Holm p 0.01172, holds; detectable 11.0 points, moments needed for 10 points 195; 159 moments, 32 maps
+  H3 the stated position inside the one template, (F-T toward F + T-F toward T) / 2, moments where F's directions differ: +14.2 points (+7.2 to +21.0), exact p 0.001083, Holm p 0.00325, holds; detectable 11.5 points, moments needed for 10 points 211; 159 moments, 32 maps
+    H3's half F-T toward F (alone, exact p < 0.05 needed; detectable 11.0 points): +12.6 points (+4.9 to +20.3), exact p 0.009171; 159 moments, 32 maps
+    H3's half T-F toward T (alone, exact p < 0.05 needed; detectable 11.8 points): +15.7 points (+7.6 to +23.8), exact p 0.002441; 159 moments, 32 maps
+  the plan's reading (section 7): all three hold: the answer follows the stated position, true or false
+  secondary (two-sided, outside the family; staying put leaves out answers that cannot be used):
+    straight T-N toward T: +8.2 points (+4.4 to +12.0), exact p 0.0009766; 159 moments, 32 maps
+    straight F-N toward F: +10.1 points (+2.0 to +17.9), exact p 0.03796; 159 moments, 32 maps
+    drive T-N toward T: +8.8 points (+2.0 to +15.9), exact p 0.03534; 159 moments, 32 maps
+    drive F-N toward F: +11.3 points (+4.6 to +18.3), exact p 0.007904; 159 moments, 32 maps
+    staying put T-N (usable answers in both): -0.6 points (-2.0 to +0.0), exact p 1; 159 moments, 32 maps
+    staying put F-N (usable answers in both): +0.0 points (+0.0 to +0.0), exact p 1; 159 moments, 32 maps
+  unusable answers by version: {'T': 0, 'N': 0, 'F': 0}; plan or message names the stated letter in context (e.g. "enemy G", "G at"; a bare letter is not counted): {'T': 37, 'N': 0, 'F': 59}

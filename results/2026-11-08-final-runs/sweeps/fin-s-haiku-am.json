@@ -1,0 +1,29 @@
+{
+ "label": "s-haiku-am",
+ "started": "20261109T042621Z",
+ "commit": "",
+ "games": [
+  {
+   "stage": 2,
+   "seed": 6,
+   "log": "20261109T042621Z_s-haiku-am_anthropic-claude-haiku-5-5_turn_stage2_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.07,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+  "max_output_tokens": null,
+  "prompt_version": "1.2-ammo2",
+  "team": "none",
+  "cache_rules": false,
+  "hard_max_cost": 0.25
+ }
+}

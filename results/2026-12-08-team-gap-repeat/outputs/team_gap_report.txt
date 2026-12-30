@@ -1,0 +1,24 @@
+5 arms, maps 1-35, variations 17,18,19, from 2 folder(s), all of commit 98f0fe1666aff1a708593c2ffaea2457092588cd: 105 pairs a contrast. Decisions (Amendment 1): JNT3 runs; the margin reading is used.
+  G, the gap: HEED - SEP3: +3 games of 105 (+2.86 points); exact two-sided p 0.7934 (Holm over G and E: 1.0000); 95% interval -12 to +17 games (-11.43 to +16.19 points)
+     reading: not found
+  T, the tie: JNT5 - SEP5: +9 games of 105 (+8.57 points); exact two-sided p 0.2041; 95% interval -3 to +21 games (-2.86 to +20.00 points)
+     reading: (d) inconclusive: a gain of the weaker level's size is not ruled out
+     (also: inside +-10.5 no; upper end 12 games or fewer no; upper end +21 games)
+  E, equal computation: SEP5 - JNT3: +4 games of 105 (+3.81 points); exact two-sided p 0.6313 (Holm over G and E: 1.0000); 95% interval -8 to +16 games (-7.62 to +15.24 points)
+     reading: not found
+  descriptive, no test: JNT3 - SEP3: +11 games (+10.48 points); exact p 0.1090; interval -1 to +23 games
+
+Each arm, no test (seconds to clear: the game's seconds if won, else 180):
+  arm    games  won base lost both out time  kills s to clear hits on mate joint differs
+  HEED     105   53        16       36    0  15.91      122.8         0.94              
+  SEP3     105   50        28       27    0  15.62      124.0         2.94              
+  JNT3     105   61        23       21    0  16.68      112.4         2.50         32.1%
+  SEP5     105   65        20       20    0  16.62      107.3         3.82              
+  JNT5     105   74        18       13    0  17.81       95.3         2.84         31.2%
+
+Pooled over November and December (descriptive, no test; 210 pairs, each map with its six variations):
+  HEED - SEP3: +18 games of 210 (+8.57 points); exact p 0.1342; interval -3 to +39 games (-1.43 to +18.57 points)
+  JNT5 - SEP5: +9 games of 210 (+4.29 points); exact p 0.4152; interval -10 to +28 games (-4.76 to +13.33 points)
+  SEP5 - JNT3: +16 games of 210 (+7.62 points); exact p 0.0761; interval +0 to +32 games (+0.00 to +15.24 points)
+  JNT3 - SEP3: +24 games of 210 (+11.43 points); exact p 0.0064; interval +9 to +39 games (+4.29 to +18.57 points)
+RESULT: G: not found; T: (d); E: not found

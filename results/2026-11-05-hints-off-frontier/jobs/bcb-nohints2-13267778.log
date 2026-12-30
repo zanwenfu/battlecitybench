@@ -1,0 +1,32 @@
+key file read and removed
+nohints2-b: code b52a08c on node-42, started 2026-11-05T07:56:06Z
+== nf-b-opus-b.txt
+  4 of 4 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 1/4 (25%, 95% CI 5%-70%); base lost 0
+  mean kills 13.00 (95% CI 6.50-19.50)
+  answers per game 93, 7.4 s per answer, unusable replies 0; cost $6.060 ($1.515 a game)
+== nf-b-opus.txt
+  OVER THE ESTIMATE: the spend $70.601 passed --estimate $70.60; every game still plays to its end (emergency stop at $141.00)
+  30 of 30 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 15/30 (50%, 95% CI 33%-67%); base lost 1
+  mean kills 17.30 (95% CI 15.93-18.47)
+  answers per game 133, 7.8 s per answer, unusable replies 0; cost $70.717 ($2.357 a game)
+== nf-b-sol-b.txt
+  4 of 4 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 2/4 (50%, 95% CI 15%-85%); base lost 0
+  mean kills 17.25 (95% CI 14.50-20.00)
+  answers per game 126, 5.5 s per answer, unusable replies 0; cost $1.770 ($0.443 a game)
+== nf-b-sol.txt
+  30 of 30 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 13/30 (43%, 95% CI 27%-61%); base lost 0
+  mean kills 15.77 (95% CI 13.90-17.47)
+  answers per game 115, 6.2 s per answer, unusable replies 0; cost $12.584 ($0.419 a game)
+nf-b-opus-b 4 logs; replay problems 0 ; results {'won': 1, 'dead': 3}
+nf-b-opus 30 logs; replay problems 0 ; results {'won': 15, 'eagle': 1, 'dead': 14}
+nf-b-sol-b 4 logs; replay problems 0 ; results {'won': 2, 'dead': 2}
+nf-b-sol 30 logs; replay problems 0 ; results {'won': 13, 'dead': 17}
+finished 2026-11-05T08:19:59Z

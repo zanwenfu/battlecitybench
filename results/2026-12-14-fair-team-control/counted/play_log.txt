@@ -1,0 +1,34 @@
+# The three counted batches (fc_teams.py, one process each, nice -n 10, laptop); times US Eastern
+
+ 9:39  up 34 days, 21:45, 16 users, load averages: 1.88 2.84 3.22
+Tue Dec 15 09:39:21 EST 2026
+heed: 70 games, 35 won
+pr-AB: 70 games, 33 won
+pr-BA: 70 games, 36 won
+pr-AA: 70 games, 36 won
+pr-BB: 70 games, 34 won
+replay problems in 0 games
+nice -n 10 ${BCB_REPO}/.venv/bin/python      298.58s user 22.90s system 175% cpu 3:03.09 total
+Tue Dec 15 09:42:24 EST 2026
+
+ 9:42  up 34 days, 21:48, 17 users, load averages: 3.42 3.19 3.29
+Tue Dec 15 09:42:40 EST 2026
+heed: 70 games, 43 won
+pr-AB: 70 games, 32 won
+pr-BA: 70 games, 36 won
+pr-AA: 70 games, 34 won
+pr-BB: 70 games, 37 won
+replay problems in 0 games
+nice -n 10 ${BCB_REPO}/.venv/bin/python      296.42s user 22.52s system 173% cpu 3:03.36 total
+Tue Dec 15 09:45:43 EST 2026
+
+ 9:45  up 34 days, 21:51, 17 users, load averages: 2.62 2.98 3.18
+Tue Dec 15 09:45:50 EST 2026
+heed: 70 games, 30 won
+pr-AB: 70 games, 27 won
+pr-BA: 70 games, 32 won
+pr-AA: 70 games, 31 won
+pr-BB: 70 games, 29 won
+replay problems in 0 games
+nice -n 10 ${BCB_REPO}/.venv/bin/python      285.43s user 20.93s system 175% cpu 2:54.65 total
+Tue Dec 15 09:48:45 EST 2026

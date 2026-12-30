@@ -1,0 +1,27 @@
+sweep adv-b2-luna-noa-1: 17 games, 35 at a time, code 90ad74e
+Sweep adv-b2-luna-noa-1: global.openai.gpt-6-luna (medium effort), realtime mode, code 90ad74e
+  17 of 17 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      2    6  eagle         10     2    67.2       7       9.3  0.006
+      4    6  dead           1     3    53.4       6       8.4  0.004
+      6    6  dead           2     3    23.4       2       7.0  0.001
+      8    6  dead          13     3    85.0       7      11.8  0.007
+     10    6  dead           6     3    49.2       5       8.5  0.004
+     12    6  dead           7     3    69.3       7       8.1  0.005
+     14    6  dead          11     3    64.8       8       7.9  0.005
+     16    6  dead          10     3    53.3       5       8.6  0.004
+     18    6  eagle          4     2    61.4       6       9.7  0.005
+     20    6  dead           5     3    41.2       3      10.7  0.003
+     22    6  eagle          7     1    36.1       4       7.9  0.003
+     24    6  eagle          1     2    38.4       3      11.4  0.003
+     26    6  dead           0     3    33.6       4       7.7  0.003
+     28    6  eagle          0     1    16.4       1      13.2  0.001
+     30    6  dead           4     3    30.1       2       6.7  0.001
+     32    6  dead           4     3    87.0       9       9.2  0.007
+     34    6  dead           8     3    56.7       8       6.6  0.005
+  wins 0/17 (0%, 95% CI 0%-18%); base lost 5
+  mean kills 5.47 (95% CI 3.71-7.29)
+  mean lives lost 2.59 (95% CI 2.24-2.88)
+  mean game seconds 50.97 (95% CI 41.76-60.06)
+  answers per game 5, 9.0 s per answer, unusable replies 0; cost $0.066 ($0.004 a game), plus $0.017 for 17 answers that arrived after their game ended
+  real-time clock: 0 of 87 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 1 answers delayed by a retried request

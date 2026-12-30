@@ -1,0 +1,25 @@
+sweep race2: 12 games, 12 at a time, code 43864e9
+Duels race2: haiku, luna, jev, code 43864e9
+  12 of 12 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  haiku        jev          p1       13-9 power-ups   60.0     238  0.087
+      1    6  haiku        luna         p2       11-13 power-ups   60.0     238  0.133
+      1    6  jev          haiku        p2       9-15 power-ups   60.0     238  0.084
+      1    6  jev          luna         p2       11-13 power-ups   60.0     238  0.109
+      1    6  luna         haiku        p1       12-11 power-ups   60.0     238  0.138
+      1    6  luna         jev          p1       13-10 power-ups   60.0     238  0.109
+     15    6  haiku        jev          p1       22-1 power-ups   60.0     238  0.080
+     15    6  haiku        luna         p1       13-11 power-ups   60.0     238  0.134
+     15    6  jev          haiku        p2       4-18 power-ups   60.0     238  0.083
+     15    6  jev          luna         p2       0-23 power-ups   60.0     238  0.104
+     15    6  luna         haiku        p2       11-13 power-ups   60.0     238  0.135
+     15    6  luna         jev          p1       17-3 power-ups   60.0     238  0.107
+  per model:
+    haiku        6 won, 0 drawn, 2 lost of 8; points 75% (95% CI 38%-100%); cost $0.450
+    luna         6 won, 0 drawn, 2 lost of 8; points 75% (95% CI 38%-100%); cost $0.646
+    jev          0 won, 0 drawn, 8 lost of 8; points 0% (95% CI 0%-0%); cost $0.208
+  per pairing (the first model's results):
+    haiku vs luna: 2 won, 0 drawn, 2 lost of 4; points 50% (95% CI 0%-100%)
+    haiku vs jev: 4 won, 0 drawn, 0 lost of 4; points 100% (95% CI 100%-100%)
+    luna vs jev: 4 won, 0 drawn, 0 lost of 4; points 100% (95% CI 100%-100%)
+  sides: P1 won 6, P2 won 6, drawn 0, timed out 0

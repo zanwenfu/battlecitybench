@@ -1,0 +1,760 @@
+{
+ "label": "f-half2-sonnet-haiku",
+ "started": "20261109T091102Z",
+ "commit": "",
+ "games": [
+  {
+   "stage": 19,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage19_seed6.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage20_seed6.jsonl"
+  },
+  {
+   "stage": 21,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage21_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 23,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage23_seed6.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage24_seed6.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage25_seed6.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage26_seed6.jsonl"
+  },
+  {
+   "stage": 27,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage27_seed6.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage28_seed6.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage29_seed6.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage30_seed6.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage31_seed6.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage32_seed6.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage33_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage34_seed6.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_sonnet_vs_haiku_stage35_seed6.jsonl"
+  },
+  {
+   "stage": 19,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage19_seed6.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage20_seed6.jsonl"
+  },
+  {
+   "stage": 21,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage21_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 23,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage23_seed6.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage24_seed6.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage25_seed6.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage26_seed6.jsonl"
+  },
+  {
+   "stage": 27,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage27_seed6.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage28_seed6.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage29_seed6.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage30_seed6.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage31_seed6.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage32_seed6.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage33_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage34_seed6.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T091102Z_f-half2-sonnet-haiku_haiku_vs_sonnet_stage35_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 4.5,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2",
+  "team": "none",
+  "cache_rules": false,
+  "versus": [
+   {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   }
+  ],
+  "game": "duel",
+  "versus_prompt": "versus-4",
+  "mirrored": true,
+  "fair_pickups": false,
+  "hard_max_cost": 9.0
+ }
+}

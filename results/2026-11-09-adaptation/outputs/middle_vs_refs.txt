@@ -1,0 +1,21 @@
+Against the tank that never moves (kills a game, model minus reference; 95% CI over maps; sign-flip p; Holm over four):
+  Sonnet  +1.29 (-0.37 to +2.84)  p = 0.1355  Holm p = 0.5422
+  Haiku   +1.18 (-0.54 to +2.83)  p = 0.1904  Holm p = 0.5713
+  Luna    +0.99 (-0.86 to +2.68)  p = 0.2916  Holm p = 0.5833
+  GLM     -0.58 (-2.44 to +1.16)  p = 0.5444  Holm p = 0.5833
+
+Against the scripted player (kills a game, model minus reference; 95% CI over maps; sign-flip p; Holm over four):
+  GLM     -2.39 (-3.44 to -1.33)  p = 0.0001  Holm p = 0.0003
+  Luna    -0.82 (-2.12 to +0.38)  p = 0.2223  Holm p = 0.6668
+  Haiku   -0.63 (-1.78 to +0.50)  p = 0.3064  Holm p = 0.6668
+  Sonnet  -0.52 (-1.63 to +0.53)  p = 0.3657  Holm p = 0.6668
+
+Agreement with the scripted player and kills within each model, rank correlation over its games:
+  raw, and with each game's difficulty taken out (deviations from the six LLMs' mean on the same map and variation)
+  Opus     105 games  raw -0.04  difficulty taken out +0.02
+  Sol      105 games  raw -0.04  difficulty taken out +0.13
+  Sonnet   104 games  raw -0.14  difficulty taken out -0.01
+  Haiku    104 games  raw -0.14  difficulty taken out +0.07
+  Luna     104 games  raw -0.18  difficulty taken out +0.14
+  GLM      103 games  raw +0.02  difficulty taken out +0.12
+  Jev      102 games  raw +0.15  difficulty taken out -0.04

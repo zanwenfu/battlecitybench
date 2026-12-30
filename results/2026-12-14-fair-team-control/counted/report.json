@@ -1,0 +1,55 @@
+{
+ "wins": {
+  "heed": 108,
+  "pr-AB": 92,
+  "pr-BA": 104,
+  "pr-AA": 101,
+  "pr-BB": 100
+ },
+ "pct": {
+  "heed": 51.4,
+  "pr-AB": 43.8,
+  "pr-BA": 49.5,
+  "pr-AA": 48.1,
+  "pr-BB": 47.6
+ },
+ "F1": {
+  "points": -1.2,
+  "p": 0.55426025390625,
+  "inverted_95": [
+   -4.1,
+   1.9
+  ],
+  "resampled_95": [
+   -4.0,
+   1.9
+  ]
+ },
+ "F2": {
+  "points": -4.8,
+  "p": 0.12950197304598987,
+  "inverted_95": [
+   -10.7,
+   1.1
+  ],
+  "resampled_95": [
+   -10.5,
+   0.7
+  ]
+ },
+ "F3": {
+  "points": -3.6,
+  "p": 0.24296924099326134,
+  "inverted_95": [
+   -9.3,
+   2.0
+  ],
+  "resampled_95": [
+   -9.0,
+   1.7
+  ]
+ },
+ "F1_reading": "(b) small",
+ "F3_not_weakened": true,
+ "found_at_105_paired_resampling": 0.0043
+}

@@ -1,0 +1,118 @@
+{
+ "sizes": {
+  "4": {
+   "rule_a_turns": 13410,
+   "rule_a_sees_all": 122,
+   "rule_a_share": 0.009097688292319165,
+   "rule_a_holds": true,
+   "share_wins": 12,
+   "none_wins": 13,
+   "rule_b_holds": true,
+   "share_minus_none": {
+    "estimate": -0.9523809523809523,
+    "ci": [
+     -9.523809523809524,
+     8.571428571428571
+    ],
+    "se": 4.605720975259394,
+    "p": 1.0,
+    "pairs": 105,
+    "maps": 35
+   },
+   "sighting_answers_share": 2294,
+   "exploring_answers_none": 10846,
+   "lost_bases": [
+    21,
+    15
+   ],
+   "eligible": true
+  },
+  "6": {
+   "rule_a_turns": 13856,
+   "rule_a_sees_all": 490,
+   "rule_a_share": 0.03536374133949192,
+   "rule_a_holds": true,
+   "share_wins": 31,
+   "none_wins": 34,
+   "rule_b_holds": true,
+   "share_minus_none": {
+    "estimate": -2.857142857142857,
+    "ci": [
+     -15.238095238095237,
+     9.523809523809524
+    ],
+    "se": 6.304460485599993,
+    "p": 0.76708984375,
+    "pairs": 105,
+    "maps": 35
+   },
+   "sighting_answers_share": 2850,
+   "exploring_answers_none": 8416,
+   "lost_bases": [
+    17,
+    14
+   ],
+   "eligible": true
+  },
+  "8": {
+   "rule_a_turns": 13699,
+   "rule_a_sees_all": 1457,
+   "rule_a_share": 0.10635812833053508,
+   "rule_a_holds": true,
+   "share_wins": 47,
+   "none_wins": 44,
+   "rule_b_holds": true,
+   "share_minus_none": {
+    "estimate": 2.857142857142857,
+    "ci": [
+     -6.666666666666667,
+     12.380952380952381
+    ],
+    "se": 4.786603329953608,
+    "p": 0.6931304931640625,
+    "pairs": 105,
+    "maps": 35
+   },
+   "sighting_answers_share": 3200,
+   "exploring_answers_none": 5805,
+   "lost_bases": [
+    9,
+    17
+   ],
+   "eligible": true
+  },
+  "10": {
+   "rule_a_turns": 14741,
+   "rule_a_sees_all": 2949,
+   "rule_a_share": 0.20005427040227935,
+   "rule_a_holds": false,
+   "share_wins": 46,
+   "none_wins": 57,
+   "rule_b_holds": true,
+   "share_minus_none": {
+    "estimate": -10.476190476190476,
+    "ci": [
+     -21.904761904761905,
+     0.0
+    ],
+    "se": 5.56033802369135,
+    "p": 0.09923505783081055,
+    "pairs": 105,
+    "maps": 35
+   },
+   "sighting_answers_share": 2741,
+   "exploring_answers_none": 4106,
+   "lost_bases": [
+    17,
+    6
+   ],
+   "eligible": false
+  }
+ },
+ "problems": [],
+ "games_per_arm": 105,
+ "full_view_share_wins": 60,
+ "best_difference": 2.857142857142857,
+ "choice": 8,
+ "verdict": "R = 8"
+}

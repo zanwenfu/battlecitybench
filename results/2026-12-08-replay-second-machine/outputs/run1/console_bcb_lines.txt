@@ -1,0 +1,49 @@
+# A2 run 1 (a2-run1, i-0f1ad8291945e5cae, c7i.4xlarge, us-east-1a): the machine's serial console, BCB lines and
+# kernel-time anchors only, read with GetConsoleOutput at 20:19:29 UTC (3:19:29 pm ET) on Tue 8 Dec 2026, after the
+# machine had powered off. Times are UTC (ET = UTC-5). No link or tag value appears on the console.
+[    4.642335] cloud-init[3603]: Cloud-init v. 22.2.2 running 'init' at Tue, 08 Dec 2026 20:10:30 +0000. Up 4.62 seconds.
+[    6.348739] cloud-init[3747]: Running timer as unit: bcb-backstop.timer
+[    6.349812] cloud-init[3747]: Will run service as unit: bcb-backstop.service
+BCB 20:10:32 a2-run1 START instance=i-0f1ad8291945e5cae type=c7i.4xlarge az=us-east-1a hard stop in 30 min
+BCB 20:10:32 a2-run1 step inputs
+BCB 20:10:35 a2-run1 inputs ok: commit 25447ae5f4939db9d553d1a0408f456d1e4e0d0e
+BCB 20:10:35 a2-run1 Duke archive download started in the background
+BCB 20:10:35 a2-run1 processor x86_64, launch asked for x86_64: Node package node-v22.22.1-linux-x64.tar.xz, sha256 9a6bc82f9b491279
+BCB 20:10:35 a2-run1 step packages
+BCB 20:11:17 a2-run1 step node
+BCB 20:11:19 a2-run1 step venv
+BCB 20:11:27 a2-run1 tools: node v22.22.1, Python 3.12.16
+BCB 20:11:27 a2-run1 step job
+BCB 20:11:27 a2-run1 job job_run1.sh starts, limit 12 min
+BCB-JOB 20:11:27 run1 A2 run1 start: tools commit 25447ae5f4939db9d553d1a0408f456d1e4e0d0e, 16 processors, dry=0
+BCB-JOB 20:11:27 run1 facts: start
+BCB-JOB 20:11:27 run1 facts: exit 0, 0 s:
+BCB-JOB 20:11:27 run1 inputs: start
+BCB-JOB 20:11:27 run1 inputs: exit 0, 0 s: inputs: 138 files, SHA-256 OK
+BCB-JOB 20:11:27 run1 codes: start
+BCB-JOB 20:11:30 run1 codes: exit 0, 3 s: codes: 18 unpacked, bundles built
+BCB-JOB 20:11:30 run1 duke: start
+BCB 20:11:32 a2-run1 alive 1 min, step job, load 1.41 0.41 0.14
+BCB-JOB 20:12:22 run1 duke: exit 0, 52 s: Duke archive: size and MD5 OK; 11327 listed paths present; 1 links, 0 pointed from a Duke path to the unpacked copy, 0 resolve to nothing
+BCB-JOB 20:12:22 run1 gitlogs: start
+BCB 20:12:32 a2-run1 alive 2 min, step job, load 1.56 0.62 0.23
+BCB-JOB 20:12:38 run1 gitlogs: exit 0, 16 s: git archives unpacked: 33; loose git logs: 48
+BCB-JOB 20:12:38 run1 code_check: start
+BCB-JOB 20:12:38 run1 code_check: exit 1, 0 s: code check: 28 codes, STOP: 1 mismatches
+BCB-JOB 20:12:38 run1 STOP after code_check
+BCB-JOB 20:12:38 run1 duke_counts: skipped (the run stopped earlier)
+BCB-JOB 20:12:38 run1 STOP after duke_counts
+BCB-JOB 20:12:38 run1 duke_copies: skipped (the run stopped earlier)
+BCB-JOB 20:12:38 run1 STOP after duke_copies
+BCB-JOB 20:12:38 run1 pass1_sample: skipped (the run stopped earlier)
+BCB-JOB 20:12:38 run1 VERDICT FAIL: code_check duke_counts(skipped) duke_copies(skipped) pass1_sample(skipped)
+BCB 20:12:38 a2-run1 job exit 1 (124 means it ran out of time)
+BCB 20:12:38 a2-run1 step pack
+BCB 20:12:38 a2-run1 READY-FOR-UPLOAD instance=i-0f1ad8291945e5cae setup=0 job=1 verdict=[FAIL: code_check duke_counts(skipped) duke_copies(skipped) pass1_sample(skipped) ] out_bytes=13175 out_sha256=29a96d4affdde2ffc92163451bdd8c455a82705fda7934359c188d2e68e4f00b minutes=2
+BCB 20:12:38 a2-run1 WAITING-FOR-UPLOAD-LINKS until 28 min after start
+BCB 20:15:39 a2-run1 LINKS-READ: the link tags may be deleted now
+BCB 20:15:39 a2-run1 uploaded out.tar.gz: HTTP 200
+BCB 20:15:39 a2-run1 UPLOADED out=HTTP200 log=HTTP200
+BCB 20:15:39 a2-run1 END upload=0 minutes=5; powering off
+[  313.461326] cloud-init[3747]: Cloud-init v. 22.2.2 finished at Tue, 08 Dec 2026 20:15:39 +0000. Datasource DataSourceEc2.  Up 313.45 seconds
+[  321.048352] reboot: Power down

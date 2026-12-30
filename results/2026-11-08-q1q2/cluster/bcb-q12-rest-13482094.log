@@ -1,0 +1,37 @@
+key file read and removed
+code ce656c3, server 108c9872353cac3b, on node-38, started 2026-11-08T23:06:38Z
+free practice passed 2026-11-08T23:06:52Z
+== r-glm-am.out
+  11 of 11 games played to the end
+  answers per game 75, 1.6 s per answer, unusable replies 0; cost $5.104 ($0.464 a game)
+== r-glm-nh-a.out
+  33 of 33 games played to the end
+  answers per game 69, 1.6 s per answer, unusable replies 0; cost $11.045 ($0.335 a game)
+== r-glm-nh-b.out
+  2 of 2 games played to the end
+  answers per game 76, 1.5 s per answer, unusable replies 0; cost $0.738 ($0.369 a game)
+== r-jev-am.out
+  OVER THE ESTIMATE: the spend $0.220 passed --estimate $0.18; every game still plays to its end (emergency stop at $1.00)
+  11 of 11 games played to the end
+  answers per game 91, 0.2 s per answer, unusable replies 0; cost $0.248 ($0.023 a game)
+== r-jev-nh-a.out
+  33 of 33 games played to the end
+  answers per game 72, 0.1 s per answer, unusable replies 0; cost $0.476 ($0.014 a game)
+== r-jev-nh-b.out
+  2 of 2 games played to the end
+  answers per game 86, 0.1 s per answer, unusable replies 0; cost $0.035 ($0.017 a game)
+== r-opus-am.out
+  OVER THE ESTIMATE: the spend $20.673 passed --estimate $20.60; every game still plays to its end (emergency stop at $70.00)
+  11 of 11 games played to the end
+  answers per game 112, 12.1 s per answer, unusable replies 0; cost $21.455 ($1.950 a game)
+== r-sonnet-am.out
+  11 of 11 games played to the end
+  answers per game 80, 9.9 s per answer, unusable replies 0; cost $4.828 ($0.439 a game)
+== r-sonnet-nh-a.out
+  33 of 33 games played to the end
+  answers per game 95, 10.0 s per answer, unusable replies 1; cost $13.305 ($0.403 a game)
+== r-sonnet-nh-b.out
+  2 of 2 games played to the end
+  answers per game 110, 7.3 s per answer, unusable replies 0; cost $0.910 ($0.455 a game)
+replay: 149 of 149 exact
+finished 2026-11-08T23:34:44Z

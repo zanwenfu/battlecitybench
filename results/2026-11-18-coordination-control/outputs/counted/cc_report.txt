@@ -1,0 +1,25 @@
+Coordination control, rule pair=180: 105 games common to every team (maps 1-35, variations [6, 7, 8]).
+Kills counted from the turn outcomes match every game's summary: yes.
+
+  team                              won  kills base lost both out lives lost hits on mate
+  joint, pair=180                    48  15.46        42       15       3.46         1.36
+  stronger separate, pair=180        53  15.62        31       21       3.34         1.79
+  separate, pair=180                 35  14.27        41       29       3.97         1.85
+  joint, base game                   54  15.93        26       25       3.61         0.98
+  stronger separate, base game       72  17.63        17       16       3.47         1.50
+  separate, base game                47  14.87        29       29       3.69         1.36
+
+Differences, paired by map and variation (95% interval, maps resampled; exact sign-flip p by map for wins):
+  CC1 wins: joint - stronger separate, pair=180 (points)              -4.76  (-14.29 to +4.76); p = 0.449
+  CC2 wins: that difference minus the base game's (points)           +12.38  (-1.90 to +26.67); p = 0.125
+  Secondary:
+  wins: joint - separate, pair=180 (points)                          +12.38  (+2.86 to +21.90); p = 0.0228  CLEAR
+  wins: that difference minus the base game's (points)                +5.71  (-3.81 to +16.19); p = 0.367
+  team kills: joint - stronger separate, pair=180                     -0.16  (-1.03 to +0.77)
+  base lost: joint - stronger separate, pair=180 (points)            +10.48  (+2.86 to +18.10)  CLEAR
+  both out: joint - stronger separate, pair=180 (points)              -5.71  (-13.33 to +0.95)
+  wins: joint, pair=180 - joint, base game (points)                   -5.71  (-14.29 to +2.86); p = 0.288
+  wins: stronger separate, pair=180 - stronger separate, base game (points) -18.10  (-29.52 to -7.62); p = 0.00539  CLEAR
+  variation 6: wins joint, pair=180 17, stronger separate, pair=180 15, separate, pair=180 13, joint, base game 19, stronger separate, base game 20, separate, base game 16
+  variation 7: wins joint, pair=180 16, stronger separate, pair=180 20, separate, pair=180 12, joint, base game 20, stronger separate, base game 26, separate, base game 17
+  variation 8: wins joint, pair=180 15, stronger separate, pair=180 18, separate, pair=180 10, joint, base game 15, stronger separate, base game 26, separate, base game 14

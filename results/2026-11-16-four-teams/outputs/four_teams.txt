@@ -1,0 +1,26 @@
+All four two-tank teams on the same 105 games (maps 1-35 x variations 6-8). Every game replays exactly; the search
+teams' games were also reproduced by the harness. Solo: the same player alone on the same 105 games.
+
+  team               solo kills solo wins team wins team kills base lost both out hits on mate staying put
+  search, separate        11.14        19        44      14.92        32       29         3.16       28.4%
+  search, joint           11.14        19        57      16.10        20       28         2.90       31.0%
+  heeding scripts         11.06        12        59      16.98        17       29         0.85        8.6%
+  Haiku pair              10.43        11        59      16.31        15       31         0.88       45.2%
+  Hits on mate: from the shooter's outcome line (at most one a turn).
+
+Paired contrasts (first minus second), 95% intervals with the maps resampled with their variations:
+  search, joint minus search, separate (PLANNED: coordination, same player):
+     wins  +12.4 points (+3.8 to +21.0) | win ratio +0.30 (+0.11 to +0.49) | gain in wins over alone  +12.4 (+3.8 to +21.0)
+  Haiku pair minus heeding scripts (PLANNED: Haiku against the script reference):
+     wins   +0.0 points (-11.4 to +10.5) | win ratio +0.09 (-0.12 to +0.28) | gain in wins over alone   +1.0 (-12.4 to +14.3)
+  heeding scripts minus search, separate (two teams that cannot coordinate, equal solo kills):
+     wins  +14.3 points (+1.9 to +26.7) | win ratio +0.20 (-0.01 to +0.41) | gain in wins over alone  +21.0 (+5.7 to +36.2)
+  search, joint minus heeding scripts (the coordinating planner against the script reference):
+     wins   -1.9 points (-14.3 to +10.5) | win ratio +0.11 (-0.11 to +0.34) | gain in wins over alone   -8.6 (-23.8 to +6.7)
+  Haiku pair minus search, joint (Haiku against the coordinating planner):
+     wins   +1.9 points (-7.6 to +11.4) | win ratio -0.18 (-0.37 to +0.01) | gain in wins over alone   +9.5 (-4.8 to +22.9)
+  Haiku pair minus search, separate (Haiku against the separate planner):
+     wins  +14.3 points (+3.8 to +25.7) | win ratio +0.14 (-0.05 to +0.31) | gain in wins over alone  +21.9 (+6.7 to +37.1)
+
+Added 16 Nov (second-round review): (Haiku pair - heeding scripts) minus (joint - separate), maps resampled jointly:
+  wins -12.4 points (-24.8 to +0.0); win ratio -0.22 (-0.52 to +0.08)

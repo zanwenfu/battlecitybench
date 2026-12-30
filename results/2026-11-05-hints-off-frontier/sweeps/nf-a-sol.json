@@ -1,0 +1,34 @@
+{
+ "label": "nf-a-sol",
+ "started": "20261105T071124Z",
+ "commit": "b52a08c",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "log": "20261105T071124Z_nf-a-sol_openai-global.openai.gpt-6.1-sol_turn_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "log": "20261105T071124Z_nf-a-sol_openai-global.openai.gpt-6.1-sol_turn_stage15_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "openai",
+  "model": "global.openai.gpt-6.1-sol",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 2.0,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+  "max_output_tokens": 2048,
+  "prompt_version": "1.2-nohints",
+  "team": "none",
+  "cache_rules": true,
+  "hard_max_cost": 4.0
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "after_cut_logs": 9182,
+ "after_cut_expected": 9182,
+ "archive_game_logs": 430,
+ "archive_other_files": 166,
+ "classes": {
+  "equals a git log": 6758,
+  "in the list": 2854
+ },
+ "bad": 0,
+ "listed_duke_logs": 4321,
+ "listed_duke_logs_read": 4321,
+ "listed_duke_distinct_sha256": 4317,
+ "listed_unreadable": [],
+ "listed_same_bytes": [
+  [
+   "moments-2026-11-11/aware_runs/aware-thrifty-ammo30once_none-thrifty_turn_stage21_seed6.jsonl",
+   "moments-2026-11-11/scripts35_runs/ammo-thrifty-ammo30once_none-thrifty_turn_stage21_seed6.jsonl"
+  ],
+  [
+   "moments-2026-11-11/aware_runs/aware-thrifty-ammo30once_none-thrifty_turn_stage2_seed6.jsonl",
+   "moments-2026-11-11/scripts35_runs/ammo-thrifty-ammo30once_none-thrifty_turn_stage2_seed6.jsonl"
+  ],
+  [
+   "moments-2026-11-11/aware_runs/aware-thrifty-ammo30once_none-thrifty_turn_stage31_seed6.jsonl",
+   "moments-2026-11-11/scripts35_runs/ammo-thrifty-ammo30once_none-thrifty_turn_stage31_seed6.jsonl"
+  ],
+  [
+   "moments-2026-11-11/aware_runs/aware-thrifty-ammo30once_none-thrifty_turn_stage9_seed6.jsonl",
+   "moments-2026-11-11/scripts35_runs/ammo-thrifty-ammo30once_none-thrifty_turn_stage9_seed6.jsonl"
+  ]
+ ],
+ "pass": true
+}

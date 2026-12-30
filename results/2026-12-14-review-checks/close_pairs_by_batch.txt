@@ -1,0 +1,8 @@
+sol vs opus | first 700 games: sol 47 - 21 opus | exact two-sided p 0.002
+sol vs opus | later 770 games: sol 0 - 0 opus | exact two-sided p nan
+luna vs sonnet | first 700 games: luna 0 - 0 sonnet | exact two-sided p nan
+luna vs sonnet | later 770 games: luna 40 - 25 sonnet | exact two-sided p 0.082
+luna vs haiku | first 700 games: luna 41 - 24 haiku | exact two-sided p 0.046
+luna vs haiku | later 770 games: luna 0 - 0 haiku | exact two-sided p nan
+sonnet vs haiku | first 700 games: sonnet 0 - 0 haiku | exact two-sided p nan
+sonnet vs haiku | later 770 games: sonnet 35 - 26 haiku | exact two-sided p 0.306

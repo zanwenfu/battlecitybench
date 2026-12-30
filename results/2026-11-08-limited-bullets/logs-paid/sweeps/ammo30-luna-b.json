@@ -1,0 +1,39 @@
+{
+ "label": "ammo30-luna-b",
+ "started": "20261108T080618Z",
+ "commit": "760a4a2",
+ "games": [
+  {
+   "stage": 10,
+   "seed": 6,
+   "log": "20261108T080618Z_ammo30-luna-b_openai-global.openai.gpt-6-luna_turn_stage10_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "log": "20261108T080618Z_ammo30-luna-b_openai-global.openai.gpt-6-luna_turn_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 6,
+   "log": "20261108T080618Z_ammo30-luna-b_openai-global.openai.gpt-6-luna_turn_stage13_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "openai",
+  "model": "global.openai.gpt-6-luna",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.18,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+  "max_output_tokens": 4096,
+  "prompt_version": "1.2-ammo",
+  "team": "none",
+  "cache_rules": true,
+  "hard_max_cost": 0.5
+ }
+}

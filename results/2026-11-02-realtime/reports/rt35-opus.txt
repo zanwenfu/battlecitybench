@@ -1,0 +1,44 @@
+Sweep rt35-opus: claude-opus-5-5 (medium effort), realtime mode, code fb317c7
+  35 of 35 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+      1    6  dead          16     3    75.0      11       6.5  0.239
+      2    6  eagle         17     2   104.5      15       6.8  0.320
+      3    6  eagle          3     1    26.3       4       5.9  0.099
+      4    6  dead           2     3    62.5       7       7.7  0.163
+      5    6  eagle          6     2    61.5       7       8.1  0.176
+      6    6  eagle          6     2    39.7       4       8.2  0.116
+      7    6  dead           5     3    44.5       5       7.5  0.129
+      8    6  eagle         12     2    91.0      12       7.2  0.265
+      9    6  eagle          0     1    21.8       1       9.1  0.048
+     10    6  dead           2     3    61.7       7       7.8  0.173
+     11    6  eagle          0     1    14.4       2       6.5  0.065
+     12    6  dead          13     3    80.0      11       7.0  0.240
+     13    6  dead           7     3    36.8       3      11.8  0.110
+     14    6  dead          10     3    83.2      14       5.8  0.272
+     15    6  eagle          6     1    35.8       4       8.0  0.111
+     16    6  dead          15     3    72.7      11       6.5  0.250
+     17    6  eagle          0     2    23.5       2       7.7  0.064
+     18    6  dead           1     3    37.6       4       8.6  0.108
+     19    6  eagle          4     0    36.6       3      11.1  0.104
+     20    6  dead           1     3    16.2       2       6.6  0.063
+     21    6  eagle          6     0    63.9       9       6.9  0.207
+     22    6  eagle          9     2    51.6       5       9.0  0.152
+     23    6  dead           1     3    43.3       5       8.3  0.131
+     24    6  eagle          8     1    43.9       4      10.8  0.129
+     25    6  dead          11     3    66.6       9       7.0  0.198
+     26    6  eagle          3     2    46.5       4       9.6  0.117
+     27    6  eagle          0     1    20.5       2       9.6  0.076
+     28    6  eagle          4     1    38.3       4       9.1  0.122
+     29    6  dead           9     3    59.5       4      14.2  0.141
+     30    6  dead          16     3    72.0       7      10.2  0.206
+     31    6  eagle          0     1    23.4       2      10.9  0.078
+     32    6  dead           4     3    53.8       7       7.2  0.167
+     33    6  dead           2     3    44.0       5       8.4  0.138
+     34    6  dead          17     3    95.0      22       4.1  0.352
+     35    6  dead           0     3    54.7       5       9.3  0.134
+  wins 0/35 (0%, 95% CI 0%-10%); base lost 17
+  mean kills 6.17 (95% CI 4.34-7.97)
+  mean lives lost 2.17 (95% CI 1.86-2.49)
+  mean game seconds 51.49 (95% CI 43.86-59.15)
+  answers per game 6, 8.3 s per answer, unusable replies 0; cost $5.463 ($0.156 a game)
+  real-time clock: 0 of 223 answers took effect more than 0.1 s early (the game fell behind the wall clock); worst 0.02 s; 0 answers delayed by a retried request

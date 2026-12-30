@@ -1,0 +1,54 @@
+plans used: Counter({'ammo': 17925, 'still': 8319, 'still2': 7935, 'nohints': 6525})  dropped (empty/error): 2
+
+BULLETS rule: share of plans that mention it (rule games) vs the same words in games without the rule (still+still2, same models, 12 core maps)
+  Opus   rule 444/1369 = 32.4% (stock words only 16.0%; 12 core maps 32.4%)   control 13/2896 = 0.4% (stock only 0.1%)   games 12
+  Sol    rule 2464/3827 = 64.4% (stock words only 51.9%; 12 core maps 60.2%)   control 82/2679 = 3.1% (stock only 0.0%)   games 35
+  Sonnet rule 647/3140 = 20.6% (stock words only 9.6%; 12 core maps 18.6%)   control 2/2651 = 0.1% (stock only 0.0%)   games 35
+  Haiku  rule 93/3818 = 2.4% (stock words only 2.1%; 12 core maps 3.1%)   control 4/2994 = 0.1% (stock only 0.1%)   games 35
+  Luna   rule 571/2961 = 19.3% (stock words only 9.0%; 12 core maps 23.3%)   control 111/2560 = 4.3% (stock only 0.0%)   games 35
+  GLM    rule 118/2810 = 4.2% (stock words only 3.8%; 12 core maps 4.3%)   control 8/2474 = 0.3% (stock only 0.3%)   games 35
+
+STANDING-STILL rule: share of plans that mention it vs the same words in the bullets games on the 12 core maps (no still rule)
+  Opus   still 420/1486 = 28.3%   still2 364/1410 = 25.8%   both 27.1%   control 6/1369 = 0.4%
+  Sol    still 26/1311 = 2.0%   still2 22/1368 = 1.6%   both 1.8%   control 0/1157 = 0.0%
+  Sonnet still 701/1312 = 53.4%   still2 617/1339 = 46.1%   both 49.7%   control 6/1005 = 0.6%
+  Haiku  still 622/1499 = 41.5%   still2 241/1495 = 16.1%   both 28.8%   control 3/1358 = 0.2%
+  Luna   still 25/1311 = 1.9%   still2 19/1249 = 1.5%   both 1.7%   control 5/1029 = 0.5%
+  GLM    still 26/1400 = 1.9%   still2 24/1074 = 2.2%   both 2.0%   control 6/900 = 0.7%
+
+answers in logs vs rule_answers in the CSVs, mismatches: [] 0
+
+ACROSS MODELS (6 models; Spearman; exact two-sided p over 720 orderings)
+  ammo: Opus mention 32.4% cut +22.3 pts (normal 48%, relative cut 46%), Sol mention 64.4% cut +20.6 pts (normal 45%, relative cut 45%), Sonnet mention 20.6% cut +9.1 pts (normal 38%, relative cut 24%), Haiku mention 2.4% cut +7.0 pts (normal 34%, relative cut 20%), Luna mention 19.3% cut +8.1 pts (normal 45%, relative cut 18%), GLM mention 4.2% cut +5.7 pts (normal 34%, relative cut 17%)
+     mention vs relative cut (cut / normal-game share) rho +0.771 p 0.103
+     mention vs cut rho +0.886 p 0.033;  mention vs normal-game share rho +0.829 p 0.058;  normal share vs cut rho +0.943 p 0.017
+  still: Opus mention 28.3% cut +25.0 pts (normal 38%, relative cut 67%), Sol mention 2.0% cut +8.2 pts (normal 14%, relative cut 60%), Sonnet mention 53.4% cut +23.0 pts (normal 33%, relative cut 69%), Haiku mention 41.5% cut +21.5 pts (normal 30%, relative cut 72%), Luna mention 1.9% cut +5.5 pts (normal 13%, relative cut 42%), GLM mention 1.9% cut +7.5 pts (normal 17%, relative cut 45%)
+     mention vs relative cut (cut / normal-game share) rho +0.886 p 0.033
+     mention vs cut rho +0.771 p 0.103;  mention vs normal-game share rho +0.657 p 0.175;  normal share vs cut rho +0.943 p 0.017
+  still2: Opus mention 25.8% cut +24.5 pts (normal 38%, relative cut 65%), Sol mention 1.6% cut +9.4 pts (normal 14%, relative cut 69%), Sonnet mention 46.1% cut +22.2 pts (normal 33%, relative cut 67%), Haiku mention 16.1% cut +17.6 pts (normal 30%, relative cut 59%), Luna mention 1.5% cut +4.6 pts (normal 13%, relative cut 35%), GLM mention 2.2% cut +8.8 pts (normal 17%, relative cut 53%)
+     mention vs relative cut (cut / normal-game share) rho +0.429 p 0.419
+     mention vs cut rho +0.886 p 0.033;  mention vs normal-game share rho +0.943 p 0.017;  normal share vs cut rho +0.943 p 0.017
+  still+still2 pooled: mention vs cut rho +0.771 p 0.103
+
+WITHIN MODELS (games of one model: per-game mention share vs per-game cut; Spearman, permutation p 20,000)
+  ammo   Opus   games 12  rho +0.629  p 0.033   mention range 11%-62%
+  ammo   Sol    games 35  rho +0.164  p 0.348   mention range 41%-92%
+  ammo   Sonnet games 35  rho +0.407  p 0.015   mention range 0%-65%
+  ammo   Haiku  games 35  rho -0.050  p 0.773   mention range 0%-13%
+  ammo   Luna   games 35  rho +0.443  p 0.009   mention range 0%-36%
+  ammo   GLM    games 35  rho -0.189  p 0.276   mention range 0%-19%
+  ammo   mean within-model rho +0.234; positive in 4 of 6
+  still  Opus   games 12  rho +0.224  p 0.480   mention range 10%-43%
+  still  Sol    games 12  rho +0.039  p 0.905   mention range 0%-9%
+  still  Sonnet games 12  rho +0.427  p 0.169   mention range 34%-66%
+  still  Haiku  games 12  rho +0.098  p 0.767   mention range 10%-88%
+  still  Luna   games 12  rho +0.373  p 0.233   mention range 0%-5%
+  still  GLM    games 12  rho -0.196  p 0.546   mention range 0%-4%
+  still  mean within-model rho +0.161; positive in 5 of 6
+  still2 Opus   games 12  rho +0.035  p 0.922   mention range 7%-48%
+  still2 Sol    games 12  rho +0.409  p 0.184   mention range 0%-6%
+  still2 Sonnet games 12  rho +0.371  p 0.243   mention range 26%-62%
+  still2 Haiku  games 12  rho +0.070  p 0.830   mention range 4%-38%
+  still2 Luna   games 12  rho +0.153  p 0.627   mention range 0%-4%
+  still2 GLM    games 12  rho -0.063  p 0.854   mention range 0%-8%
+  still2 mean within-model rho +0.162; positive in 5 of 6

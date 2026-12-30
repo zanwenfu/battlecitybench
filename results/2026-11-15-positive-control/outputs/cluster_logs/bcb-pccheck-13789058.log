@@ -1,0 +1,6 @@
+check: arms [separate joint] maps [3 7] variations [6] on node-37 with 4 cores, started Sun Nov 15 06:44:30 PM EST 2026
+search exit 0 at Sun Nov 15 06:47:42 PM EST 2026
+plans: 4
+joint: 2 games; as predicted 2; replay problems 0; errors 0; won 1; team kills a game 12.50
+separate: 2 games; as predicted 2; replay problems 0; errors 0; won 2; team kills a game 19.50
+harness exit 0 at Sun Nov 15 06:47:46 PM EST 2026

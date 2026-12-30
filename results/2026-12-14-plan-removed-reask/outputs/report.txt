@@ -1,0 +1,19 @@
+Answers: 2310 (0 with an error), 385 moments; models {'claude-haiku-5-5': 2310}; fake [False].
+
+Staying put (move is stop), each version with its usable answers:
+  A  :  60.5% (54.5 to 66.5), n=385
+  N  :  51.9% (45.5 to 58.7), n=385
+  D  :  46.5% (40.3 to 53.0), n=385
+  A0 :  59.7% (54.0 to 65.5), n=385
+  N0 :  38.2% (32.7 to 44.2), n=385
+  D0 :  29.1% (23.6 to 35.1), n=385
+
+Contrasts in points, paired at the same moments (95% interval, maps resampled; exact sign-flip p by map):
+  Q1 the channel without the plan: +30.6 (+25.2 to +36.6), p 0.0000, Holm 0.000, n=385
+  Q2 the real words without the plan: +21.6 (+15.3 to +28.1), p 0.0000, Holm 0.000, n=385
+  the channel with the plan (this run): +14.0 (+9.4 to +19.0), p 0.0000, n=385
+  the real words with the plan (this run): +8.6 (+4.7 to +12.5), p 0.0002, n=385
+  removing the plan, as played: +0.8 (-2.3 to +3.9), p 0.7489, n=385
+  removing the plan, no channel: +17.4 (+11.7 to +22.9), p 0.0000, n=385
+  removing the plan, content-free text: +13.8 (+8.8 to +19.0), p 0.0000, n=385
+  change in the channel effect when the plan is removed: +16.6 points (descriptive)

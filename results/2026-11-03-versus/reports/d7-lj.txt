@@ -1,0 +1,26 @@
+sweep d7-lj: 16 games, 4 at a time, code 3a2eb34
+Duels d7-lj: luna, jev, code 3a2eb34
+  16 of 16 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    7  jev          luna         p2       eagle           7.6      28  0.012
+      1    7  luna         jev          p1       eagle           6.9      26  0.012
+      3    7  jev          luna         p2       eagle           7.9      30  0.014
+      3    7  luna         jev          p1       eagle           7.7      30  0.014
+      4    7  jev          luna         p2       eagle          10.6      40  0.018
+      4    7  luna         jev          p1       eagle          11.7      46  0.021
+      8    7  jev          luna         p2       eagle           9.6      36  0.016
+      8    7  luna         jev          p1       eagle           9.7      38  0.018
+     12    7  jev          luna         p2       eagle          27.8     110  0.056
+     12    7  luna         jev          p1       eagle          22.6      88  0.044
+     15    7  jev          luna         p2       eagle           7.5      28  0.013
+     15    7  luna         jev          p1       eagle           6.4      24  0.011
+     22    7  jev          luna         p2       eagle           5.5      20  0.009
+     22    7  luna         jev          p1       eagle          10.9      42  0.021
+     34    7  jev          luna         p2       eagle          10.4      40  0.019
+     34    7  luna         jev          p1       eagle          11.4      44  0.020
+  per model:
+    luna         16 won, 0 drawn, 0 lost of 16; points 100% (95% CI 100%-100%); cost $0.238
+    jev          0 won, 0 drawn, 16 lost of 16; points 0% (95% CI 0%-0%); cost $0.081
+  per pairing (the first model's results):
+    luna vs jev: 16 won, 0 drawn, 0 lost of 16; points 100% (95% CI 100%-100%)
+  sides: P1 won 8, P2 won 8, drawn 0, timed out 0

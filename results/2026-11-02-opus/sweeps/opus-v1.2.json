@@ -1,0 +1,546 @@
+{
+ "label": "opus-v1.2",
+ "started": "20261102T205401Z",
+ "commit": "f85152a",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage1_seed7.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage1_seed8.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage2_seed6.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage2_seed7.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage2_seed8.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage3_seed6.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage3_seed7.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage3_seed8.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage4_seed7.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage4_seed8.jsonl"
+  },
+  {
+   "stage": 5,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage5_seed6.jsonl"
+  },
+  {
+   "stage": 5,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage5_seed7.jsonl"
+  },
+  {
+   "stage": 5,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage5_seed8.jsonl"
+  },
+  {
+   "stage": 6,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage6_seed6.jsonl"
+  },
+  {
+   "stage": 6,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage6_seed7.jsonl"
+  },
+  {
+   "stage": 6,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage6_seed8.jsonl"
+  },
+  {
+   "stage": 7,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage7_seed6.jsonl"
+  },
+  {
+   "stage": 7,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage7_seed7.jsonl"
+  },
+  {
+   "stage": 7,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage7_seed8.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage8_seed7.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage8_seed8.jsonl"
+  },
+  {
+   "stage": 9,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage9_seed6.jsonl"
+  },
+  {
+   "stage": 9,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage9_seed7.jsonl"
+  },
+  {
+   "stage": 9,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage9_seed8.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage10_seed6.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage10_seed7.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage10_seed8.jsonl"
+  },
+  {
+   "stage": 11,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage11_seed6.jsonl"
+  },
+  {
+   "stage": 11,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage11_seed7.jsonl"
+  },
+  {
+   "stage": 11,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage11_seed8.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage12_seed7.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage12_seed8.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage13_seed6.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage13_seed7.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage13_seed8.jsonl"
+  },
+  {
+   "stage": 14,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage14_seed6.jsonl"
+  },
+  {
+   "stage": 14,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage14_seed7.jsonl"
+  },
+  {
+   "stage": 14,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage14_seed8.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage15_seed7.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage15_seed8.jsonl"
+  },
+  {
+   "stage": 16,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage16_seed6.jsonl"
+  },
+  {
+   "stage": 16,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage16_seed7.jsonl"
+  },
+  {
+   "stage": 16,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage16_seed8.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage17_seed6.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage17_seed7.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage17_seed8.jsonl"
+  },
+  {
+   "stage": 18,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage18_seed6.jsonl"
+  },
+  {
+   "stage": 18,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage18_seed7.jsonl"
+  },
+  {
+   "stage": 18,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage18_seed8.jsonl"
+  },
+  {
+   "stage": 19,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage19_seed6.jsonl"
+  },
+  {
+   "stage": 19,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage19_seed7.jsonl"
+  },
+  {
+   "stage": 19,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage19_seed8.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage20_seed6.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage20_seed7.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage20_seed8.jsonl"
+  },
+  {
+   "stage": 21,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage21_seed6.jsonl"
+  },
+  {
+   "stage": 21,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage21_seed7.jsonl"
+  },
+  {
+   "stage": 21,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage21_seed8.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage22_seed7.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage22_seed8.jsonl"
+  },
+  {
+   "stage": 23,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage23_seed6.jsonl"
+  },
+  {
+   "stage": 23,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage23_seed7.jsonl"
+  },
+  {
+   "stage": 23,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage23_seed8.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage24_seed6.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage24_seed7.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage24_seed8.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage25_seed6.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage25_seed7.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage25_seed8.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage26_seed6.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage26_seed7.jsonl"
+  },
+  {
+   "stage": 26,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage26_seed8.jsonl"
+  },
+  {
+   "stage": 27,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage27_seed6.jsonl"
+  },
+  {
+   "stage": 27,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage27_seed7.jsonl"
+  },
+  {
+   "stage": 27,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage27_seed8.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage28_seed6.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage28_seed7.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage28_seed8.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage29_seed6.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage29_seed7.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage29_seed8.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage30_seed6.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage30_seed7.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage30_seed8.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage31_seed6.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage31_seed7.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage31_seed8.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage32_seed6.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage32_seed7.jsonl"
+  },
+  {
+   "stage": 32,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage32_seed8.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage33_seed6.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage33_seed7.jsonl"
+  },
+  {
+   "stage": 33,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage33_seed8.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage34_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage34_seed7.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage34_seed8.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 6,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage35_seed6.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 7,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage35_seed7.jsonl"
+  },
+  {
+   "stage": 35,
+   "seed": 8,
+   "log": "20261102T205401Z_opus-v1.2_anthropic-claude-opus-5-5_turn_stage35_seed8.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180,
+  "max_cost": 250.0,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2"
+ }
+}

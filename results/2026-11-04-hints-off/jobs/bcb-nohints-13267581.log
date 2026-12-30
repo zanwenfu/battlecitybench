@@ -1,0 +1,18 @@
+key file read and removed
+nohints-d: code c2c56aa on node-36, started 2026-11-05T05:38:31Z
+== nh-d-haiku.txt
+  69 of 69 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 4/69 (6%, 95% CI 2%-14%); base lost 28
+  mean kills 7.74 (95% CI 6.41-9.03)
+  answers per game 120, 4.3 s per answer, unusable replies 0; cost $4.295 ($0.062 a game)
+== nh-d-luna.txt
+  OVER THE ESTIMATE: the spend $5.661 passed --estimate $5.66; every game still plays to its end (emergency stop at $11.32)
+  69 of 69 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+  wins 7/69 (10%, 95% CI 5%-19%); base lost 9
+  mean kills 8.42 (95% CI 7.09-9.81)
+  answers per game 93, 13.4 s per answer, unusable replies 0; cost $5.728 ($0.083 a game)
+nh-d-haiku 69 logs; replay problems 0 ; results {'dead': 37, 'eagle': 28, 'won': 4}
+nh-d-luna 69 logs; replay problems 0 ; results {'dead': 53, 'eagle': 9, 'won': 7}
+finished 2026-11-05T06:25:08Z

@@ -1,0 +1,25 @@
+[('common105', 1890), ('main125', 500), ('nohints', 282), ('realtime35', 245), ('effort', 192), ('team35', 105), ('prompt', 96)]
+player | all | var6 var7 var8 | swing | wins not here | same map, var a vs b rank corr
+Search that sees the future (baseline) 19.99 | 19.97 20.00 20.00 | 0.03 | +nan
+Search that knows the enemies' plans ( 17.47 | 18.17 17.06 17.17 | 1.11 | +0.38
+Claude Opus 5.5                        15.69 | 15.71 15.66 15.69 | 0.06 | +0.34
+gpt-6.1-sol                            15.45 | 15.57 15.54 15.23 | 0.34 | +0.11
+Search, fair (baseline)                15.32 | 15.09 14.80 16.09 | 1.29 | +0.49
+Built-in game AI                       15.07 | 15.11 15.80 14.29 | 1.51 | +0.14
+Hint follower, careful (baseline)      11.06 | 11.49  9.60 12.09 | 2.49 | +0.30
+Claude Sonnet 5.5                      10.53 | 10.34 11.06 10.20 | 0.86 | +0.50
+Claude Haiku 5.5                       10.43 | 10.34 10.54 10.40 | 0.20 | +0.31
+gpt-6-luna                             10.24 | 11.74  9.89  9.09 | 2.66 | +0.53
+Hint follower, stays home (baseline)    9.32 |  9.29  9.60  9.09 | 0.51 | +0.44
+Hint follower, literal (baseline)       9.30 |  9.54  7.63 10.71 | 3.09 | +0.36
+Turret (baseline)                       9.25 |  9.49  9.49  8.77 | 0.71 | +0.59
+GLM 5 (open weights)                    8.67 |  8.31  9.46  8.23 | 1.23 | +0.48
+TypeSafe Jev 1.14                       4.67 |  5.40  4.51  4.09 | 1.31 | +0.45
+Built-in game AI at the models' pace (  3.45 |  4.17  2.83  3.34 | 1.34 | +0.33
+Random moves (baseline)                 0.32 |  0.40  0.29  0.29 | 0.11 | +0.11
+Standing still (baseline)               0.00 |  0.00  0.00  0.00 | 0.00 | +nan
+models: ['Claude Opus 5.5', 'gpt-6.1-sol', 'Claude Sonnet 5.5', 'Claude Haiku 5.5', 'gpt-6-luna', 'GLM 5 (open weights)', 'TypeSafe Jev 1.14']
+across the 7 models, variation 6 vs 7 rank corr of mean kills 0.88
+across the 7 models, variation 6 vs 8 rank corr of mean kills 0.88
+across the 7 models, variation 7 vs 8 rank corr of mean kills 0.96
+top two lowest variation mean: 15.228571428571428 middle highest: 11.742857142857142

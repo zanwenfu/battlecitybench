@@ -1,0 +1,7 @@
+racevs-sample: 4 games, 4 at a time, estimate $0.26, emergency stop $0.52
+racevs-sample map 15 seed 6: text vs haiku -> p2 [10, 14] $0.000; all games $0.21
+racevs-sample map 15 seed 6: haiku vs text -> p2 [11, 13] $0.000; all games $0.24
+OVER THE ESTIMATE: $0.26 against $0.26; every game still plays to its end (emergency stop at $0.52)
+racevs-sample map 15 seed 6: text vs luna -> p2 [11, 12] $0.000; all games $0.27
+racevs-sample map 15 seed 6: luna vs text -> p2 [11, 12] $0.000; all games $0.28
+racevs-sample: done, $0.28

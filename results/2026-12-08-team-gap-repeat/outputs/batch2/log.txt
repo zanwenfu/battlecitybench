@@ -1,0 +1,115 @@
+BCB 23:13:37 a3b-batch2 START instance=i-0f90ce10b805c6837 type=c7i.4xlarge az=us-east-1a hard stop in 152 min
+BCB 23:13:37 a3b-batch2 step inputs
+BCB 23:13:37 a3b-batch2 inputs ok: commit 98f0fe1666aff1a708593c2ffaea2457092588cd
+BCB 23:13:37 a3b-batch2 processor x86_64, launch asked for x86_64: Node package node-v22.22.1-linux-x64.tar.xz, sha256 9a6bc82f9b491279
+BCB 23:13:37 a3b-batch2 step packages
+
+Installed:
+  git-2.50.1-1.amzn2023.0.2.x86_64                                              
+  git-core-2.50.1-1.amzn2023.0.2.x86_64                                         
+  git-core-doc-2.50.1-1.amzn2023.0.2.noarch                                     
+  mpdecimal-2.5.1-3.amzn2023.0.3.x86_64                                         
+  perl-Error-1:0.17030-2.amzn2023.0.1.noarch                                    
+  perl-File-Find-1.37-477.amzn2023.0.11.noarch                                  
+  perl-Git-2.50.1-1.amzn2023.0.2.noarch                                         
+  perl-TermReadKey-2.38-9.amzn2023.0.3.x86_64                                   
+  perl-lib-0.65-477.amzn2023.0.11.x86_64                                        
+  python3.12-3.12.16-2.amzn2023.0.1.x86_64                                      
+  python3.12-libs-3.12.16-2.amzn2023.0.1.x86_64                                 
+  python3.12-pip-23.2.1-4.amzn2023.0.12.noarch                                  
+  python3.12-pip-wheel-23.2.1-4.amzn2023.0.12.noarch                            
+  python3.12-setuptools-68.2.2-4.amzn2023.0.3.noarch                            
+
+BCB 23:14:00 a3b-batch2 step node
+BCB 23:14:02 a3b-batch2 step venv
+BCB 23:14:11 a3b-batch2 tools: node v22.22.1, Python 3.12.16
+BCB 23:14:11 a3b-batch2 step job
+BCB 23:14:11 a3b-batch2 job job_a3b.sh starts, limit 134 min
+BCB 23:14:37 a3b-batch2 alive 1 min, step job, load 6.41 1.64 0.55
+BCB 23:15:37 a3b-batch2 alive 2 min, step job, load 6.31 2.54 0.93
+BCB 23:16:37 a3b-batch2 alive 3 min, step job, load 4.32 2.67 1.08
+BCB 23:17:37 a3b-batch2 alive 4 min, step job, load 2.87 2.55 1.14
+BCB 23:18:37 a3b-batch2 alive 5 min, step job, load 13.39 5.79 2.35
+BCB 23:19:37 a3b-batch2 alive 6 min, step job, load 15.79 7.90 3.30
+BCB 23:20:37 a3b-batch2 alive 7 min, step job, load 16.43 9.39 4.07
+BCB 23:21:37 a3b-batch2 alive 8 min, step job, load 16.55 10.71 4.86
+BCB 23:22:37 a3b-batch2 alive 9 min, step job, load 16.46 11.75 5.59
+BCB 23:23:37 a3b-batch2 alive 10 min, step job, load 16.73 12.69 6.30
+BCB 23:24:37 a3b-batch2 alive 11 min, step job, load 16.65 13.39 6.94
+BCB 23:25:37 a3b-batch2 alive 12 min, step job, load 17.05 14.12 7.60
+BCB 23:26:37 a3b-batch2 alive 13 min, step job, load 17.93 14.90 8.28
+BCB 23:27:37 a3b-batch2 alive 14 min, step job, load 17.54 15.35 8.85
+BCB 23:28:37 a3b-batch2 alive 15 min, step job, load 17.26 15.68 9.37
+BCB 23:29:37 a3b-batch2 alive 16 min, step job, load 16.90 15.88 9.84
+BCB 23:30:37 a3b-batch2 alive 17 min, step job, load 16.88 16.08 10.29
+BCB 23:31:37 a3b-batch2 alive 18 min, step job, load 16.97 16.25 10.71
+BCB 23:32:37 a3b-batch2 alive 19 min, step job, load 17.54 16.50 11.14
+BCB 23:33:37 a3b-batch2 alive 20 min, step job, load 17.46 16.68 11.55
+BCB 23:34:37 a3b-batch2 alive 21 min, step job, load 16.95 16.68 11.87
+BCB 23:35:37 a3b-batch2 alive 22 min, step job, load 16.67 16.66 12.17
+BCB 23:36:38 a3b-batch2 alive 23 min, step job, load 16.66 16.66 12.45
+BCB 23:37:38 a3b-batch2 alive 24 min, step job, load 16.71 16.69 12.73
+BCB 23:38:38 a3b-batch2 alive 25 min, step job, load 17.71 16.98 13.08
+BCB 23:39:38 a3b-batch2 alive 26 min, step job, load 17.28 17.01 13.33
+BCB 23:40:38 a3b-batch2 alive 27 min, step job, load 17.12 16.99 13.56
+BCB 23:41:38 a3b-batch2 alive 28 min, step job, load 17.75 17.18 13.84
+BCB 23:42:38 a3b-batch2 alive 29 min, step job, load 17.49 17.21 14.06
+BCB 23:43:38 a3b-batch2 alive 30 min, step job, load 17.53 17.26 14.28
+BCB 23:44:38 a3b-batch2 alive 31 min, step job, load 17.35 17.23 14.46
+BCB 23:45:38 a3b-batch2 alive 32 min, step job, load 17.37 17.24 14.64
+BCB 23:46:38 a3b-batch2 alive 33 min, step job, load 16.97 17.14 14.77
+BCB 23:47:38 a3b-batch2 alive 34 min, step job, load 17.03 17.14 14.92
+BCB 23:48:38 a3b-batch2 alive 35 min, step job, load 17.46 17.25 15.10
+BCB 23:49:38 a3b-batch2 alive 36 min, step job, load 16.85 17.11 15.19
+BCB 23:50:38 a3b-batch2 alive 37 min, step job, load 16.99 17.11 15.32
+BCB 23:51:38 a3b-batch2 alive 38 min, step job, load 16.97 17.11 15.43
+BCB 23:52:38 a3b-batch2 alive 39 min, step job, load 17.13 17.15 15.56
+BCB 23:53:38 a3b-batch2 alive 40 min, step job, load 17.23 17.18 15.67
+BCB 23:54:38 a3b-batch2 alive 41 min, step job, load 17.24 17.17 15.76
+BCB 23:55:38 a3b-batch2 alive 42 min, step job, load 17.21 17.16 15.85
+BCB 23:56:39 a3b-batch2 alive 43 min, step job, load 17.76 17.31 15.98
+BCB 23:57:39 a3b-batch2 alive 44 min, step job, load 17.12 17.21 16.03
+BCB 23:58:39 a3b-batch2 alive 45 min, step job, load 17.34 17.25 16.12
+BCB 23:59:39 a3b-batch2 alive 46 min, step job, load 17.32 17.29 16.21
+BCB 00:00:39 a3b-batch2 alive 47 min, step job, load 17.26 17.31 16.29
+BCB 00:01:39 a3b-batch2 alive 48 min, step job, load 16.95 17.22 16.32
+BCB 00:02:39 a3b-batch2 alive 49 min, step job, load 17.03 17.19 16.37
+BCB 00:03:39 a3b-batch2 alive 50 min, step job, load 17.30 17.24 16.44
+BCB 00:04:39 a3b-batch2 alive 51 min, step job, load 17.21 17.21 16.48
+BCB 00:05:39 a3b-batch2 alive 52 min, step job, load 16.91 17.11 16.49
+BCB 00:06:39 a3b-batch2 alive 53 min, step job, load 17.51 17.20 16.56
+BCB 00:07:39 a3b-batch2 alive 54 min, step job, load 17.63 17.30 16.63
+BCB 00:08:39 a3b-batch2 alive 55 min, step job, load 17.49 17.30 16.67
+BCB 00:09:39 a3b-batch2 alive 56 min, step job, load 17.37 17.29 16.71
+BCB 00:10:39 a3b-batch2 alive 57 min, step job, load 17.03 17.22 16.72
+BCB 00:11:39 a3b-batch2 alive 58 min, step job, load 17.22 17.26 16.77
+BCB 00:12:39 a3b-batch2 alive 59 min, step job, load 17.91 17.44 16.87
+BCB 00:13:39 a3b-batch2 alive 60 min, step job, load 17.24 17.32 16.86
+BCB 00:14:39 a3b-batch2 alive 61 min, step job, load 17.30 17.32 16.89
+BCB 00:15:39 a3b-batch2 alive 62 min, step job, load 17.43 17.38 16.94
+BCB 00:16:39 a3b-batch2 alive 63 min, step job, load 17.90 17.50 17.01
+BCB 00:17:40 a3b-batch2 alive 64 min, step job, load 17.43 17.46 17.03
+BCB 00:18:40 a3b-batch2 alive 65 min, step job, load 17.51 17.46 17.05
+BCB 00:19:40 a3b-batch2 alive 66 min, step job, load 17.50 17.45 17.07
+BCB 00:20:40 a3b-batch2 alive 67 min, step job, load 17.01 17.32 17.05
+BCB 00:21:40 a3b-batch2 alive 68 min, step job, load 17.45 17.42 17.11
+BCB 00:22:40 a3b-batch2 alive 69 min, step job, load 17.58 17.45 17.13
+BCB 00:23:40 a3b-batch2 alive 70 min, step job, load 17.16 17.39 17.13
+BCB 00:24:40 a3b-batch2 alive 71 min, step job, load 17.82 17.54 17.20
+BCB 00:25:40 a3b-batch2 alive 72 min, step job, load 17.61 17.48 17.20
+BCB 00:26:40 a3b-batch2 alive 73 min, step job, load 18.16 17.63 17.27
+BCB 00:27:40 a3b-batch2 alive 74 min, step job, load 17.76 17.61 17.28
+BCB 00:28:40 a3b-batch2 alive 75 min, step job, load 16.84 17.36 17.21
+BCB 00:29:40 a3b-batch2 alive 76 min, step job, load 17.02 17.32 17.21
+BCB 00:30:40 a3b-batch2 alive 77 min, step job, load 18.01 17.58 17.31
+BCB 00:31:40 a3b-batch2 alive 78 min, step job, load 17.55 17.57 17.32
+BCB 00:32:40 a3b-batch2 alive 79 min, step job, load 18.09 17.74 17.40
+BCB 00:33:40 a3b-batch2 alive 80 min, step job, load 14.17 16.79 17.10
+BCB 00:34:40 a3b-batch2 alive 81 min, step job, load 8.15 14.69 16.36
+BCB 00:35:40 a3b-batch2 alive 82 min, step job, load 25.49 18.12 17.41
+BCB 00:36:09 a3b-batch2 job exit 0 (124 means it ran out of time)
+BCB 00:36:09 a3b-batch2 step pack
+BCB 00:36:12 a3b-batch2 READY-FOR-UPLOAD instance=i-0f90ce10b805c6837 setup=0 job=0 verdict=[PASS] out_bytes=21612127 out_sha256=52e9308096657ef8aae378e59134bfe44a52097ee93dd03cc39c603085f00678 minutes=82
+BCB 00:36:12 a3b-batch2 WAITING-FOR-UPLOAD-LINKS until 150 min after start
+BCB 00:38:18 a3b-batch2 LINKS-READ: the link tags may be deleted now
+BCB 00:38:18 a3b-batch2 uploaded out.tar.gz: HTTP 200

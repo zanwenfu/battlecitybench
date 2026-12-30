@@ -1,0 +1,21 @@
+The script ladder on the Table 1 games (ladder_report.py). 105 games a player; per game.
+player                        kills  won  eagle lost  all lives lost  lives lost      kills, minus careful (95%, by map)
+careful                       11.06   12          20              73        2.57             +0.00 (+0.00 to +0.00)
+careful+ahead                 11.23   18          16              71        2.50             +0.17 (-0.65 to +0.98)
+careful+ahead:gap=2           11.35   18          19              68        2.54             +0.30 (-0.25 to +0.84)
+careful+head                   9.50    8          23              74        2.62             -1.56 (-2.53 to -0.58)
+careful+head:head=shield      11.21   14          20              71        2.55             +0.15 (-0.21 to +0.50)
+careful+ahead+head            10.48   11          21              73        2.52             -0.58 (-1.57 to +0.43)
+Opus                          15.69   54           5              46        2.04             +4.63 (+3.55 to +5.68)
+Sol                           15.45   49           5              51        2.09             +4.39 (+2.86 to +5.95)
+Sonnet                        10.53    8          16              81        2.61             -0.52 (-1.61 to +0.54)
+Haiku                         10.43   11          16              78        2.62             -0.63 (-1.79 to +0.50)
+Luna                          10.24   18           7              80        2.65             -0.82 (-2.13 to +0.38)
+GLM                            8.67    4          24              77        2.58             -2.39 (-3.40 to -1.35)
+
+Top two (mean of Opus and Sol) minus careful: +4.51 kills a game. Share of that gap each policy closes:
+  careful+ahead                    4% (-15 to 22)
+  careful+ahead:gap=2              7% (-6 to 19)
+  careful+head                   -35% (-67 to -12)
+  careful+head:head=shield         3% (-5 to 11)
+  careful+ahead+head             -13% (-39 to 9)

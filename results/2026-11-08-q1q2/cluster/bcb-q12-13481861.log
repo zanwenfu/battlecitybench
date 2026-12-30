@@ -1,0 +1,52 @@
+key file read and removed
+free tests, started 2026-11-08T22:53:55Z
+free tests passed 2026-11-08T22:56:27Z
+paid: code ce656c3, server 108c9872353cac3b, on node-37, started 2026-11-08T22:56:27Z
+samples done 2026-11-08T23:05:47Z
+s-opus-am: GATE FAILED: held on purpose (the first Anthropic key is short of credit); the rest runs in a second job
+GATE FAILED: held on purpose (the first Anthropic key is short of credit); the rest runs in a second job
+s-sonnet-am: GATE FAILED: held on purpose (the first Anthropic key is short of credit); the rest runs in a second job
+GATE FAILED: held on purpose (the first Anthropic key is short of credit); the rest runs in a second job
+s-glm-am: GATE FAILED: held on purpose (the first Anthropic key is short of credit); the rest runs in a second job
+GATE FAILED: held on purpose (the first Anthropic key is short of credit); the rest runs in a second job
+s-jev-am: GATE FAILED: held on purpose (the first Anthropic key is short of credit); the rest runs in a second job
+GATE FAILED: held on purpose (the first Anthropic key is short of credit); the rest runs in a second job
+s-sonnet-nh: GATE FAILED: held on purpose (the first Anthropic key is short of credit); the rest runs in a second job
+GATE FAILED: held on purpose (the first Anthropic key is short of credit); the rest runs in a second job
+s-glm-nh: GATE FAILED: held on purpose (the first Anthropic key is short of credit); the rest runs in a second job
+GATE FAILED: held on purpose (the first Anthropic key is short of credit); the rest runs in a second job
+s-jev-nh: GATE FAILED: held on purpose (the first Anthropic key is short of credit); the rest runs in a second job
+GATE FAILED: held on purpose (the first Anthropic key is short of credit); the rest runs in a second job
+stopped before the rest 2026-11-08T23:05:50Z: Opus and Sol's hints-off games still play to their end
+==> ${BCB_WORK}/q12/paid/q-opus-nh.out <==
+     32    6  stopped        4     0    27.1      53       8.1  1.042
+     32    7  eagle          6     2    58.6     116       7.4  2.139
+     32    8  dead           4     3    27.2      54       7.8  1.023
+     33    6  stopped        5     1    26.6      52       8.2  1.025
+     33    7  stopped        6     1    25.6      50       8.6  1.029
+     33    8  stopped        3     0    23.1      45       9.4  0.991
+     35    6  dead          10     3    66.2     132       8.0  2.607
+     35    7  dead          13     3    77.9     155       6.8  2.677
+     35    8  dead          10     3    62.1     123       7.5  2.280
+  wins 16/37 (43%, 95% CI 29%-59%); base lost 3
+  mean kills 13.65 (95% CI 11.43-15.73)
+  mean lives lost 2.03 (95% CI 1.62-2.41)
+  mean game seconds 60.99 (95% CI 53.69-67.62)
+  answers per game 121, 7.5 s per answer, unusable replies 0; cost $115.835 ($1.679 a game)
+
+==> ${BCB_WORK}/q12/paid/q-sol-nh.out <==
+     32    6  dead           3     3    23.6      46       4.8  0.190
+     32    7  won           20     0    63.2     126       4.5  0.490
+     32    8  dead           2     3    15.8      31       3.6  0.111
+     33    6  dead           9     3    45.7      91       5.6  0.410
+     33    7  dead           7     3    33.3      66       4.9  0.274
+     33    8  dead           8     3    43.5      86       5.6  0.386
+     35    6  dead          16     3    60.9     121       3.2  0.389
+     35    7  dead          16     3    62.0     123       3.2  0.406
+     35    8  dead          15     3    57.4     114       3.7  0.393
+  wins 32/69 (46%, 95% CI 35%-58%); base lost 0
+  mean kills 14.83 (95% CI 13.36-16.23)
+  mean lives lost 2.25 (95% CI 1.99-2.49)
+  mean game seconds 55.11 (95% CI 51.17-59.02)
+  answers per game 109, 4.4 s per answer, unusable replies 0; cost $28.436 ($0.412 a game)
+finished 2026-11-08T23:22:10Z

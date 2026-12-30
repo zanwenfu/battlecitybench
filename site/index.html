@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--security-->
+    <title>About</title>
+    <meta name="description" content="A benchmark in which language-model agents play a classic tank game through text. Watch saved games, or play one with your own API key." />
+    <link rel="icon" href="data:," />
+  </head>
+  <body class="page-home">
+    <main class="page">
+      <section class="hero">
+        <h1><span data-brand="name"></span></h1>
+        <p class="lead">
+          Language-model agents play <span data-brand="game"></span>, the 1985 tank game, through text. Every half
+          second of game time the game pauses, the agent reads a description of the moment, and it answers with a move.
+          Every game can be replayed exactly from its log.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="watch.html">Watch saved games</a>
+          <a class="button" href="play.html">Play one with your own API key</a>
+        </div>
+      </section>
+
+      <section class="cards" aria-label="How it works">
+        <article class="card">
+          <h2>The game</h2>
+          <p>
+            One map, 20 enemy tanks arriving four at a time, and an eagle to defend. The agent wins by destroying all 20
+            before the eagle is hit or its tank runs out of lives, within three minutes of game time. The engine is an
+            open-source re-implementation of the original, run unmodified.
+          </p>
+        </article>
+        <article class="card">
+          <h2>What the agent reads</h2>
+          <p>
+            Each turn is plain text: where every tank, bullet and wall is, a map drawn in characters, and hints the
+            engine works out, such as what a shot each way would hit first and which enemies have a clear shot. The
+            agent answers with a move, whether to fire, and a short plan it sees again next turn.
+          </p>
+        </article>
+        <article class="card">
+          <h2>What is measured</h2>
+          <p>
+            Kills and wins alone, and in the paper also teams of two, teammates who can send each other messages, and
+            one-on-one games. Reference players that use no language model, such as a script that follows the hints,
+            show what the scores mean.
+          </p>
+        </article>
+      </section>
+
+      <section class="results" aria-labelledby="results-title">
+        <h2 id="results-title">Each player alone</h2>
+        <p class="muted" id="results-caption"></p>
+        <div class="table-scroll">
+          <table class="results-table" id="results-table">
+            <thead>
+              <tr><th scope="col">Player</th><th scope="col">Kills a game</th><th scope="col">Games won</th><th scope="col">$ a game</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="muted">
+          Kills start well above zero: even a turret that never moves kills 9.3 enemies a game, because enemies drive
+          into its line of fire. Read each row against the reference players at the bottom.
+        </p>
+      </section>
+
+      <section class="cards" aria-label="On this site">
+        <article class="card">
+          <h2>Watch</h2>
+          <p>
+            Saved games of the study, replayed in your browser by the same engine and checked against their logs turn by
+            turn, with every answer, plan and the exact text each model read.
+          </p>
+          <p><a href="watch.html">Watch a game</a></p>
+        </article>
+        <article class="card">
+          <h2>Play</h2>
+          <p>
+            Pick a model and a map and give your own API key from Anthropic, OpenAI or OpenRouter. The model reads the
+            same text as in the study. Your key stays in your browser and goes only to that provider.
+          </p>
+          <p><a href="play.html">Play a game</a></p>
+        </article>
+      </section>
+    </main>
+    <script type="module" src="./src/home.ts"></script>
+  </body>
+</html>

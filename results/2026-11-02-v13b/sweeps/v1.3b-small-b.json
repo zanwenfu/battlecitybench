@@ -1,0 +1,81 @@
+{
+ "label": "v1.3b-small-b",
+ "started": "20261102T181245Z",
+ "commit": "066a420",
+ "games": [
+  {
+   "stage": 5,
+   "seed": 6,
+   "log": "20261102T181245Z_v1.3b-small-b_anthropic-claude-haiku-5-5_turn_stage5_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "log": "20261102T181245Z_v1.3b-small-b_anthropic-claude-haiku-5-5_turn_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 10,
+   "seed": 6,
+   "log": "20261102T181245Z_v1.3b-small-b_anthropic-claude-haiku-5-5_turn_stage10_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "log": "20261102T181245Z_v1.3b-small-b_anthropic-claude-haiku-5-5_turn_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 13,
+   "seed": 6,
+   "log": "20261102T181245Z_v1.3b-small-b_anthropic-claude-haiku-5-5_turn_stage13_seed6.jsonl"
+  },
+  {
+   "stage": 16,
+   "seed": 6,
+   "log": "20261102T181245Z_v1.3b-small-b_anthropic-claude-haiku-5-5_turn_stage16_seed6.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 6,
+   "log": "20261102T181245Z_v1.3b-small-b_anthropic-claude-haiku-5-5_turn_stage17_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "log": "20261102T181245Z_v1.3b-small-b_anthropic-claude-haiku-5-5_turn_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 24,
+   "seed": 6,
+   "log": "20261102T181245Z_v1.3b-small-b_anthropic-claude-haiku-5-5_turn_stage24_seed6.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 6,
+   "log": "20261102T181245Z_v1.3b-small-b_anthropic-claude-haiku-5-5_turn_stage28_seed6.jsonl"
+  },
+  {
+   "stage": 31,
+   "seed": 6,
+   "log": "20261102T181245Z_v1.3b-small-b_anthropic-claude-haiku-5-5_turn_stage31_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "log": "20261102T181245Z_v1.3b-small-b_anthropic-claude-haiku-5-5_turn_stage34_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180,
+  "max_cost": 1.3,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.3b"
+ }
+}

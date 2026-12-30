@@ -1,0 +1,9 @@
+Script teams, rule pair180 against the base game: 105 games common to every team and both games (maps 1-35, variations [6, 7, 8]); replay problems in the rule's games: 0.
+
+  team     won, rule won, base  change base lost, rule base lost, base kills, rule kills, base
+  heed            24        59     -35              22              17       14.08       16.98
+  focus           20        56     -36              21              13       12.86       16.22
+  guard           20        51     -31              29              18       13.70       16.65
+  guard2          17        48     -31              37              33       12.87       15.70
+
+  armor tanks destroyed by a pair of hits a game, under the rule: heed 1.93, focus 1.56, guard 1.52, guard2 1.22

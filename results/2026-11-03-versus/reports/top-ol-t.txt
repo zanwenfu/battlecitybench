@@ -1,0 +1,12 @@
+sweep top-ol-t: 2 games, 2 at a time, code 3a2eb34
+Duels top-ol-t: opus, luna, code 3a2eb34
+  2 of 2 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  luna         opus         p2       eagle           7.1      26  0.236
+      1    6  opus         luna         p1       eagle           6.1      22  0.192
+  per model:
+    opus         2 won, 0 drawn, 0 lost of 2; points 100% (95% CI 100%-100%); cost $0.410
+    luna         0 won, 0 drawn, 2 lost of 2; points 0% (95% CI 0%-0%); cost $0.018
+  per pairing (the first model's results):
+    opus vs luna: 2 won, 0 drawn, 0 lost of 2; points 100% (95% CI 100%-100%)
+  sides: P1 won 1, P2 won 1, drawn 0, timed out 0

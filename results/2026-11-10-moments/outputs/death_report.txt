@@ -1,0 +1,69 @@
+Where lives go: every lost life replayed (death_whatif.py) and set against the turn text (death_report.py).
+Rates per 1,000 answers. Intervals: 95%, games resampled (2,000 draws). See the file's header for the classes.
+
+player        lives  a game  per 1000  moved in  put there  stood  (failed the check)
+Opus            214    2.04      16.8       6.3        4.1    6.4  (0)
+Sol             219    2.09      19.1       7.9        5.1    6.2  (0)
+Sonnet          274    2.61      27.2      10.9        6.5    9.8  (0)
+Haiku           275    2.62      24.2      11.7        4.6    7.9  (0)
+Luna            278    2.65      28.0      13.8        6.8    7.3  (0)
+GLM             271    2.58      28.6      15.0        6.9    6.8  (0)
+Jev             293    2.79      38.9      16.3       11.3   11.3  (0)
+search-fair     177    1.69      13.2       3.7        3.1    6.4  (0)
+search-plans    139    1.32       9.8       1.8        2.5    5.6  (0)
+search-rules    237    2.26      21.0       5.8        5.2    9.9  (0)
+search-ahead      3    0.03       0.2       0.1        0.1    0.1  (0)
+
+By what the text had shown (per 1,000 answers):
+player         drove into a named line      named as facing you   foreseeable, not named                   turned                 appeared         killer not found  of which attacks
+Opus                              2.43                     5.49                     0.39                     7.30                     0.00                     1.18              2.35
+Sol                               2.27                     7.07                     1.05                     7.59                     0.44                     0.70              2.27
+Sonnet                            7.25                     9.93                     1.09                     8.14                     0.10                     0.69              7.15
+Haiku                             5.72                     7.84                     1.41                     8.36                     0.00                     0.88              5.64
+Luna                              6.94                    10.46                     2.62                     6.64                     0.20                     1.11              6.84
+GLM                               8.55                     8.13                     2.85                     7.81                     0.00                     1.27              8.34
+Jev                              10.90                    12.63                     1.59                    12.76                     0.00                     1.06                 -
+search-fair                       0.89                     6.86                     0.67                     3.80                     0.00                     0.97                 -
+search-plans                      0.35                     4.89                     0.28                     3.40                     0.07                     0.85                 -
+search-rules                      1.86                    10.10                     0.97                     7.00                     0.18                     0.89                 -
+search-ahead                      0.00                     0.08                     0.00                     0.08                     0.00                     0.08                 -
+
+Grouped, with intervals:
+  Opus         warned  7.93 ( 6.5- 9.6)   foreseeable  0.39 ( 0.1- 0.8)   not foreseeable  8.48 ( 6.8-10.2)
+  Sol          warned  9.34 ( 7.5-11.4)   foreseeable  1.05 ( 0.5- 1.6)   not foreseeable  8.73 ( 7.1-10.5)
+  Sonnet       warned 17.18 (14.7-19.8)   foreseeable  1.09 ( 0.5- 1.8)   not foreseeable  8.94 ( 7.2-10.8)
+  Haiku        warned 13.56 (11.4-15.9)   foreseeable  1.41 ( 0.8- 2.1)   not foreseeable  9.25 ( 7.7-11.0)
+  Luna         warned 17.40 (15.0-20.0)   foreseeable  2.62 ( 1.7- 3.7)   not foreseeable  7.95 ( 6.4- 9.6)
+  GLM          warned 16.68 (14.4-19.1)   foreseeable  2.85 ( 1.9- 3.9)   not foreseeable  9.08 ( 7.3-11.1)
+  Jev          warned 23.52 (20.3-26.9)   foreseeable  1.59 ( 0.8- 2.6)   not foreseeable 13.82 (11.4-16.6)
+  search-fair  warned  7.75 ( 6.5- 9.0)   foreseeable  0.67 ( 0.3- 1.1)   not foreseeable  4.77 ( 3.7- 5.9)
+  search-plans warned  5.24 ( 4.2- 6.3)   foreseeable  0.28 ( 0.1- 0.6)   not foreseeable  4.32 ( 3.3- 5.5)
+  search-rules warned 11.96 (10.1-14.2)   foreseeable  0.97 ( 0.4- 1.6)   not foreseeable  8.06 ( 6.5- 9.7)
+  search-ahead warned  0.08 ( 0.0- 0.2)   foreseeable  0.00 ( 0.0- 0.0)   not foreseeable  0.15 ( 0.0- 0.4)
+
+The gap to Opus, per 1,000 answers, by group (difference of rates; interval: each player's games resampled):
+  Sol          warned +1.41 (-1.0 to +3.9)   foreseeable +0.65 (+0.0 to +1.3)   not foreseeable +0.25 (-2.3 to +2.6)   attacks -0.09 (-1.3 to +1.2)
+  Sonnet       warned +9.25 (+6.4 to +12.2)   foreseeable +0.70 (+0.0 to +1.4)   not foreseeable +0.46 (-2.1 to +2.8)   attacks +4.79 (+3.0 to +6.6)
+  Haiku        warned +5.63 (+3.0 to +8.5)   foreseeable +1.02 (+0.3 to +1.8)   not foreseeable +0.77 (-1.6 to +3.3)   attacks +3.28 (+1.7 to +5.0)
+  Luna         warned +9.47 (+6.7 to +12.6)   foreseeable +2.22 (+1.3 to +3.3)   not foreseeable -0.53 (-3.0 to +1.8)   attacks +4.48 (+2.8 to +6.4)
+  GLM          warned +8.75 (+6.0 to +11.5)   foreseeable +2.46 (+1.4 to +3.6)   not foreseeable +0.60 (-1.9 to +3.2)   attacks +5.98 (+4.2 to +7.9)
+  Jev          warned +15.60 (+12.1 to +19.4)   foreseeable +1.20 (+0.3 to +2.2)   not foreseeable +5.34 (+2.3 to +8.4)
+  search-fair  warned -0.18 (-2.3 to +1.8)   foreseeable +0.28 (-0.2 to +0.8)   not foreseeable -3.71 (-5.8 to -1.7)
+  search-plans warned -2.69 (-4.6 to -0.9)   foreseeable -0.11 (-0.6 to +0.3)   not foreseeable -4.16 (-6.3 to -2.2)
+  search-rules warned +4.03 (+1.5 to +6.6)   foreseeable +0.58 (-0.1 to +1.3)   not foreseeable -0.42 (-2.8 to +1.8)
+  search-ahead warned -7.85 (-9.4 to -6.4)   foreseeable -0.39 (-0.8 to -0.1)   not foreseeable -8.33 (-10.1 to -6.7)
+
+Lives lost after DANGER named the killer: the answer when it was first named (fatal answer or the one before),
+and how the enemy stood then (exactly lined = DANGER says shooting first works; bullet on the way = its shot
+already flying):
+  Opus         n  65: stepped out a listed way 42%, fired 54%, drove another way 3%, stayed, no fire 2% | exactly lined 46%, bullet on the way 18%
+  Sol          n  81: stepped out a listed way 49%, fired 41%, drove another way 10%, stayed, no fire 0% | exactly lined 44%, bullet on the way 25%
+  Sonnet       n  97: stepped out a listed way 48%, fired 28%, drove another way 24%, stayed, no fire 0% | exactly lined 21%, bullet on the way 33%
+  Haiku        n  81: stepped out a listed way 41%, fired 35%, drove another way 25%, stayed, no fire 0% | exactly lined 22%, bullet on the way 38%
+  Luna         n 100: stepped out a listed way 47%, fired 43%, drove another way 8%, stayed, no fire 2% | exactly lined 24%, bullet on the way 38%
+  GLM          n  76: stepped out a listed way 46%, fired 32%, drove another way 14%, stayed, no fire 8% | exactly lined 21%, bullet on the way 32%
+  Jev          n  91: stepped out a listed way 48%, fired 12%, drove another way 8%, stayed, no fire 32% | exactly lined 21%, bullet on the way 27%
+  search-fair  n  89: stepped out a listed way 7%, fired 78%, drove another way 3%, stayed, no fire 12% | exactly lined 49%, bullet on the way 18%
+  search-plans n  63: stepped out a listed way 3%, fired 68%, drove another way 5%, stayed, no fire 24% | exactly lined 56%, bullet on the way 32%
+  search-rules n 111: stepped out a listed way 20%, fired 62%, drove another way 6%, stayed, no fire 12% | exactly lined 42%, bullet on the way 22%
+  search-ahead n   1: stepped out a listed way 0%, fired 100%, drove another way 0%, stayed, no fire 0% | exactly lined 0%, bullet on the way 0%

@@ -1,0 +1,38 @@
+key file read and removed
+${BCB_WORK}/code34/python/battle_city_bench/__init__.py 2.3.0 3.42.0
+b: maps 10,12,13, code 760a4a2, server 4f4755f81059b2d5, on node-39, started 2026-11-08T08:06:17Z
+==> ${BCB_WORK}/ammo/paid/ammo30-haiku-b.out <==
+sweep ammo30-haiku-b: 3 games, 3 at a time, code 760a4a2
+  OVER THE ESTIMATE: the spend $0.172 passed --estimate $0.17; every game still plays to its end (emergency stop at $0.60)
+Sweep ammo30-haiku-b: claude-haiku-5-5 (medium effort), turn mode, code 760a4a2
+  3 of 3 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+     10    6  ammo          16     1    73.5     146       3.5  0.075
+     12    6  ammo          15     2    66.3     132       3.2  0.062
+     13    6  ammo          13     2    67.4     134       3.6  0.069
+  wins 0/3 (0%, 95% CI 0%-56%); base lost 0
+  mean kills 14.67 (95% CI 13.00-16.00)
+  mean lives lost 1.67 (95% CI 1.00-2.00)
+  mean game seconds 69.07 (95% CI 66.30-73.50)
+  answers per game 137, 3.4 s per answer, unusable replies 0; cost $0.205 ($0.068 a game)
+
+==> ${BCB_WORK}/ammo/paid/ammo30-luna-b.out <==
+sweep ammo30-luna-b: 3 games, 3 at a time, code 760a4a2
+Sweep ammo30-luna-b: global.openai.gpt-6-luna (medium effort), turn mode, code 760a4a2
+  3 of 3 games played to the end
+  stage seed  result      kills lives  game s answers  s/answer   cost
+     10    6  ammo          10     2    51.5     102       4.8  0.048
+     12    6  ammo          12     1    40.5      80       5.5  0.042
+     13    6  ammo           6     1    23.8      47       4.4  0.021
+  wins 0/3 (0%, 95% CI 0%-56%); base lost 0
+  mean kills 9.33 (95% CI 6.00-12.00)
+  mean lives lost 1.33 (95% CI 1.00-2.00)
+  mean game seconds 38.60 (95% CI 23.80-51.50)
+  answers per game 76, 4.9 s per answer, unusable replies 0; cost $0.111 ($0.037 a game)
+20261108T080618Z_ammo30-haiku-b_anthropic-claude-haiku-5-5_turn_stage10_seed6.jsonl: reproduced exactly
+20261108T080618Z_ammo30-haiku-b_anthropic-claude-haiku-5-5_turn_stage12_seed6.jsonl: reproduced exactly
+20261108T080618Z_ammo30-haiku-b_anthropic-claude-haiku-5-5_turn_stage13_seed6.jsonl: reproduced exactly
+20261108T080618Z_ammo30-luna-b_openai-global.openai.gpt-6-luna_turn_stage10_seed6.jsonl: reproduced exactly
+20261108T080618Z_ammo30-luna-b_openai-global.openai.gpt-6-luna_turn_stage12_seed6.jsonl: reproduced exactly
+20261108T080618Z_ammo30-luna-b_openai-global.openai.gpt-6-luna_turn_stage13_seed6.jsonl: reproduced exactly
+finished 2026-11-08T08:14:53Z

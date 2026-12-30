@@ -1,0 +1,4 @@
+Armor tanks under the rule, a game (105 games a team; descriptive):
+  joint     destroyed 2.83, of them by a pair of hits 2.77; games won 48
+  strong    destroyed 2.72, of them by a pair of hits 2.66; games won 53
+  separate  destroyed 2.12, of them by a pair of hits 2.06; games won 35

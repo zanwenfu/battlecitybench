@@ -1,0 +1,294 @@
+{
+ "label": "v4m-hj",
+ "started": "20261104T000151Z",
+ "commit": "3a2eb34",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "log": "20261104T000151Z_v4m-hj_haiku_vs_jev_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "log": "20261104T000151Z_v4m-hj_haiku_vs_jev_stage3_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "log": "20261104T000151Z_v4m-hj_haiku_vs_jev_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "log": "20261104T000151Z_v4m-hj_haiku_vs_jev_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "log": "20261104T000151Z_v4m-hj_haiku_vs_jev_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "log": "20261104T000151Z_v4m-hj_haiku_vs_jev_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "log": "20261104T000151Z_v4m-hj_haiku_vs_jev_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "p1": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "p2": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "log": "20261104T000151Z_v4m-hj_haiku_vs_jev_stage34_seed6.jsonl"
+  },
+  {
+   "stage": 1,
+   "seed": 6,
+   "p1": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T000151Z_v4m-hj_jev_vs_haiku_stage1_seed6.jsonl"
+  },
+  {
+   "stage": 3,
+   "seed": 6,
+   "p1": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T000151Z_v4m-hj_jev_vs_haiku_stage3_seed6.jsonl"
+  },
+  {
+   "stage": 4,
+   "seed": 6,
+   "p1": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T000151Z_v4m-hj_jev_vs_haiku_stage4_seed6.jsonl"
+  },
+  {
+   "stage": 8,
+   "seed": 6,
+   "p1": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T000151Z_v4m-hj_jev_vs_haiku_stage8_seed6.jsonl"
+  },
+  {
+   "stage": 12,
+   "seed": 6,
+   "p1": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T000151Z_v4m-hj_jev_vs_haiku_stage12_seed6.jsonl"
+  },
+  {
+   "stage": 15,
+   "seed": 6,
+   "p1": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T000151Z_v4m-hj_jev_vs_haiku_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 22,
+   "seed": 6,
+   "p1": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T000151Z_v4m-hj_jev_vs_haiku_stage22_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "p1": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "p2": {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   "log": "20261104T000151Z_v4m-hj_jev_vs_haiku_stage34_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "max_cost": 0.9,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2",
+  "team": "none",
+  "versus": [
+   {
+    "name": "haiku",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "effort": "medium"
+   },
+   {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   }
+  ],
+  "game": "duel",
+  "versus_prompt": "versus-4",
+  "mirrored": true
+ }
+}

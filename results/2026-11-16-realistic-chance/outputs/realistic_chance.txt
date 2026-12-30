@@ -1,0 +1,71 @@
+Same target against a chance level that accounts for distance (plan: research_notes/realistic_chance_plan_2026-11-16.md).
+Every counted turn and the old level match the published code's per-game values (checked game by game); every offered enemy has a nearness.
+
+CHECK 1. The old level reproduces the published values: yes (Haiku pair +3.7, heeding scripts +2.5, Haiku pair, API +6.5, Haiku pair, no talk +2.6, Haiku pair, talk +0.3, careful scripts +1.5, heeding scripts +2.5, splitting scripts -7.8, guard and hunt +3.9, focus fire +9.1).
+  Haiku pair minus heeding (105), old level:  +1.2 (-2.0 to +4.3) (published +1.17, -1.96 to +4.27).
+  Talk minus no talk, old level:  -2.3 (-7.7 to +2.8) (published -2.3, -7.7 to +2.8, from the talk report's own resampling).
+CHECK 2. Broken on purpose, on the heeding team's 105 games: (a) both tanks' picks redrawn independently from the fitted habits, 20 times: above the habits level +0.00 on average (-1.1 to +1.0); passes (within 1.5 points). (b) the second tank copies the first's pick on a random half of the turns where it is offered it:  +9.2 (+7.1 to +11.2); passes (clearly positive).
+
+PART A. Same target above chance, in points (95% interval, maps resampled):
+  team                       turns   same nearest picked       old level (random)     habits level (primary)      nearest-first level   chance: old, habits, nearest
+  Haiku pair (105)             924  57.0%          94.6%      +3.7 (+0.8 to +6.4)      +3.4 (+1.4 to +5.3)      +2.9 (+1.0 to +4.9)   53.3%, 53.7%, 54.1%
+  heeding scripts (105)       2209  53.4%          93.6%      +2.5 (+0.2 to +4.9)      +2.5 (+1.0 to +4.1)      +2.7 (+1.3 to +4.2)   50.8%, 50.8%, 50.7%
+  Haiku pair, API (35)         300  63.0%          96.0%     +6.5 (+2.8 to +10.3)      +5.3 (+2.6 to +8.0)      +4.7 (+2.4 to +7.0)   56.5%, 57.7%, 58.3%
+  Haiku pair, no talk (35)     338  56.2%          93.8%      +2.6 (-1.2 to +6.7)      +2.5 (-0.3 to +5.7)      +2.4 (-0.3 to +5.7)   53.6%, 53.7%, 53.8%
+  Haiku pair, talk (35)        262  49.6%          93.3%      +0.3 (-4.0 to +4.6)      +0.9 (-2.5 to +4.5)      +1.1 (-3.3 to +5.2)   49.3%, 48.8%, 48.5%
+  careful scripts (35)         670  53.9%          94.0%      +1.5 (-1.7 to +5.2)      +3.6 (+1.4 to +6.1)      +4.6 (+2.1 to +7.5)   52.4%, 50.3%, 49.3%
+  heeding scripts (35)         678  55.2%          92.8%      +2.5 (-1.7 to +7.1)      +2.7 (+0.6 to +5.2)      +3.1 (+1.0 to +5.3)   52.7%, 52.5%, 52.1%
+  splitting scripts (35)       278  23.4%          82.9%     -7.8 (-12.2 to -2.4)     -7.1 (-10.9 to -2.3)      -4.0 (-8.8 to +1.2)   31.1%, 30.4%, 27.3%
+  guard and hunt (35)          308  46.1%          91.4%      +3.9 (-0.9 to +8.7)      +4.8 (+1.4 to +7.8)      +5.2 (+1.4 to +8.5)   42.2%, 41.3%, 40.9%
+  focus fire (35)              600  59.2%          87.8%     +9.1 (+5.2 to +13.2)     +9.0 (+4.9 to +13.0)     +8.7 (+4.2 to +13.2)   50.0%, 50.2%, 50.5%
+
+Paired differences (same draws for both teams):
+  Haiku pair (105) minus heeding scripts (105):  old  +1.2 (-2.0 to +4.3)  habits  +0.8 (-1.3 to +2.9)  nearest  +0.3 (-1.7 to +2.2)
+  Haiku pair, talk (35) minus Haiku pair, no talk (35):  old  -2.3 (-7.7 to +2.8)  habits  -1.6 (-5.6 to +2.2)  nearest  -1.2 (-6.1 to +3.0)
+  Haiku pair, API (35) minus Haiku pair, no talk (35):  old  +3.9 (-1.8 to +9.0)  habits  +2.8 (-1.7 to +6.7)  nearest  +2.3 (-1.5 to +5.6)
+
+Predictions (plan):
+  PA1 splitting below and focus above the habits level, each interval excluding 0: HELD
+  PA2 heeding (105) and careful (35) within 3 points of the habits level, 0 inside: NOT HELD
+  PA3 Haiku pair (105) within 4 points, and Haiku minus heeding with 0 inside: HELD
+  PA4 talk minus no talk with 0 inside (habits): HELD
+  PA5 the nearest-first level gives splitting below and focus above (points): HELD
+
+EXPLORATORY, added after the results (PA2 failed, so the plan's branch keeps team-against-script comparisons):
+  Each team minus the heeding scripts on the same 35 games (variation 6), same draws, points:
+    careful scripts (35)        old  -1.0 (-5.8 to +3.1)  habits  +0.9 (-2.1 to +3.7)  nearest  +1.5 (-0.9 to +4.3)
+    splitting scripts (35)      old -10.3 (-16.8 to -3.4)  habits  -9.7 (-14.7 to -4.2)  nearest  -7.1 (-12.7 to -1.2)
+    focus fire (35)             old  +6.6 (+0.9 to +12.2)  habits  +6.3 (+2.0 to +10.3)  nearest  +5.6 (+1.4 to +9.8)
+    guard and hunt (35)         old  +1.4 (-5.0 to +7.3)  habits  +2.1 (-1.7 to +5.8)  nearest  +2.1 (-1.7 to +5.6)
+    Haiku pair, no talk (35)    old  +0.1 (-6.1 to +6.5)  habits  -0.2 (-4.2 to +4.2)  nearest  -0.7 (-4.3 to +3.4)
+    Haiku pair, talk (35)       old  -2.2 (-8.6 to +4.6)  habits  -1.8 (-6.5 to +2.9)  nearest  -2.0 (-6.8 to +2.5)
+    Haiku pair, API (35)        old  +4.0 (-1.3 to +9.3)  habits  +2.6 (-0.4 to +6.0)  nearest  +1.6 (-1.1 to +4.2)
+  Why the levels barely differ: counted turns where each tank is offered only one enemy, or at most two:
+    Haiku pair (105)           53.8% one each;  90.0% at most two each
+    heeding scripts (105)      44.1% one each;  82.0% at most two each
+    Haiku pair, API (35)       59.7% one each;  92.7% at most two each
+    Haiku pair, no talk (35)   49.7% one each;  88.2% at most two each
+    Haiku pair, talk (35)      38.5% one each;  83.2% at most two each
+    careful scripts (35)       42.7% one each;  82.4% at most two each
+    heeding scripts (35)       42.6% one each;  79.9% at most two each
+    splitting scripts (35)     30.9% one each;  77.0% at most two each
+    guard and hunt (35)        34.1% one each;  79.9% at most two each
+    focus fire (35)            46.5% one each;  86.7% at most two each
+
+PART B. Noise at a few games an arm: the Haiku pair's 35 games played twice (API, 2 Nov; command line, the talk test's no-talk arm, variation 6).
+  All 35: kills 16.17 (API) and 16.40 (command line); wins 19 and 19.
+  100,000 draws of k maps (numpy, seed 1). Kills: the middle 95% of (one arm's mean - the other's), and the share of draws whose difference is at least 7% or 30% of the two arms' mean in that draw. Wins: the share of draws whose win counts differ.
+    k  maps        kills difference, middle 95%  as % of the mean   >= 7%  >= 30%  wins differ
+    3  same                -4.67 to +4.67 kills      -34% to +35%     65%    6.8%          55%
+    3  different           -7.67 to +7.67 kills      -53% to +52%     76%   22.4%          68%
+    5  same                -3.60 to +3.40 kills      -24% to +22%     53%    1.4%          65%
+    5  different           -6.00 to +5.60 kills      -39% to +37%     70%   11.4%          74%
+    9  same                -2.67 to +2.22 kills      -17% to +14%     38%    0.0%          72%
+    9  different           -4.44 to +4.00 kills      -28% to +25%     61%    2.7%          80%
+   15  same                -1.87 to +1.47 kills       -12% to +9%     20%    0.0%          75%
+   15  different           -3.33 to +2.93 kills      -21% to +18%     49%    0.2%          84%
+
+Predictions (plan):
+  PB1 at 3 games an arm, same maps, kills differ by 7% or more in at least 40% of draws: HELD (65%)
+  PB2 at 9 games an arm, same maps, 30% or more in under 5% of draws: HELD (0.01%)
+  PB3 at 3 games an arm, same maps, the win counts differ in at least 40% of draws: HELD (55%)

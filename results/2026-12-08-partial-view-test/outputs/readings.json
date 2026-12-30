@@ -1,0 +1,178 @@
+{
+ "numbers": {
+  "P1": {
+   "estimate": -7.619047619047619,
+   "ci": [
+    -18.095238095238095,
+    2.857142857142857
+   ],
+   "p": 0.21750950813293457,
+   "p_holm": 0.6525285243988037,
+   "holds": false
+  },
+  "P2a": {
+   "estimate": 0.9523809523809523,
+   "ci": [
+    -8.571428571428571,
+    11.428571428571429
+   ],
+   "p": 1.0,
+   "p_holm": 1.0,
+   "holds": false
+  },
+  "P2b": {
+   "estimate": -4.761904761904762,
+   "ci": [
+    -13.333333333333334,
+    3.8095238095238093
+   ],
+   "p": 0.3424692451953888,
+   "p_holm": 0.6849384903907776,
+   "holds": false
+  },
+  "PX_minus_PN": {
+   "estimate": -8.571428571428571,
+   "ci": [
+    -18.095238095238095,
+    0.9523809523809523
+   ],
+   "p": 0.1513671875,
+   "upper_below_10": true
+  },
+  "M1": {
+   "games_with_a_sighting": 105,
+   "games": 105,
+   "holds": true
+  },
+  "M2": {
+   "share_acting": 0.12908167731769238,
+   "scrambled_acting": 0.1456987858434513,
+   "ratio": 1.1287332863273951,
+   "holds": true
+  },
+  "M3": {
+   "PS": 0.16612164813603664,
+   "PX": 0.0012812299807815502,
+   "difference": 0.16484041815525508,
+   "ci": [
+    0.1401221517500587,
+    0.18996807316116288
+   ],
+   "holds": true
+  },
+  "team_kills_P1": {
+   "estimate": -1.0476190476190477,
+   "ci": [
+    -2.0,
+    -0.0380952380952381
+   ],
+   "p": 0.048745688633061945
+  },
+  "sighting_answers": {
+   "PS": [
+    2949,
+    22846
+   ],
+   "PN": [
+    0,
+    24064
+   ],
+   "PX": [
+    3384,
+    23226
+   ]
+  },
+  "message_first": {
+   "PS": [
+    254,
+    1529
+   ],
+   "PX": [
+    2,
+    1561
+   ]
+  },
+  "gate": {
+   "verdict": "fail: a Haiku team test in the partial view is unlikely to be informative, and none is proposed",
+   "checks": {
+    "P1 holds": false,
+    "P2a holds": false,
+    "M1": true,
+    "M2": true,
+    "M3": true
+   },
+   "P1_estimate": -7.619047619047619,
+   "MDE_105": 21.723142402761454,
+   "MDE_210": 15.360581301673655,
+   "P2b_holds_not_a_condition": false,
+   "secondary_interaction": -4.761904761904762,
+   "interaction_below_MDE_105": true
+  }
+ },
+ "readings": {
+  "P1 fails": {
+   "applies": true,
+   "plan_sentence": "**P1 fails.** One of three readings, fixed now. In each, A3c and A7b are dropped (paper plan section 6); A4 still runs."
+  },
+  "Inconclusive": {
+   "condition": "P1 fails, and its 95% interval includes 0 and its upper end is +10 points or more",
+   "applies": false,
+   "plan_sentence": "*Inconclusive* (the interval includes 0 and reaches +10 points or more): a T2 row with the games it would need."
+  },
+  "Ruled out": {
+   "condition": "P1 fails, and the upper end of its 95% interval is below +10 points",
+   "applies": true,
+   "plan_sentence": "*Ruled out* (the upper end is below +10 points): \"in this game, even a script that acts on every sighting gains little in wins\"."
+  },
+  "Wins miss it": {
+   "condition": "P1 fails, but team kills, message-first kills or sighting turns clearly rise",
+   "team_kills_clear_rise": false,
+   "team_kills_rule_used": "clearly rise = the PS - PN team-kill difference has its 95% interval above 0 and exact p < 0.05 (two-sided)",
+   "message_first_and_sighting_turns_note": "share nothing has no message-first kills and no sighting turns by definition (section 7: 'It is 0 for share nothing by definition'), so both are higher in PS than in PN whatever happens; the plan does not say what they rise against. Against the scrambled team (M3), the message-first share is 0.166 in PS and 0.001 in PX, difference +0.165 (95% interval +0.140 to +0.190).",
+   "applies_on_team_kills": false,
+   "plan_sentence": "*Wins miss it* (P1 fails, but team kills, message-first kills or sighting turns clearly rise): S4's point that measures of how the tanks play see what wins miss."
+  },
+  "M1 or M2 fails": {
+   "applies": false,
+   "plan_sentence": "If M1 or M2 fails, a null P1 is reported as \"the scripts rarely used the messages\", not as a blind spot of the checks."
+  },
+  "P2a holds, scrambled gains": {
+   "applies": false,
+   "plan_sentence": "**P2a holds, and scrambled also gains** (PX - PN above 0): a finding, written now: \"plausible messages alone help; true ones help more\". It is not a design failure."
+  },
+  "P2a fails": {
+   "applies": true,
+   "plan_sentence": "**P2a fails:** the checks did not tell true from false content. The content claim is not made, and the gate fails."
+  },
+  "P2b fails": {
+   "applies": true,
+   "plan_sentence": "**P2b fails** (scrambled recovers half the gain or more): the content claim is weakened to \"much of the gain comes from moving toward plausible places\", and reported so."
+  },
+  "Gate pass 105": {
+   "applies": false,
+   "plan_sentence": "**Pass at 105 a view:** P1 and P2a hold (Holm), M1-M3 hold, and the P1 estimate (which equals P4 for the main reader) is at least `MDE_105`."
+  },
+  "Gate pass 210": {
+   "applies": false,
+   "plan_sentence": "**Pass only at 210 a view:** the same, with `MDE_210` <= the P1 estimate < `MDE_105`. 210 games a view need the user's decision."
+  },
+  "Gate fail": {
+   "applies": true,
+   "plan_sentence": "**Fail:** anything else. A Haiku team test in the partial view is then unlikely to be informative, and none is proposed."
+  },
+  "Interaction below MDE_105": {
+   "applies": true,
+   "interaction": -4.761904761904762,
+   "MDE_105": 21.723142402761454,
+   "plan_sentence": "The secondary interaction (PT - PN) - (FT - FN) is reported beside the gate. If it is below `MDE_105`, the report says that A3c's interaction test may be weak even if the gate passes."
+  }
+ },
+ "apply": [
+  "P1 fails",
+  "Ruled out",
+  "P2a fails",
+  "P2b fails",
+  "Gate fail",
+  "Interaction below MDE_105"
+ ]
+}

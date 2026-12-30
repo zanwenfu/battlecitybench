@@ -1,0 +1,117 @@
+{
+ "machine": [
+  "date_utc 2026-12-08T23:14:11Z",
+  "host ip-172-31-86-160.ec2.internal",
+  "cores 16",
+  "Model name:                              Intel(R) Xeon(R) Platinum 8488C",
+  "Thread(s) per core:                      2",
+  "Core(s) per socket:                      8",
+  "Socket(s):                               1",
+  "Mem:           31552         347       30249           0         955       30817",
+  "PRETTY_NAME=\"Amazon Linux 2023.12.20261204\"",
+  "Linux 6.12.116-143.222.amzn2023.x86_64",
+  "node v22.22.1 npm 10.9.4",
+  "python Python 3.12.16",
+  "commit 98f0fe1666aff1a708593c2ffaea2457092588cd (job/COMMIT.txt: 98f0fe1666aff1a708593c2ffaea2457092588cd)",
+  "settings: arms [HEED SEP3 JNT3 SEP5 JNT5] maps [1-35] variations [18 19] workers 16 gate heed [1-35] gate search [SEP3:3,7 JNT3:3,7 SEP5:3,7 JNT5:3,7]"
+ ],
+ "timings": [
+  {
+   "step": "machine_facts",
+   "seconds": "0",
+   "exit": "0",
+   "note": "cores 16 Model name:                              Intel(R) Xeon(R) Platinum 8488C "
+  },
+  {
+   "step": "env_build",
+   "seconds": "2.1",
+   "exit": "0",
+   "note": ""
+  },
+  {
+   "step": "server_bundle_same_as_laptop",
+   "seconds": "0",
+   "exit": "0",
+   "note": "e5e82c08c3c496bf710ba08a0cd1c4447cb2a906cf03be76d295268dff606d45"
+  },
+  {
+   "step": "search_build",
+   "seconds": "0.1",
+   "exit": "0",
+   "note": ""
+  },
+  {
+   "step": "search_bundle_same_as_laptop",
+   "seconds": "0",
+   "exit": "0",
+   "note": "b433c413c8a6f549f38f0a957ce465b8e38c8329be69407bde58cb77fe36d679"
+  },
+  {
+   "step": "settings_check",
+   "seconds": "0",
+   "exit": "0",
+   "note": ""
+  },
+  {
+   "step": "gate_heed",
+   "seconds": "6.2",
+   "exit": "0",
+   "note": "35 of 35 logs the same"
+  },
+  {
+   "step": "gate_search_play",
+   "seconds": "188.6",
+   "exit": "0",
+   "note": "8 games"
+  },
+  {
+   "step": "gate_search_compare",
+   "seconds": "9.2",
+   "exit": "0",
+   "note": "16 plans and logs the same, 0 other lines"
+  },
+  {
+   "step": "gate_complete_and_replayed",
+   "seconds": "4.3",
+   "exit": "0",
+   "note": "5 of 5 arms OK"
+  },
+  {
+   "step": "gate_analysis_tool",
+   "seconds": "0.1",
+   "exit": "0",
+   "note": "maps 3,7: PRACTICE REPORT OK (not a result): G: not found; T: (b); E: not found"
+  },
+  {
+   "step": "gate_broken_on_purpose_caught",
+   "seconds": "0.4",
+   "exit": "0",
+   "note": "2 of 2 reported different"
+  },
+  {
+   "step": "counted_search_play",
+   "seconds": "4625.4",
+   "exit": "0",
+   "note": "280 of 280 plans"
+  },
+  {
+   "step": "counted_heed_play",
+   "seconds": "9.3",
+   "exit": "0",
+   "note": "70 of 70 games"
+  },
+  {
+   "step": "counted_harness",
+   "seconds": "63.6",
+   "exit": "0",
+   "note": " game 15.79 joint: 70 games; as predicted 70; replay problems 0; errors 0; won 40; team kills a game 16.56 separate: 70 games; as predicted 70; replay problems 0; errors 0; won 39; team kills a game 16.01 joint: 70 games; as predicted 70; replay problems 0; errors 0; won 49; team kills a game 17.71 "
+  },
+  {
+   "step": "counted_complete_and_replayed",
+   "seconds": "7.5",
+   "exit": "0",
+   "note": "OK: 350 games in 5 arms, 0 problems"
+  }
+ ],
+ "failed_steps": []
+}

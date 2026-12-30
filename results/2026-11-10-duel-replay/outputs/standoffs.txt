@@ -1,0 +1,26 @@
+Head-on standoffs in the 1470 eagle duels (both players' turn text says their bullets will cancel).
+  Duels with a standoff of at least 1 turn(s) in a row (0.5 s of game time): 250
+  Duels with a standoff of at least 4 turn(s) in a row (2 s of game time): 10
+  Duels with a standoff of at least 10 turn(s) in a row (5 s of game time): 4
+  Longest: 88 turns in a row (44 s), Sol against Opus, map 8, result p2.
+  Every duel with a standoff of at least 4 turns in a row:
+     88 turns: Sol (first player) against Opus, map 8, result p2
+     76 turns: Sol (first player) against Opus, map 31, result timeout
+     72 turns: Sol (first player) against Opus, map 35, result timeout
+     10 turns: Opus (first player) against Sol, map 35, result p1
+      9 turns: Opus (first player) against Sol, map 31, result p1
+      7 turns: Haiku (first player) against Opus, map 31, result p2
+      6 turns: Opus (first player) against Haiku, map 17, result p1
+      6 turns: Opus (first player) against Haiku, map 19, result p1
+      5 turns: Sol (first player) against Opus, map 11, result p1
+      5 turns: Sol (first player) against Opus, map 16, result p1
+  Duels with any standoff turn, by pair: Opus and Sol 22; Haiku and Opus 22; Opus and Sonnet 21; Haiku and Luna 18; Luna and Opus 18; Haiku and Sol 17; Luna and Sonnet 17; Haiku and Sonnet 16; Luna and Sol 15; GLM and Opus 15; GLM and Haiku 14; Sol and Sonnet 13; GLM and Sonnet 9; Haiku and Jev 7; GLM and Luna 7; Jev and Opus 6; GLM and Sol 6; Jev and Sonnet 5; Jev and Sol 1; GLM and Jev 1
+
+Each player's answers on its exchange turns (its bullet and the opponent's will cancel):
+  Opus     1092 turns: sideways out of the line    1%, fires and stays in line   98%, other    0%
+  Sol       956 turns: sideways out of the line    8%, fires and stays in line   91%, other    1%
+  Sonnet    235 turns: sideways out of the line   76%, fires and stays in line   11%, other   13%
+  Haiku     230 turns: sideways out of the line   74%, fires and stays in line   17%, other    9%
+  Luna      161 turns: sideways out of the line   77%, fires and stays in line   14%, other    9%
+  GLM        95 turns: sideways out of the line   85%, fires and stays in line    2%, other   13%
+  Jev        24 turns: sideways out of the line   79%, fires and stays in line    0%, other   21%

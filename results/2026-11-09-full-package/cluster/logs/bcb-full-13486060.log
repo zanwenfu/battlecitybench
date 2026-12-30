@@ -1,0 +1,36 @@
+samples: code 2e93407, server 4596c5aca704455d, on node-41, started 2026-11-09T07:55:48Z
+key file read and removed
+keys: AWS ...bz0=, TypeSafe ...76fa, Anthropic 2 ...vQAA
+samples done 2026-11-09T08:14:57Z
+== f-samples-ffa.out
+  OVER THE ESTIMATE: the spend $1.716 passed $1.70; every game still plays to its end (emergency stop at $5.00)
+== f-samples-glm5-haiku.out
+  2 of 2 games played to the end
+== f-samples-glm5-jev.out
+  2 of 2 games played to the end
+== f-samples-glm5-luna.out
+  2 of 2 games played to the end
+== f-samples-glm5-opus.out
+  2 of 2 games played to the end
+== f-samples-glm5-sol.out
+  2 of 2 games played to the end
+== f-samples-k2-opus-am.out
+  OVER THE ESTIMATE: the spend $1.009 passed --estimate $1.00; every game still plays to its end (emergency stop at $5.00)
+  1 of 1 games played to the end
+== f-samples-r1.out
+  OVER THE ESTIMATE: the spend $0.553 passed $0.55; every game still plays to its end (emergency stop at $2.00)
+== f-samples-sonnet-glm5.out
+  2 of 2 games played to the end
+== f-samples-sonnet-haiku.out
+  2 of 2 games played to the end
+== f-samples-sonnet-jev.out
+  2 of 2 games played to the end
+== f-samples-sonnet-luna.out
+  2 of 2 games played to the end
+== f-samples-sonnet-opus.out
+  2 of 2 games played to the end
+== f-samples-sonnet-sol.out
+  2 of 2 games played to the end
+samples: GATE PASSED
+samples: games by sweep {'f-samples-ffa': 1, 'f-samples-glm5-haiku': 2, 'f-samples-glm5-jev': 2, 'f-samples-glm5-luna': 2, 'f-samples-glm5-opus': 2, 'f-samples-glm5-sol': 2, 'f-samples-k2-opus-am': 1, 'f-samples-r1': 2, 'f-samples-sonnet-glm5': 2, 'f-samples-sonnet-haiku': 2, 'f-samples-sonnet-jev': 2, 'f-samples-sonnet-luna': 2, 'f-samples-sonnet-opus': 2, 'f-samples-sonnet-sol': 2} in all 26
+finished 2026-11-09T08:15:03Z

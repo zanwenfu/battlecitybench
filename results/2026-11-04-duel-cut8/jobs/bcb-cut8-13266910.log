@@ -1,0 +1,6 @@
+key file read and removed
+cut8-r1: code 3a2eb34 on node-37, started 2026-11-05T00:26:31Z
+cut8-r1 map 15 seed 6: opus vs haiku -> p1 (7.5 s); all games $0.42
+cut8-r1: done, $0.42
+2 logs; replay problems 0 ; results [('15', 'p1', 7.5), ('20', 'p1', 5.9)]
+finished 2026-11-05T00:27:45Z

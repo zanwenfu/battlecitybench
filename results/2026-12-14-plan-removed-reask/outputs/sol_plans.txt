@@ -1,0 +1,10 @@
+Sol: 385 moments
+  plans mentioning the teammate or its messages, A0: 1 of 385 (0.3%)
+  plans mentioning the teammate or its messages, N0: 2 of 385 (0.5%)
+  plans mentioning the teammate or its messages, D0: 9 of 385 (2.3%)
+  action differs from no channel: real messages 104 of 385 (27.0%), content-free text 88 (22.9%); difference +4.2 points, exact McNemar p 0.064
+Haiku: 385 moments
+  plans mentioning the teammate or its messages, A0: 54 of 385 (14.0%)
+  plans mentioning the teammate or its messages, N0: 51 of 385 (13.2%)
+  plans mentioning the teammate or its messages, D0: 38 of 385 (9.9%)
+  action differs from no channel: real messages 169 of 385 (43.9%), content-free text 127 (33.0%); difference +10.9 points, exact McNemar p 0.000

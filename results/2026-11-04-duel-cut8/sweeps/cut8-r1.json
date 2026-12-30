@@ -1,0 +1,55 @@
+{
+ "label": "cut8-r1",
+ "started": "20261105T002631Z",
+ "games": [
+  {
+   "stage": 15,
+   "seed": 6,
+   "p1": {
+    "name": "opus"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261105T002631Z_cut8-r1_opus_vs_haiku_stage15_seed6.jsonl",
+   "was": "top-oh_opus_vs_haiku_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "p1": {
+    "name": "opus"
+   },
+   "p2": {
+    "name": "haiku"
+   },
+   "log": "20261105T002631Z_cut8-r1_opus_vs_haiku_stage20_seed6.jsonl",
+   "was": "top-oh_opus_vs_haiku_stage20_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "game": "duel",
+  "versus_prompt": "versus-4",
+  "mirrored": true,
+  "fair_pickups": false,
+  "decision_ticks": 30,
+  "max_seconds": 180,
+  "estimate": 6.0,
+  "hard_max_cost": 12.0,
+  "dry_run": false,
+  "versus": [
+   {
+    "effort": "medium",
+    "model": "claude-haiku-5-5",
+    "name": "haiku",
+    "provider": "anthropic"
+   },
+   {
+    "effort": "medium",
+    "model": "claude-opus-5-5",
+    "name": "opus",
+    "provider": "anthropic"
+   }
+  ]
+ }
+}

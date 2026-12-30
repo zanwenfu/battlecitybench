@@ -1,0 +1,5 @@
+confirm-v1.2-haiku-high against confirm-v1.2-haiku, paired on 32 games (same stage and seed):
+  wins: 17 -> 20; mean change per game +0.09 (95% CI -0.09 to +0.28); up in 6, down in 3, same in 23
+  kills: 498 -> 526; mean change per game +0.88 (95% CI -1.09 to +3.06); up in 12, down in 9, same in 11
+  lives lost: 63 -> 60; mean change per game -0.09 (95% CI -0.50 to +0.28); up in 7, down in 8, same in 17
+  base lost: 4 -> 3; mean change per game -0.03 (95% CI -0.19 to +0.09); up in 2, down in 3, same in 27

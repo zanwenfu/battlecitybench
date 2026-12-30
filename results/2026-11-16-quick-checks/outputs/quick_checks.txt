@@ -1,0 +1,29 @@
+Quick checks on saved games (16 Nov 2026). Intervals 95%, maps resampled (10,000 draws, seed 1).
+
+QC1. Talk minus no talk on the outcomes planned for teams (paired by map, variation 6):
+  all 35 maps: wins 16 against 19, -8.6 (-28.6 to +11.4) points; net benefit -0.26 (-0.54 to +0.09)
+  held-out maps 13-35: wins 6 against 11, -21.7 (-43.5 to +4.3) points; net benefit -0.30 (-0.65 to +0.13)
+
+QC2. Staying put, talk minus no talk, by turn (at turn 1 no message has been read yet):
+  turn 1       talk  15.7%  no talk   7.1%  difference +8.6 (+2.9 to +15.7)  CLEAR  (70 talk tank-answers)
+  turns 2-10   talk  67.1%  no talk  40.2%  difference +27.0 (+21.8 to +32.1)  CLEAR  (627 talk tank-answers)
+  turns 11-40  talk  68.3%  no talk  44.3%  difference +24.0 (+19.5 to +28.8)  CLEAR  (2074 talk tank-answers)
+  turns 41 on  talk  58.1%  no talk  47.5%  difference +10.6 (+5.4 to +15.6)  CLEAR  (5260 talk tank-answers)
+
+QC3. Headline numbers without maps 1-4 (the maps the text was tuned on), against all 35:
+  planner, joint minus separate (wins, points)     all 35    +12.4 (+3.8 to +21.0)  CLEAR
+  planner, joint minus separate (wins, points)     maps 5-35 +14.0 (+4.3 to +23.7)  CLEAR
+  Haiku minus heeding scripts (wins, points)       all 35    +0.0 (-11.4 to +10.5)
+  Haiku minus heeding scripts (wins, points)       maps 5-35 -1.1 (-12.9 to +10.8)
+  talk, staying put (points)                       all 35    +15.35 (+11.71 to +18.92)  CLEAR
+  talk, staying put (points)                       maps 5-35 +14.30 (+10.47 to +17.94)  CLEAR
+  talk, nearer tank's distance from the base (cells) all 35    -1.86 (-2.87 to -0.82)  CLEAR
+  talk, nearer tank's distance from the base (cells) maps 5-35 -1.92 (-2.92 to -0.89)  CLEAR
+  head-to-head, solo-better wins (all pairs, %)    all 35    81.2 (78.8 to 83.6)
+  head-to-head, solo-better wins (4 close pairs, %) all 35    40.5 (32.3 to 49.2)
+  head-to-head, solo-better wins (all pairs, %)    maps 5-35 81.0 (78.4 to 83.6)
+  head-to-head, solo-better wins (4 close pairs, %) maps 5-35 41.8 (32.9 to 50.8)
+
+QC4. How the 1413 decided duels (of 1,470) end: base hit 1328 (94.0%), lives used up 85 (6.0%), other 0; draws 57.
+
+QC5. Pair-maps where both games (one from each side) are decided: 691. The same agent wins both on 80.5% (independent games would give 78.4%). In the 4 close pairs: 62.8% of 121 (independent 53.8%).

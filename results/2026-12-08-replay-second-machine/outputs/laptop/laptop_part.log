@@ -1,0 +1,15 @@
+22:00  up 28 days, 10:06, 12 users, load averages: 2.88 2.98 2.89
+System-wide memory free percentage: 34%
+server of b992566ac56d: e5e82c08c3c496bf710ba08a0cd1c4447cb2a906cf03be76d295268dff606d45
+server of d4f2c3bfd889: 4596c5aca704455d07efe12d0463be7c17986ff2fec3b543a666d896948f08f5
+laptop files: 4 replayed (laptop-1, played)
+laptop files: 4 replayed (laptop-2, played)
+laptop files: 4 replayed (laptop, current)
+laptop family-kind pairs: 2; first log with no turn: 1, of which 0 also break a log with a turn
+launcher starts with no turn (10 Nov; credit error) | turn/model/solo/start-only: same twice True, [('map', True)]
+another person's games (10 Nov) | realtime/human: same twice True, [('fire', True)]
+batch: 642 games in 100 s; 1476 left
+batch: 1046 games in 100 s; 430 left
+batch: 430 games in 87 s; 0 left
+laptop part done: 2122 current-code rows, 8 rows of the laptop files with d4f2c3b
+name check: 1 name read in memory from runs/; 0 matches in 0 of 5 files read

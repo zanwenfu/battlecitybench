@@ -1,0 +1,66 @@
+# planted_faults.py in five slices (0 12, 12 26, 26 40, 40 52, 52 60), Sun 13 Dec 2026 about 4:51-4:57 pm ET, at nice -n 10, with the tools after the second independent check (27 tests); together: 59 of 59 planted faults caught, and the no-change control (24) passes
+0 CAUGHT pc_report.py | w["sp-AB"][k] + w["sp-AA"][k] - w["sp-BA"][k] - w["sp-BB"][k], 2
+1 CAUGHT pc_report.py | c2_vals = {k: w["heed"][k] - w["ff"][k]
+2 CAUGHT pc_report.py | h1, h2 = c1["p"], c2["p"]
+3 CAUGHT pc_report.py | if False:
+4 CAUGHT pc_report.py | if not have <= want_keys:
+5 CAUGHT pc_report.py | if False:
+6 CAUGHT pc_report.py | if False:
+7 CAUGHT pc_report.py | return int(r["result"] in ("won", "timeout"))
+8 CAUGHT pc_report.py | if res["interval_points"][1] <= MARGIN_POINTS:
+9 CAUGHT pc_report.py | MARGIN_POINTS = S.points(12)
+10 CAUGHT pc_report.py | SIZES = {105: (29, 30, 31), 210: (29, 30, 31, 32, 33)}
+11 CAUGHT pc_report.py | if set(keys) <= set(D.draws()):
+12 of 12 planted faults caught (faults 0 to 11 of 0 to 59)
+12 CAUGHT pc_report.py | if p_holm <= 0.05 and res["games"] > 0:         return "(a) found: the
+13 CAUGHT pc_report.py | if False:
+14 CAUGHT pc_report.py | "decision_ticks": cfg.get("decision_ticks"),
+15 CAUGHT pc_report.py | if key[0] not in maps:
+16 CAUGHT pc_report.py | if False:
+17 CAUGHT pc_report.py | times["doubled, unhunted set" if parity(letter) == p[0] else "doubled,
+18 CAUGHT pc_stats.py | nd[k] += c
+19 CAUGHT pc_stats.py | return Fraction(s[lo], scale), Fraction(s[b - lo], scale)
+20 CAUGHT pc_stats.py | running = min(1.0, (len(ps) - rank) * ps[i])
+21 CAUGHT pc_stats.py | if False:
+22 CAUGHT pc_teams.py | return "A" if (ord(letter[-1]) - ord("A")) % 2 == 1 else "B"
+23 CAUGHT pc_teams.py | if (m := LETTER.match(line)) and parity_of(m.group(1)) == self.parity:
+24 control (no change): passes, as it should
+25 CAUGHT pc_teams.py |                 out.append(line)             return "\n".join(out)    
+13 of 13 planted faults caught (faults 12 to 25 of 0 to 59)
+26 CAUGHT pc_teams.py | a.model, b.model = f"script-parity-{m.group(1)}", f"script-parity-{m.g
+27 CAUGHT pc_teams.py | a, b = P(m.group(1)), P(m.group(1))
+28 CAUGHT pc_teams.py | if False:                 return d             b = TP
+29 CAUGHT pc_draws.py | return {k: {"COORD": s + OTHER[s], "DOUBLED": s + OTHER[s], "INDEP": s
+30 CAUGHT pc_draws.py | SEED = 20261214
+31 CAUGHT pc_report.py | held_mine += "Held: teammate" in
+32 CAUGHT pc_teams.py | if e and e.group(1) not in other:
+33 CAUGHT pc_teams.py | for w in sorted(ways_out(user, d))[:1]:
+34 CAUGHT pc_report.py | pw = lambda k, team: w[f"sp-{realized[k]["COORD"]}"][k]
+35 CAUGHT pc_report.py | w["half-LR"][k] + w["half-LL"][k] - w["half-RL"][k] - w["half-RR"][k],
+36 CAUGHT pc_report.py | h = contrast(c1_vals, maps, 2, n)
+37 CAUGHT pc_report.py | if res["interval_points"][1] <= MARGIN_POINTS:         sign = ""
+38 CAUGHT pc_report.py |         if res["p"] <= 0.05:             sign = "; and above 0
+39 CAUGHT pc_report.py | if res["p"] < 0.05:         return "(b) found, and a gain
+14 of 14 planted faults caught (faults 26 to 39 of 0 to 59)
+40 CAUGHT pc_report.py | if c1["reading"].startswith("(b)"):
+41 CAUGHT pc_report.py |     if not h["reading"].startswith("(c)"):         return ("shown
+42 CAUGHT pc_report.py | out["realized_wins"] = {t: sum(pw(k, "COORD") for k in rk)
+43 CAUGHT pc_report.py | gone = seen - (fields[-1][1] if fields else set())
+44 CAUGHT pc_report.py | gone = seen if result == "won" else seen - (fields[0][1] if fields els
+45 CAUGHT pc_report.py | by_set["doubled, hunted set"] += k["B" if p[0] == "A" else "A"]
+46 CAUGHT pc_report.py | out["enemies_destroyed_a_game_by_set"] = {k: v / n
+47 CAUGHT pc_report.py | COUNTED_VARIATIONS = SIZES[105]
+48 CAUGHT pc_report.py | choices=sorted(SIZES), default=105)
+49 CAUGHT pc_report.py | MODELS.update({f"half-{p}": ("script-split", "script-split") for p in 
+50 CAUGHT pc_teams.py | HALVES = {"L": 1, "R": 0}
+51 CAUGHT pc_teams.py | return TP.Script("split", HALVES[m.group(1)]), TP.Script("split", HALV
+12 of 12 planted faults caught (faults 40 to 51 of 0 to 59)
+52 CAUGHT pc_report.py | s['doubled, hunted set'] - s['doubled, unhunted set']
+53 CAUGHT pc_report.py | d = contrast({k: h_vals[k] - c1_vals[k] for k in keys}, maps, 2, n)
+54 CAUGHT pc_report.py | d = contrast({k: c1_vals[k] for k in keys}, maps, 2, n)
+55 CAUGHT pc_report.py | d = contrast({k: c1_vals[k] - h_vals[k] for k in keys}, maps[:-1], 2, 
+56 CAUGHT pc_report.py |     if res["p"] <= 0.05 and res["games"] > 0:         return ("(a) fou
+57 CAUGHT pc_report.py |     if res["p"] < 0.05:         return ("(a) found: the strict
+58 CAUGHT pc_report.py |     if res["p"] < 0.05 and res["games"] > 0:         return "(b) rever
+59 CAUGHT pc_report.py | d["reading"] = read_h(d)
+8 of 8 planted faults caught (faults 52 to 59 of 0 to 59)

@@ -1,0 +1,5 @@
+confirm-v1.2-sonnet-high-final against confirm-v1.2-sonnet, paired on 32 games (same stage and seed):
+  wins: 11 -> 18; mean change per game +0.22 (95% CI +0.00 to +0.41); up in 10, down in 3, same in 19
+  kills: 501 -> 546; mean change per game +1.41 (95% CI -0.62 to +3.56); up in 17, down in 9, same in 6
+  lives lost: 72 -> 68; mean change per game -0.12 (95% CI -0.62 to +0.31); up in 10, down in 11, same in 11
+  base lost: 3 -> 1; mean change per game -0.06 (95% CI -0.19 to +0.06); up in 1, down in 3, same in 28

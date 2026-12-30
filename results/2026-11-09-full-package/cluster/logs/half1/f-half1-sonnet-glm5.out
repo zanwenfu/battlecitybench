@@ -1,0 +1,44 @@
+sweep f-half1-sonnet-glm5: 34 games, 2 at a time, code 
+Duels f-half1-sonnet-glm5: sonnet, glm5, code 
+  34 of 34 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  glm5         sonnet       draw     eagle           5.5      20  0.113
+      1    6  sonnet       glm5         p1       eagle           5.4      20  0.129
+      3    6  glm5         sonnet       p2       eagle           7.6      28  0.163
+      3    6  sonnet       glm5         p1       eagle           8.8      34  0.201
+      4    6  glm5         sonnet       p2       eagle          11.7      46  0.260
+      4    6  sonnet       glm5         p1       eagle          12.1      46  0.260
+      5    6  glm5         sonnet       p2       eagle           6.3      24  0.136
+      5    6  sonnet       glm5         p1       eagle           7.1      28  0.159
+      6    6  glm5         sonnet       p2       eagle           7.6      28  0.161
+      6    6  sonnet       glm5         p1       eagle           9.6      36  0.224
+      7    6  glm5         sonnet       p2       lives          21.0      82  0.465
+      7    6  sonnet       glm5         p2       lives          23.5      92  0.526
+      8    6  glm5         sonnet       p2       eagle          10.2      40  0.238
+      8    6  sonnet       glm5         p1       eagle          15.4      60  0.369
+      9    6  glm5         sonnet       p1       eagle           6.9      26  0.160
+      9    6  sonnet       glm5         p1       eagle          11.4      44  0.260
+     10    6  glm5         sonnet       p2       eagle           9.3      36  0.211
+     10    6  sonnet       glm5         p1       eagle           9.1      34  0.196
+     11    6  glm5         sonnet       p2       eagle           6.2      24  0.145
+     11    6  sonnet       glm5         p1       eagle           5.0      18  0.105
+     12    6  glm5         sonnet       p2       eagle          11.6      44  0.254
+     12    6  sonnet       glm5         p2       lives          36.6     144  0.816
+     13    6  glm5         sonnet       p2       eagle          19.6      76  0.439
+     13    6  sonnet       glm5         p1       eagle           7.1      26  0.148
+     14    6  glm5         sonnet       p2       eagle           6.3      24  0.141
+     14    6  sonnet       glm5         p1       eagle           6.3      24  0.141
+     15    6  glm5         sonnet       p2       eagle           7.4      28  0.164
+     15    6  sonnet       glm5         p1       eagle           7.7      30  0.177
+     16    6  glm5         sonnet       p1       eagle           7.0      26  0.170
+     16    6  sonnet       glm5         p1       eagle           6.4      24  0.145
+     17    6  glm5         sonnet       p2       eagle           6.0      22  0.129
+     17    6  sonnet       glm5         p2       eagle          16.0      62  0.367
+     18    6  glm5         sonnet       p2       eagle          11.8      46  0.262
+     18    6  sonnet       glm5         p2       eagle          14.3      56  0.318
+  per model:
+    sonnet       27 won, 1 drawn, 6 lost of 34; points 81% (95% CI 68%-93%); cost $3.896
+    glm5         6 won, 1 drawn, 27 lost of 34; points 19% (95% CI 7%-32%); cost $4.252
+  per pairing (the first model's results):
+    sonnet vs glm5: 27 won, 1 drawn, 6 lost of 34; points 81% (95% CI 68%-93%)
+  sides: P1 won 15, P2 won 18, drawn 1, timed out 0

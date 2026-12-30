@@ -1,0 +1,9 @@
+[run]
+prompt_version = "1.2-hurt"
+stage = "1"
+seed = 6
+decision_ticks = 30
+max_seconds = 180
+
+[p1]
+provider = "anthropic"

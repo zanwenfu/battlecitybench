@@ -1,0 +1,64 @@
+{
+ "label": "ammo30once-haiku-b",
+ "started": "20261108T213034Z",
+ "commit": "ce656c3",
+ "games": [
+  {
+   "stage": 15,
+   "seed": 6,
+   "log": "20261108T213034Z_ammo30once-haiku-b_anthropic-claude-haiku-5-5_turn_stage15_seed6.jsonl"
+  },
+  {
+   "stage": 17,
+   "seed": 6,
+   "log": "20261108T213034Z_ammo30once-haiku-b_anthropic-claude-haiku-5-5_turn_stage17_seed6.jsonl"
+  },
+  {
+   "stage": 20,
+   "seed": 6,
+   "log": "20261108T213034Z_ammo30once-haiku-b_anthropic-claude-haiku-5-5_turn_stage20_seed6.jsonl"
+  },
+  {
+   "stage": 25,
+   "seed": 6,
+   "log": "20261108T213034Z_ammo30once-haiku-b_anthropic-claude-haiku-5-5_turn_stage25_seed6.jsonl"
+  },
+  {
+   "stage": 28,
+   "seed": 6,
+   "log": "20261108T213034Z_ammo30once-haiku-b_anthropic-claude-haiku-5-5_turn_stage28_seed6.jsonl"
+  },
+  {
+   "stage": 29,
+   "seed": 6,
+   "log": "20261108T213034Z_ammo30once-haiku-b_anthropic-claude-haiku-5-5_turn_stage29_seed6.jsonl"
+  },
+  {
+   "stage": 30,
+   "seed": 6,
+   "log": "20261108T213034Z_ammo30once-haiku-b_anthropic-claude-haiku-5-5_turn_stage30_seed6.jsonl"
+  },
+  {
+   "stage": 34,
+   "seed": 6,
+   "log": "20261108T213034Z_ammo30once-haiku-b_anthropic-claude-haiku-5-5_turn_stage34_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.5,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2-ammo2",
+  "team": "none",
+  "cache_rules": false,
+  "hard_max_cost": 1.55
+ }
+}

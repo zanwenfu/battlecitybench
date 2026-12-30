@@ -1,0 +1,15 @@
+{
+ "PS": {
+  "team_turns": 11423,
+  "team_turns_acting_on_a_sighting": 2826,
+  "rate": 0.24739560535761185
+ },
+ "PX": {
+  "team_turns": 11613,
+  "team_turns_acting_on_a_sighting": 2882,
+  "rate": 0.2481701541376044,
+  "empty_donor_turns": 1609,
+  "games_with_an_empty_donor_turn": 64
+ },
+ "ratio_PX_over_PS": 1.0031308105852281
+}

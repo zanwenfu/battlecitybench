@@ -1,0 +1,5 @@
+sp-AB: 35 games, 4 won, 9 base lost, 22 both out, 0 time; team kills a game 12.71
+sp-BA: 35 games, 4 won, 6 base lost, 25 both out, 0 time; team kills a game 11.86
+sp-AA: 35 games, 1 won, 5 base lost, 29 both out, 0 time; team kills a game 11.00
+sp-BB: 35 games, 1 won, 11 base lost, 23 both out, 0 time; team kills a game 9.94
+replay problems in 0 games

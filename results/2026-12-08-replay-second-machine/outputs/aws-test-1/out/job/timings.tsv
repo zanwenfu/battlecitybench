@@ -1,0 +1,15 @@
+step	seconds	exit	note
+machine_facts	0	0	cores 16 Model name:                              Intel(R) Xeon(R) Platinum 8488C 
+env_build	1.9	0	esbuild 0.25.12
+server_bundle_same_as_laptop	0	0	e5e82c08c3c496bf710ba08a0cd1c4447cb2a906cf03be76d295268dff606d45
+search_build	0.1	0	
+search_bundle_same_as_laptop	0	0	b433c413c8a6f549f38f0a957ce465b8e38c8329be69407bde58cb77fe36d679
+test_partial_view	6.7	0	Ran 23 tests in 6.586s OK 
+test_logs	9.4	0	Ran 8 tests in 9.298s OK 
+replay_20_fixture_logs	4.0	0	20 replayed, 0 failed
+search_game_repro-joint	135.3	0	result won turns 108 kills [10, 10] tool wall_s 135 settings k 5
+search_game_test-joint	170.0	0	result won turns 108 kills [4, 16] tool wall_s 170 settings k 5
+search_game_test-separate	118.3	0	result won turns 110 kills [8, 12] tool wall_s 118 settings k 5
+plans_to_logs	1.1	0	joint: 2 games; as predicted 2; replay problems 0; errors 0; won 2; team kills a game 20.00 separate: 1 games; as predicted 1; replay problems 0; errors 0; won 1; team kills a game 20.00 
+games_as_predicted_and_replayed	0	0	3 games, 0 not as predicted or with replay problems []
+repro_saved_game_answer_for_answer	0	0	wall time: this machine 135 s, saved run 275 s SAME answer for answer (player, arm, settings, stage, seed, result, kills, destroyed, lives_lost, turns, joint_differs, answers) 

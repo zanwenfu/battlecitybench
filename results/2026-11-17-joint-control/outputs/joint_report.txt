@@ -1,0 +1,26 @@
+One Haiku controlling both tanks (prompt 1.2-joint) against the Haiku pair (v1.2): 105 pairs, maps 1-35 (35), variations [6, 7, 8].
+Kills from the turn outcomes match every summary: yes.
+
+  team          won  kills eagle lost both out lives lost s to clear* hits on mate  same target above chance staying put
+  one Haiku      58  16.03         24       23       3.74       119.6         0.17                     -6.5        69.6%
+  Haiku pair     59  16.31         15       31       3.86       115.2         0.88                     +3.7        45.2%
+  * the game's seconds if won, else 180.
+  variation 6: wins one Haiku 17, Haiku pair 19 of 35
+  variation 7: wins one Haiku 21, Haiku pair 19 of 35
+  variation 8: wins one Haiku 20, Haiku pair 21 of 35
+
+One Haiku minus the pair, paired by map and variation (95%; CLEAR: the interval excludes 0):
+  PJ1 wins (points)                            -0.95  (-11.43 to +9.52); p = 1.0000 (sign-flip, exact); Holm 1.0000
+  PJ2 hits on the teammate a game              -0.70  (-0.98 to -0.46); p = 0.0000 (sign-flip, exact); Holm 0.0000  CLEAR
+  PJ3 same target above chance (points)       -10.18  (-14.74 to -5.28); p = 0.0003 (label swap by map); Holm 0.0005  CLEAR
+  PJ4 staying put (points)                    +24.44  (+22.47 to +26.41); p = 0.0000 (label swap by map); Holm 0.0000  CLEAR
+  win ratio (net share of pairs)               -0.13  (-0.33 to +0.07)   (descriptive)
+  team kills                                   -0.29  (-1.28 to +0.71)   (descriptive)
+  eagle lost (points)                          +8.57  (+0.00 to +18.10)   (descriptive)
+  both tanks out (points)                      -7.62  (-18.10 to +2.86)   (descriptive)
+  lives lost                                   -0.11  (-0.45 to +0.22)   (descriptive)
+  seconds to clear                             +4.35  (-6.56 to +15.01)   (descriptive)
+
+Computation and answers (PJ5, PJ6):
+  one Haiku    calls a turn 1.00; tokens read a turn 10,792, written a turn 970; unusable answers 0 of 13249 calls (0.00%)
+  Haiku pair   calls a turn 2.00; tokens read a turn 17,289, written a turn 1,523; unusable answers 0 of 24998 calls (0.00%)

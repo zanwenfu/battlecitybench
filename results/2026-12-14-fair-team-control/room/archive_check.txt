@@ -1,0 +1,4 @@
+# Amendment 3: the archive checked against the rows (logs unpacked from room/runs_room.tar.xz)
+logs in archive 3570; rows 3570; every row's log present: True; extra logs: 0
+rows equal to their log's config and summary (result, map, variation, turns, game time, P1 kills and lives lost; turn mode, 30 frames, 180 s, hints on): 3570 of 3570
+replayed again from the archive: 72 logs drawn at random (seed 20261215), problems in 0: []

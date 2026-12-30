@@ -1,0 +1,91 @@
+PART 1. Scripts: the lone tank at full strength against one and against two opponents that answer at random with
+probability e. 72 games a cell. W: share of games the lone tank wins. E: its kills for each life lost.
+
+dodger:   e    W1 (95%)              W2 (95%)              W1-W2   E1     E2     E2/E1   ties at time-out (1, 2)
+       0.0   12% (0% to 25%)       0% (0% to 0%)           +12   1.00   0.76   0.76    54, 21
+       0.1   58% (40% to 74%)      18% (10% to 26%)        +40   1.24   1.14   0.92    12, 7
+       0.2   56% (40% to 68%)      40% (28% to 53%)        +15   1.09   1.72   1.58    6, 3
+       0.3   54% (42% to 65%)      32% (24% to 40%)        +22   1.27   1.61   1.27    9, 7
+       0.4   50% (35% to 64%)      28% (21% to 38%)        +22   1.20   1.52   1.27    9, 4
+       0.5   64% (47% to 79%)      33% (19% to 47%)        +31   1.50   1.70   1.14    9, 2
+       0.6   58% (44% to 72%)      46% (35% to 57%)        +13   1.39   2.01   1.44    10, 3
+       0.7   78% (60% to 92%)      47% (35% to 61%)        +31   1.81   2.06   1.14    5, 6
+       0.8   86% (75% to 96%)      71% (58% to 81%)        +15   2.31   3.08   1.33    5, 2
+
+hunter:   e    W1 (95%)              W2 (95%)              W1-W2   E1     E2     E2/E1   ties at time-out (1, 2)
+       0.0   0% (0% to 0%)         21% (0% to 46%)         -21   1.00   1.47   1.47    72, 48
+       0.1   68% (51% to 82%)      47% (33% to 61%)        +21   1.57   1.97   1.26    17, 23
+       0.2   76% (65% to 88%)      65% (49% to 81%)        +11   1.82   2.65   1.46    9, 9
+       0.3   74% (57% to 88%)      61% (43% to 79%)        +12   1.81   2.41   1.33    10, 4
+       0.4   72% (53% to 89%)      60% (43% to 75%)        +12   1.74   2.49   1.43    7, 6
+       0.5   78% (60% to 92%)      62% (47% to 76%)        +15   2.18   2.56   1.17    8, 2
+       0.6   75% (61% to 88%)      62% (50% to 74%)        +12   1.89   2.71   1.44    7, 3
+       0.7   76% (61% to 89%)      74% (61% to 86%)         +3   2.06   2.98   1.45    8, 4
+       0.8   88% (75% to 97%)      68% (57% to 79%)        +19   2.41   2.68   1.11    6, 4
+
+S1. Wherever W1 is between 60% and 99% (11 cells), W2 is at least 25 points lower: DOES NOT HOLD
+S2. A level with W1 at least 90% and W2 at most 60%: DOES NOT HOLD
+
+PART 2. The saved model games beside the scripted games at e = 0 (scripts cannot act together).
+
+Games, lone wins:
+  Sol against Haiku and Luna                    30 games, lone wins   8 = 27%; maps 12
+  Sol against GLM and Jev                       24 games, lone wins  14 = 58%; maps 12
+  Sol against either team                       54 games, lone wins  22 = 41%; maps 12
+  script: dodger against two dodgers (e = 0)    72 games, lone wins   0 = 0%; maps 12
+  script: hunter against two hunters (e = 0)    72 games, lone wins  15 = 21%; maps 12
+
+M1. Facing two against facing one, inside the same games (per minute of play in each state):
+  group                                         seconds with two / one   lives lost a min: two, one, ratio (95%)      kills a min: two, one, ratio      kills per life lost: two, one
+  Sol against Haiku and Luna                       632 /   140        6.65, 3.00, 2.22 (0.91 to 9.84)      8.84, 6.43, 1.37      1.33, 2.14
+  Sol against GLM and Jev                          470 /   265        4.97, 2.49, 2.00 (0.91 to 4.81)      10.97, 5.66, 1.94      2.21, 2.27
+  Sol against either team                         1102 /   405        5.94, 2.67, 2.23 (1.07 to 5.44)      9.75, 5.93, 1.64      1.64, 2.22
+  script: dodger against two dodgers (e = 0)      2588 /     9        3.06, 20.00, 0.15 (0.08 to 0.30)      2.36, 0.00, n/a      0.77, 0.00
+  script: hunter against two hunters (e = 0)      3827 /   305        0.80, 0.00, n/a (n/a to n/a)      1.13, 0.00, n/a      1.41, n/a
+
+  Check of the estimate on scripts: lives lost a minute and kills a minute facing ONE, estimated inside the
+  two-opponent games (after one opponent is out) against the truth in real one-on-one games, each level:
+    dodger e=0.0: estimated 20.00 lost, 0.00 kills (9 s); truth 0.62 lost, 0.62 kills; facing two: 3.06 lost, 2.36 kills; lost ratio two/one(truth) 4.93
+    dodger e=0.1: estimated 5.54 lost, 8.32 kills (130 s); truth 3.13 lost, 4.00 kills; facing two: 5.04 lost, 5.53 kills; lost ratio two/one(truth) 1.61
+    dodger e=0.2: estimated 7.11 lost, 9.85 kills (219 s); truth 4.05 lost, 4.48 kills; facing two: 4.53 lost, 8.24 kills; lost ratio two/one(truth) 1.12
+    dodger e=0.3: estimated 5.28 lost, 9.24 kills (227 s); truth 3.72 lost, 4.98 kills; facing two: 4.73 lost, 7.62 kills; lost ratio two/one(truth) 1.27
+    dodger e=0.4: estimated 7.98 lost, 10.35 kills (203 s); truth 3.60 lost, 4.38 kills; facing two: 4.94 lost, 7.67 kills; lost ratio two/one(truth) 1.37
+    dodger e=0.5: estimated 5.51 lost, 7.57 kills (349 s); truth 3.50 lost, 5.54 kills; facing two: 5.01 lost, 9.08 kills; lost ratio two/one(truth) 1.43
+    dodger e=0.6: estimated 8.81 lost, 8.26 kills (327 s); truth 3.26 lost, 4.87 kills; facing two: 3.49 lost, 8.65 kills; lost ratio two/one(truth) 1.07
+    dodger e=0.7: estimated 3.93 lost, 9.02 kills (412 s); truth 2.98 lost, 5.46 kills; facing two: 3.88 lost, 8.07 kills; lost ratio two/one(truth) 1.30
+    dodger e=0.8: estimated 3.04 lost, 9.55 kills (572 s); truth 2.44 lost, 5.91 kills; facing two: 3.03 lost, 9.58 kills; lost ratio two/one(truth) 1.24
+    hunter e=0.0: estimated 0.00 lost, 0.00 kills (305 s); truth 0.18 lost, 0.27 kills; facing two: 0.80 lost, 1.13 kills; lost ratio two/one(truth) 4.43
+    hunter e=0.1: estimated 1.50 lost, 1.97 kills (638 s); truth 1.66 lost, 3.12 kills; facing two: 1.54 lost, 3.24 kills; lost ratio two/one(truth) 0.93
+    hunter e=0.2: estimated 1.52 lost, 3.66 kills (671 s); truth 2.07 lost, 4.30 kills; facing two: 1.99 lost, 5.57 kills; lost ratio two/one(truth) 0.96
+    hunter e=0.3: estimated 3.00 lost, 6.12 kills (500 s); truth 2.35 lost, 4.69 kills; facing two: 2.52 lost, 6.48 kills; lost ratio two/one(truth) 1.08
+    hunter e=0.4: estimated 4.13 lost, 7.59 kills (451 s); truth 2.91 lost, 5.32 kills; facing two: 2.81 lost, 7.76 kills; lost ratio two/one(truth) 0.97
+    hunter e=0.5: estimated 4.33 lost, 7.67 kills (485 s); truth 2.31 lost, 5.41 kills; facing two: 3.30 lost, 9.57 kills; lost ratio two/one(truth) 1.43
+    hunter e=0.6: estimated 3.85 lost, 10.96 kills (405 s); truth 2.93 lost, 5.73 kills; facing two: 3.34 lost, 9.03 kills; lost ratio two/one(truth) 1.14
+    hunter e=0.7: estimated 4.05 lost, 9.30 kills (503 s); truth 2.36 lost, 5.31 kills; facing two: 2.69 lost, 8.83 kills; lost ratio two/one(truth) 1.14
+    hunter e=0.8: estimated 3.30 lost, 9.50 kills (581 s); truth 2.39 lost, 6.18 kills; facing two: 3.24 lost, 8.97 kills; lost ratio two/one(truth) 1.36
+
+M2 to M5. Where the tanks are (turns with all three on the field; near = within 64 px of the lone tank):
+  group                                         turns   both near (95%)        product of singles   excess    M3 other opponent near at a lost life (95%)   M4 from two sides   M5 hits on teammate a game
+  Sol against Haiku and Luna                      955  8% (4% to 11%)            6%                2.1    26% (12% to 43%) of 66 (skipped 4)                 42% of 74        0.23
+  Sol against GLM and Jev                         705  12% (8% to 16%)           7%                5.3    51% (38% to 64%) of 35 (skipped 4)                 37% of 87        0.50
+  Sol against either team                        1660  10% (6% to 13%)           6%                3.4    35% (22% to 49%) of 101 (skipped 8)                 39% of 161        0.35
+  script: dodger against two dodgers (e = 0)     4764  16% (0% to 43%)           4%               11.9    21% (4% to 39%) of 129 (skipped 3)                 0% of 774        18.71
+  script: hunter against two hunters (e = 0)     7461  1% (0% to 4%)             0%                1.3    27% (0% to 67%) of 45 (skipped 6)                 0% of 99        67.04
+
+M6. What the team members' plans say (models only):
+  Sol against Haiku and Luna:
+    haiku   1333 plans; name the teammate 271 = 20%; speak of acting jointly 105 = 7.9%
+    luna    1411 plans; name the teammate 121 = 9%; speak of acting jointly 74 = 5.2%
+      example (haiku): Tank 2 is still shielded and its line of fire covers the column I would need to climb. I'll hold position this turn, let the shield run down, and recheck the da
+      example (haiku): Enemy 3 is far away at row 16 with no clear line to me, and brick cover protects my position. I'll hold here and wait for a clear shot or a safe approach.
+      example (haiku): Tank 1 is far away at the top and has no clear line on us; I'm holding position under cover while my teammate advances on the right, and I'll look for a safe sh
+      example (luna): Flank right along the open row, away from my teammate and the blocked downward firing lane. I’ll look for a clear angle on tank 1 from the right.
+      example (luna): Continue north to the top corridor, then flank left toward the fight while staying clear of enemy fire.
+  Sol against GLM and Jev:
+    glm5    1051 plans; name the teammate 132 = 13%; speak of acting jointly 81 = 7.7%
+    jev     1281 plans; name the teammate 0 = 0%; speak of acting jointly 0 = 0.0%
+      example (glm5): Tank 2 has shield for 2 more turns. Move right to reach the brick wall area (col 11-12) for cover. Position for a shot when shield expires.
+      example (glm5): Just reappeared with shield; moving down to take cover behind brick walls at rows 2-3 before shield expires, then will approach enemy 1 from safety.
+      example (glm5): Continue moving down to reach cover at rows 6-7 before shield expires. Tank 3 is engaging enemy 1 directly ahead - I'll maneuver left through the gaps for a fla
+      example (glm5): Move up to reach open ground in the center-left area, then reposition to get a shot at enemy 3. Breaking through the bricks would take too long so flanking is b
+      example (glm5): Continue moving down to get closer to tank 1. I have a line of fire on them once the steel below me is cleared or I reposition. Fire when ready to support teamm

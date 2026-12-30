@@ -1,0 +1,95 @@
+Checks for the second round of blind reviews (16-17 Nov 2026). Saved data only; no game, no model.
+
+1. The planned family: 42 tests (every planned or held-out claim of the paper's Table 4 that is a test;
+   the games-needed estimate is not a test). Two-sided p; Holm and Benjamini-Hochberg across all of them.
+   claim                                                    paper  reproduced                       p     Holm       BH  method
+   Joint search beats separate search                       +12.4  +12.4                        0.018    0.458    0.043  sign-flip, exact
+   Stronger search: joint gains nothing                       0.0  +0.0                             1    1.000    1.000  sign-flip, exact
+   Haiku pair ties the heeding scripts                        0.0  +0.0                             1    1.000    1.000  sign-flip, exact
+   Same target, Haiku against heeding                        +0.8  +0.8 (-1.3 to +2.9)           0.46    1.000    0.598  normal, from the interval
+   Haiku obeys the teammate warning                      0 of 376  0 of 376 against 390 of    2.5e-98    0.000    0.000  Fisher's exact
+   Talk: wins (105 games)                                    -5.7  -5.7                          0.29    1.000    0.431  sign-flip, exact
+   Talk replicated: standing still (70 games)               +18.9  +18.9                        5e-06    0.000    0.000  label swap by map, 200,000
+   Talk replicated: nearer the eagle (70 games)         1.6 cells  -1.63 cells                3.5e-05    0.001    0.000  label swap by map, 200,000
+   Talk replicated: from the first turn (70 games)           +2.1  +2.1                           0.7    1.000    0.857  sign-flip, exact
+   Talk: standing still (maps 13-35)                        +14.3  +14.3                      2.5e-05    0.001    0.000  label swap by map, 200,000
+   Talk: nearer the eagle (maps 13-35)                  1.6 cells  -1.64 cells                  0.014    0.379    0.037  label swap by map, 200,000
+   Talk: from the first turn                                 +8.6  +8.6                         0.031    0.688    0.061  sign-flip, exact
+   Talk: no response to read requests                        -2.7  -2.7 (-6.9 to +1.3)            0.2    1.000    0.318  normal, from the interval
+   Talk: re-asked, the channel                              +12.2  +12.2 (n=385)              1.3e-06    0.000    0.000  sign-flip, exact
+   Talk: re-asked, words against silence                     -0.3  -0.3 (n=385)                     1    1.000    1.000  sign-flip, exact
+   Talk: re-asked, words against another game's              +2.1  +2.1 (n=385)                  0.31    1.000    0.431  sign-flip, exact
+   Talk: explicit orders followed (all orders)              +28.6  +28.6 (n=360)              2.3e-10    0.000    0.000  sign-flip, exact
+   Talk: the channel's rules alone                           +4.7  +4.7 (n=385)                 0.021    0.526    0.045  sign-flip, exact
+   Talk: the tank's own messages                             +7.8  +7.8 (n=385)                0.0015    0.044    0.005  sign-flip, exact
+   Talk: own lines against teammate's, same count            +1.0  +1.0 (n=385)                  0.63    1.000    0.803  sign-flip, exact
+   Talk: the tank's own lines alone                          +5.5  +5.5 (n=385)                0.0058    0.168    0.017  sign-flip, exact
+   Talk: the teammate's lines alone                          +4.4  +4.4 (n=385)                 0.032    0.688    0.061  sign-flip, exact
+   Talk: teammate's lines added to own                       +2.1  +2.1 (n=385)                  0.31    1.000    0.431  sign-flip, exact
+   Talk: content-free text over empty channel (PC1)                -0.3 (n=385)                     1    1.000    1.000  sign-flip, exact
+   Talk: real words over content-free text (PC2)                   +7.8 (n=385)                0.0002    0.006    0.001  sign-flip, exact
+   Talk: holding language (PC3)                                    +3.6 (n=385)                 0.021    0.526    0.045  sign-flip, exact
+   Talk: Haiku's words over Luna's (PC4)                           +0.0 (n=385)                     1    1.000    1.000  sign-flip, exact
+   One Haiku, both tanks: wins (PJ1)                               -1.0                             1    1.000    1.000  sign-flip, exact
+   One Haiku: hits on the teammate (PJ2)                           -0.70 a game               1.5e-06    0.000    0.000  sign-flip, exact
+   One Haiku: same target above chance (PJ3)                       -10.2                      0.00027    0.009    0.001  label swap by map, 200,000
+   One Haiku: staying put (PJ4)                                    +24.4                        5e-06    0.000    0.000  label swap by map, 200,000
+   Luna pair against the heeding scripts: wins (PL1)               +1.9                          0.87    1.000    1.000  sign-flip, exact
+   Luna talk: standing still (PL3)                                 +4.1                       0.00038    0.012    0.001  label swap by map, 200,000
+   Luna re-asked: the channel (PL5)                                +3.9 (n=385)                 0.021    0.526    0.045  sign-flip, exact
+   Luna re-asked: message text (PL5)                               +2.3 (n=385)                  0.15    1.000    0.255  sign-flip, exact
+   Luna re-asked: own against teammate's lines (PL5)               -2.6 (n=385)                 0.099    1.000    0.181  sign-flip, exact
+   Hold fire: joint against separate (PH1)                         +6.7                          0.23    1.000    0.363  sign-flip, exact
+   Hold fire: separate against the original (PH2)                  +2.9                          0.71    1.000    0.857  sign-flip, exact
+   Armor needs both tanks: joint against stronger (CC1)            -4.8                          0.45    1.000    0.598  sign-flip, exact
+   Armor needs both tanks: minus the base game (CC2)               +12.4                         0.13    1.000    0.219  sign-flip, exact
+   Better solo agent wins                                     81%  81.2% of 1413              5.8e-11    0.000    0.000  sign-flip, exact
+   Sol over Opus (raw; planned with Holm over 10 pairs:   p=0.029  net +26 games                0.014    0.385    0.037  sign-flip, exact
+   Holm keeps 13 of 42 at 5%; Benjamini-Hochberg keeps 20.
+   Drive orders alone (the descriptive split of the orders test): +43.2 (n=222), p = 2.3e-10.
+
+1b. Outside the family, the same exact test by map:
+   stronger separate search (5 futures, 500 a turn) minus joint search (3 futures, 492 a turn): +11.4 points, p = 0.064 (exploratory)
+   heeding scripts minus separate search: +14.3 points, p = 0.043 (descriptive)
+
+2. The joint team's gain at the weaker level minus its gain at the stronger level, paired by game:
+   +12.4 points (+0.0 to +23.8), p = 0.079 (sign-flip, exact).
+
+3. Test-retest: the no-talk Haiku pair, the same 35 games (variation 6) played twice, through two routes:
+   wins: API 19, subscription 19; both won 14, only the API run 5, only the subscription run 5, neither 11; the same result on 25 of 35 games.
+   standing still (pooled): API 42.9%, subscription 45.7%; per-map mean difference +3.0 points (-0.4 to +6.4); team kills +0.23 (-1.23 to +1.63).
+   For scale, talk minus no talk on the same 35 games, per-map mean: +15.3 points (+11.9 to +18.7).
+
+4. Draws: 57 of 1470 games. Games drawn, by agent: opus 36, sonnet 27, haiku 24, luna 19, glm5 6, sol 2.
+   Pairs with the most draws: opus-sonnet 11, haiku-opus 10, luna-opus 9, haiku-sonnet 9, haiku-luna 5, luna-sonnet 5.
+   all pairs    : the solo-kills leader wins 81.2% of decided games; with a draw as half a game, 80.0% of all (57 draws)
+   across tiers : the solo-kills leader wins 90.4% of decided games; with a draw as half a game, 89.2% of all (36 draws)
+   close pairs  : the solo-kills leader wins 40.5% of decided games; with a draw as half a game, 41.2% of all (21 draws)
+
+5. Games needed: two arenas, each with n maps drawn with replacement from the 35 (each map played from both
+   sides, so 2n games a pair); share of 2,000 draws in which they name the same leader (a level record never
+   agrees), and the same order of all seven (Bradley-Terry, as in the paper). The paper's disjoint halves stop at 17 maps.
+    maps games  Sol-Opus     Luna-Sonnet   Luna-Haiku    Sonnet-Haiku    median other 17   whole order
+       2     4           40.3%           30.3%           36.0%           31.9%           88.4%         5.2%
+       5    10           64.0%           49.1%           56.6%           43.9%           99.6%        20.3%
+       8    16           79.6%           65.0%           67.5%           47.1%          100.0%        31.1%
+      12    24           87.1%           72.2%           75.4%           54.8%          100.0%        40.5%
+      17    34           92.8%           80.4%           83.9%           59.7%          100.0%        49.6%
+      25    50           97.3%           87.8%           90.3%           66.8%          100.0%        59.2%
+      35    70           99.2%           92.5%           95.5%           74.5%          100.0%        69.1%
+      50   100           99.9%           97.3%           98.0%           80.6%          100.0%        79.1%
+      70   140          100.0%           99.3%           99.5%           86.3%          100.0%        85.2%
+     100   200          100.0%           99.8%           99.9%           93.8%          100.0%        91.6%
+     150   300          100.0%          100.0%          100.0%           97.9%          100.0%        96.5%
+     200   400          100.0%          100.0%          100.0%           99.3%          100.0%        98.2%
+   First n at which two fresh-map arenas agree on the pair's leader in 95% of draws: Sol-Opus 25 maps (50 games); Luna-Sonnet 50 maps (100 games); Luna-Haiku 35 maps (70 games); Sonnet-Haiku 150 maps (300 games).
+
+6. The smallest effect each null result could detect with 80% power (two-sided 5%): 2.80 standard errors, the
+   standard error read from the 95% interval as its width / 3.92; and the largest effect the interval leaves open.
+   Stronger search: joint minus separate, points of wins    detectable  15.6; the interval rules out effects beyond -11.4 and +10.5
+   Haiku pair minus heeding scripts, points of wins         detectable  15.6; the interval rules out effects beyond -11.4 and +10.5
+   Same target, Haiku minus heeding, points                 detectable   3.0; the interval rules out effects beyond -1.3 and +2.9
+   Talk: wins, points                                       detectable  28.6; the interval rules out effects beyond -28.6 and +11.4
+   Talk: read requests, points of standing still            detectable   5.9; the interval rules out effects beyond -6.9 and +1.3
+   Re-asked: words against silence, points                  detectable   4.1; the interval rules out effects beyond -3.1 and +2.6
+   Re-asked: words against another game's, points           detectable   5.0; the interval rules out effects beyond -1.3 and +5.7

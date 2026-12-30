@@ -1,0 +1,15 @@
+Sun Nov 15 05:36:42 PM EST 2026
+guard 35 games; 15 won; team kills a game 16.6
+guard games exit 0
+focus 35 games; 15 won; team kills a game 14.97
+focus games exit 0
+check exit 0
+Haiku x2: 35 games, replay ok 35; freezes 45 (1.29 a game), bullet found 44; warned 8, behind brick 3, not named 33
+Jev x2: 35 games, replay ok 35; freezes 14 (0.40 a game), bullet found 14; warned 3, behind brick 0, not named 11
+script x2: 35 games, replay ok 35; freezes 55 (1.57 a game), bullet found 54; warned 0, behind brick 0, not named 54
+trace guard exit 0
+Haiku x2: 35 games, replay ok 35; freezes 45 (1.29 a game), bullet found 44; warned 8, behind brick 3, not named 33
+Jev x2: 35 games, replay ok 35; freezes 14 (0.40 a game), bullet found 14; warned 3, behind brick 0, not named 11
+script x2: 35 games, replay ok 35; freezes 53 (1.51 a game), bullet found 49; warned 0, behind brick 1, not named 48
+trace focus exit 0
+Sun Nov 15 05:42:30 PM EST 2026

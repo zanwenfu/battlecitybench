@@ -1,0 +1,302 @@
+{
+ "1": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "Sonnet"
+ },
+ "2": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "3": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "Sonnet"
+ },
+ "4": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "Opus"
+ },
+ "5": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "6": {
+  "rule_says_right": false,
+  "kind": "facing",
+  "player": "Haiku"
+ },
+ "7": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "8": {
+  "rule_says_right": false,
+  "kind": "facing",
+  "player": "GLM"
+ },
+ "9": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "10": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "Opus"
+ },
+ "11": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "Haiku"
+ },
+ "12": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "13": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "Opus"
+ },
+ "14": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "15": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "16": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "17": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "Sonnet"
+ },
+ "18": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "Haiku"
+ },
+ "19": {
+  "rule_says_right": false,
+  "kind": "facing",
+  "player": "GLM"
+ },
+ "20": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "21": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "22": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "23": {
+  "rule_says_right": false,
+  "kind": "facing",
+  "player": "GLM"
+ },
+ "24": {
+  "rule_says_right": false,
+  "kind": "facing",
+  "player": "Sonnet"
+ },
+ "25": {
+  "rule_says_right": true,
+  "kind": "type",
+  "player": "Haiku"
+ },
+ "26": {
+  "rule_says_right": true,
+  "kind": "type",
+  "player": "Haiku"
+ },
+ "27": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "Opus"
+ },
+ "28": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "29": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "30": {
+  "rule_says_right": false,
+  "kind": "facing",
+  "player": "GLM"
+ },
+ "31": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "32": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "33": {
+  "rule_says_right": true,
+  "kind": "type",
+  "player": "Opus"
+ },
+ "34": {
+  "rule_says_right": false,
+  "kind": "facing",
+  "player": "Sonnet"
+ },
+ "35": {
+  "rule_says_right": false,
+  "kind": "facing",
+  "player": "Sonnet"
+ },
+ "36": {
+  "rule_says_right": false,
+  "kind": "facing",
+  "player": "GLM"
+ },
+ "37": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "38": {
+  "rule_says_right": false,
+  "kind": "facing",
+  "player": "Opus"
+ },
+ "39": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "40": {
+  "rule_says_right": false,
+  "kind": "facing",
+  "player": "Opus"
+ },
+ "41": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "Haiku"
+ },
+ "42": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "43": {
+  "rule_says_right": false,
+  "kind": "position",
+  "player": "GLM"
+ },
+ "44": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "Haiku"
+ },
+ "45": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "46": {
+  "rule_says_right": false,
+  "kind": "facing",
+  "player": "Opus"
+ },
+ "47": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "Haiku"
+ },
+ "48": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "Haiku"
+ },
+ "49": {
+  "rule_says_right": false,
+  "kind": "facing",
+  "player": "GLM"
+ },
+ "50": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "51": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "Sonnet"
+ },
+ "52": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "53": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "54": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "Sonnet"
+ },
+ "55": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "56": {
+  "rule_says_right": false,
+  "kind": "facing",
+  "player": "Opus"
+ },
+ "57": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "GLM"
+ },
+ "58": {
+  "rule_says_right": true,
+  "kind": "facing",
+  "player": "Luna"
+ },
+ "59": {
+  "rule_says_right": true,
+  "kind": "letter",
+  "player": "Haiku"
+ },
+ "60": {
+  "rule_says_right": false,
+  "kind": "letter",
+  "player": "GLM"
+ }
+}

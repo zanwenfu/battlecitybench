@@ -1,0 +1,17 @@
+delay curve full: code b52a08c on node-36, started 2026-11-06T02:04:37Z
+turret delay 0.25 s: 35 games, wins 3, eagle lost 19, kills a game 9.86, lives lost 1.74, answers a game 248, s an answer 0.25
+turret delay 0.5 s: 35 games, wins 2, eagle lost 22, kills a game 9.49, lives lost 1.46, answers a game 125, s an answer 0.50
+turret delay 1 s: 35 games, wins 5, eagle lost 18, kills a game 10.14, lives lost 1.60, answers a game 65, s an answer 1.00
+turret delay 2 s: 35 games, wins 6, eagle lost 21, kills a game 10.80, lives lost 1.34, answers a game 34, s an answer 2.00
+turret delay 4 s: 35 games, wins 5, eagle lost 18, kills a game 10.40, lives lost 1.63, answers a game 16, s an answer 4.00
+turret delay 8 s: 35 games, wins 3, eagle lost 24, kills a game 10.20, lives lost 1.43, answers a game 9, s an answer 8.00
+turret delay 16 s: 35 games, wins 3, eagle lost 26, kills a game 8.37, lives lost 1.46, answers a game 4, s an answer 15.54
+hint-safe delay 0.25 s: 35 games, wins 0, eagle lost 4, kills a game 7.31, lives lost 2.86, answers a game 165, s an answer 0.25
+hint-safe delay 0.5 s: 35 games, wins 0, eagle lost 6, kills a game 6.54, lives lost 2.80, answers a game 81, s an answer 0.50
+hint-safe delay 1 s: 35 games, wins 0, eagle lost 9, kills a game 4.89, lives lost 2.51, answers a game 38, s an answer 1.00
+hint-safe delay 2 s: 35 games, wins 0, eagle lost 15, kills a game 4.06, lives lost 2.31, answers a game 19, s an answer 2.00
+hint-safe delay 4 s: 35 games, wins 0, eagle lost 11, kills a game 5.66, lives lost 2.46, answers a game 11, s an answer 4.00
+hint-safe delay 8 s: 35 games, wins 0, eagle lost 15, kills a game 5.63, lives lost 2.23, answers a game 6, s an answer 8.00
+hint-safe delay 16 s: 35 games, wins 0, eagle lost 20, kills a game 5.97, lives lost 1.77, answers a game 3, s an answer 15.54
+490 logs; replay problems 0 ; answers 28838 ; applied more than 0.1 s before their delay had passed: 0
+finished 2026-11-06T02:35:40Z

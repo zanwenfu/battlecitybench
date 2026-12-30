@@ -1,0 +1,40 @@
+{
+ "bullet_stock": [
+  "\\bbullets?\\s+left\\b",
+  "\\bammo\\b",
+  "\\bammunition\\b",
+  "\\bstock\\b",
+  "\\bof\\s+30\\b",
+  "\\b\\d+\\s+bullets?\\b",
+  "\\b(bullets?|shots?|ammo|ammunition)\\s+remaining\\b",
+  "\\bremaining\\s+(bullets?|shots?|ammo|ammunition)\\b",
+  "\\blimited\\b",
+  "\\blast\\s+(bullet|shot)\\b",
+  "\\bout\\s+of\\s+(bullets?|shots?|ammo|ammunition)\\b",
+  "\\b(every|each)\\s+(bullet|shot)\\b",
+  "\\b(bullets?|shots?|ammo|ammunition)\\s+(must|need\\s+to|should)\\s+count\\b",
+  "\\bend\\s+the\\s+(stage|game)\\b",
+  "\\b(bullets?|ammo|ammunition)\\s+(are|is)\\s+(tight|scarce|few|precious|low|short)\\b",
+  "\\b(few|scarce|precious|tight)\\s+(bullets?|ammo)\\b"
+ ],
+ "bullet_conserve": [
+  "\\b(sav(e|es|ing)|conserv\\w*|preserv\\w*|spar(e|ing)|budget\\w*|ration\\w*|reserv\\w*)\\b[^.;]{0,25}\\b(bullets?|shots?|ammo|ammunition)",
+  "\\bwast\\w*\\b[^.;]{0,25}\\b(bullets?|shots?|ammo|ammunition)"
+ ],
+ "still": [
+  "\\b(stand|standing|stood|stay|staying|sit|sitting|hold|holding|remain|remaining|keep|keeping|be|being|never|stays)\\s+still\\b",
+  "\\bstand-?still\\b",
+  "\\bstanding-still\\b",
+  "\\bstationary\\b",
+  "\\bidl\\w*\\b",
+  "\\b(still|idle|standstill|stand-still|standing|stationary)\\W+(timer|count|counter|clock|limit|rule|penalty)\\b",
+  "\\breset\\w*\\b",
+  "\\bkeep\\s+(moving|mobile|nudging|shifting)\\b",
+  "\\bnudg\\w*\\b",
+  "\\b3(\\.0)?\\s*(s|sec|seconds)\\b",
+  "\\bavoid\\s+(standing|staying|sitting|being\\s+still|stopping|idling)\\b",
+  "\\b(must|need\\s+to|have\\s+to|has\\s+to)\\s+move\\b",
+  "\\bdestroyed\\s+(for|by)\\s+(standing|not\\s+moving|staying|idling)\\b",
+  "\\bpenalty\\b"
+ ]
+}

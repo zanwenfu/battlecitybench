@@ -1,0 +1,13 @@
+Enemies that turn (latent_lines.py). Per 1,000 answers.
+player        in a latent line fire at it  leave  other  turned, in line  turned, elsewhere  plan: safe  plan: could turn
+Opus                       123        80%    11%    10%              5.3                2.0        9.9%              1.7%
+Sol                        132        40%    31%    29%              6.3                1.3        2.8%              0.3%
+Sonnet                     117        75%    12%    13%              5.6                2.6        3.6%              0.5%
+Haiku                      109        67%    21%    12%              5.1                3.3       11.4%              1.3%
+Luna                       117        60%    22%    17%              4.7                1.9       15.0%              0.6%
+GLM                        109        39%    19%    42%              5.3                2.5        0.8%              0.8%
+Jev                        114         7%     8%    85%              9.4                3.3                              
+search-fair                125        14%    29%    57%              3.5                0.3                              
+search-plans               165        21%    26%    53%              2.9                0.5                              
+turret                      97        94%     0%     6%              4.2                1.8                              
+idle                       102         0%     0%   100%              6.5                1.5                              

@@ -1,0 +1,6 @@
+key file read and removed
+cut8-r2: code 3a2eb34 on node-41, started 2026-11-05T00:30:28Z
+cut8-r2 map 35 seed 6: sol vs opus -> timeout (180.0 s); all games $32.50
+cut8-r2: done, $32.50
+6 logs; replay problems 0 ; results [('8', 'p1', 11.0), ('8', 'p2', 56.9), ('35', 'p1', 63.7), ('35', 'timeout', 180.0), ('31', 'timeout', 180.0), ('33', 'p1', 24.3)]
+finished 2026-11-05T01:23:41Z

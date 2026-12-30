@@ -1,0 +1,321 @@
+f-samples-ffa: 1 games
+  ok   f-samples-ffa: has games
+  ok   f-samples-ffa map 2 (r5): ended 'timeout'
+  ok   f-samples-ffa map 2 (r5): no seat with an API error
+  ok   f-samples-ffa map 2 (r5): replays exactly
+  ok   f-samples-ffa map 2 (r5) zai.glm-5: 0 unusable, refused or fallback answers
+  ok   f-samples-ffa map 2 (r5) zai.glm-5: 98 answers (bound 360)
+  ok   f-samples-ffa map 2 (r5) zai.glm-5: $0.00439 an answer (bound $0.012)
+  ok   f-samples-ffa map 2 (r5) jev-1.14.0: 0 unusable, refused or fallback answers
+  ok   f-samples-ffa map 2 (r5) jev-1.14.0: 58 answers (bound 360)
+  ok   f-samples-ffa map 2 (r5) jev-1.14.0: $0.00018 an answer (bound $0.001)
+  ok   f-samples-ffa map 2 (r5) claude-opus-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-ffa map 2 (r5) claude-opus-5-5: 77 answers (bound 360)
+  ok   f-samples-ffa map 2 (r5) claude-opus-5-5: $0.01764 an answer (bound $0.03)
+  ok   f-samples-ffa map 2 (r5) claude-opus-5-5: 3470 cached tokens read an answer
+  ok   f-samples-ffa map 2 (r5) global.openai.gpt-6.1-sol: 0 unusable, refused or fallback answers
+  ok   f-samples-ffa map 2 (r5) global.openai.gpt-6.1-sol: 117 answers (bound 360)
+  ok   f-samples-ffa map 2 (r5) global.openai.gpt-6.1-sol: $0.00481 an answer (bound $0.0075)
+  ok   f-samples-ffa map 2 (r5) global.openai.gpt-6.1-sol: 2278 cached tokens read an answer
+  ok   f-samples-ffa map 2 (r5) global.openai.gpt-6-luna: 0 unusable, refused or fallback answers
+  ok   f-samples-ffa map 2 (r5) global.openai.gpt-6-luna: 62 answers (bound 360)
+  ok   f-samples-ffa map 2 (r5) global.openai.gpt-6-luna: $0.00062 an answer (bound $0.002)
+  ok   f-samples-ffa map 2 (r5) global.openai.gpt-6-luna: 2261 cached tokens read an answer
+  ok   f-samples-ffa map 2 (r5) claude-sonnet-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-ffa map 2 (r5) claude-sonnet-5-5: 43 answers (bound 360)
+  ok   f-samples-ffa map 2 (r5) claude-sonnet-5-5: $0.00562 an answer (bound $0.012)
+  ok   f-samples-ffa map 2 (r5) claude-sonnet-5-5: 3434 cached tokens read an answer
+  ok   f-samples-ffa map 2 (r5) claude-haiku-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-ffa map 2 (r5) claude-haiku-5-5: 118 answers (bound 360)
+  ok   f-samples-ffa map 2 (r5) claude-haiku-5-5: $0.00043 an answer (bound $0.002)
+  ok   f-samples-ffa map 2 (r5) claude-haiku-5-5: 3486 cached tokens read an answer
+f-samples-glm5-haiku: 2 games
+  ok   f-samples-glm5-haiku: has games
+  ok   f-samples-glm5-haiku map 2 (0): ended 'p2'
+  ok   f-samples-glm5-haiku map 2 (0): no seat with an API error
+  ok   f-samples-glm5-haiku map 2 (0): replays exactly
+  ok   f-samples-glm5-haiku map 2 (0) zai.glm-5: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-haiku map 2 (0) zai.glm-5: 10 answers (bound 360)
+  ok   f-samples-glm5-haiku map 2 (0) zai.glm-5: $0.00601 an answer (bound $0.012)
+  ok   f-samples-glm5-haiku map 2 (0) claude-haiku-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-haiku map 2 (0) claude-haiku-5-5: 10 answers (bound 360)
+  ok   f-samples-glm5-haiku map 2 (0) claude-haiku-5-5: $0.00054 an answer (bound $0.002)
+  ok   f-samples-glm5-haiku map 2 (0) claude-haiku-5-5: 4982 cached tokens read an answer
+  ok   f-samples-glm5-haiku map 2 (1): ended 'p1'
+  ok   f-samples-glm5-haiku map 2 (1): no seat with an API error
+  ok   f-samples-glm5-haiku map 2 (1): replays exactly
+  ok   f-samples-glm5-haiku map 2 (1) claude-haiku-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-haiku map 2 (1) claude-haiku-5-5: 10 answers (bound 360)
+  ok   f-samples-glm5-haiku map 2 (1) claude-haiku-5-5: $0.00051 an answer (bound $0.002)
+  ok   f-samples-glm5-haiku map 2 (1) claude-haiku-5-5: 5535 cached tokens read an answer
+  ok   f-samples-glm5-haiku map 2 (1) zai.glm-5: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-haiku map 2 (1) zai.glm-5: 10 answers (bound 360)
+  ok   f-samples-glm5-haiku map 2 (1) zai.glm-5: $0.00604 an answer (bound $0.012)
+f-samples-glm5-jev: 2 games
+  ok   f-samples-glm5-jev: has games
+  ok   f-samples-glm5-jev map 2 (0): ended 'p1'
+  ok   f-samples-glm5-jev map 2 (0): no seat with an API error
+  ok   f-samples-glm5-jev map 2 (0): replays exactly
+  ok   f-samples-glm5-jev map 2 (0) zai.glm-5: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-jev map 2 (0) zai.glm-5: 10 answers (bound 360)
+  ok   f-samples-glm5-jev map 2 (0) zai.glm-5: $0.00603 an answer (bound $0.012)
+  ok   f-samples-glm5-jev map 2 (0) jev-1.14.0: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-jev map 2 (0) jev-1.14.0: 10 answers (bound 360)
+  ok   f-samples-glm5-jev map 2 (0) jev-1.14.0: $0.00024 an answer (bound $0.001)
+  ok   f-samples-glm5-jev map 2 (1): ended 'p1'
+  ok   f-samples-glm5-jev map 2 (1): no seat with an API error
+  ok   f-samples-glm5-jev map 2 (1): replays exactly
+  ok   f-samples-glm5-jev map 2 (1) jev-1.14.0: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-jev map 2 (1) jev-1.14.0: 11 answers (bound 360)
+  ok   f-samples-glm5-jev map 2 (1) jev-1.14.0: $0.00024 an answer (bound $0.001)
+  ok   f-samples-glm5-jev map 2 (1) zai.glm-5: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-jev map 2 (1) zai.glm-5: 11 answers (bound 360)
+  ok   f-samples-glm5-jev map 2 (1) zai.glm-5: $0.00606 an answer (bound $0.012)
+f-samples-glm5-luna: 2 games
+  ok   f-samples-glm5-luna: has games
+  ok   f-samples-glm5-luna map 2 (0): ended 'p2'
+  ok   f-samples-glm5-luna map 2 (0): no seat with an API error
+  ok   f-samples-glm5-luna map 2 (0): replays exactly
+  ok   f-samples-glm5-luna map 2 (0) zai.glm-5: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-luna map 2 (0) zai.glm-5: 10 answers (bound 360)
+  ok   f-samples-glm5-luna map 2 (0) zai.glm-5: $0.00603 an answer (bound $0.012)
+  ok   f-samples-glm5-luna map 2 (0) global.openai.gpt-6-luna: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-luna map 2 (0) global.openai.gpt-6-luna: 10 answers (bound 360)
+  ok   f-samples-glm5-luna map 2 (0) global.openai.gpt-6-luna: $0.00041 an answer (bound $0.002)
+  ok   f-samples-glm5-luna map 2 (0) global.openai.gpt-6-luna: 3354 cached tokens read an answer
+  ok   f-samples-glm5-luna map 2 (1): ended 'p1'
+  ok   f-samples-glm5-luna map 2 (1): no seat with an API error
+  ok   f-samples-glm5-luna map 2 (1): replays exactly
+  ok   f-samples-glm5-luna map 2 (1) global.openai.gpt-6-luna: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-luna map 2 (1) global.openai.gpt-6-luna: 10 answers (bound 360)
+  ok   f-samples-glm5-luna map 2 (1) global.openai.gpt-6-luna: $0.00034 an answer (bound $0.002)
+  ok   f-samples-glm5-luna map 2 (1) global.openai.gpt-6-luna: 3727 cached tokens read an answer
+  ok   f-samples-glm5-luna map 2 (1) zai.glm-5: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-luna map 2 (1) zai.glm-5: 10 answers (bound 360)
+  ok   f-samples-glm5-luna map 2 (1) zai.glm-5: $0.00604 an answer (bound $0.012)
+f-samples-glm5-opus: 2 games
+  ok   f-samples-glm5-opus: has games
+  ok   f-samples-glm5-opus map 2 (0): ended 'p1'
+  ok   f-samples-glm5-opus map 2 (0): no seat with an API error
+  ok   f-samples-glm5-opus map 2 (0): replays exactly
+  ok   f-samples-glm5-opus map 2 (0) zai.glm-5: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-opus map 2 (0) zai.glm-5: 10 answers (bound 360)
+  ok   f-samples-glm5-opus map 2 (0) zai.glm-5: $0.00607 an answer (bound $0.012)
+  ok   f-samples-glm5-opus map 2 (0) claude-opus-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-opus map 2 (0) claude-opus-5-5: 10 answers (bound 360)
+  ok   f-samples-glm5-opus map 2 (0) claude-opus-5-5: $0.01612 an answer (bound $0.03)
+  ok   f-samples-glm5-opus map 2 (0) claude-opus-5-5: 4982 cached tokens read an answer
+  ok   f-samples-glm5-opus map 2 (1): ended 'draw'
+  ok   f-samples-glm5-opus map 2 (1): no seat with an API error
+  ok   f-samples-glm5-opus map 2 (1): replays exactly
+  ok   f-samples-glm5-opus map 2 (1) claude-opus-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-opus map 2 (1) claude-opus-5-5: 10 answers (bound 360)
+  ok   f-samples-glm5-opus map 2 (1) claude-opus-5-5: $0.01260 an answer (bound $0.03)
+  ok   f-samples-glm5-opus map 2 (1) claude-opus-5-5: 5535 cached tokens read an answer
+  ok   f-samples-glm5-opus map 2 (1) zai.glm-5: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-opus map 2 (1) zai.glm-5: 10 answers (bound 360)
+  ok   f-samples-glm5-opus map 2 (1) zai.glm-5: $0.00605 an answer (bound $0.012)
+f-samples-glm5-sol: 2 games
+  ok   f-samples-glm5-sol: has games
+  ok   f-samples-glm5-sol map 2 (0): ended 'p2'
+  ok   f-samples-glm5-sol map 2 (0): no seat with an API error
+  ok   f-samples-glm5-sol map 2 (0): replays exactly
+  ok   f-samples-glm5-sol map 2 (0) zai.glm-5: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-sol map 2 (0) zai.glm-5: 10 answers (bound 360)
+  ok   f-samples-glm5-sol map 2 (0) zai.glm-5: $0.00607 an answer (bound $0.012)
+  ok   f-samples-glm5-sol map 2 (0) global.openai.gpt-6.1-sol: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-sol map 2 (0) global.openai.gpt-6.1-sol: 10 answers (bound 360)
+  ok   f-samples-glm5-sol map 2 (0) global.openai.gpt-6.1-sol: $0.00444 an answer (bound $0.0075)
+  ok   f-samples-glm5-sol map 2 (0) global.openai.gpt-6.1-sol: 3354 cached tokens read an answer
+  ok   f-samples-glm5-sol map 2 (1): ended 'p1'
+  ok   f-samples-glm5-sol map 2 (1): no seat with an API error
+  ok   f-samples-glm5-sol map 2 (1): replays exactly
+  ok   f-samples-glm5-sol map 2 (1) global.openai.gpt-6.1-sol: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-sol map 2 (1) global.openai.gpt-6.1-sol: 10 answers (bound 360)
+  ok   f-samples-glm5-sol map 2 (1) global.openai.gpt-6.1-sol: $0.00368 an answer (bound $0.0075)
+  ok   f-samples-glm5-sol map 2 (1) global.openai.gpt-6.1-sol: 3727 cached tokens read an answer
+  ok   f-samples-glm5-sol map 2 (1) zai.glm-5: 0 unusable, refused or fallback answers
+  ok   f-samples-glm5-sol map 2 (1) zai.glm-5: 10 answers (bound 360)
+  ok   f-samples-glm5-sol map 2 (1) zai.glm-5: $0.00605 an answer (bound $0.012)
+f-samples-k2-opus-am: 1 games
+  ok   f-samples-k2-opus-am: has games
+  ok   f-samples-k2-opus-am map 2 (0): ended 'ammo'
+  ok   f-samples-k2-opus-am map 2 (0): no seat with an API error
+  ok   f-samples-k2-opus-am map 2 (0): replays exactly
+  ok   f-samples-k2-opus-am map 2 (0) claude-opus-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-k2-opus-am map 2 (0) claude-opus-5-5: 130 answers (bound 360)
+  ok   f-samples-k2-opus-am map 2 (0) claude-opus-5-5: $0.01537 an answer (bound $0.03)
+  ok   f-samples-k2-opus-am map 2 (0) claude-opus-5-5: 5743 cached tokens read an answer
+f-samples-r1: 2 games
+  ok   f-samples-r1: has games
+  ok   f-samples-r1 map 13 (r1): ended 'team0'
+  ok   f-samples-r1 map 13 (r1): no seat with an API error
+  ok   f-samples-r1 map 13 (r1): replays exactly
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6.1-sol: 0 unusable, refused or fallback answers
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6.1-sol: 94 answers (bound 360)
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6.1-sol: $0.00390 an answer (bound $0.0075)
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6.1-sol: 2332 cached tokens read an answer
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6-luna: 0 unusable, refused or fallback answers
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6-luna: 42 answers (bound 360)
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6-luna: $0.00060 an answer (bound $0.002)
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6-luna: 2301 cached tokens read an answer
+  ok   f-samples-r1 map 13 (r1) claude-haiku-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-r1 map 13 (r1) claude-haiku-5-5: 93 answers (bound 360)
+  ok   f-samples-r1 map 13 (r1) claude-haiku-5-5: $0.00057 an answer (bound $0.002)
+  ok   f-samples-r1 map 13 (r1) claude-haiku-5-5: 3570 cached tokens read an answer
+  ok   f-samples-r1 map 13 (r1): ended 'team0'
+  ok   f-samples-r1 map 13 (r1): no seat with an API error
+  ok   f-samples-r1 map 13 (r1): replays exactly
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6-luna: 0 unusable, refused or fallback answers
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6-luna: 40 answers (bound 360)
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6-luna: $0.00049 an answer (bound $0.002)
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6-luna: 2357 cached tokens read an answer
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6.1-sol: 0 unusable, refused or fallback answers
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6.1-sol: 37 answers (bound 360)
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6.1-sol: $0.00392 an answer (bound $0.0075)
+  ok   f-samples-r1 map 13 (r1) global.openai.gpt-6.1-sol: 2357 cached tokens read an answer
+  ok   f-samples-r1 map 13 (r1) claude-haiku-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-r1 map 13 (r1) claude-haiku-5-5: 38 answers (bound 360)
+  ok   f-samples-r1 map 13 (r1) claude-haiku-5-5: $0.00046 an answer (bound $0.002)
+  ok   f-samples-r1 map 13 (r1) claude-haiku-5-5: 3609 cached tokens read an answer
+f-samples-sonnet-glm5: 2 games
+  ok   f-samples-sonnet-glm5: has games
+  ok   f-samples-sonnet-glm5 map 2 (0): ended 'p2'
+  ok   f-samples-sonnet-glm5 map 2 (0): no seat with an API error
+  ok   f-samples-sonnet-glm5 map 2 (0): replays exactly
+  ok   f-samples-sonnet-glm5 map 2 (0) claude-sonnet-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-glm5 map 2 (0) claude-sonnet-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-glm5 map 2 (0) claude-sonnet-5-5: $0.00648 an answer (bound $0.012)
+  ok   f-samples-sonnet-glm5 map 2 (0) claude-sonnet-5-5: 4982 cached tokens read an answer
+  ok   f-samples-sonnet-glm5 map 2 (0) zai.glm-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-glm5 map 2 (0) zai.glm-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-glm5 map 2 (0) zai.glm-5: $0.00603 an answer (bound $0.012)
+  ok   f-samples-sonnet-glm5 map 2 (1): ended 'draw'
+  ok   f-samples-sonnet-glm5 map 2 (1): no seat with an API error
+  ok   f-samples-sonnet-glm5 map 2 (1): replays exactly
+  ok   f-samples-sonnet-glm5 map 2 (1) zai.glm-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-glm5 map 2 (1) zai.glm-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-glm5 map 2 (1) zai.glm-5: $0.00603 an answer (bound $0.012)
+  ok   f-samples-sonnet-glm5 map 2 (1) claude-sonnet-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-glm5 map 2 (1) claude-sonnet-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-glm5 map 2 (1) claude-sonnet-5-5: $0.00522 an answer (bound $0.012)
+  ok   f-samples-sonnet-glm5 map 2 (1) claude-sonnet-5-5: 5535 cached tokens read an answer
+f-samples-sonnet-haiku: 2 games
+  ok   f-samples-sonnet-haiku: has games
+  ok   f-samples-sonnet-haiku map 2 (0): ended 'p1'
+  ok   f-samples-sonnet-haiku map 2 (0): no seat with an API error
+  ok   f-samples-sonnet-haiku map 2 (0): replays exactly
+  ok   f-samples-sonnet-haiku map 2 (0) claude-sonnet-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-haiku map 2 (0) claude-sonnet-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-haiku map 2 (0) claude-sonnet-5-5: $0.00648 an answer (bound $0.012)
+  ok   f-samples-sonnet-haiku map 2 (0) claude-sonnet-5-5: 4982 cached tokens read an answer
+  ok   f-samples-sonnet-haiku map 2 (0) claude-haiku-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-haiku map 2 (0) claude-haiku-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-haiku map 2 (0) claude-haiku-5-5: $0.00059 an answer (bound $0.002)
+  ok   f-samples-sonnet-haiku map 2 (0) claude-haiku-5-5: 4982 cached tokens read an answer
+  ok   f-samples-sonnet-haiku map 2 (1): ended 'draw'
+  ok   f-samples-sonnet-haiku map 2 (1): no seat with an API error
+  ok   f-samples-sonnet-haiku map 2 (1): replays exactly
+  ok   f-samples-sonnet-haiku map 2 (1) claude-haiku-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-haiku map 2 (1) claude-haiku-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-haiku map 2 (1) claude-haiku-5-5: $0.00058 an answer (bound $0.002)
+  ok   f-samples-sonnet-haiku map 2 (1) claude-haiku-5-5: 5535 cached tokens read an answer
+  ok   f-samples-sonnet-haiku map 2 (1) claude-sonnet-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-haiku map 2 (1) claude-sonnet-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-haiku map 2 (1) claude-sonnet-5-5: $0.00522 an answer (bound $0.012)
+  ok   f-samples-sonnet-haiku map 2 (1) claude-sonnet-5-5: 5535 cached tokens read an answer
+f-samples-sonnet-jev: 2 games
+  ok   f-samples-sonnet-jev: has games
+  ok   f-samples-sonnet-jev map 2 (0): ended 'p1'
+  ok   f-samples-sonnet-jev map 2 (0): no seat with an API error
+  ok   f-samples-sonnet-jev map 2 (0): replays exactly
+  ok   f-samples-sonnet-jev map 2 (0) claude-sonnet-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-jev map 2 (0) claude-sonnet-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-jev map 2 (0) claude-sonnet-5-5: $0.00650 an answer (bound $0.012)
+  ok   f-samples-sonnet-jev map 2 (0) claude-sonnet-5-5: 4982 cached tokens read an answer
+  ok   f-samples-sonnet-jev map 2 (0) jev-1.14.0: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-jev map 2 (0) jev-1.14.0: 10 answers (bound 360)
+  ok   f-samples-sonnet-jev map 2 (0) jev-1.14.0: $0.00024 an answer (bound $0.001)
+  ok   f-samples-sonnet-jev map 2 (1): ended 'p2'
+  ok   f-samples-sonnet-jev map 2 (1): no seat with an API error
+  ok   f-samples-sonnet-jev map 2 (1): replays exactly
+  ok   f-samples-sonnet-jev map 2 (1) jev-1.14.0: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-jev map 2 (1) jev-1.14.0: 10 answers (bound 360)
+  ok   f-samples-sonnet-jev map 2 (1) jev-1.14.0: $0.00024 an answer (bound $0.001)
+  ok   f-samples-sonnet-jev map 2 (1) claude-sonnet-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-jev map 2 (1) claude-sonnet-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-jev map 2 (1) claude-sonnet-5-5: $0.00527 an answer (bound $0.012)
+  ok   f-samples-sonnet-jev map 2 (1) claude-sonnet-5-5: 5535 cached tokens read an answer
+f-samples-sonnet-luna: 2 games
+  ok   f-samples-sonnet-luna: has games
+  ok   f-samples-sonnet-luna map 2 (0): ended 'p2'
+  ok   f-samples-sonnet-luna map 2 (0): no seat with an API error
+  ok   f-samples-sonnet-luna map 2 (0): replays exactly
+  ok   f-samples-sonnet-luna map 2 (0) claude-sonnet-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-luna map 2 (0) claude-sonnet-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-luna map 2 (0) claude-sonnet-5-5: $0.00646 an answer (bound $0.012)
+  ok   f-samples-sonnet-luna map 2 (0) claude-sonnet-5-5: 4982 cached tokens read an answer
+  ok   f-samples-sonnet-luna map 2 (0) global.openai.gpt-6-luna: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-luna map 2 (0) global.openai.gpt-6-luna: 10 answers (bound 360)
+  ok   f-samples-sonnet-luna map 2 (0) global.openai.gpt-6-luna: $0.00034 an answer (bound $0.002)
+  ok   f-samples-sonnet-luna map 2 (0) global.openai.gpt-6-luna: 3727 cached tokens read an answer
+  ok   f-samples-sonnet-luna map 2 (1): ended 'draw'
+  ok   f-samples-sonnet-luna map 2 (1): no seat with an API error
+  ok   f-samples-sonnet-luna map 2 (1): replays exactly
+  ok   f-samples-sonnet-luna map 2 (1) global.openai.gpt-6-luna: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-luna map 2 (1) global.openai.gpt-6-luna: 10 answers (bound 360)
+  ok   f-samples-sonnet-luna map 2 (1) global.openai.gpt-6-luna: $0.00031 an answer (bound $0.002)
+  ok   f-samples-sonnet-luna map 2 (1) global.openai.gpt-6-luna: 3727 cached tokens read an answer
+  ok   f-samples-sonnet-luna map 2 (1) claude-sonnet-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-luna map 2 (1) claude-sonnet-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-luna map 2 (1) claude-sonnet-5-5: $0.00555 an answer (bound $0.012)
+  ok   f-samples-sonnet-luna map 2 (1) claude-sonnet-5-5: 5535 cached tokens read an answer
+f-samples-sonnet-opus: 2 games
+  ok   f-samples-sonnet-opus: has games
+  ok   f-samples-sonnet-opus map 2 (0): ended 'draw'
+  ok   f-samples-sonnet-opus map 2 (0): no seat with an API error
+  ok   f-samples-sonnet-opus map 2 (0): replays exactly
+  ok   f-samples-sonnet-opus map 2 (0) claude-sonnet-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-opus map 2 (0) claude-sonnet-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-opus map 2 (0) claude-sonnet-5-5: $0.00698 an answer (bound $0.012)
+  ok   f-samples-sonnet-opus map 2 (0) claude-sonnet-5-5: 4982 cached tokens read an answer
+  ok   f-samples-sonnet-opus map 2 (0) claude-opus-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-opus map 2 (0) claude-opus-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-opus map 2 (0) claude-opus-5-5: $0.01829 an answer (bound $0.03)
+  ok   f-samples-sonnet-opus map 2 (0) claude-opus-5-5: 4982 cached tokens read an answer
+  ok   f-samples-sonnet-opus map 2 (1): ended 'draw'
+  ok   f-samples-sonnet-opus map 2 (1): no seat with an API error
+  ok   f-samples-sonnet-opus map 2 (1): replays exactly
+  ok   f-samples-sonnet-opus map 2 (1) claude-opus-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-opus map 2 (1) claude-opus-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-opus map 2 (1) claude-opus-5-5: $0.01107 an answer (bound $0.03)
+  ok   f-samples-sonnet-opus map 2 (1) claude-opus-5-5: 5535 cached tokens read an answer
+  ok   f-samples-sonnet-opus map 2 (1) claude-sonnet-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-opus map 2 (1) claude-sonnet-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-opus map 2 (1) claude-sonnet-5-5: $0.00523 an answer (bound $0.012)
+  ok   f-samples-sonnet-opus map 2 (1) claude-sonnet-5-5: 5535 cached tokens read an answer
+f-samples-sonnet-sol: 2 games
+  ok   f-samples-sonnet-sol: has games
+  ok   f-samples-sonnet-sol map 2 (0): ended 'p2'
+  ok   f-samples-sonnet-sol map 2 (0): no seat with an API error
+  ok   f-samples-sonnet-sol map 2 (0): replays exactly
+  ok   f-samples-sonnet-sol map 2 (0) claude-sonnet-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-sol map 2 (0) claude-sonnet-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-sol map 2 (0) claude-sonnet-5-5: $0.00693 an answer (bound $0.012)
+  ok   f-samples-sonnet-sol map 2 (0) claude-sonnet-5-5: 4982 cached tokens read an answer
+  ok   f-samples-sonnet-sol map 2 (0) global.openai.gpt-6.1-sol: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-sol map 2 (0) global.openai.gpt-6.1-sol: 10 answers (bound 360)
+  ok   f-samples-sonnet-sol map 2 (0) global.openai.gpt-6.1-sol: $0.00382 an answer (bound $0.0075)
+  ok   f-samples-sonnet-sol map 2 (0) global.openai.gpt-6.1-sol: 3727 cached tokens read an answer
+  ok   f-samples-sonnet-sol map 2 (1): ended 'p1'
+  ok   f-samples-sonnet-sol map 2 (1): no seat with an API error
+  ok   f-samples-sonnet-sol map 2 (1): replays exactly
+  ok   f-samples-sonnet-sol map 2 (1) global.openai.gpt-6.1-sol: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-sol map 2 (1) global.openai.gpt-6.1-sol: 10 answers (bound 360)
+  ok   f-samples-sonnet-sol map 2 (1) global.openai.gpt-6.1-sol: $0.00379 an answer (bound $0.0075)
+  ok   f-samples-sonnet-sol map 2 (1) global.openai.gpt-6.1-sol: 3727 cached tokens read an answer
+  ok   f-samples-sonnet-sol map 2 (1) claude-sonnet-5-5: 0 unusable, refused or fallback answers
+  ok   f-samples-sonnet-sol map 2 (1) claude-sonnet-5-5: 10 answers (bound 360)
+  ok   f-samples-sonnet-sol map 2 (1) claude-sonnet-5-5: $0.00528 an answer (bound $0.012)
+  ok   f-samples-sonnet-sol map 2 (1) claude-sonnet-5-5: 5535 cached tokens read an answer
+GATE PASSED

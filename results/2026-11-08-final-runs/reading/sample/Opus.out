@@ -1,0 +1,9 @@
+{
+  "model": "claude-opus-5-5",
+  "asked": 5,
+  "of": 5,
+  "unusable": 0,
+  "cost_usd": 0.119676,
+  "estimate": 0.12,
+  "stopped": false
+}

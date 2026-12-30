@@ -1,0 +1,12 @@
+sweep f-samples-sonnet-glm5: 2 games, 2 at a time, code 
+Duels f-samples-sonnet-glm5: sonnet, glm5, code 
+  2 of 2 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      2    6  glm5         sonnet       draw     eagle           5.5      20  0.113
+      2    6  sonnet       glm5         p2       eagle           5.5      20  0.125
+  per model:
+    sonnet       0 won, 1 drawn, 1 lost of 2; points 25% (95% CI 0%-50%); cost $0.117
+    glm5         1 won, 1 drawn, 0 lost of 2; points 75% (95% CI 50%-100%); cost $0.121
+  per pairing (the first model's results):
+    sonnet vs glm5: 0 won, 1 drawn, 1 lost of 2; points 25% (95% CI 0%-50%)
+  sides: P1 won 0, P2 won 1, drawn 1, timed out 0

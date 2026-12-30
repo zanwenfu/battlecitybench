@@ -1,0 +1,13 @@
+  sol>opus>luna: P(a,b) 0.691 P(b,c) 0.787 P(a,c) 0.929 strong-transitive True
+  sol>opus>haiku: P(a,b) 0.691 P(b,c) 0.933 P(a,c) 0.943 strong-transitive True
+  sol>opus>jev: P(a,b) 0.691 P(b,c) 0.971 P(a,c) 1.000 strong-transitive True
+  sol>luna>haiku: P(a,b) 0.929 P(b,c) 0.631 P(a,c) 0.943 strong-transitive True
+  sol>luna>jev: P(a,b) 0.929 P(b,c) 0.929 P(a,c) 1.000 strong-transitive True
+  sol>haiku>jev: P(a,b) 0.943 P(b,c) 0.871 P(a,c) 1.000 strong-transitive True
+  opus>luna>haiku: P(a,b) 0.787 P(b,c) 0.631 P(a,c) 0.933 strong-transitive True
+  opus>luna>jev: P(a,b) 0.787 P(b,c) 0.929 P(a,c) 0.971 strong-transitive True
+  opus>haiku>jev: P(a,b) 0.933 P(b,c) 0.871 P(a,c) 0.971 strong-transitive True
+  luna>haiku>jev: P(a,b) 0.631 P(b,c) 0.871 P(a,c) 0.929 strong-transitive True
+SST violations: none
+luna vs haiku by map: luna ahead on 17, behind on 6, level 12; two-sided sign p 0.035
+sol vs opus by map: sol ahead on 20, behind on 8, level 7; two-sided sign p 0.036

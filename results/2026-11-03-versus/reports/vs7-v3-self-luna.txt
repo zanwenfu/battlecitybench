@@ -1,0 +1,12 @@
+sweep vs7-v3-self-luna: 7 games, 4 at a time, code 43864e9
+Duels vs7-v3-self-luna: luna, code 43864e9
+  7 of 7 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+      1    6  luna         luna         p2       eagle           7.3      28  0.022
+      3    6  luna         luna         p1       eagle           8.0      30  0.023
+      4    6  luna         luna         p1       eagle          11.8      46  0.031
+      8    6  luna         luna         p1       eagle          11.8      46  0.037
+     15    6  luna         luna         p2       eagle           8.4      32  0.027
+     22    6  luna         luna         p1       eagle          10.1      38  0.029
+     34    6  luna         luna         p1       eagle          10.8      42  0.027
+  luna against itself: P1 won 5, P2 won 2, drawn 0, timed out 0 of 7

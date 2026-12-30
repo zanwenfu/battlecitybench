@@ -1,0 +1,19 @@
+# An OpenAI model plays stage 1, capped at 50 model calls.
+#   cd python && python -m battle_city_bench.llm.run --config ../configs/openai.toml
+
+[run]
+stage = "1"
+seed = 0
+decision_ticks = 12
+max_seconds = 180
+max_turns = 50
+
+[p1]
+provider = "openai"
+model = "YOUR-MODEL-ID"         # the model name from your OpenAI account
+api_key_env = "OPENAI_API_KEY"  # which variable holds the key (put it in .env)
+json_mode = "schema"            # the answer must match the action schema (supported by OpenAI)
+
+# Extra arguments passed straight to the Chat Completions call, if your model takes them:
+# [p1.params]
+# reasoning_effort = "medium"

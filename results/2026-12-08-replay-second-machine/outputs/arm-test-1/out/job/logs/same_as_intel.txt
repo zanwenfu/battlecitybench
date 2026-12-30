@@ -1,0 +1,7 @@
+plan test-joint: SAME (wall time here 243 s, Intel 170 s)
+plan test-separate: SAME (wall time here 161 s, Intel 118 s)
+plan repro-joint: SAME (wall time here 193 s, Intel 135 s)
+run log search-team-joint_none_turn_stage1_seed1.jsonl: SAME ffe9c6b92d3e7b09
+run log search-team-joint_none_turn_stage1_seed6.jsonl: SAME faedde5665552c3e
+run log search-team-separate_none_turn_stage1_seed1.jsonl: SAME 61284ac408e07b38
+SAME as the Intel test: 3 plans answer for answer and 3 run logs

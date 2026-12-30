@@ -1,0 +1,45 @@
+sweep f-half2-glm5-jev: 34 games, 5 at a time, code 
+  OVER THE ESTIMATE: the spend $4.913 passed --estimate $4.90; every game still plays to its end (emergency stop at $9.80)
+Duels f-half2-glm5-jev: glm5, jev, code 
+  34 of 34 games played to the end
+  stage seed  P1           P2           result   how          game s answers   cost
+     19    6  glm5         jev          p2       eagle           4.9      18  0.056
+     19    6  jev          glm5         p2       eagle          11.2      44  0.143
+     20    6  glm5         jev          p2       eagle           6.6      24  0.076
+     20    6  jev          glm5         p1       eagle           8.4      32  0.105
+     21    6  glm5         jev          p1       eagle          48.4     192  0.615
+     21    6  jev          glm5         p2       eagle          63.5     252  0.812
+     22    6  glm5         jev          p2       eagle          10.4      40  0.130
+     22    6  jev          glm5         p2       eagle           6.7      26  0.084
+     23    6  glm5         jev          p1       eagle          18.4      72  0.225
+     23    6  jev          glm5         p2       eagle          17.0      66  0.206
+     24    6  glm5         jev          p1       eagle           4.9      18  0.059
+     24    6  jev          glm5         p1       eagle           7.0      26  0.084
+     25    6  glm5         jev          p1       eagle           5.5      20  0.062
+     25    6  jev          glm5         p2       eagle           6.2      24  0.075
+     26    6  glm5         jev          p1       eagle          13.6      54  0.170
+     26    6  jev          glm5         p2       eagle          11.6      44  0.138
+     27    6  glm5         jev          p1       eagle           6.2      24  0.076
+     27    6  jev          glm5         p1       eagle          12.2      48  0.153
+     28    6  glm5         jev          p2       eagle           5.9      22  0.071
+     28    6  jev          glm5         p2       eagle           5.2      20  0.064
+     29    6  glm5         jev          p2       eagle           7.7      30  0.095
+     29    6  jev          glm5         p2       eagle           7.7      30  0.096
+     30    6  glm5         jev          p1       eagle           6.9      26  0.082
+     30    6  jev          glm5         p2       eagle           7.4      28  0.088
+     31    6  glm5         jev          p1       eagle           8.8      34  0.110
+     31    6  jev          glm5         p2       eagle          13.8      54  0.175
+     32    6  glm5         jev          p1       eagle           6.9      26  0.081
+     32    6  jev          glm5         p2       eagle           6.8      26  0.081
+     33    6  glm5         jev          p2       lives          19.2      76  0.238
+     33    6  jev          glm5         p2       lives          20.8      82  0.255
+     34    6  glm5         jev          p1       eagle          40.1     160  0.511
+     34    6  jev          glm5         p2       eagle          36.8     146  0.477
+     35    6  glm5         jev          p1       eagle          14.7      58  0.185
+     35    6  jev          glm5         p2       eagle          18.7      74  0.236
+  per model:
+    glm5         25 won, 0 drawn, 9 lost of 34; points 74% (95% CI 59%-88%); cost $5.880
+    jev          9 won, 0 drawn, 25 lost of 34; points 26% (95% CI 12%-41%); cost $0.234
+  per pairing (the first model's results):
+    glm5 vs jev: 25 won, 0 drawn, 9 lost of 34; points 74% (95% CI 59%-88%)
+  sides: P1 won 14, P2 won 20, drawn 0, timed out 0

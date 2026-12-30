@@ -1,0 +1,2 @@
+105 games, 13249 plans; 11214 name both tanks (84.6%)
+example (map 10, seed 6, turn 96): P1: drive up 2.2 cells to row 1.0, turn right and fire at power tank N from its side (N faces down, so it cannot hit back along this line). P2 stays put near the eagle as guard, shielded.

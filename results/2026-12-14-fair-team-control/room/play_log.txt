@@ -1,0 +1,101 @@
+# The seven counted batches of Amendment 3 (fc_teams.py, one process each, nice -n 10, laptop); times US Eastern
+
+## B1: heed, pf on 49-50
+20:19  up 35 days,  8:25, 18 users, load averages: 5.02 4.27 3.59
+Tue Dec 15 20:19:07 EST 2026
+heed: 70 games, 36 won
+pf-AB: 70 games, 36 won
+pf-BA: 70 games, 39 won
+pf-AA: 70 games, 33 won
+pf-BB: 70 games, 31 won
+replay problems in 0 games
+nice -n 10 .venv/bin/python  $R/runs $R/rows.jsonl  1-35 49,50 49-54  299.91s user 22.91s system 174% cpu 3:04.93 total
+Tue Dec 15 20:22:12 EST 2026
+
+## B2: pfs, pr on 49-50
+20:22  up 35 days,  8:28, 18 users, load averages: 4.30 4.90 4.06
+Tue Dec 15 20:22:22 EST 2026
+pfs-AB: 70 games, 27 won
+pfs-BA: 70 games, 30 won
+pfs-AA: 70 games, 25 won
+pfs-BB: 70 games, 22 won
+pr-AB: 70 games, 35 won
+pr-BA: 70 games, 40 won
+pr-AA: 70 games, 32 won
+pr-BB: 70 games, 31 won
+replay problems in 0 games
+nice -n 10 .venv/bin/python  $R/runs $R/rows.jsonl $T 1-35 49,50 49-54  484.21s user 36.57s system 173% cpu 5:00.04 total
+Tue Dec 15 20:27:22 EST 2026
+
+## B3: half, par on 49-50
+20:27  up 35 days,  8:33, 18 users, load averages: 4.58 4.54 4.12
+Tue Dec 15 20:27:30 EST 2026
+half-LR: 70 games, 37 won
+half-RL: 70 games, 15 won
+half-LL: 70 games, 26 won
+half-RR: 70 games, 23 won
+par-AB: 70 games, 21 won
+par-BA: 70 games, 21 won
+par-AA: 70 games, 19 won
+par-BB: 70 games, 23 won
+replay problems in 0 games
+nice -n 10 .venv/bin/python  $R/runs $R/rows.jsonl $T 1-35 49,50 49-54  487.71s user 36.63s system 174% cpu 5:01.08 total
+Tue Dec 15 20:32:31 EST 2026
+
+## B4: sh, sdp on 49-50
+20:32  up 35 days,  8:38, 18 users, load averages: 4.76 4.31 4.10
+Tue Dec 15 20:32:39 EST 2026
+sh-LR: 70 games, 32 won
+sh-RL: 70 games, 10 won
+sh-LL: 70 games, 14 won
+sh-RR: 70 games, 8 won
+sdp-AB: 70 games, 16 won
+sdp-BA: 70 games, 14 won
+sdp-AA: 70 games, 5 won
+sdp-BB: 70 games, 5 won
+replay problems in 0 games
+nice -n 10 .venv/bin/python  $R/runs $R/rows.jsonl $T 1-35 49,50 49-54  481.75s user 36.52s system 172% cpu 4:59.62 total
+Tue Dec 15 20:37:39 EST 2026
+
+## B5: sp on 49-50
+20:37  up 35 days,  8:43, 18 users, load averages: 4.46 4.34 4.19
+Tue Dec 15 20:37:50 EST 2026
+sp-AB: 70 games, 10 won
+sp-BA: 70 games, 10 won
+sp-AA: 70 games, 3 won
+sp-BB: 70 games, 1 won
+replay problems in 0 games
+nice -n 10 .venv/bin/python  $R/runs $R/rows.jsonl $T 1-35 49,50 49-54  231.63s user 17.70s system 174% cpu 2:23.25 total
+Tue Dec 15 20:40:13 EST 2026
+
+## B6: heed, pf, pfs on 51-52
+20:40  up 35 days,  8:46, 18 users, load averages: 3.83 4.16 4.14
+Tue Dec 15 20:40:20 EST 2026
+heed: 70 games, 35 won
+pf-AB: 70 games, 36 won
+pf-BA: 70 games, 34 won
+pf-AA: 70 games, 31 won
+pf-BB: 70 games, 34 won
+pfs-AB: 70 games, 28 won
+pfs-BA: 70 games, 21 won
+pfs-AA: 70 games, 21 won
+pfs-BB: 70 games, 22 won
+replay problems in 0 games
+nice -n 10 .venv/bin/python  $R/runs $R/rows.jsonl $T 1-35 51,52 49-54  545.44s user 41.24s system 174% cpu 5:36.57 total
+Tue Dec 15 20:45:56 EST 2026
+
+## B7: heed, pf, pfs on 53-54
+20:46  up 35 days,  8:52, 18 users, load averages: 3.86 4.06 4.12
+Tue Dec 15 20:46:03 EST 2026
+heed: 70 games, 36 won
+pf-AB: 70 games, 34 won
+pf-BA: 70 games, 44 won
+pf-AA: 70 games, 33 won
+pf-BB: 70 games, 41 won
+pfs-AB: 70 games, 28 won
+pfs-BA: 70 games, 25 won
+pfs-AA: 70 games, 24 won
+pfs-BB: 70 games, 23 won
+replay problems in 0 games
+nice -n 10 .venv/bin/python  $R/runs $R/rows.jsonl $T 1-35 53,54 49-54  547.99s user 40.74s system 174% cpu 5:37.02 total
+Tue Dec 15 20:51:40 EST 2026

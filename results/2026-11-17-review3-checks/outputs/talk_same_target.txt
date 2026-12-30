@@ -1,0 +1,15 @@
+Same target above each chance level, in points (95% intervals, maps resampled; the realistic-chance study's draws):
+  Haiku, talk, seed 1         turns   262  same  49.6%   habits  +0.9 (-2.5 to +4.5)   old  +0.3 (-4.0 to +4.6)
+  Haiku, no talk, seed 1      turns   338  same  56.2%   habits  +2.5 (-0.3 to +5.7)   old  +2.6 (-1.2 to +6.7)
+  Haiku, talk, new games      turns   427  same  50.8%   habits  +4.1 (+0.9 to +7.3)   old  +4.6 (+1.4 to +7.9)
+  Haiku, no talk, new games   turns   586  same  57.5%   habits  +3.8 (+1.0 to +6.5)   old  +4.4 (+0.7 to +7.9)
+  Luna, talk, seed 1          turns   206  same  46.1%   habits  +0.4 (-2.7 to +3.8)   old  -1.0 (-5.9 to +4.4)
+  Luna, no talk, seed 1       turns   214  same  60.7%   habits  +4.4 (-0.0 to +9.0)   old  +6.2 (+0.3 to +12.2)
+Talk minus no talk (paired by map and seed):
+  Haiku, seed 1    habits:  -1.6 (-5.6 to +2.2)
+  Haiku, seed 1    old   :  -2.3 (-7.7 to +2.8)
+  Haiku, new games habits:  +0.3 (-3.1 to +3.7)
+  Haiku, new games old   :  +0.3 (-3.5 to +4.3)
+  Luna, seed 1    habits:  -4.0 (-10.0 to +2.4)
+  Luna, seed 1    old   :  -7.2 (-15.5 to +1.8)
+CHECK: the first seed's Haiku values reproduce the realistic-chance study's (old level +0.3 and +2.6): yes.

@@ -1,0 +1,7 @@
+heed against team_runs_heed/
+SAME team-script_none_turn_stage3_seed6.jsonl: 108 lines, 2f632d82bbfa4f67
+SAME team-script_none_turn_stage7_seed6.jsonl: 78 lines, c947a3dc977581eb
+half-LR against team_runs_split/
+SAME team-script_none_turn_stage3_seed6.jsonl: 122 lines, bf7fa004fbf39d3e
+SAME team-script_none_turn_stage7_seed6.jsonl: 231 lines, 3d74cd8b49620f2c
+GATE PASS

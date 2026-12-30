@@ -1,0 +1,79 @@
+{
+ "label": "f-samples-sonnet-jev",
+ "started": "20261109T075548Z",
+ "commit": "",
+ "games": [
+  {
+   "stage": 2,
+   "seed": 6,
+   "p1": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "p2": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "log": "20261109T075548Z_f-samples-sonnet-jev_sonnet_vs_jev_stage2_seed6.jsonl"
+  },
+  {
+   "stage": 2,
+   "seed": 6,
+   "p1": {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   },
+   "p2": {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   "log": "20261109T075548Z_f-samples-sonnet-jev_jev_vs_sonnet_stage2_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "mode": "turn",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.25,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": null,
+  "max_output_tokens": null,
+  "prompt_version": "1.2",
+  "team": "none",
+  "cache_rules": false,
+  "versus": [
+   {
+    "name": "sonnet",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+    "api_key_env": "AWS_BEARER_TOKEN_BEDROCK"
+   },
+   {
+    "name": "jev",
+    "provider": "typesafe",
+    "model": "jev-1.14.0"
+   }
+  ],
+  "game": "duel",
+  "versus_prompt": "versus-4",
+  "mirrored": true,
+  "fair_pickups": false,
+  "hard_max_cost": 3.25
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "main|kills|hints on": {
+  "across_separated": 14,
+  "across": 14,
+  "inside_separated": 1,
+  "inside": 7,
+  "across_failing": [],
+  "inside_separating": [
+   "Sonnet - GLM"
+  ],
+  "fits": false
+ },
+ "main|kills|hints off": {
+  "across_separated": 13,
+  "across": 14,
+  "inside_separated": 4,
+  "inside": 7,
+  "across_failing": [
+   "GLM - Jev"
+  ],
+  "inside_separating": [
+   "Sonnet - Luna",
+   "Sonnet - GLM",
+   "Haiku - GLM",
+   "Luna - GLM"
+  ],
+  "fits": false
+ },
+ "main|won|hints on": {
+  "across_separated": 11,
+  "across": 14,
+  "inside_separated": 0,
+  "inside": 7,
+  "across_failing": [
+   "Sonnet - Jev",
+   "Haiku - Jev",
+   "GLM - Jev"
+  ],
+  "inside_separating": [],
+  "fits": false
+ },
+ "main|won|hints off": {
+  "across_separated": 8,
+  "across": 14,
+  "inside_separated": 0,
+  "inside": 7,
+  "across_failing": [
+   "Opus - GLM",
+   "Sol - GLM",
+   "Sonnet - Jev",
+   "Haiku - Jev",
+   "Luna - Jev",
+   "GLM - Jev"
+  ],
+  "inside_separating": [],
+  "fits": false
+ },
+ "core36|kills|hints on": {
+  "across_separated": 14,
+  "across": 14,
+  "inside_separated": 0,
+  "inside": 7,
+  "across_failing": [],
+  "inside_separating": [],
+  "fits": true
+ },
+ "core36|kills|hints off": {
+  "across_separated": 13,
+  "across": 14,
+  "inside_separated": 3,
+  "inside": 7,
+  "across_failing": [
+   "GLM - Jev"
+  ],
+  "inside_separating": [
+   "Sonnet - GLM",
+   "Haiku - GLM",
+   "Luna - GLM"
+  ],
+  "fits": false
+ },
+ "core36|won|hints on": {
+  "across_separated": 6,
+  "across": 14,
+  "inside_separated": 0,
+  "inside": 7,
+  "across_failing": [
+   "Opus - Haiku",
+   "Opus - Luna",
+   "Sol - Haiku",
+   "Sol - Luna",
+   "Sonnet - Jev",
+   "Haiku - Jev",
+   "Luna - Jev",
+   "GLM - Jev"
+  ],
+  "inside_separating": [],
+  "fits": false
+ },
+ "core36|won|hints off": {
+  "across_separated": 0,
+  "across": 14,
+  "inside_separated": 0,
+  "inside": 7,
+  "across_failing": [
+   "Opus - Sonnet",
+   "Opus - Haiku",
+   "Opus - Luna",
+   "Opus - GLM",
+   "Opus - Jev",
+   "Sol - Sonnet",
+   "Sol - Haiku",
+   "Sol - Luna",
+   "Sol - GLM",
+   "Sol - Jev",
+   "Sonnet - Jev",
+   "Haiku - Jev",
+   "Luna - Jev",
+   "GLM - Jev"
+  ],
+  "inside_separating": [],
+  "fits": false
+ }
+}

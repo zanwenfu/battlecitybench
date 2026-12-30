@@ -1,0 +1,95 @@
+{
+ "label": "f-samples-ffa",
+ "started": "20261109T075548Z",
+ "commit": "",
+ "prompt_version": "arena-1",
+ "games": [
+  {
+   "stage": 2,
+   "seed": 6,
+   "rotation": 5,
+   "lone_side": 0,
+   "lone_slot": 0,
+   "seats": [
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    },
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    },
+    {
+     "name": "opus",
+     "provider": "anthropic",
+     "model": "claude-opus-5-5",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "dry_delay_s": 7.5
+    },
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    },
+    {
+     "name": "luna",
+     "provider": "openai",
+     "model": "global.openai.gpt-6-luna",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "cache_rules": true,
+     "dry_delay_s": 15.5
+    },
+    {
+     "name": "sonnet",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "dry_delay_s": 1.7
+    },
+    {
+     "name": "haiku",
+     "provider": "anthropic",
+     "model": "claude-haiku-5-5",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/anthropic",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "dry_delay_s": 3.4
+    }
+   ],
+   "log": "20261109T075548Z_f-samples-ffa_stage2_seed6_r5_s0.jsonl"
+  }
+ ],
+ "settings": {
+  "game": "free-for-all",
+  "mode": "turn",
+  "max_seconds": 60.0,
+  "lives": 3,
+  "decision_ticks": 30,
+  "estimate": 1.7,
+  "hard_max_cost": 5.0,
+  "dry_run": false,
+  "parallel": 1,
+  "pair_orders": "both"
+ }
+}

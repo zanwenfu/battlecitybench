@@ -1,0 +1,8 @@
+# Broken on purpose (Amendment 3 dry run): the play gate, asked for variation 43 with 49-54 allowed, and for an unknown team
+$ fc_teams.py RUNS OUT heed 1-2 43 49-54
+variations [43] are not allowed here (allowed: [49, 50, 51, 52, 53, 54]); no game played
+exit 1
+$ fc_teams.py RUNS OUT sp-AB,xx-AB 1-2 49 49-54
+unknown team 'xx-AB'
+exit 1
+games written: 0; rows written: 0

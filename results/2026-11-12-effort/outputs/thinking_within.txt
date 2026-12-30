@@ -1,0 +1,29 @@
+Answers with reasoning text against answers without, inside one model's base games (thinking_within.py).
+
+Opus: 12739 answers, 81.7% with reasoning text
+                                                          with       without      with minus without (95%)
+  shooting-ahead moments fired, %                   19.8 of 1463     3.0 of 166       +16.8 (+13.7 to +19.6)
+  faced spots taken (calm), %                        9.7 of 2060    13.0 of 177        -3.3 (-8.9 to +1.4)
+  shots at an empty line per 1,000 answers          63.3 of 10404   32.1 of 2335      +31.2 (+19.4 to +43.1)
+  other kills per 1,000 answers                     44.6 of 10404   20.6 of 2335      +24.0 (+16.5 to +30.9)
+
+Haiku: 11357 answers, 89.9% with reasoning text
+                                                          with       without      with minus without (95%)
+  shooting-ahead moments fired, %                    0.5 of 1247     0.0 of 46         +0.5 (+0.1 to +0.9)
+  faced spots taken (calm), %                       18.3 of 1957    28.6 of 77        -10.3 (-20.2 to -0.7)
+  shots at an empty line per 1,000 answers           8.2 of 10207    9.6 of 1150       -1.3 (-9.5 to +5.1)
+  other kills per 1,000 answers                     11.6 of 10207    8.7 of 1150       +2.9 (-2.5 to +7.9)
+
+Sol: 11458 answers, 51.8% with at least 100 output tokens
+                                                          with       without      with minus without (95%)
+  shooting-ahead moments fired, %                   10.3 of 883      5.8 of 585        +4.5 (+1.9 to +6.9)
+  faced spots taken (calm), %                       13.3 of 1116     6.7 of 673        +6.6 (+3.9 to +9.6)
+  shots at an empty line per 1,000 answers          20.6 of 5936    15.8 of 5522       +4.8 (-0.4 to +9.9)
+  other kills per 1,000 answers                     62.3 of 5936    22.3 of 5522      +40.1 (+32.4 to +47.7)
+
+Opus, by tokens: 12739 answers, 82.1% with at least 100 output tokens
+                                                          with       without      with minus without (95%)
+  shooting-ahead moments fired, %                   19.8 of 1466     3.1 of 163       +16.7 (+13.6 to +19.5)
+  faced spots taken (calm), %                        9.8 of 2069    12.5 of 168        -2.7 (-8.0 to +1.8)
+  shots at an empty line per 1,000 answers          63.7 of 10460   29.8 of 2279      +33.8 (+21.8 to +45.7)
+  other kills per 1,000 answers                     44.6 of 10460   20.2 of 2279      +24.4 (+16.7 to +31.3)

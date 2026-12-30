@@ -1,0 +1,6 @@
+v6b: arms [separate joint] maps [19-35] variations [6] on node-36 with 16 cores, started Sun Nov 15 06:49:52 PM EST 2026
+search exit 0 at Sun Nov 15 06:57:31 PM EST 2026
+plans: 34
+joint: 17 games; as predicted 17; replay problems 0; errors 0; won 6; team kills a game 14.82
+separate: 17 games; as predicted 17; replay problems 0; errors 0; won 7; team kills a game 15.12
+harness exit 0 at Sun Nov 15 06:57:40 PM EST 2026

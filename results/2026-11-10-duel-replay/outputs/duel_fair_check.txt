@@ -1,0 +1,3 @@
+The eagle duels replayed with the engine's original power-up order and with fair pickups (1470 games).
+Replays as played that match every logged checkpoint: 1470 of 1470; replays whose result equals the logged result: 1470 of 1470.
+Games in which fair pickups change anything at all: 0 of 1470.

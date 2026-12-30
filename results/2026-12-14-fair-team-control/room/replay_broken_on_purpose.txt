@@ -1,0 +1,14 @@
+# Broken on purpose (Amendment 3 dry run): the replay check on a changed log
+team-sp-AB_none_turn_stage1_seed26.jsonl: original, problems: 0
+  changed turn 13: P1 move up -> down; problems found: 100; first: turn 13: logged {'tick': 427, 'p1': [64, 169.5], 'score': 100, 'p2': [128, 192], 'p2_score': 100}, replay {'tick': 427, 'p1': [64, 192], 'score': 100, 'p2': [12
+  flipped P2's fire on turn 3; problems found: 0; first: None
+team-half-LL_none_turn_stage2_seed26.jsonl: original, problems: 0
+  changed turn 2: P1 move up -> down; problems found: 64; first: turn 2: logged {'tick': 97, 'p1': [64, 169.5], 'score': 0, 'p2': [128, 192], 'p2_score': 0}, replay {'tick': 97, 'p1': [64, 192], 'score': 0, 'p2': [128, 192], 
+  flipped P2's fire on turn 3; problems found: 0; first: None
+  (P2's turn-3 press above did nothing in the game: "did not fire (your previous bullet was still flying)".)
+# One real shot removed (P1's fire press set to false on turns where it fired), team-sp-AB_none_turn_stage1_seed26:
+turn 1: problems 93 | turn 3: 0 | turn 7: 92 | turn 10: 92 | turn 14: 91 | turn 16: 0 | turn 19: 92 | turn 20: 0
+caught 5 of 8. In the other 3 the removed shot changed nothing the log records at any turn's end (both tanks'
+positions, the scores, the time), because the next turn's press fired a few frames later. The replay check proves that
+the logged actions give the logged game; that each press is the one the player chose is shown by playing the players
+again (the identity games: 61 rows and 40 logs equal).

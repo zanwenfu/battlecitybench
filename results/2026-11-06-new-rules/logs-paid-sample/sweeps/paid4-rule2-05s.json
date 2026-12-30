@@ -1,0 +1,88 @@
+{
+ "label": "paid4-rule2-05s",
+ "started": "20261107T061043Z",
+ "commit": "7dec46c",
+ "prompt_version": "arena-1",
+ "games": [
+  {
+   "stage": 1,
+   "seed": 6,
+   "rotation": 0,
+   "lone_side": 0,
+   "lone_slot": 0,
+   "seats": [
+    {
+     "name": "opus",
+     "provider": "anthropic",
+     "model": "claude-opus-5-5",
+     "effort": "medium",
+     "dry_delay_s": 7.5
+    },
+    {
+     "name": "sol",
+     "provider": "openai",
+     "model": "global.openai.gpt-6.1-sol",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 2048,
+     "cache_rules": true,
+     "dry_delay_s": 3.8
+    },
+    {
+     "name": "luna",
+     "provider": "openai",
+     "model": "global.openai.gpt-6-luna",
+     "effort": "medium",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "cache_rules": true,
+     "dry_delay_s": 15.5
+    },
+    {
+     "name": "sonnet",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+     "effort": "medium",
+     "dry_delay_s": 1.7
+    },
+    {
+     "name": "haiku",
+     "provider": "anthropic",
+     "model": "claude-haiku-5-5",
+     "effort": "medium",
+     "dry_delay_s": 3.4
+    },
+    {
+     "name": "glm5",
+     "provider": "openai",
+     "model": "zai.glm-5",
+     "effort": "default",
+     "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+     "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+     "max_output_tokens": 4096,
+     "dry_delay_s": 1.6
+    },
+    {
+     "name": "jev",
+     "provider": "typesafe",
+     "model": "jev-1.14.0",
+     "dry_delay_s": 0.2
+    }
+   ],
+   "log": "20261107T061043Z_paid4-rule2-05s_stage1_seed6_r0_s0.jsonl"
+  }
+ ],
+ "settings": {
+  "game": "free-for-all",
+  "mode": "turn",
+  "max_seconds": 60,
+  "lives": 3,
+  "decision_ticks": 30,
+  "estimate": 2.25,
+  "hard_max_cost": 6.0,
+  "dry_run": false,
+  "parallel": 1
+ }
+}

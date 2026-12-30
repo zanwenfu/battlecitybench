@@ -1,0 +1,29 @@
+{
+ "label": "adv-s1-luna-cur-2",
+ "started": "20261106T233544Z",
+ "commit": "90ad74e",
+ "games": [
+  {
+   "stage": 15,
+   "seed": 6,
+   "log": "20261106T233544Z_adv-s1-luna-cur-2_openai-global.openai.gpt-6-luna_realtime_stage15_seed6.jsonl"
+  }
+ ],
+ "settings": {
+  "provider": "openai",
+  "model": "global.openai.gpt-6-luna",
+  "effort": "medium",
+  "mode": "realtime",
+  "decision_ticks": 30,
+  "max_seconds": 180.0,
+  "estimate": 0.02,
+  "dry_run": false,
+  "turn_lookahead": false,
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1",
+  "max_output_tokens": 4096,
+  "prompt_version": "1.2",
+  "team": "none",
+  "cache_rules": true,
+  "hard_max_cost": 0.1
+ }
+}

@@ -1,0 +1,128 @@
+# A2 run 2 (a2-run2, i-07cd3f61559f66061, c7i.4xlarge, us-east-1a): what the laptop saw. BCB lines are as the machine's serial
+# console showed them in each watch (times in the lines are UTC; ET = UTC-5); laptop times are ET. No link or tag value appears here.
+# The full list of the machine's BCB lines up to the upload is in log.txt; the job's lines are in out/job.log.
+# a2-run2 watch log (laptop record; BCB lines as the console showed them, UTC in the line)
+watch 1, about 8:06:45 pm ET: state running, console 01:06:40 UTC, link tags 0, volume vol-0478cc63255969eec in-use
+BCB 01:05:47 a2-run2 START instance=i-07cd3f61559f66061 type=c7i.4xlarge az=us-east-1a hard stop in 120 min
+BCB 01:05:47 a2-run2 step inputs
+BCB 01:05:51 a2-run2 inputs ok: commit d8372a5f1e06afe9df045192b64ae4b1d2096803
+BCB 01:05:51 a2-run2 Duke archive download started in the background
+BCB 01:05:51 a2-run2 processor x86_64, launch asked for x86_64: Node package node-v22.22.1-linux-x64.tar.xz, sha256 9a6bc82f9b491279
+BCB 01:05:51 a2-run2 step packages
+watch 2, about 8:09:40 pm ET: state running, console 01:09:32 UTC, link tags 0
+BCB 01:06:32 a2-run2 step node
+BCB 01:06:34 a2-run2 step venv
+BCB 01:06:44 a2-run2 tools: node v22.22.1, Python 3.12.16
+BCB 01:06:44 a2-run2 step job
+BCB 01:06:44 a2-run2 job job_run2.sh starts, limit 102 min
+BCB-JOB 01:06:44 run2 A2 run2 start: tools commit d8372a5f1e06afe9df045192b64ae4b1d2096803, 16 processors, dry=0
+BCB-JOB 01:06:44 run2 facts: start
+BCB-JOB 01:06:45 run2 facts: exit 0, 1 s:
+BCB-JOB 01:06:45 run2 inputs: start
+BCB-JOB 01:06:45 run2 inputs: exit 0, 0 s: inputs: 140 files, SHA-256 OK
+BCB-JOB 01:06:45 run2 codes: start
+BCB 01:06:47 a2-run2 alive 1 min, step job, load 1.16 0.34 0.12
+BCB-JOB 01:06:48 run2 codes: exit 0, 3 s: codes: 18 unpacked, bundles built
+BCB-JOB 01:06:48 run2 duke: start
+BCB-JOB 01:07:43 run2 duke: exit 0, 55 s: Duke archive: size and MD5 OK; 11327 listed paths present; 1 links, 0 pointed from a Duke path to the unpacked copy, 0 resolve to nothing
+BCB-JOB 01:07:43 run2 gitlogs: start
+BCB 01:07:47 a2-run2 alive 2 min, step job, load 1.46 0.56 0.21
+BCB-JOB 01:07:59 run2 gitlogs: exit 0, 16 s: git archives unpacked: 33; loose git logs: 48
+BCB-JOB 01:07:59 run2 code_check: start
+BCB-JOB 01:07:59 run2 code_check: exit 0, 0 s: code check: 28 codes, PASS
+BCB-JOB 01:07:59 run2 duke_counts: start
+BCB-JOB 01:08:06 run2 duke_counts: exit 0, 7 s: Duke logs read: 4321; without a checkpoint on every turn: 0; problems: 0
+BCB-JOB 01:08:06 run2 pass1_rest: start
+BCB 01:08:47 a2-run2 alive 3 min, step job, load 18.73 5.24 1.81
+watch 3, about 8:12:55 pm ET: state running, console 01:12:52 UTC, link tags 0
+BCB-JOB 01:09:19 run2 pass1-run2.jsonl git:3a2eb34c15f9+duke:code22: 1469 done (1469 of 10055); rows 1469, errors 0, with checkpoint problems 0
+BCB 01:09:47 a2-run2 alive 4 min, step job, load 33.02 11.64 4.22
+BCB 01:10:47 a2-run2 alive 5 min, step job, load 39.72 17.37 6.65
+BCB 01:11:47 a2-run2 alive 6 min, step job, load 44.58 22.75 9.17
+BCB-JOB 01:11:47 run2 pass1-run2.jsonl git:43f12a46096b: 1296 done (2765 of 10055); rows 2765, errors 0, with checkpoint problems 0
+watch 4, about 8:16:10 pm ET: state running, console 01:16:07 UTC, link tags 0
+BCB 01:12:47 a2-run2 alive 7 min, step job, load 44.84 26.78 11.40
+BCB-JOB 01:13:32 run2 pass1-run2.jsonl duke:model-vs-script-2026-11-14: 1290 done (4055 of 10055); rows 4055, errors 0, with checkpoint problems 0
+BCB 01:13:47 a2-run2 alive 8 min, step job, load 43.51 29.77 13.40
+BCB 01:14:47 a2-run2 alive 9 min, step job, load 44.23 32.39 15.32
+BCB-JOB 01:14:55 run2 pass1-run2.jsonl git:dd00558c8538: 1159 done (5214 of 10055); rows 5214, errors 0, with checkpoint problems 0
+watch 5, about 8:19:25 pm ET: state running, console 01:19:21 UTC, link tags 0
+BCB 01:15:47 a2-run2 alive 10 min, step job, load 43.88 34.47 17.11
+BCB-JOB 01:15:55 run2 pass1-run2.jsonl git:ce656c3253cc+duke:code35: 943 done (6157 of 10055); rows 6157, errors 0, with checkpoint problems 0
+BCB-JOB 01:16:17 run2 pass1-run2.jsonl duke:code42: 830 done (6987 of 10055); rows 6987, errors 0, with checkpoint problems 0
+BCB 01:16:47 a2-run2 alive 11 min, step job, load 42.48 35.62 18.59
+BCB-JOB 01:17:04 run2 pass1-run2.jsonl duke:moments-2026-11-11: 625 done (7612 of 10055); rows 7612, errors 0, with checkpoint problems 0
+BCB-JOB 01:17:39 run2 pass1-run2.jsonl duke:code38: 557 done (8169 of 10055); rows 8169, errors 0, with checkpoint problems 0
+BCB 01:17:47 a2-run2 alive 12 min, step job, load 43.54 37.28 20.23
+BCB-JOB 01:18:34 run2 pass1-run2.jsonl duke:positive-control-2026-11-15: 523 done (8692 of 10055); rows 8692, errors 0, with checkpoint problems 0
+BCB 01:18:47 a2-run2 alive 13 min, step job, load 47.21 39.30 21.98
+watch 6, about 8:22:40 pm ET: state running, console 01:22:35 UTC, link tags 0
+BCB-JOB 01:19:17 run2 pass1-run2.jsonl git:f2e7f7558eed: 407 done (9099 of 10055); rows 9099, errors 0, with checkpoint problems 0
+BCB-JOB 01:19:27 run2 pass1-run2.jsonl duke:code37: 250 done (9349 of 10055); rows 9349, errors 0, with checkpoint problems 0
+BCB 01:19:47 a2-run2 alive 14 min, step job, load 38.69 38.30 22.73
+BCB-JOB 01:19:48 run2 pass1-run2.jsonl duke:talk-2026-11-14: 213 done (9562 of 10055); rows 9562, errors 0, with checkpoint problems 0
+BCB-JOB 01:19:57 run2 pass1-run2.jsonl duke:code36: 173 done (9735 of 10055); rows 9735, errors 0, with checkpoint problems 0
+BCB-JOB 01:20:12 run2 pass1-run2.jsonl duke:luna-2026-11-17: 167 done (9902 of 10055); rows 9902, errors 0, with checkpoint problems 0
+BCB-JOB 01:20:24 run2 pass1-run2.jsonl duke:joint-2026-11-17: 105 done (10007 of 10055); rows 10007, errors 0, with checkpoint problems 0
+BCB-JOB 01:20:26 run2 pass1-run2.jsonl git:b52a08c4cdf0: 24 done (10031 of 10055); rows 10031, errors 0, with checkpoint problems 0
+BCB-JOB 01:20:26 run2 pass1-run2.jsonl git:a41d3d4961f2: 6 done (10037 of 10055); rows 10037, errors 0, with checkpoint problems 0
+BCB-JOB 01:20:27 run2 pass1-run2.jsonl git:33a8c9d8d85a: 5 done (10042 of 10055); rows 10042, errors 0, with checkpoint problems 0
+BCB-JOB 01:20:27 run2 pass1-run2.jsonl git:511360a5a28e: 5 done (10047 of 10055); rows 10047, errors 0, with checkpoint problems 0
+BCB-JOB 01:20:28 run2 pass1-run2.jsonl git:4af8ee74ebff: 2 done (10049 of 10055); rows 10049, errors 0, with checkpoint problems 0
+BCB-JOB 01:20:28 run2 pass1-run2.jsonl git:96182d4fdef3: 2 done (10051 of 10055); rows 10051, errors 0, with checkpoint problems 0
+BCB-JOB 01:20:29 run2 pass1-run2.jsonl git:c2b88d7a66f7: 2 done (10053 of 10055); rows 10053, errors 0, with checkpoint problems 0
+BCB-JOB 01:20:29 run2 pass1-run2.jsonl git:5d4b5a90cd15: 1 done (10054 of 10055); rows 10054, errors 0, with checkpoint problems 0
+BCB-JOB 01:20:29 run2 pass1-run2.jsonl git:af102fb16dc1: 1 done (10055 of 10055); rows 10055, errors 0, with checkpoint problems 0
+BCB-JOB 01:20:29 run2 pass1_rest: exit 0, 743 s: pass1-run2: 10055 rows of 10055; errors 0; with checkpoint differences 0; with a checkpoint not compared 0; bytes not as listed 0
+BCB-JOB 01:20:29 run2 current: start
+BCB 01:20:47 a2-run2 alive 15 min, step job, load 40.09 38.63 23.81
+BCB 01:21:47 a2-run2 alive 16 min, step job, load 43.53 39.82 25.15
+watch 7, about 8:26:00 pm ET: state running, console 01:25:57 UTC, link tags 0 (the current-code step replays every game with one code, so it prints one line only at its end; the heartbeat shows the machine busy)
+BCB 01:22:47 a2-run2 alive 17 min, step job, load 44.69 40.77 26.39
+BCB 01:23:47 a2-run2 alive 18 min, step job, load 41.01 40.62 27.25
+BCB 01:24:47 a2-run2 alive 19 min, step job, load 38.98 40.05 27.83
+watch 8, about 8:29:20 pm ET: state running, console 01:29:19 UTC, link tags 0
+BCB 01:25:47 a2-run2 alive 20 min, step job, load 43.18 41.04 28.93
+BCB 01:26:47 a2-run2 alive 21 min, step job, load 44.93 41.94 30.00
+BCB 01:27:47 a2-run2 alive 22 min, step job, load 43.23 41.90 30.73
+watch 9, about 8:32:40 pm ET: state running, console 01:32:34 UTC, link tags 0 (12 min since the last job line; pass 1's 10,055 games took 743 s, so the current-code step, about as many games, should end about now; heartbeat load about 41-45, so the machine is busy, not stuck: kept running)
+BCB 01:28:47 a2-run2 alive 23 min, step job, load 42.96 42.09 31.50
+BCB 01:29:47 a2-run2 alive 24 min, step job, load 40.32 41.62 32.01
+BCB 01:30:47 a2-run2 alive 25 min, step job, load 41.00 41.63 32.62
+BCB 01:31:47 a2-run2 alive 26 min, step job, load 44.68 42.53 33.50
+watch 10, about 8:35:25 pm ET: state running, console 01:35:23 UTC, link tags 0 (earlier lines between 01:31:47 and 01:33:12, among them the current-code step's end, not in the last 25)
+BCB-JOB 01:33:12 run2 breaks.jsonl git:43f12a46096b: 7 pairs done (14 of 61); not all caught so far 0
+BCB-JOB 01:33:19 run2 breaks.jsonl duke:luna-2026-11-17: 6 pairs done (20 of 61); not all caught so far 0
+BCB-JOB 01:33:29 run2 breaks.jsonl duke:model-vs-script-2026-11-14: 6 pairs done (26 of 61); not all caught so far 0
+BCB-JOB 01:33:32 run2 breaks.jsonl duke:code38: 4 pairs done (30 of 61); not all caught so far 0
+BCB-JOB 01:33:36 run2 breaks.jsonl duke:code42: 4 pairs done (34 of 61); not all caught so far 0
+BCB-JOB 01:33:42 run2 breaks.jsonl duke:positive-control-2026-11-15: 4 pairs done (38 of 61); not all caught so far 0
+BCB-JOB 01:33:46 run2 breaks.jsonl git:ce656c3253cc+duke:code35: 4 pairs done (42 of 61); not all caught so far 0
+BCB 01:33:47 a2-run2 alive 28 min, step job, load 18.94 35.93 32.34
+BCB-JOB 01:33:50 run2 breaks.jsonl duke:moments-2026-11-11: 3 pairs done (45 of 61); not all caught so far 0
+BCB-JOB 01:33:54 run2 breaks.jsonl git:dd00558c8538: 3 pairs done (48 of 61); not all caught so far 0
+BCB-JOB 01:33:59 run2 breaks.jsonl git:f2e7f7558eed: 3 pairs done (51 of 61); not all caught so far 0
+BCB-JOB 01:34:01 run2 breaks.jsonl duke:code36: 2 pairs done (53 of 61); not all caught so far 0
+BCB-JOB 01:34:02 run2 breaks.jsonl duke:code37: 2 pairs done (55 of 61); not all caught so far 0
+BCB-JOB 01:34:05 run2 breaks.jsonl duke:joint-2026-11-17: 2 pairs done (57 of 61); not all caught so far 0
+BCB-JOB 01:34:06 run2 breaks.jsonl git:33a8c9d8d85a: 2 pairs done (59 of 61); not all caught so far 0
+BCB-JOB 01:34:06 run2 breaks.jsonl git:3a2eb34c15f9+duke:code22: 1 pairs done (60 of 61); not all caught so far 0
+BCB-JOB 01:34:06 run2 breaks.jsonl git:77796931a9e5: 1 pairs done (61 of 61); not all caught so far 0
+BCB-JOB 01:34:06 run2 breaks: exit 0, 77 s: breaks: 61 family-kind pairs, 68 breaks, not caught or plain replays differ: 0 []; checkpoint check alone caught 35
+BCB-JOB 01:34:06 run2 rerender: start
+BCB-JOB 01:34:30 run2 rerender: exit 0, 24 s: **PASS: 6135 prompts saved (6,135 planned) and 5 system-text records.**
+BCB-JOB 01:34:33 run2 VERDICT PASS
+BCB 01:34:33 a2-run2 job exit 0 (124 means it ran out of time)
+BCB 01:34:33 a2-run2 step pack
+BCB 01:34:33 a2-run2 READY-FOR-UPLOAD instance=i-07cd3f61559f66061 setup=0 job=0 verdict=[PASS] out_bytes=1913827 out_sha256=43767c18ef781905b6815be8d86df21a19e445d7c8b3ac1bdc6d16adacfbd097 minutes=28
+BCB 01:34:33 a2-run2 WAITING-FOR-UPLOAD-LINKS until 118 min after start
+READY: verdict=PASS out_bytes=1913827 out_sha256=43767c18ef781905b6815be8d86df21a19e445d7c8b3ac1bdc6d16adacfbd097
+links made 8:35:50 pm ET (01:35:50 UTC), out and log links both tested with a 45-byte placeholder (HTTP 200 each); tags object uploaded 8:36:22 pm ET
+relay (run_script, about 8:36:30 pm ET): tagged 13, tags object deleted, out_bytes_before 45, stopped_by "out.tar.gz in S3 at the READY size" after 12 s tagged, out_bytes_seen 1913827, links_read true, bcb_tags_left [], s3_errors 0, console_errors 0
+upload link files deleted locally at 8:37:01 pm ET
+download links made 8:37:05 pm ET; out.tar.gz (1,913,827 bytes, SHA-256 equal to the READY line) and log.txt (4,182 bytes) fetched; download link files deleted at 8:37:27 pm ET
+machine log (log.txt): BCB 01:36:44 a2-run2 LINKS-READ; uploaded out.tar.gz: HTTP 200 (01:36:44 UTC = 8:36:44 pm ET)
+archive check before unpacking: 31 entries (28 files, 3 folders), all under out/, no absolute path, no "..", no link; unpacked into run2/ with 0 links
+job's own line for the current-code step (out/job.log; not in any watch's last 25 lines): BCB-JOB 01:32:49 run2 current: exit 0, 740 s: current: 10081 rows of 10081; errors 0; with checkpoint differences 0; with a checkpoint not compared 0; bytes not as listed 0
+watch 11, about 8:37:45 pm ET (01:37:50 UTC): state terminated (state reason "User initiated"), link tags 0, project volumes none, no link tag on any project machine
+clean-up look, about 8:38 pm ET: machine terminated, link tags 0, project volumes none, key pairs and security groups of the project none (names only), no bcb* tag key on any EC2 resource, work objects of the run: inputs.tar, log.txt, out.tar.gz

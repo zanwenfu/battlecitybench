@@ -1,0 +1,20 @@
+BCB-JOB 20:11:27 run1 A2 run1 start: tools commit 25447ae5f4939db9d553d1a0408f456d1e4e0d0e, 16 processors, dry=0
+BCB-JOB 20:11:27 run1 facts: start
+BCB-JOB 20:11:27 run1 facts: exit 0, 0 s: 
+BCB-JOB 20:11:27 run1 inputs: start
+BCB-JOB 20:11:27 run1 inputs: exit 0, 0 s: inputs: 138 files, SHA-256 OK
+BCB-JOB 20:11:27 run1 codes: start
+BCB-JOB 20:11:30 run1 codes: exit 0, 3 s: codes: 18 unpacked, bundles built
+BCB-JOB 20:11:30 run1 duke: start
+BCB-JOB 20:12:22 run1 duke: exit 0, 52 s: Duke archive: size and MD5 OK; 11327 listed paths present; 1 links, 0 pointed from a Duke path to the unpacked copy, 0 resolve to nothing
+BCB-JOB 20:12:22 run1 gitlogs: start
+BCB-JOB 20:12:38 run1 gitlogs: exit 0, 16 s: git archives unpacked: 33; loose git logs: 48
+BCB-JOB 20:12:38 run1 code_check: start
+BCB-JOB 20:12:38 run1 code_check: exit 1, 0 s: code check: 28 codes, STOP: 1 mismatches
+BCB-JOB 20:12:38 run1 STOP after code_check
+BCB-JOB 20:12:38 run1 duke_counts: skipped (the run stopped earlier)
+BCB-JOB 20:12:38 run1 STOP after duke_counts
+BCB-JOB 20:12:38 run1 duke_copies: skipped (the run stopped earlier)
+BCB-JOB 20:12:38 run1 STOP after duke_copies
+BCB-JOB 20:12:38 run1 pass1_sample: skipped (the run stopped earlier)
+BCB-JOB 20:12:38 run1 VERDICT FAIL: code_check duke_counts(skipped) duke_copies(skipped) pass1_sample(skipped) 
