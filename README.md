@@ -7,13 +7,15 @@
 <p align="center"><b>What multi-agent scores measure in a tank game, and how many games they need</b></p>
 
 <p align="center">
+  <a href="https://battlecitybench.com"><img alt="Website" src="https://img.shields.io/badge/Website-battlecitybench.com-2ea44f"></a>
   <a href="https://huggingface.co/datasets/zanwenfu/battlecitybench"><img alt="Dataset on Hugging Face" src="https://img.shields.io/badge/Dataset-Hugging%20Face-ffcc4d"></a>
   <a href="LICENSE"><img alt="Code: MIT" src="https://img.shields.io/badge/Code-MIT-blue"></a>
   <a href="https://creativecommons.org/licenses/by/4.0/"><img alt="Data: CC BY 4.0" src="https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey"></a>
 </p>
 
 Code and data for *BattleCityBench: What Multi-Agent Scores Measure in a Tank Game, and How Many Games They Need*
-(Zanwen Fu), accepted at the WMAC 2027 workshop at AAAI-27.
+(Zanwen Fu), accepted at the WMAC 2027 workshop at AAAI-27. Saved games can be watched in the browser at
+[battlecitybench.com](https://battlecitybench.com).
 
 ## Overview
 
