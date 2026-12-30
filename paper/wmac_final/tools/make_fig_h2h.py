@@ -129,7 +129,7 @@ def main():
         a.annotate(short, (x, y), textcoords="offset points", xytext=offsets[short], fontsize=7.8, color=INK,
                    va="center" if leader else "baseline",
                    arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.5, shrinkA=0, shrinkB=2.5) if leader else None)
-    a.set_xlabel("Kills a game playing alone (105 games)")
+    a.set_xlabel("Kills per game playing alone (105 games)")
     a.set_ylabel("One-on-one strength\n(Bradley–Terry, 1,470 games)")
     a.set_xlim(3, 18)
     a.set_xticks(range(4, 19, 2))
@@ -159,9 +159,9 @@ def main():
     b.get_xaxis().set_minor_locator(matplotlib.ticker.NullLocator())
     b.set_xlim(3.6, 440)
     b.set_ylim(0, 102)
-    b.set_xlabel("Games a pair in each arena (log scale)")
-    b.set_ylabel("Two arenas agree (% of resamples)")
-    b.set_title("(b) Two arenas on resampled maps", fontsize=8.4, loc="left", color=INK)
+    b.set_xlabel("Games per pair in each set (log scale)")
+    b.set_ylabel("Two sets agree (% of draws)")
+    b.set_title("(b) Two sets of games on drawn maps", fontsize=8.4, loc="left", color=INK)
     for ax in (a, b):
         for side in ("top", "right"):
             ax.spines[side].set_visible(False)

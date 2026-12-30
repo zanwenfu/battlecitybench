@@ -4,7 +4,7 @@
     results/2026-11-15-positive-control/outputs/games.jsonl and results/2026-11-16-strong-control/outputs/games.jsonl
     (105 paired games each), maps resampled 10,000 times with seed 1, as everywhere in the paper: joint minus separate;
     the stronger separate team (five futures, 500 simulated a turn) minus the joint team (three futures, 492 a turn),
-    at about equal computing; and joint minus separate at the stronger level. The other rows are as published: heeding
+    at about equal computing (similar computation in the paper); and joint minus separate at the stronger level. The other rows are as published: heeding
     scripts minus separate search and Haiku pair minus heeding scripts, results/2026-11-16-four-teams/README.md; one Haiku
     controlling both tanks minus the Haiku pair, results/2026-11-17-joint-control/README.md; the GPT-6 Luna pair minus the
     heeding scripts, results/2026-11-17-luna-teams-talk/README.md; the search teams holding fire for the teammate (joint
@@ -18,8 +18,8 @@
     G and H, one author's lines only, results/2026-11-17-authorship-probes/README.md; N, S and L, content-free text, the
     holding sentences made content-free and Luna's lines, results/2026-11-17-content-probes/README.md).
 
-    python3 -I paper/wmac/tools/make_fig_effects.py      # from the repo root
-Writes paper/wmac/figures/fig_effects.{pdf,png}.
+    python3 -I paper/wmac_final/tools/make_fig_effects.py      # from the repo root
+Writes paper/wmac_final/figures/fig_effects.{pdf,png} (final version: clearer row names, 30 Dec).
 """
 import collections
 import json
@@ -32,7 +32,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[3]
-OUT = ROOT / "paper" / "wmac" / "figures"
+OUT = ROOT / "paper" / "wmac_final" / "figures"
 INK, MUTED, GRIDC, MARK = "#1d1d1f", "#5f6368", "#e4e4e7", "#0072B2"
 plt.rcParams.update({"pdf.fonttype": 42, "ps.fonttype": 42, "font.size": 7.6, "font.family": "DejaVu Sans", "axes.edgecolor": MUTED, "axes.labelcolor": INK,
                      "xtick.color": MUTED, "ytick.color": INK, "axes.linewidth": 0.6})
@@ -94,15 +94,15 @@ def main():
         ("Search teams:", None, None, None),
         ("Joint − separate", *joint),
         ("Joint − stronger separate", -equal[0], -equal[2], -equal[1]),
-        ("Joint − separate, stronger search", *strong),
+        ("Stronger joint − stronger separate", *strong),
         ("Search teams holding fire:", None, None, None),
         ("Joint − separate", 6.7, -1.9, 15.2),
         ("Joint − stronger separate", -17.1, -30.5, -4.8),
         ("Different players:", None, None, None),
-        ("Heeding scripts \u2212 separate search", 14.3, 1.9, 26.7),
-        ("Haiku pair \u2212 heeding scripts", 0.0, -11.4, 10.5),
+        ("Hold-fire scripts \u2212 separate search", 14.3, 1.9, 26.7),
+        ("Haiku pair \u2212 hold-fire scripts", 0.0, -11.4, 10.5),
         ("One Haiku, both tanks \u2212 Haiku pair", -1.0, -11.4, 9.5),
-        ("Luna pair \u2212 heeding scripts", 1.9, -9.5, 12.4),
+        ("Luna pair \u2212 hold-fire scripts", 1.9, -9.5, 12.4),
     ]
     talk = [
         ("Games won:", None, None, None),
@@ -116,7 +116,7 @@ def main():
         ("Empty channel − no channel", 4.7, 1.3, 8.3),
         ("Content-free − empty channel", -0.3, -3.6, 2.9),
         ("Real − content-free messages", 7.8, 4.4, 11.4),
-        ("Real − holding made content-free", 3.6, 0.8, 6.5),
+        ("Real − guarding made content-free", 3.6, 0.8, 6.5),
         ("Real − another game's messages", 2.1, -1.3, 5.7),
         ("Another game's − a Luna game's", 0.0, -2.3, 2.6),
     ]

@@ -22,21 +22,22 @@ Code and data for *BattleCityBench: What Multi-Agent Scores Measure in a Tank Ga
 BattleCityBench lets LLM agents play Battle City, a 1985 Nintendo console game, through text. In the default turn mode,
 the game pauses every half second of game time, and each agent reads a description of the board, with hints computed by the engine, and
 answers with a move and whether to fire. Agents play alone, in teams of two with or without a message channel, and
-one against another. Scripts and search programs of known strength play the same games as reference players. The
+one against another. Scripts and search programs of known strength play the solo and team games as reference players. The
 environment wraps an unmodified open-source version of the game and is deterministic, so every game replays exactly
 from its log.
 
-Multi-agent LLM benchmarks often treat team wins as a measure of coordination, the gain from a message channel as the
-value of talk, and one-on-one rankings as a measure of skill. We test all three, and each score turns out to reflect
-something besides the ability it is meant to measure:
+Many multi-agent benchmarks use team wins to measure coordination, the change in score when teammates can message each
+other to measure what talk adds, and one-on-one rankings to measure skill. We check all three and find a different
+problem with each score:
 
-- **Team wins.** A search program that plans both tanks together wins no more often than the same program planning
-  each tank separately with similar computation.
-- **Talk.** With a message channel, Claude Haiku 5.5 teammates stand still much more often without winning more. At
-  saved moments, Haiku stands still nearly as often with another game's messages as with its teammate's, so the effect
-  comes mostly from reacting to any talk about the game.
-- **Rankings.** One-on-one rankings of seven agents mostly repeat their order when playing alone. Agents of similar
-  strength need an estimated 50 to 300 games per pair to be ranked reliably.
+- **Team wins** did not tell us whether teammates coordinate. A search program that plans both tanks together wins no
+  more often than the same program planning each tank separately, when both get similar computation.
+- **Talk.** With a message channel, Claude Haiku 5.5 teammates stand still much more often but do not win more. They
+  react mostly to talk about the game, whoever wrote it: asked again at saved moments, Haiku stands still nearly as
+  often when another game's messages replace its teammate's.
+- **One-on-one rankings** of seven agents mostly repeat their ranking when playing alone. The exceptions are agents of
+  similar strength: with few games per pair their order is nearly random, and ranking them reliably takes an estimated
+  50 to 300 games.
 
 ## Solo results
 
