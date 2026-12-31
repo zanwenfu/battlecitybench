@@ -34,10 +34,8 @@ skill by one-on-one rankings. We find that in this game, each of these scores ca
   moves together wins no more games than one that plans them separately. Even two scripts that never plan together win as
   many games as two Claude Haiku 5.5 agents.
 - **Agents that play differently when they can send messages** are not necessarily communicating. Haiku agents stand still
-  much more often when they can message each other. Most of this increase remains even when the teammate's messages are
-  copied from another match.
-- **A ranking from a few games** can be luck. For two agents of similar strength, a reliable order takes an estimated 50
-  to 300 games, while some recent benchmarks play ten or fewer.
+  much more often when they can message each other. When we replay single moments of these games with the teammate's messages copied from another match, most of this increase remains.
+- **A ranking from a few games** can be luck. For our four closest pairs of agents, a reliable order takes an estimated 50 to 300 games, while some recent benchmarks play ten or fewer.
 
 The paper gives one check for each score that other benchmarks can use.
 
