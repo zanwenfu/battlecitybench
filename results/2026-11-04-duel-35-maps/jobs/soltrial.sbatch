@@ -8,9 +8,8 @@
 # Item 1, the small trial before gpt-6.1-sol's full games (user's yes, 2026-11-04 ~12:15 am ET): gpt-6.1-sol (medium
 # reasoning, Bedrock global profile, output cap 2,048 as in its single-player games) against Haiku 5.5, gpt-6-luna and
 # Jev, and Opus 5.5 against it, on map 1, variation 6, both sides (8 games): the first 8 games of the full round. It
-# measures Sol's cost a seat, answer time and unusable answers. Sol and gpt-6-luna bill the AWS credits (errata-bench's
-# Bedrock key), Opus and Haiku Taste's Anthropic organization (workspace battle-city), Jev the user's TypeSafe credit.
-# Caps sum to $6. The job reads its key file and deletes it at once.
+# measures Sol's cost a seat, answer time and unusable answers. Caps sum to $6. The job reads its key file and deletes
+# it at once.
 KEYS=${BCB_WORK}/keys/soltrial.env
 D=${BCB_WORK}
 CODE=$D/code22

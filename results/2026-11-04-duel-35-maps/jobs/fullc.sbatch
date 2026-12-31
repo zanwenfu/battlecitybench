@@ -8,9 +8,7 @@
 # Items 2-3 (user's yes, 2026-11-04 ~12:15 am ET): the duel (versus-4, mirrored rules, variation 6, 180 s, turn mode)
 # among Haiku 5.5, gpt-6-luna and Jev on the 27 maps not yet played (162 games), and the hint test on the same 27 maps:
 # Haiku against gpt-6-luna with prompt versus-2 and the mirrored rules (54 games; their versus-4 games are in d35-hl).
-# 36 gpt-6-luna seats at once. Haiku bills Taste's Anthropic organization (workspace battle-city), gpt-6-luna the AWS
-# credits (errata-bench's Bedrock key), Jev the user's TypeSafe credit. Caps sum to $16. The job reads its key file
-# and deletes it at once.
+# 36 gpt-6-luna seats at once. Caps sum to $16. The job reads its key file and deletes it at once.
 KEYS=${BCB_WORK}/keys/fullc.env
 D=${BCB_WORK}
 CODE=$D/code22

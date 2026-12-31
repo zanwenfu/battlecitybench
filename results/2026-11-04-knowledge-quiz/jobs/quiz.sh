@@ -1,6 +1,5 @@
 #!/bin/bash
-# The Battle City knowledge quiz (user's yes, 2026-11-04 evening; under $1). Claude models bill Taste's Anthropic
-# organization (workspace battle-city), gpt-6.1-sol, gpt-6-luna and GLM 5 the AWS credits (errata-bench's Bedrock key).
+# The Battle City knowledge quiz (user's yes, 2026-11-04 evening; under $1).
 # Reads its key file and deletes it at once. Run on a compute node: bash quiz.sh LABEL PLAYERS.json REPEATS
 D=${BCB_WORK}
 CODE=$D/code22

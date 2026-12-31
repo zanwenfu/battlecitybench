@@ -6,9 +6,8 @@
 #SBATCH -J bcb-nohints
 #SBATCH -o nohints/%x-%j.log
 # The hint study (user's yes, 2026-11-04 ~9:40 pm ET): Haiku 5.5 and gpt-6-luna play Table 1 games with prompt
-# 1.2-nohints (v1.2 without the engine-computed hints), with the settings of their v1.2 games. Haiku bills Taste's
-# Anthropic organization (workspace battle-city), gpt-6-luna the AWS credits (errata-bench's Bedrock key). Every game
-# plays to its end; only the emergency stop stops games. The job reads its key file and deletes it at once.
+# 1.2-nohints (v1.2 without the engine-computed hints), with the settings of their v1.2 games. Every game plays to its
+# end; only the emergency stop stops games. The job reads its key file and deletes it at once.
 # Run: sbatch nohints.sbatch BATCH STAGES SEEDS PARALLEL HAIKU_EST HAIKU_STOP LUNA_EST LUNA_STOP [STAGES2 SEEDS2]
 D=${BCB_WORK}
 CODE=$D/code23

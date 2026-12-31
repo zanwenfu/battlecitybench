@@ -6,9 +6,8 @@
 #SBATCH -J bcb-cut8
 #SBATCH -o cut8/%x-%j.log
 # Re-play the 8 duels a spend cap cut off on 2026-11-04 (user's yes, 2026-11-04 evening: "yes to both"), from the start,
-# with the round robin's code 3a2eb34 (code22) and settings. Batch 1: Opus against Haiku, maps 15 and 20 (Opus as P1),
-# both on Taste's Anthropic organization (workspace battle-city). Batch 2: Opus against gpt-6.1-sol, maps 8 and 35 from
-# both sides, 31 and 33 with Sol as P1; Opus on Taste's organization, Sol on the AWS credits (errata-bench's Bedrock key).
+# with the round robin's code 3a2eb34 (code22) and settings. Batch 1: Opus against Haiku, maps 15 and 20 (Opus as P1).
+# Batch 2: Opus against gpt-6.1-sol, maps 8 and 35 from both sides, 31 and 33 with Sol as P1.
 # Every game plays to its end; only the emergency stop stops games. The job reads its key file and deletes it at once.
 # Run: sbatch cut8.sbatch 1 2 6 12   then   sbatch cut8.sbatch 2 6 29 70   (batch, games at once, estimate, stop)
 D=${BCB_WORK}

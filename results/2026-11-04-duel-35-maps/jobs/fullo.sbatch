@@ -8,9 +8,8 @@
 # Items 1-2 (user's yes, 2026-11-04 ~12:15 am ET, "yes to items 1-4, and make sure you maximize the speed and minimize
 # our cost"): the duel (versus-4, mirrored rules, variation 6, 180 s, turn mode) with Claude Opus 5.5 against Haiku 5.5,
 # gpt-6-luna and Jev on every map but map 1 (played in the trial), from both sides: 204 games. 61 Opus seats at once
-# (Taste's org: 5M input, 1M output tokens a minute), 16 gpt-6-luna seats. Opus and Haiku bill Taste's Anthropic
-# organization (workspace battle-city), gpt-6-luna the AWS credits (errata-bench's Bedrock key), Jev the user's TypeSafe
-# credit. Caps sum to $90. The job reads its key file and deletes it at once.
+# (rate limit: 5M input, 1M output tokens a minute), 16 gpt-6-luna seats. Caps sum to $90. The job reads its key file
+# and deletes it at once.
 KEYS=${BCB_WORK}/keys/fullo.env
 D=${BCB_WORK}
 CODE=$D/code22

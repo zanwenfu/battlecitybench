@@ -6,10 +6,9 @@
 #SBATCH -J bcb-nohints2
 #SBATCH -o nohints2/%x-%j.log
 # The hint study on the frontier models (user's yes, 2026-11-05 ~1:50 am ET, "as long as it would minimize our cost"):
-# Claude Opus 5.5 and gpt-6.1-sol play Table 1 games with prompt 1.2-nohints, with the settings of their v1.2 games. Opus bills
-# the Anthropic API (Taste's Anthropic organization, workspace battle-city; never AWS, the user's rule), gpt-6.1-sol the AWS
-# credits (errata-bench's Bedrock key) with the rules cached. Every game plays to its end; only the emergency stop stops
-# games. The job reads its key file and deletes it at once.
+# Claude Opus 5.5 and gpt-6.1-sol play Table 1 games with prompt 1.2-nohints, with the settings of their v1.2 games;
+# gpt-6.1-sol runs with the rules cached. Every game plays to its end; only the emergency stop stops games. The job reads
+# its key file and deletes it at once.
 # Run: sbatch nohints2.sbatch BATCH STAGES SEEDS OPUS_SEATS SOL_SEATS OPUS_EST OPUS_STOP SOL_EST SOL_STOP
 #        [STAGES2 SEEDS2 SEATS2 OPUS_EST2 OPUS_STOP2 SOL_EST2 SOL_STOP2]  (a second grid, with its own share of the projection)
 D=${BCB_WORK}

@@ -7,9 +7,8 @@
 #SBATCH -o racevs/%x-%j.log
 # The power-up race: Haiku 5.5 and gpt-6-luna against the text-following script, both sides, on the race games of
 # Table V4 (user's yes, 2026-11-04 ~6:15 pm ET: "yes you can run the race against the script"). Code 3a2eb34 (code22),
-# the code those race games were played with. Haiku bills Taste's Anthropic organization (workspace battle-city),
-# gpt-6-luna the AWS credits (errata-bench's Bedrock key). Every game plays to its end; the emergency stop is twice the
-# estimate. The job reads its key file and deletes it at once.
+# the code those race games were played with. Every game plays to its end; the emergency stop is twice the estimate.
+# The job reads its key file and deletes it at once.
 # Run: sbatch racevs.sbatch sample 15 6 4 0.26   then   sbatch racevs.sbatch full 1,3-4,8,12,15,22,34 6-7 PAR 3.86 --skip 15:6
 D=${BCB_WORK}
 CODE=$D/code22

@@ -8,9 +8,8 @@
 # Item 1-2, gpt-6.1-sol's games after its trial passed (user's yes, 2026-11-04 ~12:15 am ET): the duel (versus-4,
 # mirrored rules, variation 6, 180 s, turn mode), gpt-6.1-sol against Haiku 5.5, gpt-6-luna and Jev, and Opus 5.5
 # against gpt-6.1-sol, on every map but map 1 (played in the trial), from both sides: 272 games. 23 Sol seats at once
-# (about 1.6M of its 2M tokens a minute with the 2,048 output cap reserved), 6 gpt-6-luna seats. Sol and gpt-6-luna
-# bill the AWS credits (errata-bench's Bedrock key), Opus and Haiku Taste's Anthropic organization (workspace
-# battle-city), Jev the user's TypeSafe credit. Caps sum to $120. The job reads its key file and deletes it at once.
+# (about 1.6M of its 2M tokens a minute with the 2,048 output cap reserved), 6 gpt-6-luna seats. Caps sum to $120. The
+# job reads its key file and deletes it at once.
 KEYS=${BCB_WORK}/keys/solfull.env
 D=${BCB_WORK}
 CODE=$D/code22

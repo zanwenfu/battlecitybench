@@ -7,8 +7,7 @@
 #SBATCH -o redoconn.log
 # Re-play 2 games of top-sl that ended before their first turn on a Bedrock connection error (gpt-6-luna against
 # gpt-6.1-sol, maps 23 and 24, gpt-6-luna as P1): the same game, versus-4, mirrored rules (part of items 1-2, user's yes
-# 2026-11-04 ~12:15 am ET). Both bill the AWS credits (errata-bench's Bedrock key). Cap $1. The job reads its key file
-# and deletes it at once.
+# 2026-11-04 ~12:15 am ET). Cap $1. The job reads its key file and deletes it at once.
 D=${BCB_WORK}
 CODE=$D/code22
 KEYS=$D/keys/redoconn.env

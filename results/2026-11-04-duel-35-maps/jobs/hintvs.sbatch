@@ -8,9 +8,7 @@
 # Item 4b (user's yes, 2026-11-04 ~12:15 am ET): the hint-following scripted tank (follows the versus-4 eagle hints
 # literally) against the models, duel, mirrored rules, variation 6, 180 s, from both sides: Haiku 5.5, Jev and
 # gpt-6-luna on all 35 maps (210 games), Opus 5.5 and gpt-6.1-sol on maps 1, 3, 4, 8, 12, 15, 22, 34 (32 games). Do the
-# hints alone win the duel? Haiku and Opus bill Taste's Anthropic organization (workspace battle-city), gpt-6-luna and
-# Sol the AWS credits (errata-bench's Bedrock key), Jev the user's TypeSafe credit. Caps sum to $16. The job reads its
-# key file and deletes it at once.
+# hints alone win the duel? Caps sum to $16. The job reads its key file and deletes it at once.
 D=${BCB_WORK}
 CODE=$D/code22
 KEYS=$D/keys/hintvs.env
