@@ -26,17 +26,18 @@ one against another. Scripts and search programs of known strength play the solo
 environment wraps an unmodified open-source version of the game and is deterministic, so every game replays exactly
 from its log.
 
-Many benchmarks have LLM agents play games with or against each other, and use the scores to judge their abilities. They
-judge coordination by how often a team wins, communication by how much messages between teammates help, and skill by
-one-on-one rankings. In this game, each of these scores can mislead:
+Many benchmarks have LLM agents play games with or against each other. They judge coordination by how often a team wins,
+communication by how much teammates' messages help, and skill by one-on-one rankings. In this game, each of these scores
+can mislead:
 
-- **Team wins** say little about coordination. A search program wins no more by planning both tanks together than by
-  planning each one separately with similar computation, and two scripts that never plan together win as many games as
-  two Claude Haiku 5.5 agents.
-- **Messages** change how Haiku plays, but mostly not because of what its teammate says. Most of the effect remains when
-  the teammate's messages are replaced with ones from another match.
-- **Rankings** from a few games can be luck. For two agents of similar strength, a reliable order takes an estimated 50 to
-  300 games, while some recent benchmarks play ten or fewer.
+- **Team wins** say little about coordination. With similar computation, a program that plans both tanks' moves together
+  wins no more games than one that plans each tank's moves separately. Against the same enemies, two scripts that never
+  plan together win as many games as two Claude Haiku 5.5 agents.
+- **A change in play after adding messages** does not prove communication. When Haiku agents can message each other, they
+  stand still much more often. But they stand still almost as often when the teammate's messages are copied from another
+  match.
+- **A ranking from a few games** can be luck. For two agents of similar strength, a reliable order takes an estimated 50
+  to 300 games, while some recent benchmarks play ten or fewer.
 
 The paper gives one check for each score that other benchmarks can use.
 
