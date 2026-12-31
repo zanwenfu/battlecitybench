@@ -13,7 +13,7 @@
   <a href="https://creativecommons.org/licenses/by/4.0/"><img alt="Data: CC BY 4.0" src="https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey"></a>
 </p>
 
-Code and data for *BattleCityBench: What Multi-Agent Scores Measure in a Tank Game, and How Many Games They Need*
+Code and data for *BattleCityBench: When Multi-Agent Scores Mislead*
 (Zanwen Fu), accepted at the WMAC 2027 workshop at AAAI-27. Saved games can be watched in the browser at
 [battlecitybench.com](https://battlecitybench.com).
 
@@ -26,18 +26,19 @@ one against another. Scripts and search programs of known strength play the solo
 environment wraps an unmodified open-source version of the game and is deterministic, so every game replays exactly
 from its log.
 
-Many multi-agent benchmarks use three scores. Team wins measure coordination. To see how much talking helps, they compare
-a team's score with and without messages between teammates. One-on-one rankings measure skill. We check all three and
-find a different problem with each score:
+Many benchmarks have LLM agents play games with or against each other, and use the scores to judge their abilities. They
+judge coordination by how often a team wins, communication by how much messages between teammates help, and skill by
+one-on-one rankings. In this game, each of these scores can mislead:
 
-- **Team wins** did not tell us whether teammates coordinate. A search program that plans both tanks together wins no
-  more often than the same program planning each tank separately, when both get similar computation.
-- **Talk.** With a message channel, Claude Haiku 5.5 teammates stand still much more often but do not win more. Most of
-  this comes from talk about the game, whoever wrote it: when we ask Haiku again at saved moments, but with another
-  game's messages instead of its teammate's, it stands still nearly as often.
-- **One-on-one rankings** of seven agents mostly repeat their ranking when playing alone. The exceptions are agents of
-  similar strength: with few games per pair their order is nearly random, and ranking them reliably takes an estimated
-  50 to 300 games.
+- **Team wins** say little about coordination. A search program wins no more by planning both tanks together than by
+  planning each one separately with similar computation, and two scripts that never plan together win as many games as
+  two Claude Haiku 5.5 agents.
+- **Messages** change how Haiku plays, but mostly not because of what its teammate says. Most of the effect remains when
+  the teammate's messages are replaced with ones from another match.
+- **Rankings** from a few games can be luck. For two agents of similar strength, a reliable order takes an estimated 50 to
+  300 games, while some recent benchmarks play ten or fewer.
+
+The paper gives one check for each score that other benchmarks can use.
 
 ## Solo results
 
@@ -135,7 +136,7 @@ docs/             documentation
 
 ```bibtex
 @misc{fu2027battlecitybench,
-  title  = {BattleCityBench: What Multi-Agent Scores Measure in a Tank Game, and How Many Games They Need},
+  title  = {BattleCityBench: When Multi-Agent Scores Mislead},
   author = {Fu, Zanwen},
   year   = {2027},
   note   = {WMAC 2027 workshop at AAAI-27}
