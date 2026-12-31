@@ -26,15 +26,15 @@ one against another. Scripts and search programs of known strength play the solo
 environment wraps an unmodified open-source version of the game and is deterministic, so every game replays exactly
 from its log.
 
-Many multi-agent benchmarks use team wins to measure coordination, the change in score when teammates can message each
-other to measure what talk adds, and one-on-one rankings to measure skill. We check all three and find a different
-problem with each score:
+Many multi-agent benchmarks use three scores. Team wins measure coordination. To see how much talking helps, they compare
+a team's score with and without messages between teammates. One-on-one rankings measure skill. We check all three and
+find a different problem with each score:
 
 - **Team wins** did not tell us whether teammates coordinate. A search program that plans both tanks together wins no
   more often than the same program planning each tank separately, when both get similar computation.
-- **Talk.** With a message channel, Claude Haiku 5.5 teammates stand still much more often but do not win more. They
-  react mostly to talk about the game, whoever wrote it: asked again at saved moments, Haiku stands still nearly as
-  often when another game's messages replace its teammate's.
+- **Talk.** With a message channel, Claude Haiku 5.5 teammates stand still much more often but do not win more. Most of
+  this comes from talk about the game, whoever wrote it: when we ask Haiku again at saved moments, but with another
+  game's messages instead of its teammate's, it stands still nearly as often.
 - **One-on-one rankings** of seven agents mostly repeat their ranking when playing alone. The exceptions are agents of
   similar strength: with few games per pair their order is nearly random, and ranking them reliably takes an estimated
   50 to 300 games.
