@@ -28,7 +28,7 @@ from its log.
 
 Several benchmarks have LLM agents play games with or against each other. Some judge agent coordination by a team's wins
 or score, some judge agent communication by what changes when teammates can message each other, and others judge agent
-skill by one-on-one rankings. In this game, each of these scores can mislead:
+skill by one-on-one rankings. We find that in this game, each of these scores can mislead:
 
 - **Team wins** say little about coordination. With a similar amount of computation, a program that plans both tanks'
   moves together wins no more games than one that plans them separately. Even two scripts that never plan together win as
