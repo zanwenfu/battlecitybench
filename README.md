@@ -26,8 +26,7 @@ one against another. Scripts and search programs of known strength play the solo
 environment wraps an unmodified open-source version of the game and is deterministic, so every game replays exactly
 from its log.
 
-Many benchmarks have LLM agents play games with or against each other. They judge coordination by how often a team wins,
-communication by how much teammates' messages help, and skill by one-on-one rankings. In this game, each of these scores
+Several benchmarks have LLM agents play games with or against each other. Some judge coordination by a team's wins or score, some judge communication by how much teammates' messages help, and others judge skill by one-on-one rankings. In this game, each of these scores
 can mislead:
 
 - **Team wins** say little about coordination. With similar computation, a program that plans both tanks' moves together
