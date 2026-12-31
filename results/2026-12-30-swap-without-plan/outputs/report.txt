@@ -1,0 +1,15 @@
+Answers 1155, with an error 0; complete moments 385 on 35 maps; models {'claude-haiku-5-5': 1155}; fake [False]
+
+Standing still:
+  A0: 59.0% (53.2 to 64.4)
+  C0: 57.4% (51.7 to 63.1)
+  D0: 33.0% (28.1 to 38.4)
+
+Differences in points (95% interval, maps resampled; exact sign-flip p by map):
+  A0 - D0, the channel: +26.0 (+20.8 to +30.9), p 0.0000
+  C0 - D0, the channel with another match's messages: +24.4 (+18.7 to +29.9), p 0.0000
+  A0 - C0, the teammate's real words (T2): +1.6 (-2.3 to +5.5), p 0.5292
+  2 C0 - A0 - D0, twice the distance from the midpoint (T1): +22.9 (+14.5 to +30.9), p 0.0000
+  Holm over T1 and T2: T1 0.0000, T2 0.5292
+
+Share of the increase that remains, (C0 - D0) / (A0 - D0): 94% (79% to 110%)

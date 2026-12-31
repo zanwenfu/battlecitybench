@@ -1,0 +1,6 @@
+385 moments, 35 maps, moments a map [11] ; stops {'A0': 227, 'C0': 221, 'D0': 127}
+A0 - D0: +25.97 (+20.78 to +31.17), exact p 2.8e-09
+C0 - D0: +24.42 (+18.70 to +29.87), exact p 1.6e-08
+A0 - C0: +1.56 (-2.34 to +5.45), exact p 0.53
+2 C0 - A0 - D0: +22.86 (+14.55 to +30.91), exact p 1.1e-05
+share 94.0% (79.4 to 109.3); share of draws above 50%: 100.00%
