@@ -111,6 +111,7 @@ hf download zanwenfu/battlecitybench --repo-type dataset --include "results/*" -
 python3 -I paper/wmac_final/tools/make_fig1.py   # Figure 1; also make_fig_formats.py, make_fig_effects.py, make_fig_h2h.py
 .venv/bin/python results/paper/make_tables.py    # solo tables (reads every log)
 python3 results/paper/make_versus_tables.py      # one-on-one tables (reads every log)
+python3 env/viewer/tools/make_leaderboard.py     # the boards on battlecitybench.com/leaderboard (needs numpy)
 ```
 
 Each study has a folder under `results/` with its question, design, tools and outputs. The analysis plans are in

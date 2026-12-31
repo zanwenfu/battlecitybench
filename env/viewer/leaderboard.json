@@ -1,0 +1,835 @@
+{
+ "names": {
+  "opus": "Claude Opus 5.5",
+  "sol": "GPT-6.1 Sol",
+  "sonnet": "Claude Sonnet 5.5",
+  "haiku": "Claude Haiku 5.5",
+  "luna": "GPT-6 Luna",
+  "glm": "GLM 5",
+  "jev": "Jev 1.14"
+ },
+ "counts": {
+  "solo": 735,
+  "duels": 1470,
+  "ffa": 35,
+  "realtime": 245,
+  "nohints": 666,
+  "bullets": 245,
+  "still": 84,
+  "teams": 420,
+  "onetwo": 54
+ },
+ "games": 3954,
+ "solo": {
+  "opus": {
+   "value": 15.686,
+   "lo": 14.248,
+   "hi": 17.0,
+   "best": 1,
+   "worst": 2,
+   "won": 54,
+   "games": 105,
+   "cost": 2.08
+  },
+  "sol": {
+   "value": 15.448,
+   "lo": 14.19,
+   "hi": 16.638,
+   "best": 1,
+   "worst": 2,
+   "won": 49,
+   "games": 105,
+   "cost": 1.26
+  },
+  "luna": {
+   "value": 10.238,
+   "lo": 8.571,
+   "hi": 11.914,
+   "best": 3,
+   "worst": 6,
+   "won": 18,
+   "games": 105,
+   "cost": 0.08
+  },
+  "haiku": {
+   "value": 10.429,
+   "lo": 9.095,
+   "hi": 11.838,
+   "best": 3,
+   "worst": 6,
+   "won": 11,
+   "games": 105,
+   "cost": 0.06
+  },
+  "sonnet": {
+   "value": 10.533,
+   "lo": 9.076,
+   "hi": 12.029,
+   "best": 3,
+   "worst": 5,
+   "won": 8,
+   "games": 105,
+   "cost": 0.55
+  },
+  "glm": {
+   "value": 8.667,
+   "lo": 7.238,
+   "hi": 10.114,
+   "best": 4,
+   "worst": 6,
+   "won": 4,
+   "games": 105,
+   "cost": 0.49
+  },
+  "jev": {
+   "value": 4.667,
+   "lo": 3.733,
+   "hi": 5.686,
+   "best": 7,
+   "worst": 7,
+   "won": 1,
+   "games": 105,
+   "cost": 0.02
+  }
+ },
+ "references": [
+  {
+   "name": "The game's own AI",
+   "about": "It decides in every frame. The models decide every half second.",
+   "value": 15.067,
+   "lo": 13.886,
+   "hi": 16.181,
+   "won": 41,
+   "games": 105
+  },
+  {
+   "name": "Hint follower",
+   "about": "A short script that does what the hints say.",
+   "value": 11.057,
+   "lo": 9.686,
+   "hi": 12.39,
+   "won": 12,
+   "games": 105
+  },
+  {
+   "name": "Turret",
+   "about": "It never moves. It faces up and fires.",
+   "value": 9.248,
+   "lo": 7.657,
+   "hi": 10.867,
+   "won": 9,
+   "games": 105
+  }
+ ],
+ "duels": {
+  "opus": {
+   "value": 77.619,
+   "lo": 72.976,
+   "hi": 82.024,
+   "best": 2,
+   "worst": 2,
+   "wins": 308,
+   "losses": 76,
+   "draws": 36,
+   "games": 420
+  },
+  "sol": {
+   "value": 91.19,
+   "lo": 87.5,
+   "hi": 94.405,
+   "best": 1,
+   "worst": 1,
+   "wins": 382,
+   "losses": 36,
+   "draws": 2,
+   "games": 420
+  },
+  "sonnet": {
+   "value": 48.452,
+   "lo": 44.524,
+   "hi": 52.262,
+   "best": 3,
+   "worst": 5,
+   "wins": 190,
+   "losses": 203,
+   "draws": 27,
+   "games": 420
+  },
+  "haiku": {
+   "value": 45.714,
+   "lo": 42.143,
+   "hi": 49.167,
+   "best": 3,
+   "worst": 5,
+   "wins": 180,
+   "losses": 216,
+   "draws": 24,
+   "games": 420
+  },
+  "luna": {
+   "value": 55.833,
+   "lo": 50.595,
+   "hi": 60.833,
+   "best": 3,
+   "worst": 5,
+   "wins": 225,
+   "losses": 176,
+   "draws": 19,
+   "games": 420
+  },
+  "glm": {
+   "value": 22.381,
+   "lo": 19.881,
+   "hi": 25.0,
+   "best": 6,
+   "worst": 6,
+   "wins": 91,
+   "losses": 323,
+   "draws": 6,
+   "games": 420
+  },
+  "jev": {
+   "value": 8.81,
+   "lo": 5.476,
+   "hi": 12.381,
+   "best": 7,
+   "worst": 7,
+   "wins": 37,
+   "losses": 383,
+   "draws": 0,
+   "games": 420
+  }
+ },
+ "record": {
+  "opus": {
+   "sol": [
+    21,
+    47,
+    2
+   ],
+   "sonnet": [
+    51,
+    8,
+    11
+   ],
+   "haiku": [
+    56,
+    4,
+    10
+   ],
+   "luna": [
+    48,
+    13,
+    9
+   ],
+   "glm": [
+    64,
+    2,
+    4
+   ],
+   "jev": [
+    68,
+    2,
+    0
+   ]
+  },
+  "sol": {
+   "opus": [
+    47,
+    21,
+    2
+   ],
+   "sonnet": [
+    68,
+    2,
+    0
+   ],
+   "haiku": [
+    66,
+    4,
+    0
+   ],
+   "luna": [
+    65,
+    5,
+    0
+   ],
+   "glm": [
+    66,
+    4,
+    0
+   ],
+   "jev": [
+    70,
+    0,
+    0
+   ]
+  },
+  "sonnet": {
+   "opus": [
+    8,
+    51,
+    11
+   ],
+   "sol": [
+    2,
+    68,
+    0
+   ],
+   "haiku": [
+    35,
+    26,
+    9
+   ],
+   "luna": [
+    25,
+    40,
+    5
+   ],
+   "glm": [
+    54,
+    14,
+    2
+   ],
+   "jev": [
+    66,
+    4,
+    0
+   ]
+  },
+  "haiku": {
+   "opus": [
+    4,
+    56,
+    10
+   ],
+   "sol": [
+    4,
+    66,
+    0
+   ],
+   "sonnet": [
+    26,
+    35,
+    9
+   ],
+   "luna": [
+    24,
+    41,
+    5
+   ],
+   "glm": [
+    61,
+    9,
+    0
+   ],
+   "jev": [
+    61,
+    9,
+    0
+   ]
+  },
+  "luna": {
+   "opus": [
+    13,
+    48,
+    9
+   ],
+   "sol": [
+    5,
+    65,
+    0
+   ],
+   "sonnet": [
+    40,
+    25,
+    5
+   ],
+   "haiku": [
+    41,
+    24,
+    5
+   ],
+   "glm": [
+    61,
+    9,
+    0
+   ],
+   "jev": [
+    65,
+    5,
+    0
+   ]
+  },
+  "glm": {
+   "opus": [
+    2,
+    64,
+    4
+   ],
+   "sol": [
+    4,
+    66,
+    0
+   ],
+   "sonnet": [
+    14,
+    54,
+    2
+   ],
+   "haiku": [
+    9,
+    61,
+    0
+   ],
+   "luna": [
+    9,
+    61,
+    0
+   ],
+   "jev": [
+    53,
+    17,
+    0
+   ]
+  },
+  "jev": {
+   "opus": [
+    2,
+    68,
+    0
+   ],
+   "sol": [
+    0,
+    70,
+    0
+   ],
+   "sonnet": [
+    4,
+    66,
+    0
+   ],
+   "haiku": [
+    9,
+    61,
+    0
+   ],
+   "luna": [
+    5,
+    65,
+    0
+   ],
+   "glm": [
+    17,
+    53,
+    0
+   ]
+  }
+ },
+ "ffa": {
+  "opus": {
+   "value": 3.514,
+   "lo": 3.029,
+   "hi": 4.0,
+   "best": 1,
+   "worst": 5,
+   "most": 12,
+   "games": 35
+  },
+  "sol": {
+   "value": 4.029,
+   "lo": 3.429,
+   "hi": 4.629,
+   "best": 1,
+   "worst": 4,
+   "most": 17,
+   "games": 35
+  },
+  "sonnet": {
+   "value": 2.857,
+   "lo": 2.371,
+   "hi": 3.343,
+   "best": 1,
+   "worst": 6,
+   "most": 6,
+   "games": 35
+  },
+  "haiku": {
+   "value": 2.257,
+   "lo": 1.8,
+   "hi": 2.743,
+   "best": 2,
+   "worst": 7,
+   "most": 5,
+   "games": 35
+  },
+  "luna": {
+   "value": 2.8,
+   "lo": 2.2,
+   "hi": 3.429,
+   "best": 1,
+   "worst": 6,
+   "most": 7,
+   "games": 35
+  },
+  "glm": {
+   "value": 1.971,
+   "lo": 1.543,
+   "hi": 2.429,
+   "best": 3,
+   "worst": 7,
+   "most": 3,
+   "games": 35
+  },
+  "jev": {
+   "value": 1.457,
+   "lo": 1.171,
+   "hi": 1.771,
+   "best": 5,
+   "worst": 7,
+   "most": 0,
+   "games": 35
+  }
+ },
+ "realtime": {
+  "opus": {
+   "value": 6.171,
+   "lo": 4.429,
+   "hi": 8.029,
+   "best": 1,
+   "worst": 5,
+   "won": 0,
+   "games": 35
+  },
+  "sol": {
+   "value": 3.743,
+   "lo": 2.771,
+   "hi": 4.771,
+   "best": 2,
+   "worst": 7,
+   "won": 0,
+   "games": 35
+  },
+  "luna": {
+   "value": 4.429,
+   "lo": 2.829,
+   "hi": 6.229,
+   "best": 1,
+   "worst": 7,
+   "won": 2,
+   "games": 35
+  },
+  "haiku": {
+   "value": 3.171,
+   "lo": 2.057,
+   "hi": 4.429,
+   "best": 1,
+   "worst": 7,
+   "won": 0,
+   "games": 35
+  },
+  "sonnet": {
+   "value": 5.057,
+   "lo": 3.886,
+   "hi": 6.314,
+   "best": 1,
+   "worst": 6,
+   "won": 0,
+   "games": 35
+  },
+  "glm": {
+   "value": 2.257,
+   "lo": 1.657,
+   "hi": 2.886,
+   "best": 4,
+   "worst": 7,
+   "won": 0,
+   "games": 35
+  },
+  "jev": {
+   "value": 5.429,
+   "lo": 4.2,
+   "hi": 6.714,
+   "best": 1,
+   "worst": 6,
+   "won": 0,
+   "games": 35
+  }
+ },
+ "rules": {
+  "opus": {
+   "nohints": {
+    "games": 105,
+    "maps": 35,
+    "kills": 15.33,
+    "normal": 15.69,
+    "diff": -0.35,
+    "lo": -1.34,
+    "hi": 0.69
+   },
+   "bullets": {
+    "games": 35,
+    "maps": 35,
+    "kills": 10.66,
+    "normal": 15.71,
+    "diff": -5.057,
+    "lo": -6.829,
+    "hi": -3.314
+   },
+   "still": {
+    "games": 12,
+    "maps": 12,
+    "kills": 15.67,
+    "normal": 16.75,
+    "diff": -1.083,
+    "lo": -3.667,
+    "hi": 1.417
+   }
+  },
+  "sol": {
+   "nohints": {
+    "games": 105,
+    "maps": 35,
+    "kills": 15.16,
+    "normal": 15.45,
+    "diff": -0.29,
+    "lo": -1.48,
+    "hi": 0.93
+   },
+   "bullets": {
+    "games": 35,
+    "maps": 35,
+    "kills": 11.57,
+    "normal": 15.57,
+    "diff": -4.0,
+    "lo": -6.314,
+    "hi": -1.629
+   },
+   "still": {
+    "games": 12,
+    "maps": 12,
+    "kills": 15.67,
+    "normal": 16.25,
+    "diff": -0.583,
+    "lo": -4.333,
+    "hi": 2.75
+   }
+  },
+  "sonnet": {
+   "nohints": {
+    "games": 105,
+    "maps": 35,
+    "kills": 7.5,
+    "normal": 10.53,
+    "diff": -3.03,
+    "lo": -4.14,
+    "hi": -1.95
+   },
+   "bullets": {
+    "games": 35,
+    "maps": 35,
+    "kills": 7.2,
+    "normal": 10.34,
+    "diff": -3.143,
+    "lo": -4.914,
+    "hi": -1.457
+   },
+   "still": {
+    "games": 12,
+    "maps": 12,
+    "kills": 12.25,
+    "normal": 11.33,
+    "diff": 0.917,
+    "lo": -0.75,
+    "hi": 3.583
+   }
+  },
+  "haiku": {
+   "nohints": {
+    "games": 105,
+    "maps": 35,
+    "kills": 8.35,
+    "normal": 10.43,
+    "diff": -2.08,
+    "lo": -3.44,
+    "hi": -0.63
+   },
+   "bullets": {
+    "games": 35,
+    "maps": 35,
+    "kills": 9.26,
+    "normal": 10.34,
+    "diff": -1.086,
+    "lo": -2.429,
+    "hi": 0.286
+   },
+   "still": {
+    "games": 12,
+    "maps": 12,
+    "kills": 12.0,
+    "normal": 11.42,
+    "diff": 0.583,
+    "lo": -1.833,
+    "hi": 2.667
+   }
+  },
+  "luna": {
+   "nohints": {
+    "games": 105,
+    "maps": 35,
+    "kills": 9.3,
+    "normal": 10.24,
+    "diff": -0.94,
+    "lo": -2.3,
+    "hi": 0.4
+   },
+   "bullets": {
+    "games": 35,
+    "maps": 35,
+    "kills": 8.0,
+    "normal": 11.74,
+    "diff": -3.743,
+    "lo": -5.4,
+    "hi": -2.143
+   },
+   "still": {
+    "games": 12,
+    "maps": 12,
+    "kills": 12.58,
+    "normal": 12.83,
+    "diff": -0.25,
+    "lo": -4.167,
+    "hi": 3.833
+   }
+  },
+  "glm": {
+   "nohints": {
+    "games": 36,
+    "maps": 12,
+    "kills": 3.25,
+    "normal": 9.92,
+    "diff": -6.67,
+    "lo": -8.72,
+    "hi": -4.81
+   },
+   "bullets": {
+    "games": 35,
+    "maps": 35,
+    "kills": 5.49,
+    "normal": 8.31,
+    "diff": -2.829,
+    "lo": -4.514,
+    "hi": -1.2
+   },
+   "still": {
+    "games": 12,
+    "maps": 12,
+    "kills": 9.67,
+    "normal": 9.75,
+    "diff": -0.083,
+    "lo": -2.083,
+    "hi": 2.0
+   }
+  },
+  "jev": {
+   "nohints": {
+    "games": 105,
+    "maps": 35,
+    "kills": 3.11,
+    "normal": 4.67,
+    "diff": -1.55,
+    "lo": -2.46,
+    "hi": -0.63
+   },
+   "bullets": {
+    "games": 35,
+    "maps": 35,
+    "kills": 4.23,
+    "normal": 5.4,
+    "diff": -1.171,
+    "lo": -2.343,
+    "hi": -0.057
+   },
+   "still": {
+    "games": 12,
+    "maps": 12,
+    "kills": 5.83,
+    "normal": 7.17,
+    "diff": -1.333,
+    "lo": -4.75,
+    "hi": 1.75
+   }
+  }
+ },
+ "teams": [
+  {
+   "name": "Two GPT-6 Luna",
+   "about": "Each model drives one tank.",
+   "won": 61,
+   "games": 105,
+   "value": 58.095,
+   "lo": 45.714,
+   "hi": 70.476,
+   "llm": true
+  },
+  {
+   "name": "Two Claude Haiku 5.5",
+   "about": "Each model drives one tank.",
+   "won": 59,
+   "games": 105,
+   "value": 56.19,
+   "lo": 43.81,
+   "hi": 68.571,
+   "llm": true
+  },
+  {
+   "name": "One Claude Haiku 5.5",
+   "about": "One model drives both tanks.",
+   "won": 58,
+   "games": 105,
+   "value": 55.238,
+   "lo": 42.857,
+   "hi": 67.619,
+   "llm": true
+  },
+  {
+   "name": "Two Claude Haiku 5.5 that send messages",
+   "about": "The same team, with a short message every turn.",
+   "won": 53,
+   "games": 105,
+   "value": 50.476,
+   "lo": 38.095,
+   "hi": 62.857,
+   "llm": true
+  },
+  {
+   "name": "Two hint followers",
+   "about": "Two copies of a short script that never plan together.",
+   "won": 59,
+   "games": 105,
+   "value": 56.19,
+   "lo": 43.81,
+   "hi": 68.571,
+   "llm": false
+  }
+ ],
+ "teamsTied": true,
+ "onetwo": [
+  {
+   "against": [
+    "Claude Haiku 5.5",
+    "GPT-6 Luna"
+   ],
+   "won": 8,
+   "games": 30
+  },
+  {
+   "against": [
+    "GLM 5",
+    "Jev 1.14"
+   ],
+   "won": 14,
+   "games": 24
+  }
+ ]
+}
