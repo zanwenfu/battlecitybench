@@ -4,7 +4,7 @@
 
 <h1 align="center">BattleCityBench</h1>
 
-<p align="center"><b>What multi-agent scores measure in a tank game, and how many games they need</b></p>
+<p align="center"><b>When multi-agent scores mislead</b></p>
 
 <p align="center">
   <a href="https://battlecitybench.com"><img alt="Website" src="https://img.shields.io/badge/Website-battlecitybench.com-2ea44f"></a>
