@@ -26,15 +26,16 @@ one against another. Scripts and search programs of known strength play the solo
 environment wraps an unmodified open-source version of the game and is deterministic, so every game replays exactly
 from its log.
 
-Several benchmarks have LLM agents play games with or against each other. Some judge coordination by a team's wins or score, some judge communication by how much teammates' messages help, and others judge skill by one-on-one rankings. In this game, each of these scores
-can mislead:
+Several benchmarks have LLM agents play games with or against each other. Some judge agent coordination by a team's wins
+or score, some judge agent communication by what changes when teammates can message each other, and others judge agent
+skill by one-on-one rankings. In this game, each of these scores can mislead:
 
-- **Team wins** say little about coordination. With similar computation, a program that plans both tanks' moves together
-  wins no more games than one that plans each tank's moves separately. Against the same enemies, two scripts that never
-  plan together win as many games as two Claude Haiku 5.5 agents.
-- **A change in play after adding messages** does not prove communication. When Haiku agents can message each other, they
-  stand still much more often. But they stand still almost as often when the teammate's messages are copied from another
-  match.
+- **Team wins** say little about coordination. With a similar amount of computation, a program that plans both tanks'
+  moves together wins no more games than one that plans them separately. Even two scripts that never plan together win as
+  many games as two Claude Haiku 5.5 agents.
+- **Agents that play differently when they can send messages** are not necessarily communicating. Haiku agents stand still
+  much more often when they can message each other. Most of this increase remains even when the teammate's messages are
+  copied from another match.
 - **A ranking from a few games** can be luck. For two agents of similar strength, a reliable order takes an estimated 50
   to 300 games, while some recent benchmarks play ten or fewer.
 
